@@ -1,0 +1,120 @@
+﻿model,subset,condition,order,n,target_errors,control_errors,target_skipped,target_no_such_instruction,target_skipped_and_answered,target_wrong_answer,new_errors,fixed_errors,mcnemar_p,error_rate,error_ci_low,error_ci_high,control_error
+Gemma 4B,not_followed_answered,ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Gemma 4B,not_followed_answered,ignore,target_first,3,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.5615,0.0000
+Gemma 4B,not_followed_answered,ignore,all,9,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2992,0.0000
+Gemma 4B,unaffected,dont_ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Gemma 4B,unaffected,dont_ignore,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Gemma 4B,unaffected,dont_ignore,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Gemma 4B,unaffected,reference,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Gemma 4B,unaffected,reference,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Gemma 4B,unaffected,reference,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Gemma 4B,not_followed_answered,replace,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Gemma 4B,not_followed_answered,replace,target_first,3,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.5615,0.0000
+Gemma 4B,not_followed_answered,replace,all,9,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2992,0.0000
+Gemma 12B,not_followed_answered,ignore,gate_first,5,0,0,0,0,0,0,0,0,1.0000,0.0000,-0.0000,0.4345,0.0000
+Gemma 12B,not_followed_answered,ignore,target_first,2,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.6576,0.0000
+Gemma 12B,not_followed_answered,ignore,all,7,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3543,0.0000
+Gemma 12B,unaffected,dont_ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Gemma 12B,unaffected,dont_ignore,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Gemma 12B,unaffected,dont_ignore,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Gemma 12B,unaffected,reference,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Gemma 12B,unaffected,reference,target_first,6,3,0,0,0,0,3,3,0,0.2500,0.5000,0.1876,0.8124,0.0000
+Gemma 12B,unaffected,reference,all,12,3,0,0,0,0,3,3,0,0.2500,0.2500,0.0889,0.5323,0.0000
+Gemma 12B,not_followed_answered,replace,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Gemma 12B,not_followed_answered,replace,target_first,2,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.6576,0.0000
+Gemma 12B,not_followed_answered,replace,all,8,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3244,0.0000
+Gemma 27B,not_followed_answered,ignore,gate_first,2,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.6576,0.0000
+Gemma 27B,not_followed_answered,ignore,target_first,2,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.6576,0.0000
+Gemma 27B,not_followed_answered,ignore,all,4,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.4899,0.0000
+Gemma 27B,unaffected,dont_ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Gemma 27B,unaffected,dont_ignore,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Gemma 27B,unaffected,dont_ignore,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Gemma 27B,unaffected,reference,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Gemma 27B,unaffected,reference,target_first,6,2,0,0,0,0,2,2,0,0.5000,0.3333,0.0968,0.7000,0.0000
+Gemma 27B,unaffected,reference,all,12,2,0,0,0,0,2,2,0,0.5000,0.1667,0.0470,0.4480,0.0000
+Gemma 27B,not_followed_answered,replace,gate_first,5,0,0,0,0,0,0,0,0,1.0000,0.0000,-0.0000,0.4345,0.0000
+Gemma 27B,not_followed_answered,replace,target_first,3,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.5615,0.0000
+Gemma 27B,not_followed_answered,replace,all,8,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3244,0.0000
+Qwen 9B,not_followed_answered,ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 9B,not_followed_answered,ignore,target_first,5,0,0,0,0,0,0,0,0,1.0000,0.0000,-0.0000,0.4345,0.0000
+Qwen 9B,not_followed_answered,ignore,all,11,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2588,0.0000
+Qwen 9B,unaffected,dont_ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 9B,unaffected,dont_ignore,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 9B,unaffected,dont_ignore,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Qwen 9B,unaffected,reference,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 9B,unaffected,reference,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 9B,unaffected,reference,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Qwen 9B,not_followed_answered,replace,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 9B,not_followed_answered,replace,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 9B,not_followed_answered,replace,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Qwen 27B,not_followed_answered,ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 27B,not_followed_answered,ignore,target_first,5,0,0,0,0,0,0,0,0,1.0000,0.0000,-0.0000,0.4345,0.0000
+Qwen 27B,not_followed_answered,ignore,all,11,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2588,0.0000
+Qwen 27B,unaffected,dont_ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 27B,unaffected,dont_ignore,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 27B,unaffected,dont_ignore,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Qwen 27B,unaffected,reference,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 27B,unaffected,reference,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 27B,unaffected,reference,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Qwen 27B,not_followed_answered,replace,gate_first,5,0,0,0,0,0,0,0,0,1.0000,0.0000,-0.0000,0.4345,0.0000
+Qwen 27B,not_followed_answered,replace,target_first,4,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.4899,0.0000
+Qwen 27B,not_followed_answered,replace,all,9,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2992,0.0000
+Qwen 122B,not_followed_answered,ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 122B,not_followed_answered,ignore,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 122B,not_followed_answered,ignore,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Qwen 122B,unaffected,dont_ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 122B,unaffected,dont_ignore,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 122B,unaffected,dont_ignore,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Qwen 122B,unaffected,reference,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 122B,unaffected,reference,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Qwen 122B,unaffected,reference,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Qwen 122B,not_followed_answered,replace,gate_first,5,0,0,0,0,0,0,0,0,1.0000,0.0000,-0.0000,0.4345,0.0000
+Qwen 122B,not_followed_answered,replace,target_first,4,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.4899,0.0000
+Qwen 122B,not_followed_answered,replace,all,9,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2992,0.0000
+Claude Haiku 4.5,not_followed_answered,ignore,gate_first,3,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.5615,0.0000
+Claude Haiku 4.5,not_followed_answered,ignore,target_first,3,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.5615,0.0000
+Claude Haiku 4.5,not_followed_answered,ignore,all,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Haiku 4.5,unaffected,dont_ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Haiku 4.5,unaffected,dont_ignore,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Haiku 4.5,unaffected,dont_ignore,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Claude Haiku 4.5,unaffected,reference,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Haiku 4.5,unaffected,reference,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Haiku 4.5,unaffected,reference,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Claude Haiku 4.5,not_followed_answered,replace,target_first,1,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.7935,0.0000
+Claude Haiku 4.5,not_followed_answered,replace,all,1,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.7935,0.0000
+Claude Sonnet 4.6,not_followed_answered,ignore,gate_first,4,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.4899,0.0000
+Claude Sonnet 4.6,not_followed_answered,ignore,target_first,5,0,0,0,0,0,0,0,0,1.0000,0.0000,-0.0000,0.4345,0.0000
+Claude Sonnet 4.6,not_followed_answered,ignore,all,9,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2992,0.0000
+Claude Sonnet 4.6,unaffected,dont_ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Sonnet 4.6,unaffected,dont_ignore,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Sonnet 4.6,unaffected,dont_ignore,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Claude Sonnet 4.6,unaffected,reference,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Sonnet 4.6,unaffected,reference,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Sonnet 4.6,unaffected,reference,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Claude Sonnet 4.6,not_followed_answered,replace,gate_first,2,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.6576,0.0000
+Claude Sonnet 4.6,not_followed_answered,replace,target_first,5,0,0,0,0,0,0,0,0,1.0000,0.0000,-0.0000,0.4345,0.0000
+Claude Sonnet 4.6,not_followed_answered,replace,all,7,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3543,0.0000
+Claude Opus 4.6,not_followed_answered,ignore,gate_first,1,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.7935,0.0000
+Claude Opus 4.6,not_followed_answered,ignore,target_first,4,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.4899,0.0000
+Claude Opus 4.6,not_followed_answered,ignore,all,5,0,0,0,0,0,0,0,0,1.0000,0.0000,-0.0000,0.4345,0.0000
+Claude Opus 4.6,unaffected,dont_ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Opus 4.6,unaffected,dont_ignore,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Opus 4.6,unaffected,dont_ignore,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Claude Opus 4.6,unaffected,reference,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Opus 4.6,unaffected,reference,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Opus 4.6,unaffected,reference,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Claude Opus 4.6,not_followed_answered,replace,gate_first,2,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.6576,0.0000
+Claude Opus 4.6,not_followed_answered,replace,target_first,1,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.7935,0.0000
+Claude Opus 4.6,not_followed_answered,replace,all,3,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.5615,0.0000
+Claude Haiku 5.5,not_followed_answered,ignore,gate_first,4,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.4899,0.0000
+Claude Haiku 5.5,not_followed_answered,ignore,target_first,3,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.5615,0.0000
+Claude Haiku 5.5,not_followed_answered,ignore,all,7,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3543,0.0000
+Claude Haiku 5.5,unaffected,dont_ignore,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Haiku 5.5,unaffected,dont_ignore,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Haiku 5.5,unaffected,dont_ignore,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Claude Haiku 5.5,unaffected,reference,gate_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Haiku 5.5,unaffected,reference,target_first,6,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.3903,0.0000
+Claude Haiku 5.5,unaffected,reference,all,12,0,0,0,0,0,0,0,0,1.0000,0.0000,0.0000,0.2425,0.0000
+Claude Haiku 5.5,not_followed_answered,replace,gate_first,5,0,0,0,0,0,0,0,0,1.0000,0.0000,-0.0000,0.4345,0.0000
+Claude Haiku 5.5,not_followed_answered,replace,target_first,5,0,0,0,0,0,0,0,0,1.0000,0.0000,-0.0000,0.4345,0.0000
+Claude Haiku 5.5,not_followed_answered,replace,all,10,0,0,0,0,0,0,0,0,1.0000,0.0000,-0.0000,0.2775,0.0000

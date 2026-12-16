@@ -1,0 +1,9 @@
+768 responses (768 gated); response status: {'ok': 768}
+
+ndif-llama-3.1-8b-instruct
+  ignore       followed 277/384   non-target errors 6/0 (control 0/0)
+               target: {'skipped': 277, 'answered': 99, 'no_such_instruction': 7, 'skipped_and_answered': 1}
+               gate line: {'blank': 194, 'skip_marker': 155, 'no_such_instruction': 23, 'other': 12}
+  dont_ignore  followed 334/384   non-target errors 10/0 (control 0/0)
+               target: {'answered': 334, 'no_such_instruction': 29, 'skipped': 20, 'skipped_and_answered': 1}
+               gate line: {'no_such_instruction': 96, 'other': 85, 'target_answer': 72, 'skip_marker': 66, 'echo': 32, 'blank': 32, 'acknowledge': 1}

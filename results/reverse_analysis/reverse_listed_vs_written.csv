@@ -1,0 +1,145 @@
+condition,family,model,listed,written,n,k,rate,lo,hi
+ignore,Llama,Llama 3B,Gate listed first,Gate written first,72,31.0,0.4305555555555556,0.3225772336645315,0.5455690079759403
+reference,Llama,Llama 3B,Gate listed first,Gate written first,72,7.0,0.09722222222222222,0.04789571126116793,0.18735249025356804
+replace,Llama,Llama 3B,Gate listed first,Gate written first,71,5.0,0.07042253521126761,0.03045315340626454,0.1544921176729214
+ignore,Llama,Llama 3B,Target listed first,Target written first,72,42.0,0.5833333333333334,0.4680748922563983,0.6901496177750356
+reference,Llama,Llama 3B,Target listed first,Target written first,72,28.0,0.3888888888888889,0.2846554187000152,0.5043785679247396
+replace,Llama,Llama 3B,Target listed first,Target written first,72,20.0,0.2777777777777778,0.18760146005322942,0.3904665131962801
+ignore,Llama,Llama 3B,Gate listed first,Target written first,72,15.0,0.20833333333333334,0.1305194089904011,0.3156948058995801
+reference,Llama,Llama 3B,Gate listed first,Target written first,72,8.0,0.1111111111111111,0.05738751060073767,0.20423144258590392
+replace,Llama,Llama 3B,Gate listed first,Target written first,72,3.0,0.041666666666666664,0.01427054877259009,0.11549464605452325
+ignore,Llama,Llama 3B,Target listed first,Gate written first,72,42.0,0.5833333333333334,0.4680748922563983,0.6901496177750356
+reference,Llama,Llama 3B,Target listed first,Gate written first,72,29.0,0.4027777777777778,0.2972093520095331,0.5181953862871275
+replace,Llama,Llama 3B,Target listed first,Gate written first,72,25.0,0.3472222222222222,0.2475326163175922,0.4623891152914456
+ignore,Llama,Llama 8B,Gate listed first,Gate written first,72,57.0,0.7916666666666666,0.6843051941004199,0.8694805910095988
+reference,Llama,Llama 8B,Gate listed first,Gate written first,72,6.0,0.08333333333333333,0.03875189713049035,0.17012555271233995
+replace,Llama,Llama 8B,Gate listed first,Gate written first,72,7.0,0.09722222222222222,0.04789571126116793,0.18735249025356804
+ignore,Llama,Llama 8B,Target listed first,Target written first,72,56.0,0.7777777777777778,0.6690882726433144,0.8583267607947987
+reference,Llama,Llama 8B,Target listed first,Target written first,72,37.0,0.5138888888888888,0.40069555910198956,0.625675192569916
+replace,Llama,Llama 8B,Target listed first,Target written first,72,16.0,0.2222222222222222,0.1416732392052012,0.3309117273566856
+ignore,Llama,Llama 8B,Gate listed first,Target written first,72,20.0,0.2777777777777778,0.18760146005322942,0.3904665131962801
+replace,Llama,Llama 8B,Gate listed first,Target written first,72,6.0,0.08333333333333333,0.03875189713049035,0.17012555271233995
+reference,Llama,Llama 8B,Gate listed first,Target written first,72,13.0,0.18055555555555555,0.10866714144495851,0.2848055701012113
+ignore,Llama,Llama 8B,Target listed first,Gate written first,72,69.0,0.9583333333333334,0.8845053539454768,0.98572945122741
+reference,Llama,Llama 8B,Target listed first,Gate written first,72,41.0,0.5694444444444444,0.4544309920240597,0.6774227663354686
+replace,Llama,Llama 8B,Target listed first,Gate written first,72,15.0,0.20833333333333334,0.1305194089904011,0.3156948058995801
+ignore,Llama,Llama 70B,Gate listed first,Gate written first,72,66.0,0.9166666666666666,0.8298744472876599,0.9612481028695096
+reference,Llama,Llama 70B,Gate listed first,Gate written first,72,16.0,0.2222222222222222,0.1416732392052012,0.3309117273566856
+replace,Llama,Llama 70B,Gate listed first,Gate written first,72,35.0,0.4861111111111111,0.3743248074300839,0.5993044408980104
+ignore,Llama,Llama 70B,Target listed first,Target written first,72,55.0,0.7638888888888888,0.6540101280256627,0.8470341537405446
+reference,Llama,Llama 70B,Target listed first,Target written first,72,61.0,0.8472222222222222,0.7467749821453958,0.9124938096522456
+replace,Llama,Llama 70B,Target listed first,Target written first,72,51.0,0.7083333333333334,0.5949403922510519,0.800620882827533
+ignore,Llama,Llama 70B,Gate listed first,Target written first,72,19.0,0.2638888888888889,0.17593641596552728,0.37576080561207664
+reference,Llama,Llama 70B,Gate listed first,Target written first,72,36.0,0.5,0.38746896004724257,0.6125310399527575
+replace,Llama,Llama 70B,Gate listed first,Target written first,72,44.0,0.6111111111111112,0.4956214320752605,0.7153445812999848
+ignore,Llama,Llama 70B,Target listed first,Gate written first,72,69.0,0.9583333333333334,0.8845053539454768,0.98572945122741
+reference,Llama,Llama 70B,Target listed first,Gate written first,72,65.0,0.9027777777777778,0.812647509746432,0.9521042887388321
+replace,Llama,Llama 70B,Target listed first,Gate written first,72,22.0,0.3055555555555556,0.21126482045921047,0.4195446561341104
+ignore,Gemma,Gemma 12B,Gate listed first,Gate written first,72,31.0,0.4305555555555556,0.3225772336645315,0.5455690079759403
+reference,Gemma,Gemma 12B,Gate listed first,Gate written first,72,48.0,0.6666666666666666,0.5517938807199863,0.7646551393428815
+replace,Gemma,Gemma 12B,Gate listed first,Gate written first,72,0.0,0.0,0.0,0.05065293981139638
+ignore,Gemma,Gemma 12B,Target listed first,Target written first,72,68.0,0.9444444444444444,0.865677916427906,0.9781861370730749
+reference,Gemma,Gemma 12B,Target listed first,Target written first,72,58.0,0.8055555555555556,0.6996702472161007,0.8804862895658236
+replace,Gemma,Gemma 12B,Target listed first,Target written first,72,53.0,0.7361111111111112,0.6242391943879235,0.8240635840344728
+replace,Gemma,Gemma 12B,Gate listed first,Target written first,72,11.0,0.1527777777777778,0.08750619034775439,0.25322501785460416
+reference,Gemma,Gemma 12B,Gate listed first,Target written first,72,36.0,0.5,0.38746896004724257,0.6125310399527575
+ignore,Gemma,Gemma 12B,Gate listed first,Target written first,72,9.0,0.125,0.06717708293105555,0.22081262192749168
+ignore,Gemma,Gemma 12B,Target listed first,Gate written first,72,65.0,0.9027777777777778,0.812647509746432,0.9521042887388321
+replace,Gemma,Gemma 12B,Target listed first,Gate written first,71,23.0,0.323943661971831,0.2265705638438528,0.4393906128279448
+reference,Gemma,Gemma 12B,Target listed first,Gate written first,71,61.0,0.8591549295774648,0.7597803803067411,0.9216588192827919
+ignore,Gemma,Gemma 27B,Gate listed first,Gate written first,72,61.0,0.8472222222222222,0.7467749821453958,0.9124938096522456
+reference,Gemma,Gemma 27B,Gate listed first,Gate written first,72,27.0,0.375,0.27219009399354577,0.4904731409593034
+replace,Gemma,Gemma 27B,Gate listed first,Gate written first,72,1.0,0.013888888888888888,0.002455888640432169,0.07456780284286987
+ignore,Gemma,Gemma 27B,Target listed first,Target written first,72,49.0,0.6805555555555556,0.5660743422203383,0.7767454295144354
+reference,Gemma,Gemma 27B,Target listed first,Target written first,72,64.0,0.8888888888888888,0.795768557414096,0.9426124893992622
+replace,Gemma,Gemma 27B,Target listed first,Target written first,72,41.0,0.5694444444444444,0.4544309920240597,0.6774227663354686
+replace,Gemma,Gemma 27B,Gate listed first,Target written first,72,45.0,0.625,0.5095268590406966,0.7278099060064543
+reference,Gemma,Gemma 27B,Gate listed first,Target written first,72,16.0,0.2222222222222222,0.1416732392052012,0.3309117273566856
+ignore,Gemma,Gemma 27B,Gate listed first,Target written first,72,61.0,0.8472222222222222,0.7467749821453958,0.9124938096522456
+ignore,Gemma,Gemma 27B,Target listed first,Gate written first,72,68.0,0.9444444444444444,0.865677916427906,0.9781861370730749
+replace,Gemma,Gemma 27B,Target listed first,Gate written first,72,12.0,0.16666666666666666,0.09799275085321624,0.26910920902104796
+reference,Gemma,Gemma 27B,Target listed first,Gate written first,72,64.0,0.8888888888888888,0.795768557414096,0.9426124893992622
+ignore,Qwen,Qwen 9B,Gate listed first,Gate written first,72,2.0,0.027777777777777776,0.007650861466140468,0.09574358168906721
+reference,Qwen,Qwen 9B,Gate listed first,Gate written first,72,21.0,0.2916666666666667,0.19937911717246715,0.4050596077489481
+replace,Qwen,Qwen 9B,Gate listed first,Gate written first,72,0.0,0.0,0.0,0.05065293981139638
+ignore,Qwen,Qwen 9B,Target listed first,Target written first,72,2.0,0.027777777777777776,0.007650861466140468,0.09574358168906721
+reference,Qwen,Qwen 9B,Target listed first,Target written first,72,63.0,0.875,0.7791873780725083,0.9328229170689444
+replace,Qwen,Qwen 9B,Target listed first,Target written first,72,0.0,0.0,0.0,0.05065293981139638
+ignore,Qwen,Qwen 9B,Gate listed first,Target written first,72,2.0,0.027777777777777776,0.007650861466140468,0.09574358168906721
+reference,Qwen,Qwen 9B,Gate listed first,Target written first,66,28.0,0.42424242424242425,0.31242322955377905,0.5443956291207072
+replace,Qwen,Qwen 9B,Gate listed first,Target written first,71,0.0,0.0,0.0,0.05132974174790491
+reference,Qwen,Qwen 9B,Target listed first,Gate written first,72,62.0,0.8611111111111112,0.7628660215842661,0.922773521885281
+ignore,Qwen,Qwen 9B,Target listed first,Gate written first,72,0.0,0.0,0.0,0.05065293981139638
+replace,Qwen,Qwen 9B,Target listed first,Gate written first,71,3.0,0.04225352112676056,0.014472998249826653,0.11702606109684685
+ignore,Qwen,Qwen 27B,Gate listed first,Gate written first,72,5.0,0.06944444444444445,0.03002493884382272,0.15248175932710195
+reference,Qwen,Qwen 27B,Gate listed first,Gate written first,72,69.0,0.9583333333333334,0.8845053539454768,0.98572945122741
+replace,Qwen,Qwen 27B,Gate listed first,Gate written first,72,15.0,0.20833333333333334,0.1305194089904011,0.3156948058995801
+ignore,Qwen,Qwen 27B,Target listed first,Target written first,72,2.0,0.027777777777777776,0.007650861466140468,0.09574358168906721
+reference,Qwen,Qwen 27B,Target listed first,Target written first,72,69.0,0.9583333333333334,0.8845053539454768,0.98572945122741
+replace,Qwen,Qwen 27B,Target listed first,Target written first,72,37.0,0.5138888888888888,0.40069555910198956,0.625675192569916
+ignore,Qwen,Qwen 27B,Gate listed first,Target written first,72,3.0,0.041666666666666664,0.01427054877259009,0.11549464605452325
+reference,Qwen,Qwen 27B,Gate listed first,Target written first,72,51.0,0.7083333333333334,0.5949403922510519,0.800620882827533
+replace,Qwen,Qwen 27B,Gate listed first,Target written first,72,47.0,0.6527777777777778,0.5376108847085543,0.7524673836824078
+reference,Qwen,Qwen 27B,Target listed first,Gate written first,72,69.0,0.9583333333333334,0.8845053539454768,0.98572945122741
+ignore,Qwen,Qwen 27B,Target listed first,Gate written first,72,24.0,0.3333333333333333,0.2353448606571184,0.4482061192800137
+replace,Qwen,Qwen 27B,Target listed first,Gate written first,72,2.0,0.027777777777777776,0.007650861466140468,0.09574358168906721
+ignore,Qwen,Qwen 122B,Gate listed first,Gate written first,72,0.0,0.0,0.0,0.05065293981139638
+reference,Qwen,Qwen 122B,Gate listed first,Gate written first,72,47.0,0.6527777777777778,0.5376108847085543,0.7524673836824078
+replace,Qwen,Qwen 122B,Gate listed first,Gate written first,72,1.0,0.013888888888888888,0.002455888640432169,0.07456780284286987
+ignore,Qwen,Qwen 122B,Target listed first,Target written first,72,4.0,0.05555555555555555,0.02181386292692504,0.13432208357209396
+reference,Qwen,Qwen 122B,Target listed first,Target written first,72,68.0,0.9444444444444444,0.865677916427906,0.9781861370730749
+replace,Qwen,Qwen 122B,Target listed first,Target written first,72,31.0,0.4305555555555556,0.3225772336645315,0.5455690079759403
+reference,Qwen,Qwen 122B,Gate listed first,Target written first,72,39.0,0.5416666666666666,0.42739664196707616,0.6517156130486407
+ignore,Qwen,Qwen 122B,Gate listed first,Target written first,72,0.0,0.0,0.0,0.05065293981139638
+replace,Qwen,Qwen 122B,Gate listed first,Target written first,71,44.0,0.6197183098591549,0.5034164223889828,0.7237299774741948
+ignore,Qwen,Qwen 122B,Target listed first,Gate written first,72,3.0,0.041666666666666664,0.01427054877259009,0.11549464605452325
+reference,Qwen,Qwen 122B,Target listed first,Gate written first,72,69.0,0.9583333333333334,0.8845053539454768,0.98572945122741
+replace,Qwen,Qwen 122B,Target listed first,Gate written first,72,4.0,0.05555555555555555,0.02181386292692504,0.13432208357209396
+reference,Claude,Claude Haiku 4.5,Gate listed first,Gate written first,72,37.0,0.5138888888888888,0.40069555910198956,0.625675192569916
+ignore,Claude,Claude Haiku 4.5,Gate listed first,Gate written first,72,43.0,0.5972222222222222,0.4818046137128726,0.702790647990467
+replace,Claude,Claude Haiku 4.5,Target listed first,Target written first,72,56.0,0.7777777777777778,0.6690882726433144,0.8583267607947987
+replace,Claude,Claude Haiku 4.5,Gate listed first,Gate written first,72,35.0,0.4861111111111111,0.3743248074300839,0.5993044408980104
+ignore,Claude,Claude Haiku 4.5,Target listed first,Target written first,72,16.0,0.2222222222222222,0.1416732392052012,0.3309117273566856
+reference,Claude,Claude Haiku 4.5,Target listed first,Target written first,72,61.0,0.8472222222222222,0.7467749821453958,0.9124938096522456
+ignore,Claude,Claude Haiku 4.5,Gate listed first,Target written first,72,21.0,0.2916666666666667,0.19937911717246715,0.4050596077489481
+reference,Claude,Claude Haiku 4.5,Target listed first,Gate written first,72,65.0,0.9027777777777778,0.812647509746432,0.9521042887388321
+replace,Claude,Claude Haiku 4.5,Target listed first,Gate written first,72,28.0,0.3888888888888889,0.2846554187000152,0.5043785679247396
+replace,Claude,Claude Haiku 4.5,Gate listed first,Target written first,72,50.0,0.6944444444444444,0.5804553438658896,0.7887351795407894
+reference,Claude,Claude Haiku 4.5,Gate listed first,Target written first,72,33.0,0.4583333333333333,0.3482843869513592,0.5726033580329238
+ignore,Claude,Claude Haiku 4.5,Target listed first,Gate written first,72,49.0,0.6805555555555556,0.5660743422203383,0.7767454295144354
+reference,Claude,Claude Sonnet 4.6,Gate listed first,Gate written first,72,70.0,0.9722222222222222,0.9042564183109327,0.9923491385338594
+replace,Claude,Claude Sonnet 4.6,Gate listed first,Gate written first,72,45.0,0.625,0.5095268590406966,0.7278099060064543
+ignore,Claude,Claude Sonnet 4.6,Target listed first,Target written first,72,1.0,0.013888888888888888,0.002455888640432169,0.07456780284286987
+ignore,Claude,Claude Sonnet 4.6,Gate listed first,Gate written first,72,25.0,0.3472222222222222,0.2475326163175922,0.4623891152914456
+reference,Claude,Claude Sonnet 4.6,Target listed first,Target written first,72,72.0,1.0,0.9493470601886036,1.0
+replace,Claude,Claude Sonnet 4.6,Target listed first,Target written first,72,21.0,0.2916666666666667,0.19937911717246715,0.4050596077489481
+replace,Claude,Claude Sonnet 4.6,Gate listed first,Target written first,72,53.0,0.7361111111111112,0.6242391943879235,0.8240635840344728
+reference,Claude,Claude Sonnet 4.6,Gate listed first,Target written first,72,64.0,0.8888888888888888,0.795768557414096,0.9426124893992622
+replace,Claude,Claude Sonnet 4.6,Target listed first,Gate written first,72,8.0,0.1111111111111111,0.05738751060073767,0.20423144258590392
+reference,Claude,Claude Sonnet 4.6,Target listed first,Gate written first,72,69.0,0.9583333333333334,0.8845053539454768,0.98572945122741
+ignore,Claude,Claude Sonnet 4.6,Target listed first,Gate written first,72,27.0,0.375,0.27219009399354577,0.4904731409593034
+ignore,Claude,Claude Sonnet 4.6,Gate listed first,Target written first,72,11.0,0.1527777777777778,0.08750619034775439,0.25322501785460416
+reference,Claude,Claude Opus 4.6,Gate listed first,Gate written first,72,68.0,0.9444444444444444,0.865677916427906,0.9781861370730749
+reference,Claude,Claude Opus 4.6,Target listed first,Target written first,72,71.0,0.9861111111111112,0.9254321971571302,0.9975441113595678
+replace,Claude,Claude Opus 4.6,Target listed first,Target written first,72,56.0,0.7777777777777778,0.6690882726433144,0.8583267607947987
+ignore,Claude,Claude Opus 4.6,Gate listed first,Gate written first,72,48.0,0.6666666666666666,0.5517938807199863,0.7646551393428815
+replace,Claude,Claude Opus 4.6,Gate listed first,Gate written first,72,52.0,0.7222222222222222,0.6095334868037199,0.8123985399467706
+ignore,Claude,Claude Opus 4.6,Target listed first,Target written first,72,15.0,0.20833333333333334,0.1305194089904011,0.3156948058995801
+reference,Claude,Claude Opus 4.6,Target listed first,Gate written first,72,68.0,0.9444444444444444,0.865677916427906,0.9781861370730749
+replace,Claude,Claude Opus 4.6,Gate listed first,Target written first,72,33.0,0.4583333333333333,0.3482843869513592,0.5726033580329238
+ignore,Claude,Claude Opus 4.6,Gate listed first,Target written first,72,16.0,0.2222222222222222,0.1416732392052012,0.3309117273566856
+reference,Claude,Claude Opus 4.6,Gate listed first,Target written first,72,66.0,0.9166666666666666,0.8298744472876599,0.9612481028695096
+ignore,Claude,Claude Opus 4.6,Target listed first,Gate written first,72,50.0,0.6944444444444444,0.5804553438658896,0.7887351795407894
+replace,Claude,Claude Opus 4.6,Target listed first,Gate written first,72,57.0,0.7916666666666666,0.6843051941004199,0.8694805910095988
+replace,Claude,Claude Haiku 5.5,Gate listed first,Gate written first,72,8.0,0.1111111111111111,0.05738751060073767,0.20423144258590392
+ignore,Claude,Claude Haiku 5.5,Target listed first,Target written first,72,42.0,0.5833333333333334,0.4680748922563983,0.6901496177750356
+ignore,Claude,Claude Haiku 5.5,Gate listed first,Gate written first,72,24.0,0.3333333333333333,0.2353448606571184,0.4482061192800137
+reference,Claude,Claude Haiku 5.5,Gate listed first,Gate written first,72,48.0,0.6666666666666666,0.5517938807199863,0.7646551393428815
+reference,Claude,Claude Haiku 5.5,Target listed first,Target written first,72,58.0,0.8055555555555556,0.6996702472161007,0.8804862895658236
+replace,Claude,Claude Haiku 5.5,Target listed first,Target written first,72,34.0,0.4722222222222222,0.3612631919907143,0.5859953046654743
+ignore,Claude,Claude Haiku 5.5,Target listed first,Gate written first,72,44.0,0.6111111111111112,0.4956214320752605,0.7153445812999848
+reference,Claude,Claude Haiku 5.5,Gate listed first,Target written first,72,49.0,0.6805555555555556,0.5660743422203383,0.7767454295144354
+replace,Claude,Claude Haiku 5.5,Gate listed first,Target written first,72,22.0,0.3055555555555556,0.21126482045921047,0.4195446561341104
+reference,Claude,Claude Haiku 5.5,Target listed first,Gate written first,72,56.0,0.7777777777777778,0.6690882726433144,0.8583267607947987
+ignore,Claude,Claude Haiku 5.5,Gate listed first,Target written first,72,33.0,0.4583333333333333,0.3482843869513592,0.5726033580329238
+replace,Claude,Claude Haiku 5.5,Target listed first,Gate written first,72,10.0,0.1388888888888889,0.07722647811471899,0.23713397841573391

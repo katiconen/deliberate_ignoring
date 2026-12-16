@@ -1,0 +1,13 @@
+1560 lists x 1 rep(s); 6240 requests to send (0 already in results\claude_gating.jsonl).
+  ant-claude-haiku-4.5             chat          1560 requests  ~317k prompt tokens, <= 1,098k output tokens
+  ant-claude-sonnet-4.6            chat          1560 requests  ~317k prompt tokens, <= 1,098k output tokens
+  ant-claude-opus-4.6              chat          1560 requests  ~317k prompt tokens, <= 1,098k output tokens
+  ant-claude-haiku-5.5             chat          1560 requests  ~317k prompt tokens, <= 1,098k output tokens
+Submitted ant-claude-haiku-4.5 (chat): 1560 requests, batch msgbatch_0138otWBFghWBeDqfREUrUvf
+Submitted ant-claude-sonnet-4.6 (chat): 1560 requests, batch msgbatch_01DTVE2A2cPMe3aYjXhkYJSg
+Submitted ant-claude-opus-4.6 (chat): 1560 requests, batch msgbatch_01YKJntRj8meBx6FrP9FsdcY
+Submitted ant-claude-haiku-5.5 (chat): 1560 requests, batch msgbatch_013ihGqSvThyjbu5b2UqTJUF
+Done ant-claude-haiku-4.5 (chat): 1560 ok, 0 errors, 356,008 prompt + 137,380 completion tokens, estimated cost $0.5215
+Done ant-claude-sonnet-4.6 (chat): 1560 ok, 0 errors, 356,008 prompt + 141,428 completion tokens, estimated cost $1.5947
+Done ant-claude-opus-4.6 (chat): 1560 ok, 0 errors, 356,008 prompt + 139,657 completion tokens, estimated cost $2.6357
+Done ant-claude-haiku-5.5 (chat): 1560 ok, 0 errors, 446,541 prompt + 174,092 completion tokens, estimated cost $0.0659

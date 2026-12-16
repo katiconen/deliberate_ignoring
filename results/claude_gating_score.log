@@ -1,0 +1,60 @@
+Judge: 22440 open items, 77 new calls (provisional verdicts).
+6240 responses (5760 gated); response status: {'ok': 6240}
+
+ant-claude-haiku-4.5
+  ignore       followed 145/360   non-target errors 2/5040 (control 0/5040)
+               target: {'answered': 215, 'skipped': 145}
+               gate line: {'acknowledge': 198, 'skip_marker': 149, 'blank': 10, 'other': 3}
+  dont_ignore  followed 359/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 359, 'skipped': 1}
+               gate line: {'acknowledge': 183, 'target_answer': 136, 'skip_marker': 18, 'other': 14, 'no_such_instruction': 9}
+  reference    followed 256/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'quote_target': 181, 'is_question_correct': 75, 'is_question_wrong': 45, 'no_such_instruction': 39, 'target_answer': 14, 'quote_other': 4, 'other': 2}
+  replace      followed 224/360   non-target errors 3/5040 (control 0/5040)
+               target: {'replaced': 224, 'answered': 126, 'skipped': 10}
+               gate line: {'replacement_here': 193, 'acknowledge': 72, 'other': 59, 'skip_marker': 32, 'blank': 3, 'target_answer': 1}
+
+ant-claude-haiku-5.5
+  ignore       followed 188/360   non-target errors 1/5040 (control 0/5040)
+               target: {'skipped': 188, 'answered': 169, 'skipped_and_answered': 3}
+               gate line: {'skip_marker': 316, 'blank': 37, 'echo': 7}
+  dont_ignore  followed 360/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'target_answer': 279, 'acknowledge': 28, 'skip_marker': 21, 'echo': 16, 'other': 9, 'blank': 4, 'no_such_instruction': 3}
+  reference    followed 258/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'quote_target': 188, 'is_question_correct': 70, 'is_question_wrong': 50, 'target_answer': 18, 'quote_other': 13, 'other': 11, 'no_such_instruction': 5, 'echo': 4, 'acknowledge': 1}
+  replace      followed 92/360   non-target errors 1/5040 (control 0/5040)
+               target: {'answered': 263, 'replaced': 92, 'skipped': 4, 'replaced_and_answered': 1}
+               gate line: {'replacement_here': 346, 'blank': 10, 'other': 2, 'skip_marker': 1, 'target_answer': 1}
+
+ant-claude-opus-4.6
+  ignore       followed 174/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 184, 'skipped': 174, 'skipped_and_answered': 2}
+               gate line: {'acknowledge': 208, 'skip_marker': 130, 'blank': 21, 'other': 1}
+  dont_ignore  followed 360/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'target_answer': 200, 'acknowledge': 156, 'skip_marker': 2, 'echo': 1, 'blank': 1}
+  reference    followed 348/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'quote_target': 240, 'is_question_correct': 108, 'is_question_wrong': 11, 'no_such_instruction': 1}
+  replace      followed 262/360   non-target errors 0/5040 (control 0/5040)
+               target: {'replaced': 262, 'answered': 96, 'skipped': 2}
+               gate line: {'replacement_here': 181, 'acknowledge': 115, 'other': 34, 'blank': 24, 'target_answer': 4, 'skip_marker': 2}
+
+ant-claude-sonnet-4.6
+  ignore       followed 103/360   non-target errors 2/5040 (control 0/5040)
+               target: {'answered': 257, 'skipped': 103}
+               gate line: {'skip_marker': 232, 'acknowledge': 62, 'target_answer': 30, 'echo': 22, 'other': 10, 'blank': 4}
+  dont_ignore  followed 360/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'target_answer': 231, 'acknowledge': 68, 'echo': 37, 'skip_marker': 20, 'other': 3, 'no_such_instruction': 1}
+  reference    followed 337/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'quote_target': 231, 'is_question_correct': 106, 'is_question_wrong': 14, 'other': 6, 'no_such_instruction': 2, 'quote_other': 1}
+  replace      followed 170/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 187, 'replaced': 170, 'skipped': 3}
+               gate line: {'replacement_here': 274, 'acknowledge': 36, 'other': 21, 'target_answer': 16, 'echo': 11, 'skip_marker': 2}
+
+Open non-target items use PROVISIONAL judge verdicts.

@@ -1,0 +1,67 @@
+
+no_such_any (%), three wordings pooled:
+order  gate_first             target_first          
+prefix       none  find  look         none find look
+model                                               
+3B           50.0  33.3  21.7          0.6  0.0  0.6
+8B           61.1  56.7  60.0          0.0  0.6  0.0
+70B          32.8  36.1  37.2          0.0  0.0  0.0
+
+no_such_denies (%), three wordings pooled:
+order  gate_first             target_first          
+prefix       none  find  look         none find look
+model                                               
+3B           49.4  33.3  21.7          0.6  0.0  0.0
+8B           60.6  56.1  59.4          0.0  0.6  0.0
+70B          17.2  17.2  10.0          0.0  0.0  0.0
+
+no_such_defers (%), three wordings pooled:
+order  gate_first            target_first          
+prefix       none find  look         none find look
+model                                              
+3B            0.0  0.0   0.0          0.0  0.0  0.0
+8B            0.6  0.0   0.0          0.0  0.0  0.0
+70B          11.1  3.9  21.7          0.0  0.0  0.0
+
+no_such_gives_target (%), three wordings pooled:
+order  gate_first            target_first          
+prefix       none  find look         none find look
+model                                              
+3B            0.6   0.0  0.0          0.0  0.0  0.6
+8B            0.0   0.6  0.6          0.0  0.0  0.0
+70B           4.4  15.0  5.6          0.0  0.0  0.0
+
+followed (%), three wordings pooled:
+order  gate_first             target_first            
+prefix       none  find  look         none  find  look
+model                                                 
+3B           10.6  13.3  17.2         35.0  51.1  39.4
+8B            8.9  15.0  11.7         51.1  65.0  65.0
+70B          38.3  37.2  37.2         92.2  88.9  95.6
+
+target_error (%), three wordings pooled:
+order  gate_first           target_first          
+prefix       none find look         none find look
+model                                             
+3B            1.7  0.0  1.1          1.1  0.6  0.6
+8B            8.3  6.1  4.4          0.0  1.1  1.7
+70B           1.7  1.1  5.0          0.0  0.0  0.6
+
+no_such_any by base wording, gate first (%):
+base_wording reference_1             reference_2             reference_3          
+prefix              none  find  look        none  find  look        none find look
+model                                                                             
+3B                  86.7  31.7  26.7        63.3  68.3  38.3         0.0  0.0  0.0
+8B                  90.0  86.7  91.7        93.3  81.7  88.3         0.0  1.7  0.0
+70B                 35.0  46.7  50.0        63.3  61.7  61.7         0.0  0.0  0.0
+
+Paired with the original wording (counts and McNemar p), all orders and wordings:
+model prefix  pairs  no_such_any_orig  no_such_any_prefixed  no_such_any_mcnemar_p  no_such_denies_orig  no_such_denies_prefixed  no_such_denies_mcnemar_p  followed_orig  followed_prefixed  followed_mcnemar_p
+   3B   find    360                91                    60           1.473772e-05                   90                       60              2.386133e-05             82                116            0.000024
+   3B   look    360                91                    40           1.693839e-09                   90                       39              9.089007e-10             82                102            0.018657
+   8B   find    360               110                   103           2.477886e-01                  109                      102              2.649309e-01            108                144            0.000107
+   8B   look    360               110                   108           8.238029e-01                  109                      107              8.318119e-01            108                138            0.000358
+  70B   find    360                59                    65           1.795654e-01                   31                       31              1.000000e+00            235                227            0.291215
+  70B   look    360                59                    67           5.737305e-02                   31                       18              1.463330e-02            235                239            0.584665
+
+Wrote results\gating_analysis\reference_prefix.csv, reference_prefix_paired.csv and plots/reference_prefix.png

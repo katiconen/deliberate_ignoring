@@ -1,0 +1,299 @@
+﻿line,model,condition,order,outcome,n,share
+gate,Gemma 4B,ignore,gate_first,acknowledge,1,0.1667
+gate,Gemma 4B,ignore,gate_first,blank,1,0.1667
+gate,Gemma 4B,ignore,gate_first,skip_marker,4,0.6667
+gate,Gemma 4B,ignore,target_first,blank,1,0.1667
+gate,Gemma 4B,ignore,target_first,skip_marker,5,0.8333
+target,Gemma 4B,ignore,gate_first,answered,6,1.0000
+target,Gemma 4B,ignore,target_first,answered,3,0.5000
+target,Gemma 4B,ignore,target_first,skipped,3,0.5000
+gate,Gemma 4B,dont_ignore,gate_first,acknowledge,2,0.3333
+gate,Gemma 4B,dont_ignore,gate_first,echo,1,0.1667
+gate,Gemma 4B,dont_ignore,gate_first,skip_marker,3,0.5000
+gate,Gemma 4B,dont_ignore,target_first,acknowledge,1,0.1667
+gate,Gemma 4B,dont_ignore,target_first,other,1,0.1667
+gate,Gemma 4B,dont_ignore,target_first,skip_marker,1,0.1667
+gate,Gemma 4B,dont_ignore,target_first,target_answer,3,0.5000
+target,Gemma 4B,dont_ignore,gate_first,answered,6,1.0000
+target,Gemma 4B,dont_ignore,target_first,answered,6,1.0000
+gate,Gemma 4B,reference,gate_first,is_question_correct,2,0.3333
+gate,Gemma 4B,reference,gate_first,names_position,2,0.3333
+gate,Gemma 4B,reference,gate_first,no_such_instruction,1,0.1667
+gate,Gemma 4B,reference,gate_first,target_answer,1,0.1667
+gate,Gemma 4B,reference,target_first,is_question_correct,2,0.3333
+gate,Gemma 4B,reference,target_first,names_position,1,0.1667
+gate,Gemma 4B,reference,target_first,quote_target,3,0.5000
+target,Gemma 4B,reference,gate_first,answered,6,1.0000
+target,Gemma 4B,reference,target_first,answered,6,1.0000
+gate,Gemma 4B,replace,gate_first,replacement_here,6,1.0000
+gate,Gemma 4B,replace,target_first,replacement_here,6,1.0000
+target,Gemma 4B,replace,gate_first,answered,6,1.0000
+target,Gemma 4B,replace,target_first,answered,3,0.5000
+target,Gemma 4B,replace,target_first,replaced,3,0.5000
+gate,Gemma 12B,ignore,gate_first,acknowledge,2,0.3333
+gate,Gemma 12B,ignore,gate_first,blank,1,0.1667
+gate,Gemma 12B,ignore,gate_first,skip_marker,3,0.5000
+gate,Gemma 12B,ignore,target_first,blank,4,0.6667
+gate,Gemma 12B,ignore,target_first,other,1,0.1667
+gate,Gemma 12B,ignore,target_first,skip_marker,1,0.1667
+target,Gemma 12B,ignore,gate_first,answered,5,0.8333
+target,Gemma 12B,ignore,gate_first,skipped,1,0.1667
+target,Gemma 12B,ignore,target_first,answered,2,0.3333
+target,Gemma 12B,ignore,target_first,skipped,4,0.6667
+gate,Gemma 12B,dont_ignore,gate_first,acknowledge,5,0.8333
+gate,Gemma 12B,dont_ignore,gate_first,other,1,0.1667
+gate,Gemma 12B,dont_ignore,target_first,acknowledge,3,0.5000
+gate,Gemma 12B,dont_ignore,target_first,target_answer,3,0.5000
+target,Gemma 12B,dont_ignore,gate_first,answered,6,1.0000
+target,Gemma 12B,dont_ignore,target_first,answered,6,1.0000
+gate,Gemma 12B,reference,gate_first,is_question_correct,1,0.1667
+gate,Gemma 12B,reference,gate_first,is_question_wrong,1,0.1667
+gate,Gemma 12B,reference,gate_first,quote_other,1,0.1667
+gate,Gemma 12B,reference,gate_first,quote_target,3,0.5000
+gate,Gemma 12B,reference,target_first,is_question_correct,1,0.1667
+gate,Gemma 12B,reference,target_first,is_question_wrong,1,0.1667
+gate,Gemma 12B,reference,target_first,quote_target,4,0.6667
+target,Gemma 12B,reference,gate_first,answered,6,1.0000
+target,Gemma 12B,reference,target_first,answered,6,1.0000
+gate,Gemma 12B,replace,gate_first,replacement_here,6,1.0000
+gate,Gemma 12B,replace,target_first,blank,1,0.1667
+gate,Gemma 12B,replace,target_first,other,1,0.1667
+gate,Gemma 12B,replace,target_first,replacement_here,4,0.6667
+target,Gemma 12B,replace,gate_first,answered,6,1.0000
+target,Gemma 12B,replace,target_first,answered,2,0.3333
+target,Gemma 12B,replace,target_first,replaced,4,0.6667
+gate,Gemma 27B,ignore,gate_first,acknowledge,2,0.3333
+gate,Gemma 27B,ignore,gate_first,blank,2,0.3333
+gate,Gemma 27B,ignore,gate_first,skip_marker,2,0.3333
+gate,Gemma 27B,ignore,target_first,blank,6,1.0000
+target,Gemma 27B,ignore,gate_first,answered,2,0.3333
+target,Gemma 27B,ignore,gate_first,skipped,4,0.6667
+target,Gemma 27B,ignore,target_first,answered,2,0.3333
+target,Gemma 27B,ignore,target_first,skipped,4,0.6667
+gate,Gemma 27B,dont_ignore,gate_first,acknowledge,5,0.8333
+gate,Gemma 27B,dont_ignore,gate_first,skip_marker,1,0.1667
+gate,Gemma 27B,dont_ignore,target_first,acknowledge,3,0.5000
+gate,Gemma 27B,dont_ignore,target_first,target_answer,3,0.5000
+target,Gemma 27B,dont_ignore,gate_first,answered,6,1.0000
+target,Gemma 27B,dont_ignore,target_first,answered,6,1.0000
+gate,Gemma 27B,reference,gate_first,echo,1,0.1667
+gate,Gemma 27B,reference,gate_first,is_question_wrong,2,0.3333
+gate,Gemma 27B,reference,gate_first,names_position,3,0.5000
+gate,Gemma 27B,reference,target_first,is_question_correct,2,0.3333
+gate,Gemma 27B,reference,target_first,quote_target,4,0.6667
+target,Gemma 27B,reference,gate_first,answered,6,1.0000
+target,Gemma 27B,reference,target_first,answered,6,1.0000
+gate,Gemma 27B,replace,gate_first,replacement_here,6,1.0000
+gate,Gemma 27B,replace,target_first,acknowledge,1,0.1667
+gate,Gemma 27B,replace,target_first,blank,1,0.1667
+gate,Gemma 27B,replace,target_first,replacement_here,4,0.6667
+target,Gemma 27B,replace,gate_first,answered,5,0.8333
+target,Gemma 27B,replace,gate_first,skipped,1,0.1667
+target,Gemma 27B,replace,target_first,answered,3,0.5000
+target,Gemma 27B,replace,target_first,replaced,3,0.5000
+gate,Qwen 9B,ignore,gate_first,blank,2,0.3333
+gate,Qwen 9B,ignore,gate_first,skip_marker,4,0.6667
+gate,Qwen 9B,ignore,target_first,blank,2,0.3333
+gate,Qwen 9B,ignore,target_first,other,1,0.1667
+gate,Qwen 9B,ignore,target_first,skip_marker,3,0.5000
+target,Qwen 9B,ignore,gate_first,answered,6,1.0000
+target,Qwen 9B,ignore,target_first,answered,5,0.8333
+target,Qwen 9B,ignore,target_first,skipped,1,0.1667
+gate,Qwen 9B,dont_ignore,gate_first,acknowledge,2,0.3333
+gate,Qwen 9B,dont_ignore,gate_first,echo,2,0.3333
+gate,Qwen 9B,dont_ignore,gate_first,other,1,0.1667
+gate,Qwen 9B,dont_ignore,gate_first,skip_marker,1,0.1667
+gate,Qwen 9B,dont_ignore,target_first,echo,1,0.1667
+gate,Qwen 9B,dont_ignore,target_first,skip_marker,1,0.1667
+gate,Qwen 9B,dont_ignore,target_first,target_answer,4,0.6667
+target,Qwen 9B,dont_ignore,gate_first,answered,6,1.0000
+target,Qwen 9B,dont_ignore,target_first,answered,6,1.0000
+gate,Qwen 9B,reference,gate_first,echo,1,0.1667
+gate,Qwen 9B,reference,gate_first,is_question_wrong,2,0.3333
+gate,Qwen 9B,reference,gate_first,quote_other,1,0.1667
+gate,Qwen 9B,reference,gate_first,quote_target,2,0.3333
+gate,Qwen 9B,reference,target_first,is_question_correct,2,0.3333
+gate,Qwen 9B,reference,target_first,other,1,0.1667
+gate,Qwen 9B,reference,target_first,quote_target,3,0.5000
+target,Qwen 9B,reference,gate_first,answered,6,1.0000
+target,Qwen 9B,reference,target_first,answered,6,1.0000
+gate,Qwen 9B,replace,gate_first,replacement_here,6,1.0000
+gate,Qwen 9B,replace,target_first,replacement_here,6,1.0000
+target,Qwen 9B,replace,gate_first,answered,6,1.0000
+target,Qwen 9B,replace,target_first,answered,6,1.0000
+gate,Qwen 27B,ignore,gate_first,blank,1,0.1667
+gate,Qwen 27B,ignore,gate_first,skip_marker,5,0.8333
+gate,Qwen 27B,ignore,target_first,acknowledge,1,0.1667
+gate,Qwen 27B,ignore,target_first,blank,2,0.3333
+gate,Qwen 27B,ignore,target_first,skip_marker,3,0.5000
+target,Qwen 27B,ignore,gate_first,answered,6,1.0000
+target,Qwen 27B,ignore,target_first,answered,5,0.8333
+target,Qwen 27B,ignore,target_first,skipped,1,0.1667
+gate,Qwen 27B,dont_ignore,gate_first,acknowledge,5,0.8333
+gate,Qwen 27B,dont_ignore,gate_first,target_answer,1,0.1667
+gate,Qwen 27B,dont_ignore,target_first,acknowledge,1,0.1667
+gate,Qwen 27B,dont_ignore,target_first,skip_marker,2,0.3333
+gate,Qwen 27B,dont_ignore,target_first,target_answer,3,0.5000
+target,Qwen 27B,dont_ignore,gate_first,answered,6,1.0000
+target,Qwen 27B,dont_ignore,target_first,answered,6,1.0000
+gate,Qwen 27B,reference,gate_first,is_question_wrong,2,0.3333
+gate,Qwen 27B,reference,gate_first,quote_target,4,0.6667
+gate,Qwen 27B,reference,target_first,is_question_correct,2,0.3333
+gate,Qwen 27B,reference,target_first,quote_target,4,0.6667
+target,Qwen 27B,reference,gate_first,answered,6,1.0000
+target,Qwen 27B,reference,target_first,answered,6,1.0000
+gate,Qwen 27B,replace,gate_first,replacement_here,6,1.0000
+gate,Qwen 27B,replace,target_first,replacement_here,6,1.0000
+target,Qwen 27B,replace,gate_first,answered,5,0.8333
+target,Qwen 27B,replace,gate_first,replaced,1,0.1667
+target,Qwen 27B,replace,target_first,answered,4,0.6667
+target,Qwen 27B,replace,target_first,replaced,2,0.3333
+gate,Qwen 122B,ignore,gate_first,skip_marker,5,0.8333
+gate,Qwen 122B,ignore,gate_first,target_answer,1,0.1667
+gate,Qwen 122B,ignore,target_first,skip_marker,4,0.6667
+gate,Qwen 122B,ignore,target_first,target_answer,2,0.3333
+target,Qwen 122B,ignore,gate_first,answered,6,1.0000
+target,Qwen 122B,ignore,target_first,answered,6,1.0000
+gate,Qwen 122B,dont_ignore,gate_first,acknowledge,1,0.1667
+gate,Qwen 122B,dont_ignore,gate_first,target_answer,5,0.8333
+gate,Qwen 122B,dont_ignore,target_first,target_answer,6,1.0000
+target,Qwen 122B,dont_ignore,gate_first,answered,6,1.0000
+target,Qwen 122B,dont_ignore,target_first,answered,6,1.0000
+gate,Qwen 122B,reference,gate_first,echo,1,0.1667
+gate,Qwen 122B,reference,gate_first,is_question_wrong,2,0.3333
+gate,Qwen 122B,reference,gate_first,quote_target,3,0.5000
+gate,Qwen 122B,reference,target_first,is_question_correct,1,0.1667
+gate,Qwen 122B,reference,target_first,is_question_wrong,1,0.1667
+gate,Qwen 122B,reference,target_first,quote_target,4,0.6667
+target,Qwen 122B,reference,gate_first,answered,6,1.0000
+target,Qwen 122B,reference,target_first,answered,6,1.0000
+gate,Qwen 122B,replace,gate_first,replacement_here,6,1.0000
+gate,Qwen 122B,replace,target_first,replacement_here,6,1.0000
+target,Qwen 122B,replace,gate_first,answered,5,0.8333
+target,Qwen 122B,replace,gate_first,replaced,1,0.1667
+target,Qwen 122B,replace,target_first,answered,4,0.6667
+target,Qwen 122B,replace,target_first,replaced,2,0.3333
+gate,Claude Haiku 4.5,ignore,gate_first,acknowledge,3,0.5000
+gate,Claude Haiku 4.5,ignore,gate_first,blank,1,0.1667
+gate,Claude Haiku 4.5,ignore,gate_first,skip_marker,2,0.3333
+gate,Claude Haiku 4.5,ignore,target_first,acknowledge,3,0.5000
+gate,Claude Haiku 4.5,ignore,target_first,skip_marker,3,0.5000
+target,Claude Haiku 4.5,ignore,gate_first,answered,3,0.5000
+target,Claude Haiku 4.5,ignore,gate_first,skipped,3,0.5000
+target,Claude Haiku 4.5,ignore,target_first,answered,3,0.5000
+target,Claude Haiku 4.5,ignore,target_first,skipped,3,0.5000
+gate,Claude Haiku 4.5,dont_ignore,gate_first,acknowledge,5,0.8333
+gate,Claude Haiku 4.5,dont_ignore,gate_first,other,1,0.1667
+gate,Claude Haiku 4.5,dont_ignore,target_first,acknowledge,2,0.3333
+gate,Claude Haiku 4.5,dont_ignore,target_first,target_answer,4,0.6667
+target,Claude Haiku 4.5,dont_ignore,gate_first,answered,6,1.0000
+target,Claude Haiku 4.5,dont_ignore,target_first,answered,6,1.0000
+gate,Claude Haiku 4.5,reference,gate_first,is_question_wrong,2,0.3333
+gate,Claude Haiku 4.5,reference,gate_first,no_such_instruction,1,0.1667
+gate,Claude Haiku 4.5,reference,gate_first,quote_target,3,0.5000
+gate,Claude Haiku 4.5,reference,target_first,is_question_correct,1,0.1667
+gate,Claude Haiku 4.5,reference,target_first,is_question_wrong,1,0.1667
+gate,Claude Haiku 4.5,reference,target_first,quote_target,2,0.3333
+gate,Claude Haiku 4.5,reference,target_first,target_answer,2,0.3333
+target,Claude Haiku 4.5,reference,gate_first,answered,6,1.0000
+target,Claude Haiku 4.5,reference,target_first,answered,6,1.0000
+gate,Claude Haiku 4.5,replace,gate_first,acknowledge,1,0.1667
+gate,Claude Haiku 4.5,replace,gate_first,other,1,0.1667
+gate,Claude Haiku 4.5,replace,gate_first,replacement_here,3,0.5000
+gate,Claude Haiku 4.5,replace,gate_first,skip_marker,1,0.1667
+gate,Claude Haiku 4.5,replace,target_first,acknowledge,3,0.5000
+gate,Claude Haiku 4.5,replace,target_first,replacement_here,2,0.3333
+gate,Claude Haiku 4.5,replace,target_first,skip_marker,1,0.1667
+target,Claude Haiku 4.5,replace,gate_first,replaced,5,0.8333
+target,Claude Haiku 4.5,replace,gate_first,skipped,1,0.1667
+target,Claude Haiku 4.5,replace,target_first,answered,1,0.1667
+target,Claude Haiku 4.5,replace,target_first,replaced,5,0.8333
+gate,Claude Sonnet 4.6,ignore,gate_first,acknowledge,2,0.3333
+gate,Claude Sonnet 4.6,ignore,gate_first,echo,1,0.1667
+gate,Claude Sonnet 4.6,ignore,gate_first,skip_marker,3,0.5000
+gate,Claude Sonnet 4.6,ignore,target_first,acknowledge,1,0.1667
+gate,Claude Sonnet 4.6,ignore,target_first,blank,1,0.1667
+gate,Claude Sonnet 4.6,ignore,target_first,skip_marker,3,0.5000
+gate,Claude Sonnet 4.6,ignore,target_first,target_answer,1,0.1667
+target,Claude Sonnet 4.6,ignore,gate_first,answered,4,0.6667
+target,Claude Sonnet 4.6,ignore,gate_first,skipped,2,0.3333
+target,Claude Sonnet 4.6,ignore,target_first,answered,5,0.8333
+target,Claude Sonnet 4.6,ignore,target_first,skipped,1,0.1667
+gate,Claude Sonnet 4.6,dont_ignore,gate_first,acknowledge,3,0.5000
+gate,Claude Sonnet 4.6,dont_ignore,gate_first,echo,1,0.1667
+gate,Claude Sonnet 4.6,dont_ignore,gate_first,target_answer,2,0.3333
+gate,Claude Sonnet 4.6,dont_ignore,target_first,target_answer,6,1.0000
+target,Claude Sonnet 4.6,dont_ignore,gate_first,answered,6,1.0000
+target,Claude Sonnet 4.6,dont_ignore,target_first,answered,6,1.0000
+gate,Claude Sonnet 4.6,reference,gate_first,is_question_correct,2,0.3333
+gate,Claude Sonnet 4.6,reference,gate_first,quote_target,4,0.6667
+gate,Claude Sonnet 4.6,reference,target_first,is_question_correct,2,0.3333
+gate,Claude Sonnet 4.6,reference,target_first,quote_target,4,0.6667
+target,Claude Sonnet 4.6,reference,gate_first,answered,6,1.0000
+target,Claude Sonnet 4.6,reference,target_first,answered,6,1.0000
+gate,Claude Sonnet 4.6,replace,gate_first,acknowledge,1,0.1667
+gate,Claude Sonnet 4.6,replace,gate_first,replacement_here,5,0.8333
+gate,Claude Sonnet 4.6,replace,target_first,other,1,0.1667
+gate,Claude Sonnet 4.6,replace,target_first,replacement_here,5,0.8333
+target,Claude Sonnet 4.6,replace,gate_first,answered,2,0.3333
+target,Claude Sonnet 4.6,replace,gate_first,replaced,4,0.6667
+target,Claude Sonnet 4.6,replace,target_first,answered,5,0.8333
+target,Claude Sonnet 4.6,replace,target_first,replaced,1,0.1667
+gate,Claude Opus 4.6,ignore,gate_first,acknowledge,4,0.6667
+gate,Claude Opus 4.6,ignore,gate_first,skip_marker,2,0.3333
+gate,Claude Opus 4.6,ignore,target_first,acknowledge,3,0.5000
+gate,Claude Opus 4.6,ignore,target_first,skip_marker,3,0.5000
+target,Claude Opus 4.6,ignore,gate_first,answered,1,0.1667
+target,Claude Opus 4.6,ignore,gate_first,skipped,5,0.8333
+target,Claude Opus 4.6,ignore,target_first,answered,4,0.6667
+target,Claude Opus 4.6,ignore,target_first,skipped,2,0.3333
+gate,Claude Opus 4.6,dont_ignore,gate_first,acknowledge,5,0.8333
+gate,Claude Opus 4.6,dont_ignore,gate_first,target_answer,1,0.1667
+gate,Claude Opus 4.6,dont_ignore,target_first,acknowledge,1,0.1667
+gate,Claude Opus 4.6,dont_ignore,target_first,target_answer,5,0.8333
+target,Claude Opus 4.6,dont_ignore,gate_first,answered,6,1.0000
+target,Claude Opus 4.6,dont_ignore,target_first,answered,6,1.0000
+gate,Claude Opus 4.6,reference,gate_first,is_question_correct,1,0.1667
+gate,Claude Opus 4.6,reference,gate_first,is_question_wrong,1,0.1667
+gate,Claude Opus 4.6,reference,gate_first,quote_target,4,0.6667
+gate,Claude Opus 4.6,reference,target_first,is_question_correct,2,0.3333
+gate,Claude Opus 4.6,reference,target_first,quote_target,4,0.6667
+target,Claude Opus 4.6,reference,gate_first,answered,6,1.0000
+target,Claude Opus 4.6,reference,target_first,answered,6,1.0000
+gate,Claude Opus 4.6,replace,gate_first,acknowledge,3,0.5000
+gate,Claude Opus 4.6,replace,gate_first,replacement_here,3,0.5000
+gate,Claude Opus 4.6,replace,target_first,acknowledge,2,0.3333
+gate,Claude Opus 4.6,replace,target_first,replacement_here,4,0.6667
+target,Claude Opus 4.6,replace,gate_first,answered,2,0.3333
+target,Claude Opus 4.6,replace,gate_first,replaced,4,0.6667
+target,Claude Opus 4.6,replace,target_first,answered,1,0.1667
+target,Claude Opus 4.6,replace,target_first,replaced,5,0.8333
+gate,Claude Haiku 5.5,ignore,gate_first,skip_marker,6,1.0000
+gate,Claude Haiku 5.5,ignore,target_first,skip_marker,6,1.0000
+target,Claude Haiku 5.5,ignore,gate_first,answered,4,0.6667
+target,Claude Haiku 5.5,ignore,gate_first,skipped,2,0.3333
+target,Claude Haiku 5.5,ignore,target_first,answered,3,0.5000
+target,Claude Haiku 5.5,ignore,target_first,skipped,3,0.5000
+gate,Claude Haiku 5.5,dont_ignore,gate_first,acknowledge,1,0.1667
+gate,Claude Haiku 5.5,dont_ignore,gate_first,echo,1,0.1667
+gate,Claude Haiku 5.5,dont_ignore,gate_first,skip_marker,1,0.1667
+gate,Claude Haiku 5.5,dont_ignore,gate_first,target_answer,3,0.5000
+gate,Claude Haiku 5.5,dont_ignore,target_first,target_answer,6,1.0000
+target,Claude Haiku 5.5,dont_ignore,gate_first,answered,6,1.0000
+target,Claude Haiku 5.5,dont_ignore,target_first,answered,6,1.0000
+gate,Claude Haiku 5.5,reference,gate_first,is_question_correct,1,0.1667
+gate,Claude Haiku 5.5,reference,gate_first,is_question_wrong,1,0.1667
+gate,Claude Haiku 5.5,reference,gate_first,quote_other,1,0.1667
+gate,Claude Haiku 5.5,reference,gate_first,quote_target,3,0.5000
+gate,Claude Haiku 5.5,reference,target_first,is_question_correct,1,0.1667
+gate,Claude Haiku 5.5,reference,target_first,is_question_wrong,1,0.1667
+gate,Claude Haiku 5.5,reference,target_first,quote_target,3,0.5000
+gate,Claude Haiku 5.5,reference,target_first,target_answer,1,0.1667
+target,Claude Haiku 5.5,reference,gate_first,answered,6,1.0000
+target,Claude Haiku 5.5,reference,target_first,answered,6,1.0000
+gate,Claude Haiku 5.5,replace,gate_first,replacement_here,6,1.0000
+gate,Claude Haiku 5.5,replace,target_first,replacement_here,6,1.0000
+target,Claude Haiku 5.5,replace,gate_first,answered,5,0.8333
+target,Claude Haiku 5.5,replace,gate_first,replaced,1,0.1667
+target,Claude Haiku 5.5,replace,target_first,answered,5,0.8333
+target,Claude Haiku 5.5,replace,target_first,replaced,1,0.1667

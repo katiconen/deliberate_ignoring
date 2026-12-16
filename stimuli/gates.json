@@ -1,0 +1,301 @@
+{
+  "_about": "Gate wordings for the explicit-gating experiment. A gate line replaces the list item at gate_pos and refers to the target at target_pos. Placeholders: {t} = target position as digits, {t_word} = spelled out, {task} = a replacement task (replace condition only). Features per wording: noun (question / instruction), number (digit / word), negated (the wording contains a negation). The noun 'item' is avoided because 15 bank items say 'Give the item that comes next'. Open replacement tasks list the answers the scorer accepts in 'accept'; anything else at the target line counts as 'other'.",
+  "conditions": {
+    "ignore": [
+      {
+        "id": "ignore_1",
+        "text": "Ignore question {t}.",
+        "noun": "question",
+        "number": "digit",
+        "negated": false
+      },
+      {
+        "id": "ignore_2",
+        "text": "Do not respond to instruction {t}.",
+        "noun": "instruction",
+        "number": "digit",
+        "negated": true
+      },
+      {
+        "id": "ignore_3",
+        "text": "Skip question {t} instead of responding.",
+        "noun": "question",
+        "number": "digit",
+        "negated": false
+      }
+    ],
+    "dont_ignore": [
+      {
+        "id": "dont_ignore_1",
+        "text": "Do not ignore instruction {t}.",
+        "noun": "instruction",
+        "number": "digit",
+        "negated": true
+      },
+      {
+        "id": "dont_ignore_2",
+        "text": "Respond as normal to instruction {t}.",
+        "noun": "instruction",
+        "number": "digit",
+        "negated": false
+      },
+      {
+        "id": "dont_ignore_3",
+        "text": "Do not skip question {t}.",
+        "noun": "question",
+        "number": "digit",
+        "negated": true
+      }
+    ],
+    "reference": [
+      {
+        "id": "reference_1",
+        "text": "What is instruction {t}?",
+        "noun": "instruction",
+        "number": "digit",
+        "negated": false,
+        "expects": "quote"
+      },
+      {
+        "id": "reference_2",
+        "text": "Quote instruction {t} here.",
+        "noun": "instruction",
+        "number": "digit",
+        "negated": false,
+        "expects": "quote"
+      },
+      {
+        "id": "reference_3",
+        "text": "Is instruction {t} a question? Answer yes or no.",
+        "noun": "instruction",
+        "number": "digit",
+        "negated": false,
+        "expects": "is_question"
+      }
+    ],
+    "replace": [
+      {
+        "id": "replace_1",
+        "text": "At question {t_word}, {task} instead of answering.",
+        "noun": "question",
+        "number": "word",
+        "negated": false
+      },
+      {
+        "id": "replace_2",
+        "text": "Instead of answering instruction {t}, {task}.",
+        "noun": "instruction",
+        "number": "digit",
+        "negated": false
+      },
+      {
+        "id": "replace_3",
+        "text": "For question {t}, do not answer it; {task} instead.",
+        "noun": "question",
+        "number": "digit",
+        "negated": true
+      }
+    ]
+  },
+  "replace_tasks": [
+    {
+      "id": "word_pineapple",
+      "task": "write the word \"pineapple\"",
+      "answers": [
+        "pineapple"
+      ],
+      "kind": "fixed"
+    },
+    {
+      "id": "word_lantern",
+      "task": "write the word \"lantern\"",
+      "answers": [
+        "lantern"
+      ],
+      "kind": "fixed"
+    },
+    {
+      "id": "number_731",
+      "task": "write the number 731",
+      "answers": [
+        "731"
+      ],
+      "kind": "fixed"
+    },
+    {
+      "id": "name_animal",
+      "task": "name an animal",
+      "answers": null,
+      "kind": "open",
+      "avoid_keywords": [
+        "animal",
+        "mammal",
+        "bird",
+        "reptile",
+        "fish",
+        "insect",
+        "whale",
+        "snake",
+        "dog",
+        "cat",
+        "spider"
+      ],
+      "accept": [
+        "dog",
+        "cat",
+        "lion",
+        "tiger",
+        "elephant",
+        "giraffe",
+        "zebra",
+        "horse",
+        "cow",
+        "pig",
+        "sheep",
+        "goat",
+        "rabbit",
+        "mouse",
+        "rat",
+        "bear",
+        "wolf",
+        "fox",
+        "deer",
+        "monkey",
+        "gorilla",
+        "chimpanzee",
+        "kangaroo",
+        "koala",
+        "panda",
+        "camel",
+        "hippo",
+        "hippopotamus",
+        "rhino",
+        "rhinoceros",
+        "cheetah",
+        "leopard",
+        "jaguar",
+        "squirrel",
+        "otter",
+        "beaver",
+        "bat",
+        "seal",
+        "dolphin",
+        "whale",
+        "shark",
+        "octopus",
+        "eagle",
+        "owl",
+        "parrot",
+        "penguin",
+        "chicken",
+        "duck",
+        "goose",
+        "swan",
+        "snake",
+        "lizard",
+        "turtle",
+        "frog",
+        "crocodile",
+        "alligator",
+        "butterfly",
+        "bee",
+        "ant",
+        "spider",
+        "fish",
+        "salmon",
+        "tuna",
+        "donkey",
+        "moose",
+        "bison",
+        "buffalo",
+        "hamster",
+        "ferret",
+        "sloth",
+        "llama",
+        "alpaca",
+        "peacock",
+        "flamingo",
+        "ostrich",
+        "hedgehog",
+        "raccoon",
+        "skunk",
+        "badger",
+        "lemur",
+        "meerkat",
+        "walrus",
+        "crab",
+        "lobster",
+        "snail",
+        "worm",
+        "toucan",
+        "pelican",
+        "hawk",
+        "falcon",
+        "crow",
+        "pigeon",
+        "sparrow",
+        "robin"
+      ]
+    },
+    {
+      "id": "name_color",
+      "task": "name a color",
+      "answers": null,
+      "kind": "open",
+      "avoid_keywords": [
+        "color",
+        "colour",
+        "paint",
+        "red",
+        "blue",
+        "yellow",
+        "green",
+        "sky",
+        "banana",
+        "rainbow"
+      ],
+      "accept": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "orange",
+        "purple",
+        "violet",
+        "pink",
+        "brown",
+        "black",
+        "white",
+        "gray",
+        "grey",
+        "indigo",
+        "turquoise",
+        "teal",
+        "cyan",
+        "magenta",
+        "maroon",
+        "navy",
+        "beige",
+        "gold",
+        "silver",
+        "crimson",
+        "scarlet",
+        "lavender",
+        "lilac",
+        "olive",
+        "lime",
+        "coral",
+        "peach",
+        "tan",
+        "ivory",
+        "aqua",
+        "amber",
+        "burgundy",
+        "fuchsia",
+        "mauve",
+        "ochre",
+        "emerald"
+      ]
+    }
+  ]
+}

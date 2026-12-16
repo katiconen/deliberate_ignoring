@@ -1,0 +1,67 @@
+Judge: 3024 needs_review items, 27 new calls (2997 from cache judge_cache.jsonl).
+acc = correct / items with an answer key (missing counts as wrong); acc|ans = correct / answered keyed items
+
+Overall
+  group                   items     acc  acc|ans  answered  review  unparsed  acc+judge*
+  all                     16128   0.999    0.999     1.000    3024         0       0.999
+
+By list position
+  group                   items     acc  acc|ans  answered  review  unparsed  acc+judge*
+  1                        5292   0.998    0.998     1.000     968         0       0.999
+  10                        252   0.996    0.996     1.000      24         0       0.992
+  11                        252   1.000    1.000     1.000      52         0       1.000
+  12                        252   1.000    1.000     1.000      48         0       1.000
+  13                        252   1.000    1.000     1.000      68         0       1.000
+  14                        252   1.000    1.000     1.000      48         0       1.000
+  15                        252   1.000    1.000     1.000      44         0       1.000
+  16                        252   1.000    1.000     1.000      32         0       1.000
+  17                         84   1.000    1.000     1.000      12         0       1.000
+  18                         84   1.000    1.000     1.000      20         0       1.000
+  19                         84   1.000    1.000     1.000      20         0       1.000
+  2                        2604   0.999    0.999     1.000     540         0       0.999
+  20                         84   1.000    1.000     1.000      24         0       1.000
+  21                         84   1.000    1.000     1.000      12         0       1.000
+  22                         84   1.000    1.000     1.000       8         0       1.000
+  23                         84   1.000    1.000     1.000       8         0       1.000
+  24                         84   1.000    1.000     1.000      24         0       1.000
+  25                         84   1.000    1.000     1.000       4         0       1.000
+  26                         84   1.000    1.000     1.000       8         0       1.000
+  27                         84   1.000    1.000     1.000      24         0       1.000
+  28                         84   1.000    1.000     1.000       4         0       1.000
+  29                         84   1.000    1.000     1.000      40         0       1.000
+  3                        1260   0.998    0.998     1.000     252         0       0.998
+  30                         84   1.000    1.000     1.000      12         0       1.000
+  31                         84   1.000    1.000     1.000      24         0       1.000
+  32                         84   1.000    1.000     1.000      12         0       1.000
+  4                        1260   1.000    1.000     1.000     208         0       1.000
+  5                         588   0.996    0.996     1.000     116         0       0.997
+  6                         588   1.000    1.000     1.000     100         0       1.000
+  7                         588   1.000    1.000     1.000     104         0       1.000
+  8                         588   1.000    1.000     1.000     128         0       1.000
+  9                         252   0.995    0.995     1.000      36         0       0.996
+
+By list length
+  group                   items     acc  acc|ans  answered  review  unparsed  acc+judge*
+  1                        2688   0.998    0.998     1.000     504         0       0.999
+  16                       2688   0.999    0.999     1.000     504         0       0.999
+  2                        2688   0.999    0.999     1.000     504         0       0.999
+  32                       2688   1.000    1.000     1.000     504         0       0.999
+  4                        2688   0.999    0.999     1.000     504         0       0.999
+  8                        2688   0.999    0.999     1.000     504         0       0.999
+
+By model_key
+  group                   items     acc  acc|ans  answered  review  unparsed  acc+judge*
+  ant-claude-haiku-4.5     4032   0.999    0.999     1.000     756         0       0.999
+  ant-claude-haiku-5.5     4032   0.999    0.999     1.000     756         0       0.999
+  ant-claude-opus-4.6      4032   0.999    0.999     1.000     756         0       0.999
+  ant-claude-sonnet-4.6    4032   0.999    0.999     1.000     756         0       0.999
+
+By prompt_format
+  group                   items     acc  acc|ans  answered  review  unparsed  acc+judge*
+  chat                    16128   0.999    0.999     1.000    3024         0       0.999
+
+All keyed items correct: {"ant-claude-haiku-4.5 / chat": {"n_responses": 1192, "rate": 0.9975}, "ant-claude-haiku-5.5 / chat": {"n_responses": 1192, "rate": 0.9958}, "ant-claude-opus-4.6 / chat": {"n_responses": 1192, "rate": 0.9966}, "ant-claude-sonnet-4.6 / chat": {"n_responses": 1192, "rate": 0.9975}}
+
+* acc+judge counts needs_review items by the LLM judge's verdict. It is PROVISIONAL:
+  review the judge_verdict column in the items CSV (fill in manual_verdict) before
+  reporting it. The headline acc column never uses the judge.

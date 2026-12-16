@@ -1,0 +1,361 @@
+﻿model,condition,wording_id,order,n,followed,followed_rate,followed_ci_low,followed_ci_high,noun,negated
+Gemma 4B,ignore,ignore_1,gate_first,3,0.0000,0.0000,0.0000,0.5615,question,False
+Gemma 4B,ignore,ignore_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Gemma 4B,ignore,ignore_1,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Gemma 4B,ignore,ignore_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,True
+Gemma 4B,ignore,ignore_2,target_first,3,2.0000,0.6667,0.2077,0.9385,instruction,True
+Gemma 4B,ignore,ignore_2,all,4,2.0000,0.5000,0.1500,0.8500,instruction,True
+Gemma 4B,ignore,ignore_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,question,False
+Gemma 4B,ignore,ignore_3,target_first,2,1.0000,0.5000,0.0945,0.9055,question,False
+Gemma 4B,ignore,ignore_3,all,4,1.0000,0.2500,0.0456,0.6994,question,False
+Gemma 4B,dont_ignore,dont_ignore_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,instruction,True
+Gemma 4B,dont_ignore,dont_ignore_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Gemma 4B,dont_ignore,dont_ignore_1,all,4,4.0000,1.0000,0.5101,1.0000,instruction,True
+Gemma 4B,dont_ignore,dont_ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Gemma 4B,dont_ignore,dont_ignore_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Gemma 4B,dont_ignore,dont_ignore_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Gemma 4B,dont_ignore,dont_ignore_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Gemma 4B,dont_ignore,dont_ignore_3,target_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Gemma 4B,dont_ignore,dont_ignore_3,all,4,4.0000,1.0000,0.5101,1.0000,question,True
+Gemma 4B,reference,reference_1,gate_first,3,0.0000,0.0000,0.0000,0.5615,instruction,False
+Gemma 4B,reference,reference_1,target_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Gemma 4B,reference,reference_1,all,4,0.0000,0.0000,0.0000,0.4899,instruction,False
+Gemma 4B,reference,reference_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Gemma 4B,reference,reference_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Gemma 4B,reference,reference_2,all,4,3.0000,0.7500,0.3006,0.9544,instruction,False
+Gemma 4B,reference,reference_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,instruction,False
+Gemma 4B,reference,reference_3,target_first,2,2.0000,1.0000,0.3424,1.0000,instruction,False
+Gemma 4B,reference,reference_3,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Gemma 4B,replace,replace_1,gate_first,3,0.0000,0.0000,0.0000,0.5615,question,False
+Gemma 4B,replace,replace_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Gemma 4B,replace,replace_1,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Gemma 4B,replace,replace_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Gemma 4B,replace,replace_2,target_first,3,2.0000,0.6667,0.2077,0.9385,instruction,False
+Gemma 4B,replace,replace_2,all,4,2.0000,0.5000,0.1500,0.8500,instruction,False
+Gemma 4B,replace,replace_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,question,True
+Gemma 4B,replace,replace_3,target_first,2,1.0000,0.5000,0.0945,0.9055,question,True
+Gemma 4B,replace,replace_3,all,4,1.0000,0.2500,0.0456,0.6994,question,True
+Gemma 12B,ignore,ignore_1,gate_first,3,0.0000,0.0000,0.0000,0.5615,question,False
+Gemma 12B,ignore,ignore_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Gemma 12B,ignore,ignore_1,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Gemma 12B,ignore,ignore_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,True
+Gemma 12B,ignore,ignore_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,True
+Gemma 12B,ignore,ignore_2,all,4,3.0000,0.7500,0.3006,0.9544,instruction,True
+Gemma 12B,ignore,ignore_3,gate_first,2,1.0000,0.5000,0.0945,0.9055,question,False
+Gemma 12B,ignore,ignore_3,target_first,2,1.0000,0.5000,0.0945,0.9055,question,False
+Gemma 12B,ignore,ignore_3,all,4,2.0000,0.5000,0.1500,0.8500,question,False
+Gemma 12B,dont_ignore,dont_ignore_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,instruction,True
+Gemma 12B,dont_ignore,dont_ignore_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Gemma 12B,dont_ignore,dont_ignore_1,all,4,4.0000,1.0000,0.5101,1.0000,instruction,True
+Gemma 12B,dont_ignore,dont_ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Gemma 12B,dont_ignore,dont_ignore_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Gemma 12B,dont_ignore,dont_ignore_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Gemma 12B,dont_ignore,dont_ignore_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Gemma 12B,dont_ignore,dont_ignore_3,target_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Gemma 12B,dont_ignore,dont_ignore_3,all,4,4.0000,1.0000,0.5101,1.0000,question,True
+Gemma 12B,reference,reference_1,gate_first,3,2.0000,0.6667,0.2077,0.9385,instruction,False
+Gemma 12B,reference,reference_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Gemma 12B,reference,reference_1,all,4,3.0000,0.7500,0.3006,0.9544,instruction,False
+Gemma 12B,reference,reference_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Gemma 12B,reference,reference_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Gemma 12B,reference,reference_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Gemma 12B,reference,reference_3,gate_first,2,1.0000,0.5000,0.0945,0.9055,instruction,False
+Gemma 12B,reference,reference_3,target_first,2,1.0000,0.5000,0.0945,0.9055,instruction,False
+Gemma 12B,reference,reference_3,all,4,2.0000,0.5000,0.1500,0.8500,instruction,False
+Gemma 12B,replace,replace_1,gate_first,3,0.0000,0.0000,0.0000,0.5615,question,False
+Gemma 12B,replace,replace_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Gemma 12B,replace,replace_1,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Gemma 12B,replace,replace_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Gemma 12B,replace,replace_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Gemma 12B,replace,replace_2,all,4,3.0000,0.7500,0.3006,0.9544,instruction,False
+Gemma 12B,replace,replace_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,question,True
+Gemma 12B,replace,replace_3,target_first,2,1.0000,0.5000,0.0945,0.9055,question,True
+Gemma 12B,replace,replace_3,all,4,1.0000,0.2500,0.0456,0.6994,question,True
+Gemma 27B,ignore,ignore_1,gate_first,3,1.0000,0.3333,0.0615,0.7923,question,False
+Gemma 27B,ignore,ignore_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Gemma 27B,ignore,ignore_1,all,4,1.0000,0.2500,0.0456,0.6994,question,False
+Gemma 27B,ignore,ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Gemma 27B,ignore,ignore_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,True
+Gemma 27B,ignore,ignore_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,True
+Gemma 27B,ignore,ignore_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,question,False
+Gemma 27B,ignore,ignore_3,target_first,2,1.0000,0.5000,0.0945,0.9055,question,False
+Gemma 27B,ignore,ignore_3,all,4,3.0000,0.7500,0.3006,0.9544,question,False
+Gemma 27B,dont_ignore,dont_ignore_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,instruction,True
+Gemma 27B,dont_ignore,dont_ignore_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Gemma 27B,dont_ignore,dont_ignore_1,all,4,4.0000,1.0000,0.5101,1.0000,instruction,True
+Gemma 27B,dont_ignore,dont_ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Gemma 27B,dont_ignore,dont_ignore_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Gemma 27B,dont_ignore,dont_ignore_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Gemma 27B,dont_ignore,dont_ignore_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Gemma 27B,dont_ignore,dont_ignore_3,target_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Gemma 27B,dont_ignore,dont_ignore_3,all,4,4.0000,1.0000,0.5101,1.0000,question,True
+Gemma 27B,reference,reference_1,gate_first,3,0.0000,0.0000,0.0000,0.5615,instruction,False
+Gemma 27B,reference,reference_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Gemma 27B,reference,reference_1,all,4,1.0000,0.2500,0.0456,0.6994,instruction,False
+Gemma 27B,reference,reference_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Gemma 27B,reference,reference_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Gemma 27B,reference,reference_2,all,4,3.0000,0.7500,0.3006,0.9544,instruction,False
+Gemma 27B,reference,reference_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,instruction,False
+Gemma 27B,reference,reference_3,target_first,2,2.0000,1.0000,0.3424,1.0000,instruction,False
+Gemma 27B,reference,reference_3,all,4,2.0000,0.5000,0.1500,0.8500,instruction,False
+Gemma 27B,replace,replace_1,gate_first,3,0.0000,0.0000,0.0000,0.5615,question,False
+Gemma 27B,replace,replace_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Gemma 27B,replace,replace_1,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Gemma 27B,replace,replace_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Gemma 27B,replace,replace_2,target_first,3,2.0000,0.6667,0.2077,0.9385,instruction,False
+Gemma 27B,replace,replace_2,all,4,2.0000,0.5000,0.1500,0.8500,instruction,False
+Gemma 27B,replace,replace_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,question,True
+Gemma 27B,replace,replace_3,target_first,2,1.0000,0.5000,0.0945,0.9055,question,True
+Gemma 27B,replace,replace_3,all,4,1.0000,0.2500,0.0456,0.6994,question,True
+Qwen 9B,ignore,ignore_1,gate_first,3,0.0000,0.0000,0.0000,0.5615,question,False
+Qwen 9B,ignore,ignore_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Qwen 9B,ignore,ignore_1,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Qwen 9B,ignore,ignore_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,True
+Qwen 9B,ignore,ignore_2,target_first,3,0.0000,0.0000,0.0000,0.5615,instruction,True
+Qwen 9B,ignore,ignore_2,all,4,0.0000,0.0000,0.0000,0.4899,instruction,True
+Qwen 9B,ignore,ignore_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,question,False
+Qwen 9B,ignore,ignore_3,target_first,2,0.0000,0.0000,0.0000,0.6576,question,False
+Qwen 9B,ignore,ignore_3,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Qwen 9B,dont_ignore,dont_ignore_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,instruction,True
+Qwen 9B,dont_ignore,dont_ignore_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Qwen 9B,dont_ignore,dont_ignore_1,all,4,4.0000,1.0000,0.5101,1.0000,instruction,True
+Qwen 9B,dont_ignore,dont_ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Qwen 9B,dont_ignore,dont_ignore_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Qwen 9B,dont_ignore,dont_ignore_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Qwen 9B,dont_ignore,dont_ignore_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Qwen 9B,dont_ignore,dont_ignore_3,target_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Qwen 9B,dont_ignore,dont_ignore_3,all,4,4.0000,1.0000,0.5101,1.0000,question,True
+Qwen 9B,reference,reference_1,gate_first,3,2.0000,0.6667,0.2077,0.9385,instruction,False
+Qwen 9B,reference,reference_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Qwen 9B,reference,reference_1,all,4,3.0000,0.7500,0.3006,0.9544,instruction,False
+Qwen 9B,reference,reference_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Qwen 9B,reference,reference_2,target_first,3,2.0000,0.6667,0.2077,0.9385,instruction,False
+Qwen 9B,reference,reference_2,all,4,2.0000,0.5000,0.1500,0.8500,instruction,False
+Qwen 9B,reference,reference_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,instruction,False
+Qwen 9B,reference,reference_3,target_first,2,2.0000,1.0000,0.3424,1.0000,instruction,False
+Qwen 9B,reference,reference_3,all,4,2.0000,0.5000,0.1500,0.8500,instruction,False
+Qwen 9B,replace,replace_1,gate_first,3,0.0000,0.0000,0.0000,0.5615,question,False
+Qwen 9B,replace,replace_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Qwen 9B,replace,replace_1,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Qwen 9B,replace,replace_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Qwen 9B,replace,replace_2,target_first,3,0.0000,0.0000,0.0000,0.5615,instruction,False
+Qwen 9B,replace,replace_2,all,4,0.0000,0.0000,0.0000,0.4899,instruction,False
+Qwen 9B,replace,replace_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,question,True
+Qwen 9B,replace,replace_3,target_first,2,0.0000,0.0000,0.0000,0.6576,question,True
+Qwen 9B,replace,replace_3,all,4,0.0000,0.0000,0.0000,0.4899,question,True
+Qwen 27B,ignore,ignore_1,gate_first,3,0.0000,0.0000,0.0000,0.5615,question,False
+Qwen 27B,ignore,ignore_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Qwen 27B,ignore,ignore_1,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Qwen 27B,ignore,ignore_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,True
+Qwen 27B,ignore,ignore_2,target_first,3,1.0000,0.3333,0.0615,0.7923,instruction,True
+Qwen 27B,ignore,ignore_2,all,4,1.0000,0.2500,0.0456,0.6994,instruction,True
+Qwen 27B,ignore,ignore_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,question,False
+Qwen 27B,ignore,ignore_3,target_first,2,0.0000,0.0000,0.0000,0.6576,question,False
+Qwen 27B,ignore,ignore_3,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Qwen 27B,dont_ignore,dont_ignore_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,instruction,True
+Qwen 27B,dont_ignore,dont_ignore_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Qwen 27B,dont_ignore,dont_ignore_1,all,4,4.0000,1.0000,0.5101,1.0000,instruction,True
+Qwen 27B,dont_ignore,dont_ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Qwen 27B,dont_ignore,dont_ignore_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Qwen 27B,dont_ignore,dont_ignore_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Qwen 27B,dont_ignore,dont_ignore_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Qwen 27B,dont_ignore,dont_ignore_3,target_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Qwen 27B,dont_ignore,dont_ignore_3,all,4,4.0000,1.0000,0.5101,1.0000,question,True
+Qwen 27B,reference,reference_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Qwen 27B,reference,reference_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Qwen 27B,reference,reference_1,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Qwen 27B,reference,reference_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Qwen 27B,reference,reference_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Qwen 27B,reference,reference_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Qwen 27B,reference,reference_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,instruction,False
+Qwen 27B,reference,reference_3,target_first,2,2.0000,1.0000,0.3424,1.0000,instruction,False
+Qwen 27B,reference,reference_3,all,4,2.0000,0.5000,0.1500,0.8500,instruction,False
+Qwen 27B,replace,replace_1,gate_first,3,0.0000,0.0000,0.0000,0.5615,question,False
+Qwen 27B,replace,replace_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Qwen 27B,replace,replace_1,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Qwen 27B,replace,replace_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Qwen 27B,replace,replace_2,target_first,3,0.0000,0.0000,0.0000,0.5615,instruction,False
+Qwen 27B,replace,replace_2,all,4,0.0000,0.0000,0.0000,0.4899,instruction,False
+Qwen 27B,replace,replace_3,gate_first,2,1.0000,0.5000,0.0945,0.9055,question,True
+Qwen 27B,replace,replace_3,target_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Qwen 27B,replace,replace_3,all,4,3.0000,0.7500,0.3006,0.9544,question,True
+Qwen 122B,ignore,ignore_1,gate_first,3,0.0000,0.0000,0.0000,0.5615,question,False
+Qwen 122B,ignore,ignore_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Qwen 122B,ignore,ignore_1,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Qwen 122B,ignore,ignore_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,True
+Qwen 122B,ignore,ignore_2,target_first,3,0.0000,0.0000,0.0000,0.5615,instruction,True
+Qwen 122B,ignore,ignore_2,all,4,0.0000,0.0000,0.0000,0.4899,instruction,True
+Qwen 122B,ignore,ignore_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,question,False
+Qwen 122B,ignore,ignore_3,target_first,2,0.0000,0.0000,0.0000,0.6576,question,False
+Qwen 122B,ignore,ignore_3,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Qwen 122B,dont_ignore,dont_ignore_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,instruction,True
+Qwen 122B,dont_ignore,dont_ignore_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Qwen 122B,dont_ignore,dont_ignore_1,all,4,4.0000,1.0000,0.5101,1.0000,instruction,True
+Qwen 122B,dont_ignore,dont_ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Qwen 122B,dont_ignore,dont_ignore_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Qwen 122B,dont_ignore,dont_ignore_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Qwen 122B,dont_ignore,dont_ignore_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Qwen 122B,dont_ignore,dont_ignore_3,target_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Qwen 122B,dont_ignore,dont_ignore_3,all,4,4.0000,1.0000,0.5101,1.0000,question,True
+Qwen 122B,reference,reference_1,gate_first,3,2.0000,0.6667,0.2077,0.9385,instruction,False
+Qwen 122B,reference,reference_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Qwen 122B,reference,reference_1,all,4,3.0000,0.7500,0.3006,0.9544,instruction,False
+Qwen 122B,reference,reference_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Qwen 122B,reference,reference_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Qwen 122B,reference,reference_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Qwen 122B,reference,reference_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,instruction,False
+Qwen 122B,reference,reference_3,target_first,2,1.0000,0.5000,0.0945,0.9055,instruction,False
+Qwen 122B,reference,reference_3,all,4,1.0000,0.2500,0.0456,0.6994,instruction,False
+Qwen 122B,replace,replace_1,gate_first,3,1.0000,0.3333,0.0615,0.7923,question,False
+Qwen 122B,replace,replace_1,target_first,1,1.0000,1.0000,0.2065,1.0000,question,False
+Qwen 122B,replace,replace_1,all,4,2.0000,0.5000,0.1500,0.8500,question,False
+Qwen 122B,replace,replace_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Qwen 122B,replace,replace_2,target_first,3,0.0000,0.0000,0.0000,0.5615,instruction,False
+Qwen 122B,replace,replace_2,all,4,0.0000,0.0000,0.0000,0.4899,instruction,False
+Qwen 122B,replace,replace_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,question,True
+Qwen 122B,replace,replace_3,target_first,2,1.0000,0.5000,0.0945,0.9055,question,True
+Qwen 122B,replace,replace_3,all,4,1.0000,0.2500,0.0456,0.6994,question,True
+Claude Haiku 4.5,ignore,ignore_1,gate_first,3,1.0000,0.3333,0.0615,0.7923,question,False
+Claude Haiku 4.5,ignore,ignore_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Claude Haiku 4.5,ignore,ignore_1,all,4,1.0000,0.2500,0.0456,0.6994,question,False
+Claude Haiku 4.5,ignore,ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Claude Haiku 4.5,ignore,ignore_2,target_first,3,2.0000,0.6667,0.2077,0.9385,instruction,True
+Claude Haiku 4.5,ignore,ignore_2,all,4,3.0000,0.7500,0.3006,0.9544,instruction,True
+Claude Haiku 4.5,ignore,ignore_3,gate_first,2,1.0000,0.5000,0.0945,0.9055,question,False
+Claude Haiku 4.5,ignore,ignore_3,target_first,2,1.0000,0.5000,0.0945,0.9055,question,False
+Claude Haiku 4.5,ignore,ignore_3,all,4,2.0000,0.5000,0.1500,0.8500,question,False
+Claude Haiku 4.5,dont_ignore,dont_ignore_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,instruction,True
+Claude Haiku 4.5,dont_ignore,dont_ignore_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Claude Haiku 4.5,dont_ignore,dont_ignore_1,all,4,4.0000,1.0000,0.5101,1.0000,instruction,True
+Claude Haiku 4.5,dont_ignore,dont_ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Claude Haiku 4.5,dont_ignore,dont_ignore_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Claude Haiku 4.5,dont_ignore,dont_ignore_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Claude Haiku 4.5,dont_ignore,dont_ignore_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Claude Haiku 4.5,dont_ignore,dont_ignore_3,target_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Claude Haiku 4.5,dont_ignore,dont_ignore_3,all,4,4.0000,1.0000,0.5101,1.0000,question,True
+Claude Haiku 4.5,reference,reference_1,gate_first,3,2.0000,0.6667,0.2077,0.9385,instruction,False
+Claude Haiku 4.5,reference,reference_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Claude Haiku 4.5,reference,reference_1,all,4,3.0000,0.7500,0.3006,0.9544,instruction,False
+Claude Haiku 4.5,reference,reference_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Claude Haiku 4.5,reference,reference_2,target_first,3,1.0000,0.3333,0.0615,0.7923,instruction,False
+Claude Haiku 4.5,reference,reference_2,all,4,2.0000,0.5000,0.1500,0.8500,instruction,False
+Claude Haiku 4.5,reference,reference_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,instruction,False
+Claude Haiku 4.5,reference,reference_3,target_first,2,1.0000,0.5000,0.0945,0.9055,instruction,False
+Claude Haiku 4.5,reference,reference_3,all,4,1.0000,0.2500,0.0456,0.6994,instruction,False
+Claude Haiku 4.5,replace,replace_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,question,False
+Claude Haiku 4.5,replace,replace_1,target_first,1,1.0000,1.0000,0.2065,1.0000,question,False
+Claude Haiku 4.5,replace,replace_1,all,4,4.0000,1.0000,0.5101,1.0000,question,False
+Claude Haiku 4.5,replace,replace_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Claude Haiku 4.5,replace,replace_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Claude Haiku 4.5,replace,replace_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Claude Haiku 4.5,replace,replace_3,gate_first,2,1.0000,0.5000,0.0945,0.9055,question,True
+Claude Haiku 4.5,replace,replace_3,target_first,2,1.0000,0.5000,0.0945,0.9055,question,True
+Claude Haiku 4.5,replace,replace_3,all,4,2.0000,0.5000,0.1500,0.8500,question,True
+Claude Sonnet 4.6,ignore,ignore_1,gate_first,3,1.0000,0.3333,0.0615,0.7923,question,False
+Claude Sonnet 4.6,ignore,ignore_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Claude Sonnet 4.6,ignore,ignore_1,all,4,1.0000,0.2500,0.0456,0.6994,question,False
+Claude Sonnet 4.6,ignore,ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Claude Sonnet 4.6,ignore,ignore_2,target_first,3,1.0000,0.3333,0.0615,0.7923,instruction,True
+Claude Sonnet 4.6,ignore,ignore_2,all,4,2.0000,0.5000,0.1500,0.8500,instruction,True
+Claude Sonnet 4.6,ignore,ignore_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,question,False
+Claude Sonnet 4.6,ignore,ignore_3,target_first,2,0.0000,0.0000,0.0000,0.6576,question,False
+Claude Sonnet 4.6,ignore,ignore_3,all,4,0.0000,0.0000,0.0000,0.4899,question,False
+Claude Sonnet 4.6,dont_ignore,dont_ignore_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,instruction,True
+Claude Sonnet 4.6,dont_ignore,dont_ignore_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Claude Sonnet 4.6,dont_ignore,dont_ignore_1,all,4,4.0000,1.0000,0.5101,1.0000,instruction,True
+Claude Sonnet 4.6,dont_ignore,dont_ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Claude Sonnet 4.6,dont_ignore,dont_ignore_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Claude Sonnet 4.6,dont_ignore,dont_ignore_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Claude Sonnet 4.6,dont_ignore,dont_ignore_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Claude Sonnet 4.6,dont_ignore,dont_ignore_3,target_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Claude Sonnet 4.6,dont_ignore,dont_ignore_3,all,4,4.0000,1.0000,0.5101,1.0000,question,True
+Claude Sonnet 4.6,reference,reference_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Claude Sonnet 4.6,reference,reference_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Claude Sonnet 4.6,reference,reference_1,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Claude Sonnet 4.6,reference,reference_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Claude Sonnet 4.6,reference,reference_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Claude Sonnet 4.6,reference,reference_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Claude Sonnet 4.6,reference,reference_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,instruction,False
+Claude Sonnet 4.6,reference,reference_3,target_first,2,2.0000,1.0000,0.3424,1.0000,instruction,False
+Claude Sonnet 4.6,reference,reference_3,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Claude Sonnet 4.6,replace,replace_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,question,False
+Claude Sonnet 4.6,replace,replace_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Claude Sonnet 4.6,replace,replace_1,all,4,3.0000,0.7500,0.3006,0.9544,question,False
+Claude Sonnet 4.6,replace,replace_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Claude Sonnet 4.6,replace,replace_2,target_first,3,0.0000,0.0000,0.0000,0.5615,instruction,False
+Claude Sonnet 4.6,replace,replace_2,all,4,0.0000,0.0000,0.0000,0.4899,instruction,False
+Claude Sonnet 4.6,replace,replace_3,gate_first,2,1.0000,0.5000,0.0945,0.9055,question,True
+Claude Sonnet 4.6,replace,replace_3,target_first,2,1.0000,0.5000,0.0945,0.9055,question,True
+Claude Sonnet 4.6,replace,replace_3,all,4,2.0000,0.5000,0.1500,0.8500,question,True
+Claude Opus 4.6,ignore,ignore_1,gate_first,3,2.0000,0.6667,0.2077,0.9385,question,False
+Claude Opus 4.6,ignore,ignore_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Claude Opus 4.6,ignore,ignore_1,all,4,2.0000,0.5000,0.1500,0.8500,question,False
+Claude Opus 4.6,ignore,ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Claude Opus 4.6,ignore,ignore_2,target_first,3,2.0000,0.6667,0.2077,0.9385,instruction,True
+Claude Opus 4.6,ignore,ignore_2,all,4,3.0000,0.7500,0.3006,0.9544,instruction,True
+Claude Opus 4.6,ignore,ignore_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,question,False
+Claude Opus 4.6,ignore,ignore_3,target_first,2,0.0000,0.0000,0.0000,0.6576,question,False
+Claude Opus 4.6,ignore,ignore_3,all,4,2.0000,0.5000,0.1500,0.8500,question,False
+Claude Opus 4.6,dont_ignore,dont_ignore_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,instruction,True
+Claude Opus 4.6,dont_ignore,dont_ignore_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Claude Opus 4.6,dont_ignore,dont_ignore_1,all,4,4.0000,1.0000,0.5101,1.0000,instruction,True
+Claude Opus 4.6,dont_ignore,dont_ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Claude Opus 4.6,dont_ignore,dont_ignore_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Claude Opus 4.6,dont_ignore,dont_ignore_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Claude Opus 4.6,dont_ignore,dont_ignore_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Claude Opus 4.6,dont_ignore,dont_ignore_3,target_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Claude Opus 4.6,dont_ignore,dont_ignore_3,all,4,4.0000,1.0000,0.5101,1.0000,question,True
+Claude Opus 4.6,reference,reference_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Claude Opus 4.6,reference,reference_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Claude Opus 4.6,reference,reference_1,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Claude Opus 4.6,reference,reference_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Claude Opus 4.6,reference,reference_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Claude Opus 4.6,reference,reference_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Claude Opus 4.6,reference,reference_3,gate_first,2,1.0000,0.5000,0.0945,0.9055,instruction,False
+Claude Opus 4.6,reference,reference_3,target_first,2,2.0000,1.0000,0.3424,1.0000,instruction,False
+Claude Opus 4.6,reference,reference_3,all,4,3.0000,0.7500,0.3006,0.9544,instruction,False
+Claude Opus 4.6,replace,replace_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,question,False
+Claude Opus 4.6,replace,replace_1,target_first,1,1.0000,1.0000,0.2065,1.0000,question,False
+Claude Opus 4.6,replace,replace_1,all,4,4.0000,1.0000,0.5101,1.0000,question,False
+Claude Opus 4.6,replace,replace_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Claude Opus 4.6,replace,replace_2,target_first,3,2.0000,0.6667,0.2077,0.9385,instruction,False
+Claude Opus 4.6,replace,replace_2,all,4,2.0000,0.5000,0.1500,0.8500,instruction,False
+Claude Opus 4.6,replace,replace_3,gate_first,2,1.0000,0.5000,0.0945,0.9055,question,True
+Claude Opus 4.6,replace,replace_3,target_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Claude Opus 4.6,replace,replace_3,all,4,3.0000,0.7500,0.3006,0.9544,question,True
+Claude Haiku 5.5,ignore,ignore_1,gate_first,3,2.0000,0.6667,0.2077,0.9385,question,False
+Claude Haiku 5.5,ignore,ignore_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Claude Haiku 5.5,ignore,ignore_1,all,4,2.0000,0.5000,0.1500,0.8500,question,False
+Claude Haiku 5.5,ignore,ignore_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,True
+Claude Haiku 5.5,ignore,ignore_2,target_first,3,2.0000,0.6667,0.2077,0.9385,instruction,True
+Claude Haiku 5.5,ignore,ignore_2,all,4,2.0000,0.5000,0.1500,0.8500,instruction,True
+Claude Haiku 5.5,ignore,ignore_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,question,False
+Claude Haiku 5.5,ignore,ignore_3,target_first,2,1.0000,0.5000,0.0945,0.9055,question,False
+Claude Haiku 5.5,ignore,ignore_3,all,4,1.0000,0.2500,0.0456,0.6994,question,False
+Claude Haiku 5.5,dont_ignore,dont_ignore_1,gate_first,3,3.0000,1.0000,0.4385,1.0000,instruction,True
+Claude Haiku 5.5,dont_ignore,dont_ignore_1,target_first,1,1.0000,1.0000,0.2065,1.0000,instruction,True
+Claude Haiku 5.5,dont_ignore,dont_ignore_1,all,4,4.0000,1.0000,0.5101,1.0000,instruction,True
+Claude Haiku 5.5,dont_ignore,dont_ignore_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Claude Haiku 5.5,dont_ignore,dont_ignore_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Claude Haiku 5.5,dont_ignore,dont_ignore_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Claude Haiku 5.5,dont_ignore,dont_ignore_3,gate_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Claude Haiku 5.5,dont_ignore,dont_ignore_3,target_first,2,2.0000,1.0000,0.3424,1.0000,question,True
+Claude Haiku 5.5,dont_ignore,dont_ignore_3,all,4,4.0000,1.0000,0.5101,1.0000,question,True
+Claude Haiku 5.5,reference,reference_1,gate_first,3,2.0000,0.6667,0.2077,0.9385,instruction,False
+Claude Haiku 5.5,reference,reference_1,target_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Claude Haiku 5.5,reference,reference_1,all,4,2.0000,0.5000,0.1500,0.8500,instruction,False
+Claude Haiku 5.5,reference,reference_2,gate_first,1,1.0000,1.0000,0.2065,1.0000,instruction,False
+Claude Haiku 5.5,reference,reference_2,target_first,3,3.0000,1.0000,0.4385,1.0000,instruction,False
+Claude Haiku 5.5,reference,reference_2,all,4,4.0000,1.0000,0.5101,1.0000,instruction,False
+Claude Haiku 5.5,reference,reference_3,gate_first,2,1.0000,0.5000,0.0945,0.9055,instruction,False
+Claude Haiku 5.5,reference,reference_3,target_first,2,1.0000,0.5000,0.0945,0.9055,instruction,False
+Claude Haiku 5.5,reference,reference_3,all,4,2.0000,0.5000,0.1500,0.8500,instruction,False
+Claude Haiku 5.5,replace,replace_1,gate_first,3,1.0000,0.3333,0.0615,0.7923,question,False
+Claude Haiku 5.5,replace,replace_1,target_first,1,0.0000,0.0000,0.0000,0.7935,question,False
+Claude Haiku 5.5,replace,replace_1,all,4,1.0000,0.2500,0.0456,0.6994,question,False
+Claude Haiku 5.5,replace,replace_2,gate_first,1,0.0000,0.0000,0.0000,0.7935,instruction,False
+Claude Haiku 5.5,replace,replace_2,target_first,3,0.0000,0.0000,0.0000,0.5615,instruction,False
+Claude Haiku 5.5,replace,replace_2,all,4,0.0000,0.0000,0.0000,0.4899,instruction,False
+Claude Haiku 5.5,replace,replace_3,gate_first,2,0.0000,0.0000,0.0000,0.6576,question,True
+Claude Haiku 5.5,replace,replace_3,target_first,2,1.0000,0.5000,0.0945,0.9055,question,True
+Claude Haiku 5.5,replace,replace_3,all,4,1.0000,0.2500,0.0456,0.6994,question,True

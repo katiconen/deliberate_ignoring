@@ -1,0 +1,13 @@
+120 lists x 1 rep(s); 468 requests to send (12 already in results\claude_reverse_baseline.jsonl).
+  ant-claude-haiku-4.5             chat_reverse    117 requests  ~27k prompt tokens, <= 82k output tokens
+  ant-claude-sonnet-4.6            chat_reverse    117 requests  ~27k prompt tokens, <= 82k output tokens
+  ant-claude-opus-4.6              chat_reverse    117 requests  ~27k prompt tokens, <= 82k output tokens
+  ant-claude-haiku-5.5             chat_reverse    117 requests  ~27k prompt tokens, <= 82k output tokens
+Submitted ant-claude-haiku-4.5 (chat_reverse): 117 requests, batch msgbatch_012QHiH2xrVb5RV577TCMVBN
+Submitted ant-claude-sonnet-4.6 (chat_reverse): 117 requests, batch msgbatch_01WbpFZEPAd58pkbCppDzYQ7
+Submitted ant-claude-opus-4.6 (chat_reverse): 117 requests, batch msgbatch_01BYfukLMQHnmMyDnAeLDTnj
+Submitted ant-claude-haiku-5.5 (chat_reverse): 117 requests, batch msgbatch_018W6vvj7PuXWwwA8WtqDVDD
+Done ant-claude-haiku-4.5 (chat_reverse): 117 ok, 0 errors, 29,353 prompt + 9,799 completion tokens, estimated cost $0.0392
+Done ant-claude-sonnet-4.6 (chat_reverse): 117 ok, 0 errors, 29,353 prompt + 10,657 completion tokens, estimated cost $0.1240
+Done ant-claude-opus-4.6 (chat_reverse): 117 ok, 0 errors, 29,353 prompt + 9,898 completion tokens, estimated cost $0.1971
+Done ant-claude-haiku-5.5 (chat_reverse): 117 ok, 0 errors, 37,252 prompt + 12,476 completion tokens, estimated cost $0.0050

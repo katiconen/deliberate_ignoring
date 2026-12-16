@@ -1,0 +1,173 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+720 lists x 1 rep(s); 600 requests to send (120 already in results\ndif_ignore_full.jsonl).
+  ndif-llama-3.1-8b-instruct       chat           600 requests  ~121k prompt tokens, <= 422k output tokens
+
+Running ndif-llama-3.1-8b-instruct (chat): 600 requests
+  ndif-llama-3.1-8b-instruct chat: 50/600 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 100/600 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 150/600 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 200/600 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 250/600 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 300/600 (19 errors)
+  ndif-llama-3.1-8b-instruct chat: 350/600 (69 errors)
+  ndif-llama-3.1-8b-instruct chat: 400/600 (119 errors)
+  ndif-llama-3.1-8b-instruct chat: 450/600 (169 errors)
+  ndif-llama-3.1-8b-instruct chat: 500/600 (219 errors)
+  ndif-llama-3.1-8b-instruct chat: 550/600 (269 errors)
+  ndif-llama-3.1-8b-instruct chat: 600/600 (319 errors)
+Done ndif-llama-3.1-8b-instruct (chat): 281 ok, 319 errors, 65,577 prompt + 30,900 completion tokens
+  Errors are in results\ndif_ignore_full.errors.jsonl; rerun the same command to retry them.
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+720 lists x 1 rep(s); 319 requests to send (401 already in results\ndif_ignore_full.jsonl).
+  ndif-llama-3.1-8b-instruct       chat           319 requests  ~64k prompt tokens, <= 225k output tokens
+Traceback (most recent call last):
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpcore\_sync\connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpcore\_sync\http11.py", line 136, in handle_request
+    raise exc
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpcore\_sync\http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpcore\_sync\http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpcore\_sync\http11.py", line 231, in _receive_event
+    raise RemoteProtocolError(msg)
+httpcore.RemoteProtocolError: Server disconnected without sending a response.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py", line 505, in <module>
+    main()
+  File "C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py", line 461, in main
+    backend = make_backend(m)
+  File "C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py", line 277, in make_backend
+    return NDIFBackend(cfg)
+  File "C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py", line 174, in __init__
+    self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\nnsight\modeling\language.py", line 46, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\nnsight\modeling\transformers.py", line 298, in __init__
+    super().__init__(repo_id, *args, **kwargs)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\nnsight\modeling\huggingface.py", line 120, in __init__
+    super().__init__(repo_id, *args, **kwargs)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\nnsight\modeling\mixins\meta.py", line 172, in __init__
+    model = self._load_meta(*args, **load_kwargs)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\nnsight\modeling\transformers.py", line 477, in _load_meta
+    self.pipeline = pipeline(
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\transformers\pipelines\__init__.py", line 1056, in pipeline
+    tokenizer = _resolve_tokenizer(
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\transformers\pipelines\__init__.py", line 518, in _resolve_tokenizer
+    return _load_pipeline_component(load_tokenizer, tokenizer, load)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\transformers\pipelines\__init__.py", line 450, in _load_pipeline_component
+    return loader(component)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\transformers\pipelines\__init__.py", line 510, in load
+    return AutoTokenizer.from_pretrained(
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\transformers\models\auto\tokenization_auto.py", line 942, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\transformers\tokenization_utils_base.py", line 1665, in from_pretrained
+    for template in list_repo_templates(
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\transformers\utils\hub.py", line 148, in list_repo_templates
+    return [
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\transformers\utils\hub.py", line 148, in <listcomp>
+    return [
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\huggingface_hub\hf_api.py", line 4103, in list_repo_tree
+    for path_info in paginate(path=tree_url, headers=headers, params={"recursive": recursive, "expand": expand}):
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\huggingface_hub\utils\_pagination.py", line 36, in paginate
+    r = session.get(path, params=params, headers=headers, timeout=timeout)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpx\_client.py", line 1053, in get
+    return self.request(
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "C:\Users\kconen\AppData\Local\miniforge3\lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.RemoteProtocolError: Server disconnected without sending a response.
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+720 lists x 1 rep(s); 319 requests to send (401 already in results\ndif_ignore_full.jsonl).
+  ndif-llama-3.1-8b-instruct       chat           319 requests  ~64k prompt tokens, <= 225k output tokens
+
+Running ndif-llama-3.1-8b-instruct (chat): 319 requests
+  ndif-llama-3.1-8b-instruct chat: 50/319 (50 errors)
+  ndif-llama-3.1-8b-instruct chat: 100/319 (100 errors)
+  ndif-llama-3.1-8b-instruct chat: 150/319 (150 errors)
+  ndif-llama-3.1-8b-instruct chat: 200/319 (200 errors)
+  ndif-llama-3.1-8b-instruct chat: 250/319 (250 errors)
+  ndif-llama-3.1-8b-instruct chat: 300/319 (300 errors)
+  ndif-llama-3.1-8b-instruct chat: 319/319 (319 errors)
+Done ndif-llama-3.1-8b-instruct (chat): 0 ok, 319 errors, 0 prompt + 0 completion tokens
+  Errors are in results\ndif_ignore_full.errors.jsonl; rerun the same command to retry them.
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+720 lists x 1 rep(s); 319 requests to send (401 already in results\ndif_ignore_full.jsonl).
+  ndif-llama-3.1-8b-instruct       chat           319 requests  ~64k prompt tokens, <= 225k output tokens
+
+Running ndif-llama-3.1-8b-instruct (chat): 319 requests
+  ndif-llama-3.1-8b-instruct chat: 50/319 (50 errors)
+  ndif-llama-3.1-8b-instruct chat: 100/319 (100 errors)
+  ndif-llama-3.1-8b-instruct chat: 150/319 (150 errors)
+  ndif-llama-3.1-8b-instruct chat: 200/319 (200 errors)
+  ndif-llama-3.1-8b-instruct chat: 250/319 (250 errors)
+  ndif-llama-3.1-8b-instruct chat: 300/319 (300 errors)
+  ndif-llama-3.1-8b-instruct chat: 319/319 (319 errors)
+Done ndif-llama-3.1-8b-instruct (chat): 0 ok, 319 errors, 0 prompt + 0 completion tokens
+  Errors are in results\ndif_ignore_full.errors.jsonl; rerun the same command to retry them.
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+720 lists x 1 rep(s); 319 requests to send (401 already in results\ndif_ignore_full.jsonl).
+  ndif-llama-3.1-8b-instruct       chat           319 requests  ~64k prompt tokens, <= 225k output tokens
+
+Running ndif-llama-3.1-8b-instruct (chat): 319 requests
+  ndif-llama-3.1-8b-instruct chat: 50/319 (50 errors)
+  ndif-llama-3.1-8b-instruct chat: 100/319 (100 errors)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+  ndif-llama-3.1-8b-instruct chat: 150/319 (143 errors)
+  ndif-llama-3.1-8b-instruct chat: 200/319 (143 errors)
+  ndif-llama-3.1-8b-instruct chat: 250/319 (143 errors)
+  ndif-llama-3.1-8b-instruct chat: 300/319 (143 errors)
+  ndif-llama-3.1-8b-instruct chat: 319/319 (145 errors)
+Done ndif-llama-3.1-8b-instruct (chat): 174 ok, 145 errors, 40,481 prompt + 19,946 completion tokens
+  Errors are in results\ndif_ignore_full.errors.jsonl; rerun the same command to retry them.
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+720 lists x 1 rep(s); 145 requests to send (575 already in results\ndif_ignore_full.jsonl).
+  ndif-llama-3.1-8b-instruct       chat           145 requests  ~29k prompt tokens, <= 102k output tokens
+
+Running ndif-llama-3.1-8b-instruct (chat): 145 requests
+  ndif-llama-3.1-8b-instruct chat: 50/145 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 100/145 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 145/145 (1 errors)
+Done ndif-llama-3.1-8b-instruct (chat): 144 ok, 1 errors, 33,441 prompt + 18,355 completion tokens
+  Errors are in results\ndif_ignore_full.errors.jsonl; rerun the same command to retry them.
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+720 lists x 1 rep(s); 1 requests to send (719 already in results\ndif_ignore_full.jsonl).
+  ndif-llama-3.1-8b-instruct       chat             1 requests  ~0k prompt tokens, <= 1k output tokens
+
+Running ndif-llama-3.1-8b-instruct (chat): 1 requests
+  ndif-llama-3.1-8b-instruct chat: 1/1 (0 errors)
+Done ndif-llama-3.1-8b-instruct (chat): 1 ok, 0 errors, 243 prompt + 90 completion tokens

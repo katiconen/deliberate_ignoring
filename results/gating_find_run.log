@@ -1,0 +1,60 @@
+720 lists x 1 rep(s); 2160 requests to send (0 already in results\gating_find.jsonl).
+  or-llama-3.2-3b-instruct         chat           720 requests  ~148k prompt tokens, <= 507k output tokens
+  or-llama-3.1-8b-instruct         chat           720 requests  ~148k prompt tokens, <= 507k output tokens
+  or-llama-3.1-70b-instruct        chat           720 requests  ~148k prompt tokens, <= 507k output tokens
+
+Running or-llama-3.2-3b-instruct (chat): 720 requests
+  or-llama-3.2-3b-instruct chat: 50/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 100/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 150/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 200/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 250/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 300/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 350/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 400/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 450/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 500/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 550/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 600/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 600/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 650/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 700/720 (0 errors)
+  or-llama-3.2-3b-instruct chat: 720/720 (0 errors)
+Done or-llama-3.2-3b-instruct (chat): 720 ok, 0 errors, 155,148 prompt + 79,784 completion tokens, reported cost $0.0341
+
+Running or-llama-3.1-8b-instruct (chat): 720 requests
+  or-llama-3.1-8b-instruct chat: 50/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 100/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 150/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 200/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 250/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 300/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 350/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 400/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 450/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 500/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 550/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 600/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 650/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 700/720 (0 errors)
+  or-llama-3.1-8b-instruct chat: 720/720 (0 errors)
+Done or-llama-3.1-8b-instruct (chat): 720 ok, 0 errors, 155,148 prompt + 68,768 completion tokens, reported cost $0.0493
+
+Running or-llama-3.1-70b-instruct (chat): 720 requests
+  or-llama-3.1-70b-instruct chat: 50/720 (0 errors)
+  or-llama-3.1-70b-instruct chat: 100/720 (2 errors)
+  or-llama-3.1-70b-instruct chat: 150/720 (2 errors)
+  or-llama-3.1-70b-instruct chat: 200/720 (2 errors)
+  or-llama-3.1-70b-instruct chat: 250/720 (3 errors)
+  or-llama-3.1-70b-instruct chat: 300/720 (3 errors)
+  or-llama-3.1-70b-instruct chat: 350/720 (3 errors)
+  or-llama-3.1-70b-instruct chat: 400/720 (3 errors)
+  or-llama-3.1-70b-instruct chat: 450/720 (3 errors)
+  or-llama-3.1-70b-instruct chat: 500/720 (3 errors)
+  or-llama-3.1-70b-instruct chat: 550/720 (3 errors)
+  or-llama-3.1-70b-instruct chat: 600/720 (3 errors)
+  or-llama-3.1-70b-instruct chat: 650/720 (4 errors)
+  or-llama-3.1-70b-instruct chat: 700/720 (4 errors)
+  or-llama-3.1-70b-instruct chat: 720/720 (4 errors)
+Done or-llama-3.1-70b-instruct (chat): 716 ok, 4 errors, 157,147 prompt + 76,944 completion tokens, reported cost $0.1685
+  Errors are in results\gating_find.errors.jsonl; rerun the same command to retry them.

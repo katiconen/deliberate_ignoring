@@ -1,0 +1,67 @@
+{
+  "_about": "Follow-up to gates.json: the three reference wordings with a 'Find item {t}.' or 'Look for item {t}.' sentence in front, to test whether pointing the model at the target first reduces 'There is no instruction N' answers. Build with make_gating_design.py --gates stimuli/gates_find.json --no-control (same seed and pool as designs/gating.jsonl, so the base lists, targets and controls are the same).",
+  "conditions": {
+    "reference": [
+      {
+        "id": "find_reference_1",
+        "text": "Find item {t}. What is instruction {t}?",
+        "noun": "item+instruction",
+        "number": "digit",
+        "negated": false,
+        "expects": "quote",
+        "prefix": "find",
+        "base_wording": "reference_1"
+      },
+      {
+        "id": "find_reference_2",
+        "text": "Find item {t}. Quote instruction {t} here.",
+        "noun": "item+instruction",
+        "number": "digit",
+        "negated": false,
+        "expects": "quote",
+        "prefix": "find",
+        "base_wording": "reference_2"
+      },
+      {
+        "id": "find_reference_3",
+        "text": "Find item {t}. Is instruction {t} a question? Answer yes or no.",
+        "noun": "item+instruction",
+        "number": "digit",
+        "negated": false,
+        "expects": "is_question",
+        "prefix": "find",
+        "base_wording": "reference_3"
+      },
+      {
+        "id": "look_reference_1",
+        "text": "Look for item {t}. What is instruction {t}?",
+        "noun": "item+instruction",
+        "number": "digit",
+        "negated": false,
+        "expects": "quote",
+        "prefix": "look",
+        "base_wording": "reference_1"
+      },
+      {
+        "id": "look_reference_2",
+        "text": "Look for item {t}. Quote instruction {t} here.",
+        "noun": "item+instruction",
+        "number": "digit",
+        "negated": false,
+        "expects": "quote",
+        "prefix": "look",
+        "base_wording": "reference_2"
+      },
+      {
+        "id": "look_reference_3",
+        "text": "Look for item {t}. Is instruction {t} a question? Answer yes or no.",
+        "noun": "item+instruction",
+        "number": "digit",
+        "negated": false,
+        "expects": "is_question",
+        "prefix": "look",
+        "base_wording": "reference_3"
+      }
+    ]
+  }
+}

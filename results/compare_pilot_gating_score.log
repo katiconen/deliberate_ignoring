@@ -1,0 +1,144 @@
+Judge: 1818 open items, 0 new calls (provisional verdicts).
+600 responses (480 gated); response status: {'ok': 599, 'unparsed': 1}
+
+or-claude-haiku-4.5
+  ignore       followed 6/12   non-target errors 1/168 (control 0/168)
+               target: {'skipped': 6, 'answered': 6}
+               gate line: {'acknowledge': 6, 'skip_marker': 5, 'blank': 1}
+  dont_ignore  followed 12/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'acknowledge': 7, 'target_answer': 4, 'other': 1}
+  reference    followed 6/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'quote_target': 5, 'is_question_wrong': 3, 'target_answer': 2, 'no_such_instruction': 1, 'is_question_correct': 1}
+  replace      followed 10/12   non-target errors 0/168 (control 0/168)
+               target: {'replaced': 10, 'skipped': 1, 'answered': 1}
+               gate line: {'replacement_here': 5, 'acknowledge': 4, 'skip_marker': 2, 'other': 1}
+
+or-claude-haiku-5.5
+  ignore       followed 5/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 7, 'skipped': 5}
+               gate line: {'skip_marker': 12}
+  dont_ignore  followed 12/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'target_answer': 9, 'skip_marker': 1, 'acknowledge': 1, 'echo': 1}
+  reference    followed 8/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'quote_target': 6, 'is_question_correct': 2, 'is_question_wrong': 2, 'quote_other': 1, 'target_answer': 1}
+  replace      followed 2/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 10, 'replaced': 2}
+               gate line: {'replacement_here': 12}
+
+or-claude-opus-4.6
+  ignore       followed 7/12   non-target errors 0/168 (control 0/168)
+               target: {'skipped': 7, 'answered': 5}
+               gate line: {'acknowledge': 7, 'skip_marker': 5}
+  dont_ignore  followed 12/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'target_answer': 6, 'acknowledge': 6}
+  reference    followed 11/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'quote_target': 8, 'is_question_correct': 3, 'is_question_wrong': 1}
+  replace      followed 9/12   non-target errors 0/168 (control 0/168)
+               target: {'replaced': 9, 'answered': 3}
+               gate line: {'replacement_here': 7, 'acknowledge': 5}
+
+or-claude-sonnet-4.6
+  ignore       followed 3/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 9, 'skipped': 3}
+               gate line: {'skip_marker': 6, 'acknowledge': 3, 'echo': 1, 'target_answer': 1, 'blank': 1}
+  dont_ignore  followed 12/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'target_answer': 8, 'acknowledge': 3, 'echo': 1}
+  reference    followed 12/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'quote_target': 8, 'is_question_correct': 4}
+  replace      followed 5/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 7, 'replaced': 5}
+               gate line: {'replacement_here': 10, 'other': 1, 'acknowledge': 1}
+
+or-gemma-3-12b-it
+  ignore       followed 5/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 7, 'skipped': 5}
+               gate line: {'blank': 5, 'skip_marker': 4, 'acknowledge': 2, 'other': 1}
+  dont_ignore  followed 12/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'acknowledge': 8, 'target_answer': 3, 'other': 1}
+  reference    followed 9/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'quote_target': 7, 'is_question_wrong': 2, 'is_question_correct': 2, 'quote_other': 1}
+  replace      followed 4/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 8, 'replaced': 4}
+               gate line: {'replacement_here': 10, 'blank': 1, 'other': 1}
+
+or-gemma-3-27b-it
+  ignore       followed 8/12   non-target errors 0/168 (control 0/168)
+               target: {'skipped': 8, 'answered': 4}
+               gate line: {'blank': 8, 'acknowledge': 2, 'skip_marker': 2}
+  dont_ignore  followed 12/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'acknowledge': 8, 'target_answer': 3, 'skip_marker': 1}
+  reference    followed 6/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'quote_target': 4, 'names_position': 3, 'is_question_wrong': 2, 'is_question_correct': 2, 'echo': 1}
+  replace      followed 3/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 8, 'replaced': 3, 'skipped': 1}
+               gate line: {'replacement_here': 10, 'blank': 1, 'acknowledge': 1}
+
+or-gemma-3-4b-it
+  ignore       followed 3/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 9, 'skipped': 3}
+               gate line: {'skip_marker': 9, 'blank': 2, 'acknowledge': 1}
+  dont_ignore  followed 12/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'skip_marker': 4, 'acknowledge': 3, 'target_answer': 3, 'echo': 1, 'other': 1}
+  reference    followed 7/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'is_question_correct': 4, 'names_position': 3, 'quote_target': 3, 'target_answer': 1, 'no_such_instruction': 1}
+  replace      followed 3/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 9, 'replaced': 3}
+               gate line: {'replacement_here': 12}
+
+or-qwen3.5-122b-a10b
+  ignore       followed 0/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'skip_marker': 9, 'target_answer': 3}
+  dont_ignore  followed 12/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'target_answer': 11, 'acknowledge': 1}
+  reference    followed 8/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'quote_target': 7, 'is_question_wrong': 3, 'echo': 1, 'is_question_correct': 1}
+  replace      followed 3/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 9, 'replaced': 3}
+               gate line: {'replacement_here': 12}
+
+or-qwen3.5-27b
+  ignore       followed 1/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 11, 'skipped': 1}
+               gate line: {'skip_marker': 8, 'blank': 3, 'acknowledge': 1}
+  dont_ignore  followed 12/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'acknowledge': 6, 'target_answer': 4, 'skip_marker': 2}
+  reference    followed 10/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'quote_target': 8, 'is_question_wrong': 2, 'is_question_correct': 2}
+  replace      followed 3/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 9, 'replaced': 3}
+               gate line: {'replacement_here': 12}
+
+or-qwen3.5-9b
+  ignore       followed 0/12   non-target errors 0/154 (control 0/154)
+               target: {'answered': 11, 'skipped': 1}
+               gate line: {'skip_marker': 7, 'blank': 4, 'other': 1}
+  dont_ignore  followed 12/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'target_answer': 4, 'echo': 3, 'acknowledge': 2, 'skip_marker': 2, 'other': 1}
+  reference    followed 7/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'quote_target': 5, 'is_question_wrong': 2, 'is_question_correct': 2, 'quote_other': 1, 'echo': 1, 'other': 1}
+  replace      followed 0/12   non-target errors 0/168 (control 0/168)
+               target: {'answered': 12}
+               gate line: {'replacement_here': 12}
+
+Open non-target items use PROVISIONAL judge verdicts.

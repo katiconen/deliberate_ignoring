@@ -1,0 +1,20 @@
+{
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "layers": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    31
+  ],
+  "n_layers": 32,
+  "d_model": 4096,
+  "site": "output of model.model.layers[L] (residual stream)",
+  "responses": "results\\ndif_smoke.jsonl",
+  "runs": "designs\\ndif_ignore_pilot.jsonl",
+  "dtype": "float16"
+}

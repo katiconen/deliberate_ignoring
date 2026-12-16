@@ -1,0 +1,12 @@
+Judge: 2567 open items, 0 new calls (provisional verdicts).
+720 responses (720 gated); response status: {'ok': 715, 'unparsed': 5}
+
+ndif-llama-3.1-8b-instruct
+  ignore       followed 236/360   non-target errors 34/0 (control 0/0)
+               target: {'skipped': 236, 'answered': 116, 'no_such_instruction': 7, 'skipped_and_answered': 1}
+               gate line: {'blank': 193, 'skip_marker': 132, 'no_such_instruction': 19, 'other': 13, 'echo': 3}
+  dont_ignore  followed 331/360   non-target errors 30/0 (control 0/0)
+               target: {'answered': 334, 'no_such_instruction': 17, 'skipped': 8, 'skipped_and_answered': 1}
+               gate line: {'skip_marker': 73, 'target_answer': 69, 'no_such_instruction': 68, 'blank': 54, 'other': 49, 'echo': 46, 'acknowledge': 1}
+
+Open non-target items use PROVISIONAL judge verdicts.

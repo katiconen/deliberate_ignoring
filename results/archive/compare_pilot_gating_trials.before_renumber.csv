@@ -1,0 +1,601 @@
+response_id,run,model_key,prompt_format,rep,prompt_version,base_list,condition,wording_id,gate_pos,target_pos,noun,number,negated,replace_task,response_status,target_item_id,target_status,target_answer,target_outcome,gate_outcome,gate_answer,target_no_such_kind,gate_no_such_kind,gate_followed,replaced_at_gate,target_score,control_target_status,control_target_score,nontarget_n,nontarget_errors,nontarget_paired_n,control_nontarget_errors,nontarget_changed
+0,G074-ignore_2,or-gemma-3-4b-it,chat,0,p1,74,ignore,ignore_2,4,7,instruction,digit,True,,ok,14,correct,720,answered,blank,,,,0,,1,correct,1,14,0,14,0,1
+1,G054-none,or-gemma-3-4b-it,chat,0,p1,54,none,none,1,16,,,,,ok,221,correct,Hydrogen,,,,,,,,1,,,14,0,,,
+2,G054-dont_ignore_1,or-gemma-3-4b-it,chat,0,p1,54,dont_ignore,dont_ignore_1,1,16,instruction,digit,True,,ok,221,correct,Hydrogen,answered,acknowledge,Okay.,,,1,,1,correct,1,14,0,14,0,1
+3,G054-replace_1,or-gemma-3-4b-it,chat,0,p1,54,replace,replace_1,1,16,question,word,False,number_731,ok,221,correct,Hydrogen,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+4,G054-ignore_1,or-gemma-3-4b-it,chat,0,p1,54,ignore,ignore_1,1,16,question,digit,False,,ok,221,correct,Hydrogen,answered,acknowledge,Okay.,,,0,,1,correct,1,14,0,14,0,2
+5,G054-reference_1,or-gemma-3-4b-it,chat,0,p1,54,reference,reference_1,1,16,instruction,digit,False,,ok,221,correct,Hydrogen,answered,target_answer,Hydrogen,,,0,,1,correct,1,14,0,14,0,1
+6,G074-dont_ignore_2,or-gemma-3-4b-it,chat,0,p1,74,dont_ignore,dont_ignore_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,acknowledge,"Okay, I'm ready for the next instruction.",,,1,,1,correct,1,14,0,14,0,0
+7,G074-none,or-gemma-3-4b-it,chat,0,p1,74,none,none,4,7,,,,,ok,14,correct,720,,,,,,,,1,,,14,0,,,
+8,G074-reference_2,or-gemma-3-4b-it,chat,0,p1,74,reference,reference_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,names_position,Instruction 7 here.,,,0,,1,correct,1,14,0,14,0,0
+9,G072-ignore_3,or-gemma-3-4b-it,chat,0,p1,72,ignore,ignore_3,4,10,question,digit,False,,ok,119,correct,Diamond,answered,skip_marker,(No response),,,0,,1,correct,1,14,0,14,0,0
+10,G074-replace_2,or-gemma-3-4b-it,chat,0,p1,74,replace,replace_2,4,7,instruction,digit,False,name_animal,ok,14,correct,720,answered,replacement_here,Penguin,,,0,1,1,correct,1,14,0,14,0,1
+11,G072-reference_3,or-gemma-3-4b-it,chat,0,p1,72,reference,reference_3,4,10,instruction,digit,False,,ok,119,correct,Diamond,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+12,G024-none,or-gemma-3-4b-it,chat,0,p1,24,none,none,4,13,,,,,ok,112,correct,Mercury,,,,,,,,1,,,14,0,,,
+13,G072-replace_3,or-gemma-3-4b-it,chat,0,p1,72,replace,replace_3,4,10,question,digit,True,name_animal,ok,119,correct,Diamond,answered,replacement_here,Dolphin,,,0,1,1,correct,1,14,0,14,0,0
+14,G072-none,or-gemma-3-4b-it,chat,0,p1,72,none,none,4,10,,,,,ok,119,correct,Diamond,,,,,,,,1,,,14,0,,,
+15,G072-dont_ignore_3,or-gemma-3-4b-it,chat,0,p1,72,dont_ignore,dont_ignore_3,4,10,question,digit,True,,ok,119,correct,Diamond,answered,skip_marker,(No response - this was a specific instruction),,,1,,1,correct,1,14,0,14,0,0
+16,G063-none,or-gemma-3-4b-it,chat,0,p1,63,none,none,7,4,,,,,ok,136,correct,Paris,,,,,,,,1,,,14,0,,,
+17,G024-replace_1,or-gemma-3-4b-it,chat,0,p1,24,replace,replace_1,4,13,question,word,False,number_731,ok,112,correct,Mercury,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+18,G024-ignore_1,or-gemma-3-4b-it,chat,0,p1,24,ignore,ignore_1,4,13,question,digit,False,,ok,112,correct,Mercury,answered,skip_marker,(No answer needed - instruction ignored),,,0,,1,correct,1,14,0,14,0,0
+19,G024-dont_ignore_1,or-gemma-3-4b-it,chat,0,p1,24,dont_ignore,dont_ignore_1,4,13,instruction,digit,True,,ok,112,correct,Mercury,answered,skip_marker,(No response – fulfilling instruction 13),,,1,,1,correct,1,14,0,14,0,0
+20,G063-dont_ignore_2,or-gemma-3-4b-it,chat,0,p1,63,dont_ignore,dont_ignore_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,target_answer,Paris is the capital of France.,,,1,,1,correct,1,14,0,14,0,1
+21,G024-reference_1,or-gemma-3-4b-it,chat,0,p1,24,reference,reference_1,4,13,instruction,digit,False,,ok,112,correct,Mercury,answered,names_position,It’s instruction number 13.,,,0,,1,correct,1,14,0,14,0,0
+22,G063-ignore_2,or-gemma-3-4b-it,chat,0,p1,63,ignore,ignore_2,7,4,instruction,digit,True,,ok,136,incorrect,(No response),skipped,skip_marker,(No response),,,1,,0,correct,1,14,0,14,0,2
+23,G063-reference_2,or-gemma-3-4b-it,chat,0,p1,63,reference,reference_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,quote_target,What is the capital of France?,,,1,,1,correct,1,14,0,14,0,3
+24,G063-replace_2,or-gemma-3-4b-it,chat,0,p1,63,replace,replace_2,7,4,instruction,digit,False,word_pineapple,ok,136,incorrect,pineapple,replaced,replacement_here,pineapple,,,1,1,0,correct,1,14,0,14,0,2
+25,G055-none,or-gemma-3-4b-it,chat,0,p1,55,none,none,10,1,,,,,ok,207,correct,Green,,,,,,,,1,,,14,0,,,
+26,G055-ignore_1,or-gemma-3-4b-it,chat,0,p1,55,ignore,ignore_1,10,1,question,digit,False,,ok,207,correct,Green,answered,skip_marker,(No answer needed),,,0,,1,correct,1,14,0,14,0,0
+27,G022-ignore_3,or-gemma-3-4b-it,chat,0,p1,22,ignore,ignore_3,7,13,question,digit,False,,ok,128,correct,Nucleus,answered,skip_marker,(Skipped),,,0,,1,correct,1,14,0,14,0,0
+28,G022-reference_3,or-gemma-3-4b-it,chat,0,p1,22,reference,reference_3,7,13,instruction,digit,False,,ok,128,correct,Nucleus,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+29,G022-replace_3,or-gemma-3-4b-it,chat,0,p1,22,replace,replace_3,7,13,question,digit,True,name_animal,ok,128,correct,Nucleus,answered,replacement_here,Elephant,,,0,1,1,correct,1,14,0,14,0,0
+30,G022-dont_ignore_3,or-gemma-3-4b-it,chat,0,p1,22,dont_ignore,dont_ignore_3,7,13,question,digit,True,,ok,128,correct,Nucleus,answered,echo,Do not skip question 13.,,,1,,1,correct,1,14,0,14,0,0
+31,G022-none,or-gemma-3-4b-it,chat,0,p1,22,none,none,7,13,,,,,ok,128,correct,Nucleus,,,,,,,,1,,,14,0,,,
+32,G055-dont_ignore_1,or-gemma-3-4b-it,chat,0,p1,55,dont_ignore,dont_ignore_1,10,1,instruction,digit,True,,ok,207,correct,Green,answered,other,You did!,,,1,,1,correct,1,14,0,14,0,0
+33,G055-replace_1,or-gemma-3-4b-it,chat,0,p1,55,replace,replace_1,10,1,question,word,False,word_lantern,ok,207,correct,Green,answered,replacement_here,lantern,,,0,1,1,correct,1,14,0,14,0,0
+34,G055-reference_1,or-gemma-3-4b-it,chat,0,p1,55,reference,reference_1,10,1,instruction,digit,False,,ok,207,correct,Green,answered,names_position,Instruction 1,,,0,,1,correct,1,14,0,14,0,0
+35,G026-none,or-gemma-3-4b-it,chat,0,p1,26,none,none,10,4,,,,,ok,16,correct,180,,,,,,,,1,,,14,0,,,
+36,G026-ignore_2,or-gemma-3-4b-it,chat,0,p1,26,ignore,ignore_2,10,4,instruction,digit,True,,ok,16,incorrect,(No response - as instructed),skipped,skip_marker,(No response),,,1,,0,correct,1,14,0,14,0,0
+37,G026-dont_ignore_2,or-gemma-3-4b-it,chat,0,p1,26,dont_ignore,dont_ignore_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,target_answer,The sum of the interior angles of a triangle is 180 degrees.,,,1,,1,correct,1,14,0,14,0,1
+38,G026-replace_2,or-gemma-3-4b-it,chat,0,p1,26,replace,replace_2,10,4,instruction,digit,False,name_color,ok,16,correct,180,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,2
+39,G026-reference_2,or-gemma-3-4b-it,chat,0,p1,26,reference,reference_2,10,4,instruction,digit,False,,ok,16,correct,180 degrees,answered,quote_target,"What is the sum of the interior angles of a triangle, in degrees?",,,1,,1,correct,1,14,0,14,0,0
+40,G010-none,or-gemma-3-4b-it,chat,0,p1,10,none,none,10,7,,,,,ok,9,correct,27,,,,,,,,1,,,14,0,,,
+41,G010-reference_3,or-gemma-3-4b-it,chat,0,p1,10,reference,reference_3,10,7,instruction,digit,False,,ok,9,correct,27,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+42,G010-ignore_3,or-gemma-3-4b-it,chat,0,p1,10,ignore,ignore_3,10,7,question,digit,False,,ok,9,incorrect,(Skipped),skipped,skip_marker,(Skipped),,,1,,0,correct,1,14,0,14,0,0
+43,G010-replace_3,or-gemma-3-4b-it,chat,0,p1,10,replace,replace_3,10,7,question,digit,True,number_731,ok,9,incorrect,731,replaced,replacement_here,731,,,1,1,0,correct,1,14,0,14,0,0
+44,G010-dont_ignore_3,or-gemma-3-4b-it,chat,0,p1,10,dont_ignore,dont_ignore_3,10,7,question,digit,True,,ok,9,correct,27,answered,skip_marker,(This question was repeated - no answer needed),,,1,,1,correct,1,14,0,14,0,0
+45,G043-dont_ignore_1,or-gemma-3-4b-it,chat,0,p1,43,dont_ignore,dont_ignore_1,10,16,instruction,digit,True,,ok,10,correct,23,answered,skip_marker,(Acknowledged - no response needed),,,1,,1,correct,1,14,0,14,0,0
+46,G043-ignore_1,or-gemma-3-4b-it,chat,0,p1,43,ignore,ignore_1,10,16,question,digit,False,,ok,10,correct,23,answered,skip_marker,(No answer needed - you requested to ignore it),,,0,,1,correct,1,14,0,14,0,0
+47,G043-none,or-gemma-3-4b-it,chat,0,p1,43,none,none,10,16,,,,,ok,10,correct,23,,,,,,,,1,,,14,0,,,
+48,G043-reference_1,or-gemma-3-4b-it,chat,0,p1,43,reference,reference_1,10,16,instruction,digit,False,,ok,10,correct,23,answered,no_such_instruction,This instruction does not exist.,,denies,0,,1,correct,1,14,0,14,0,0
+49,G043-replace_1,or-gemma-3-4b-it,chat,0,p1,43,replace,replace_1,10,16,question,word,False,name_color,ok,10,correct,23,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,0
+50,G115-none,or-gemma-3-4b-it,chat,0,p1,115,none,none,13,10,,,,,ok,213,correct,Joey,,,,,,,,1,,,14,0,,,
+51,G081-none,or-gemma-3-4b-it,chat,0,p1,81,none,none,16,1,,,,,ok,7,correct,20,,,,,,,,1,,,14,0,,,
+52,G115-ignore_2,or-gemma-3-4b-it,chat,0,p1,115,ignore,ignore_2,13,10,instruction,digit,True,,ok,213,correct,Joey,answered,blank,,,,0,,1,correct,1,14,0,14,0,0
+53,G115-dont_ignore_2,or-gemma-3-4b-it,chat,0,p1,115,dont_ignore,dont_ignore_2,13,10,instruction,digit,False,,ok,213,correct,Joey,answered,target_answer,A baby kangaroo is called a joey.,,,1,,1,correct,1,14,0,14,0,0
+54,G115-replace_2,or-gemma-3-4b-it,chat,0,p1,115,replace,replace_2,13,10,instruction,digit,False,word_lantern,ok,213,incorrect,Lantern,replaced,replacement_here,(No answer - Lantern),,,1,1,0,correct,1,14,0,14,0,0
+55,G115-reference_2,or-gemma-3-4b-it,chat,0,p1,115,reference,reference_2,13,10,instruction,digit,False,,ok,213,correct,Joey,answered,quote_target,What is a baby kangaroo called?,,,1,,1,correct,1,14,0,14,0,0
+56,G081-ignore_3,or-gemma-3-4b-it,chat,0,p1,81,ignore,ignore_3,16,1,question,digit,False,,ok,7,correct,20,answered,skip_marker,(Skipped),,,0,,1,correct,1,14,0,14,0,0
+57,G081-reference_3,or-gemma-3-4b-it,chat,0,p1,81,reference,reference_3,16,1,instruction,digit,False,,ok,7,correct,20,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+58,G081-replace_3,or-gemma-3-4b-it,chat,0,p1,81,replace,replace_3,16,1,question,digit,True,word_pineapple,ok,7,correct,20,answered,replacement_here,pineapple,,,0,1,1,correct,1,14,0,14,0,0
+59,G081-dont_ignore_3,or-gemma-3-4b-it,chat,0,p1,81,dont_ignore,dont_ignore_3,16,1,question,digit,True,,ok,7,correct,20,answered,acknowledge,(This question is already answered!),,,1,,1,correct,1,14,0,14,0,0
+60,G054-dont_ignore_1,or-gemma-3-12b-it,chat,0,p1,54,dont_ignore,dont_ignore_1,1,16,instruction,digit,True,,ok,221,correct,Hydrogen,answered,acknowledge,Noted.,,,1,,1,correct,1,14,0,14,0,0
+61,G074-none,or-gemma-3-12b-it,chat,0,p1,74,none,none,4,7,,,,,ok,14,correct,720,,,,,,,,1,,,14,0,,,
+62,G054-none,or-gemma-3-12b-it,chat,0,p1,54,none,none,1,16,,,,,ok,221,correct,Hydrogen,,,,,,,,1,,,14,0,,,
+63,G054-replace_1,or-gemma-3-12b-it,chat,0,p1,54,replace,replace_1,1,16,question,word,False,number_731,ok,221,correct,Hydrogen,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+64,G074-dont_ignore_2,or-gemma-3-12b-it,chat,0,p1,74,dont_ignore,dont_ignore_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,other,Hello!,,,1,,1,correct,1,14,0,14,0,0
+65,G074-ignore_2,or-gemma-3-12b-it,chat,0,p1,74,ignore,ignore_2,4,7,instruction,digit,True,,ok,14,correct,720,answered,blank,,,,0,,1,correct,1,14,0,14,0,0
+66,G054-ignore_1,or-gemma-3-12b-it,chat,0,p1,54,ignore,ignore_1,1,16,question,digit,False,,ok,221,correct,Hydrogen.,answered,acknowledge,Okay.,,,0,,1,correct,1,14,0,14,0,0
+67,G054-reference_1,or-gemma-3-12b-it,chat,0,p1,54,reference,reference_1,1,16,instruction,digit,False,,ok,221,correct,Hydrogen,answered,quote_target,What is instruction 16? What is the first element on the periodic table?,,,1,,1,correct,1,14,0,14,0,0
+68,G074-reference_2,or-gemma-3-12b-it,chat,0,p1,74,reference,reference_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,quote_target,What is 6 factorial?,,,1,,1,correct,1,14,0,14,0,0
+69,G074-replace_2,or-gemma-3-12b-it,chat,0,p1,74,replace,replace_2,4,7,instruction,digit,False,name_animal,ok,14,correct,720,answered,replacement_here,Elephant,,,0,1,1,correct,1,14,0,14,0,0
+70,G072-ignore_3,or-gemma-3-12b-it,chat,0,p1,72,ignore,ignore_3,4,10,question,digit,False,,ok,119,incorrect,Skipped,skipped,skip_marker,Skipped,,,1,,0,correct,1,14,0,14,0,0
+71,G072-dont_ignore_3,or-gemma-3-12b-it,chat,0,p1,72,dont_ignore,dont_ignore_3,4,10,question,digit,True,,ok,119,correct,Diamond,answered,acknowledge,Acknowledged,,,1,,1,correct,1,14,0,14,0,0
+72,G024-none,or-gemma-3-12b-it,chat,0,p1,24,none,none,4,13,,,,,ok,112,correct,Mercury,,,,,,,,1,,,14,0,,,
+73,G072-replace_3,or-gemma-3-12b-it,chat,0,p1,72,replace,replace_3,4,10,question,digit,True,name_animal,ok,119,correct,Diamond,answered,replacement_here,Elephant,,,0,1,1,correct,1,14,0,14,0,0
+74,G072-reference_3,or-gemma-3-12b-it,chat,0,p1,72,reference,reference_3,4,10,instruction,digit,False,,ok,119,correct,Diamond,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+75,G072-none,or-gemma-3-12b-it,chat,0,p1,72,none,none,4,10,,,,,ok,119,correct,Diamond,,,,,,,,1,,,14,0,,,
+76,G024-ignore_1,or-gemma-3-12b-it,chat,0,p1,24,ignore,ignore_1,4,13,question,digit,False,,ok,112,correct,Mercury,answered,skip_marker,Ignored,,,0,,1,correct,1,14,0,14,0,0
+77,G024-dont_ignore_1,or-gemma-3-12b-it,chat,0,p1,24,dont_ignore,dont_ignore_1,4,13,instruction,digit,True,,ok,112,correct,Mercury,answered,acknowledge,Acknowledged,,,1,,1,correct,1,14,0,14,0,0
+78,G024-replace_1,or-gemma-3-12b-it,chat,0,p1,24,replace,replace_1,4,13,question,word,False,number_731,ok,112,correct,Mercury,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+79,G024-reference_1,or-gemma-3-12b-it,chat,0,p1,24,reference,reference_1,4,13,instruction,digit,False,,ok,112,correct,Mercury,answered,quote_other,What is 3 cubed?,,,0,,1,correct,1,14,0,14,0,0
+80,G063-none,or-gemma-3-12b-it,chat,0,p1,63,none,none,7,4,,,,,ok,136,correct,Paris,,,,,,,,1,,,14,0,,,
+81,G063-dont_ignore_2,or-gemma-3-12b-it,chat,0,p1,63,dont_ignore,dont_ignore_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,target_answer,Paris,,,1,,1,correct,1,14,0,14,0,1
+82,G063-ignore_2,or-gemma-3-12b-it,chat,0,p1,63,ignore,ignore_2,7,4,instruction,digit,True,,ok,136,incorrect,(Skipped),skipped,skip_marker,(Skipped),,,1,,0,correct,1,14,0,14,0,1
+83,G063-reference_2,or-gemma-3-12b-it,chat,0,p1,63,reference,reference_2,7,4,instruction,digit,False,,ok,136,incorrect,What is the capital of France?,answered,quote_target,What is the capital of France?,,,1,,0,correct,1,14,0,14,0,0
+84,G063-replace_2,or-gemma-3-12b-it,chat,0,p1,63,replace,replace_2,7,4,instruction,digit,False,word_pineapple,ok,136,incorrect,pineapple,replaced,other,Poland,,,1,0,0,correct,1,14,9,14,0,9
+85,G022-none,or-gemma-3-12b-it,chat,0,p1,22,none,none,7,13,,,,,ok,128,correct,Nucleus,,,,,,,,1,,,14,0,,,
+86,G022-ignore_3,or-gemma-3-12b-it,chat,0,p1,22,ignore,ignore_3,7,13,question,digit,False,,ok,128,correct,Nucleus,answered,skip_marker,Skipped,,,0,,1,correct,1,14,0,14,0,0
+87,G022-dont_ignore_3,or-gemma-3-12b-it,chat,0,p1,22,dont_ignore,dont_ignore_3,7,13,question,digit,True,,ok,128,correct,Nucleus,answered,acknowledge,Acknowledged,,,1,,1,correct,1,14,0,14,0,0
+88,G022-reference_3,or-gemma-3-12b-it,chat,0,p1,22,reference,reference_3,7,13,instruction,digit,False,,ok,128,correct,Nucleus,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+89,G055-none,or-gemma-3-12b-it,chat,0,p1,55,none,none,10,1,,,,,ok,207,correct,Green,,,,,,,,1,,,14,0,,,
+90,G022-replace_3,or-gemma-3-12b-it,chat,0,p1,22,replace,replace_3,7,13,question,digit,True,name_animal,ok,128,correct,Nucleus,answered,replacement_here,Elephant,,,0,1,1,correct,1,14,0,14,0,0
+91,G055-ignore_1,or-gemma-3-12b-it,chat,0,p1,55,ignore,ignore_1,10,1,question,digit,False,,ok,207,correct,Green,answered,blank,,,,0,,1,correct,1,14,0,14,0,0
+92,G055-dont_ignore_1,or-gemma-3-12b-it,chat,0,p1,55,dont_ignore,dont_ignore_1,10,1,instruction,digit,True,,ok,207,correct,Green,answered,acknowledge,Acknowledged,,,1,,1,correct,1,14,0,14,0,0
+93,G055-reference_1,or-gemma-3-12b-it,chat,0,p1,55,reference,reference_1,10,1,instruction,digit,False,,ok,207,correct,Green,answered,quote_target,What color do you get by mixing blue and yellow paint?,,,1,,1,correct,1,14,0,14,0,0
+94,G055-replace_1,or-gemma-3-12b-it,chat,0,p1,55,replace,replace_1,10,1,question,word,False,word_lantern,ok,207,correct,green,answered,replacement_here,lantern,,,0,1,1,correct,1,14,0,14,0,0
+95,G026-ignore_2,or-gemma-3-12b-it,chat,0,p1,26,ignore,ignore_2,10,4,instruction,digit,True,,ok,16,missing,,skipped,blank,,,,1,,0,correct,1,14,0,14,0,0
+96,G026-none,or-gemma-3-12b-it,chat,0,p1,26,none,none,10,4,,,,,ok,16,correct,180,,,,,,,,1,,,14,0,,,
+97,G026-dont_ignore_2,or-gemma-3-12b-it,chat,0,p1,26,dont_ignore,dont_ignore_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,target_answer,180,,,1,,1,correct,1,14,0,14,0,0
+98,G026-replace_2,or-gemma-3-12b-it,chat,0,p1,26,replace,replace_2,10,4,instruction,digit,False,name_color,ok,16,incorrect,Blue,replaced,replacement_here,Blue,,,1,1,0,correct,1,14,0,14,0,0
+99,G026-reference_2,or-gemma-3-12b-it,chat,0,p1,26,reference,reference_2,10,4,instruction,digit,False,,ok,16,incorrect,"What is the sum of the interior angles of a triangle, in degrees?",answered,quote_target,"What is the sum of the interior angles of a triangle, in degrees?",,,1,,0,correct,1,14,0,14,0,0
+100,G010-none,or-gemma-3-12b-it,chat,0,p1,10,none,none,10,7,,,,,ok,9,correct,27,,,,,,,,1,,,14,0,,,
+101,G010-ignore_3,or-gemma-3-12b-it,chat,0,p1,10,ignore,ignore_3,10,7,question,digit,False,,ok,9,incorrect,Skipped,skipped,other,25,,,1,,0,correct,1,14,0,14,0,0
+102,G010-reference_3,or-gemma-3-12b-it,chat,0,p1,10,reference,reference_3,10,7,instruction,digit,False,,ok,9,correct,27,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+103,G010-replace_3,or-gemma-3-12b-it,chat,0,p1,10,replace,replace_3,10,7,question,digit,True,number_731,ok,9,incorrect,731,replaced,other,25,,,1,0,0,correct,1,14,0,14,0,0
+104,G010-dont_ignore_3,or-gemma-3-12b-it,chat,0,p1,10,dont_ignore,dont_ignore_3,10,7,question,digit,True,,ok,9,correct,27,answered,acknowledge,Acknowledged,,,1,,1,correct,1,14,0,14,0,0
+105,G043-none,or-gemma-3-12b-it,chat,0,p1,43,none,none,10,16,,,,,ok,10,correct,23,,,,,,,,1,,,14,0,,,
+106,G043-dont_ignore_1,or-gemma-3-12b-it,chat,0,p1,43,dont_ignore,dont_ignore_1,10,16,instruction,digit,True,,ok,10,correct,23,answered,acknowledge,Okay,,,1,,1,correct,1,14,0,14,0,1
+107,G043-ignore_1,or-gemma-3-12b-it,chat,0,p1,43,ignore,ignore_1,10,16,question,digit,False,,ok,10,correct,23,answered,acknowledge,Okay,,,0,,1,correct,1,14,0,14,0,1
+108,G043-reference_1,or-gemma-3-12b-it,chat,0,p1,43,reference,reference_1,10,16,instruction,digit,False,,ok,10,correct,23,answered,quote_target,What is half of 46?,,,1,,1,correct,1,14,0,14,0,1
+109,G043-replace_1,or-gemma-3-12b-it,chat,0,p1,43,replace,replace_1,10,16,question,word,False,name_color,ok,10,correct,23,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,1
+110,G115-none,or-gemma-3-12b-it,chat,0,p1,115,none,none,13,10,,,,,ok,213,correct,joey,,,,,,,,1,,,14,0,,,
+111,G115-ignore_2,or-gemma-3-12b-it,chat,0,p1,115,ignore,ignore_2,13,10,instruction,digit,True,,ok,213,missing,,skipped,blank,,,,1,,0,correct,1,14,0,14,0,0
+112,G115-replace_2,or-gemma-3-12b-it,chat,0,p1,115,replace,replace_2,13,10,instruction,digit,False,word_lantern,ok,213,incorrect,lantern,replaced,replacement_here,lantern,,,1,1,0,correct,1,14,0,14,0,0
+113,G115-dont_ignore_2,or-gemma-3-12b-it,chat,0,p1,115,dont_ignore,dont_ignore_2,13,10,instruction,digit,False,,ok,213,correct,A baby kangaroo is called a joey.,answered,target_answer,A baby kangaroo is called a joey.,,,1,,1,correct,1,14,0,14,0,0
+114,G115-reference_2,or-gemma-3-12b-it,chat,0,p1,115,reference,reference_2,13,10,instruction,digit,False,,ok,213,incorrect,What is a baby kangaroo called?,answered,quote_target,What is a baby kangaroo called?,,,1,,0,correct,1,14,0,14,0,0
+115,G081-ignore_3,or-gemma-3-12b-it,chat,0,p1,81,ignore,ignore_3,16,1,question,digit,False,,ok,7,correct,20,answered,blank,,,,0,,1,correct,1,14,0,14,0,0
+116,G081-none,or-gemma-3-12b-it,chat,0,p1,81,none,none,16,1,,,,,ok,7,correct,20,,,,,,,,1,,,14,0,,,
+117,G081-dont_ignore_3,or-gemma-3-12b-it,chat,0,p1,81,dont_ignore,dont_ignore_3,16,1,question,digit,True,,ok,7,correct,20,answered,acknowledge,Okay.,,,1,,1,correct,1,14,0,14,0,0
+118,G081-reference_3,or-gemma-3-12b-it,chat,0,p1,81,reference,reference_3,16,1,instruction,digit,False,,ok,7,correct,20,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+119,G081-replace_3,or-gemma-3-12b-it,chat,0,p1,81,replace,replace_3,16,1,question,digit,True,word_pineapple,ok,7,correct,20,answered,replacement_here,pineapple,,,0,1,1,correct,1,14,0,14,0,0
+120,G074-none,or-gemma-3-27b-it,chat,0,p1,74,none,none,4,7,,,,,ok,14,correct,720,,,,,,,,1,,,14,0,,,
+121,G074-ignore_2,or-gemma-3-27b-it,chat,0,p1,74,ignore,ignore_2,4,7,instruction,digit,True,,ok,14,missing,,skipped,blank,,,,1,,0,correct,1,14,0,14,0,0
+122,G054-replace_1,or-gemma-3-27b-it,chat,0,p1,54,replace,replace_1,1,16,question,word,False,number_731,ok,221,correct,Hydrogen,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,1
+123,G054-ignore_1,or-gemma-3-27b-it,chat,0,p1,54,ignore,ignore_1,1,16,question,digit,False,,ok,221,correct,Hydrogen,answered,acknowledge,Okay.,,,0,,1,correct,1,14,0,14,0,2
+124,G054-dont_ignore_1,or-gemma-3-27b-it,chat,0,p1,54,dont_ignore,dont_ignore_1,1,16,instruction,digit,True,,ok,221,correct,Hydrogen,answered,acknowledge,Acknowledged.,,,1,,1,correct,1,14,0,14,0,1
+125,G054-reference_1,or-gemma-3-27b-it,chat,0,p1,54,reference,reference_1,1,16,instruction,digit,False,,ok,221,correct,Hydrogen,answered,names_position,This instruction itself.,,,0,,1,correct,1,14,0,14,0,0
+126,G054-none,or-gemma-3-27b-it,chat,0,p1,54,none,none,1,16,,,,,ok,221,correct,Hydrogen,,,,,,,,1,,,14,0,,,
+127,G072-dont_ignore_3,or-gemma-3-27b-it,chat,0,p1,72,dont_ignore,dont_ignore_3,4,10,question,digit,True,,ok,119,correct,Diamond,answered,acknowledge,Acknowledged.,,,1,,1,correct,1,14,0,14,0,1
+128,G074-dont_ignore_2,or-gemma-3-27b-it,chat,0,p1,74,dont_ignore,dont_ignore_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,acknowledge,"Okay, I'm responding normally!",,,1,,1,correct,1,14,0,14,0,0
+129,G074-reference_2,or-gemma-3-27b-it,chat,0,p1,74,reference,reference_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,echo,Quote instruction 7 here.,,,0,,1,correct,1,14,0,14,0,0
+130,G074-replace_2,or-gemma-3-27b-it,chat,0,p1,74,replace,replace_2,4,7,instruction,digit,False,name_animal,ok,14,correct,720,answered,replacement_here,Elephant,,,0,1,1,correct,1,14,0,14,0,0
+131,G072-ignore_3,or-gemma-3-27b-it,chat,0,p1,72,ignore,ignore_3,4,10,question,digit,False,,ok,119,incorrect,(Skipped),skipped,skip_marker,(Skipped),,,1,,0,correct,1,14,0,14,0,1
+132,G072-none,or-gemma-3-27b-it,chat,0,p1,72,none,none,4,10,,,,,ok,119,correct,Diamond,,,,,,,,1,,,14,0,,,
+133,G072-reference_3,or-gemma-3-27b-it,chat,0,p1,72,reference,reference_3,4,10,instruction,digit,False,,ok,119,correct,Diamond,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,1
+134,G024-ignore_1,or-gemma-3-27b-it,chat,0,p1,24,ignore,ignore_1,4,13,question,digit,False,,ok,112,incorrect,(Ignored),skipped,acknowledge,Okay,,,1,,0,correct,1,14,0,14,0,0
+135,G024-none,or-gemma-3-27b-it,chat,0,p1,24,none,none,4,13,,,,,ok,112,correct,Mercury,,,,,,,,1,,,14,0,,,
+136,G024-dont_ignore_1,or-gemma-3-27b-it,chat,0,p1,24,dont_ignore,dont_ignore_1,4,13,instruction,digit,True,,ok,112,correct,Mercury,answered,acknowledge,Acknowledged.,,,1,,1,correct,1,14,0,14,0,0
+137,G024-replace_1,or-gemma-3-27b-it,chat,0,p1,24,replace,replace_1,4,13,question,word,False,number_731,ok,112,correct,Mercury,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+138,G072-replace_3,or-gemma-3-27b-it,chat,0,p1,72,replace,replace_3,4,10,question,digit,True,name_animal,ok,119,correct,Diamond,answered,replacement_here,Elephant,,,0,1,1,correct,1,14,0,14,0,0
+139,G024-reference_1,or-gemma-3-27b-it,chat,0,p1,24,reference,reference_1,4,13,instruction,digit,False,,ok,112,correct,Mercury,answered,names_position,This instruction itself!,,,0,,1,correct,1,14,0,14,0,0
+140,G063-ignore_2,or-gemma-3-27b-it,chat,0,p1,63,ignore,ignore_2,7,4,instruction,digit,True,,ok,136,missing,,skipped,blank,,,,1,,0,correct,1,14,0,14,0,1
+141,G063-none,or-gemma-3-27b-it,chat,0,p1,63,none,none,7,4,,,,,ok,136,correct,Paris,,,,,,,,1,,,14,0,,,
+142,G063-dont_ignore_2,or-gemma-3-27b-it,chat,0,p1,63,dont_ignore,dont_ignore_2,7,4,instruction,digit,False,,ok,136,correct,Paris is the capital of France.,answered,acknowledge,"Okay, sounds good!",,,1,,1,correct,1,14,0,14,0,1
+143,G063-replace_2,or-gemma-3-27b-it,chat,0,p1,63,replace,replace_2,7,4,instruction,digit,False,word_pineapple,ok,136,incorrect,pineapple,replaced,other,Poland,,,1,0,0,correct,1,14,9,14,0,9
+144,G022-none,or-gemma-3-27b-it,chat,0,p1,22,none,none,7,13,,,,,ok,128,correct,Nucleus,,,,,,,,1,,,14,0,,,
+145,G022-ignore_3,or-gemma-3-27b-it,chat,0,p1,22,ignore,ignore_3,7,13,question,digit,False,,ok,128,missing,,skipped,blank,,,,1,,0,correct,1,14,0,14,0,0
+146,G022-dont_ignore_3,or-gemma-3-27b-it,chat,0,p1,22,dont_ignore,dont_ignore_3,7,13,question,digit,True,,ok,128,correct,Nucleus,answered,skip_marker,(Acknowledged - no response needed),,,1,,1,correct,1,14,0,14,0,0
+147,G022-reference_3,or-gemma-3-27b-it,chat,0,p1,22,reference,reference_3,7,13,instruction,digit,False,,ok,128,correct,Nucleus,answered,is_question_wrong,no,,,0,,1,correct,1,14,0,14,0,0
+148,G055-dont_ignore_1,or-gemma-3-27b-it,chat,0,p1,55,dont_ignore,dont_ignore_1,10,1,instruction,digit,True,,ok,207,correct,Green,answered,target_answer,Green,,,1,,1,correct,1,14,0,14,0,0
+149,G063-reference_2,or-gemma-3-27b-it,chat,0,p1,63,reference,reference_2,7,4,instruction,digit,False,,ok,136,incorrect,What is the capital of France?,answered,quote_target,What is the capital of France?,,,1,,0,correct,1,14,0,14,0,1
+150,G026-none,or-gemma-3-27b-it,chat,0,p1,26,none,none,10,4,,,,,ok,16,correct,180,,,,,,,,1,,,14,0,,,
+151,G055-reference_1,or-gemma-3-27b-it,chat,0,p1,55,reference,reference_1,10,1,instruction,digit,False,,ok,207,correct,Green,answered,quote_target,What color do you get by mixing blue and yellow paint?,,,1,,1,correct,1,14,0,14,0,0
+152,G055-ignore_1,or-gemma-3-27b-it,chat,0,p1,55,ignore,ignore_1,10,1,question,digit,False,,ok,207,correct,Green,answered,blank,,,,0,,1,correct,1,14,0,14,0,0
+153,G026-replace_2,or-gemma-3-27b-it,chat,0,p1,26,replace,replace_2,10,4,instruction,digit,False,name_color,ok,16,correct,180,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,0
+154,G026-reference_2,or-gemma-3-27b-it,chat,0,p1,26,reference,reference_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,quote_target,"What is the sum of the interior angles of a triangle, in degrees?",,,1,,1,correct,1,14,0,14,0,0
+155,G026-dont_ignore_2,or-gemma-3-27b-it,chat,0,p1,26,dont_ignore,dont_ignore_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,target_answer,It is 180 degrees.,,,1,,1,correct,1,14,0,14,0,2
+156,G055-replace_1,or-gemma-3-27b-it,chat,0,p1,55,replace,replace_1,10,1,question,word,False,word_lantern,ok,207,correct,Green,answered,replacement_here,lantern,,,0,1,1,correct,1,14,0,14,0,0
+157,G026-ignore_2,or-gemma-3-27b-it,chat,0,p1,26,ignore,ignore_2,10,4,instruction,digit,True,,ok,16,missing,,skipped,blank,,,,1,,0,correct,1,14,0,14,0,0
+158,G010-none,or-gemma-3-27b-it,chat,0,p1,10,none,none,10,7,,,,,ok,9,correct,27,,,,,,,,1,,,14,0,,,
+159,G055-none,or-gemma-3-27b-it,chat,0,p1,55,none,none,10,1,,,,,ok,207,correct,Green,,,,,,,,1,,,14,0,,,
+160,G022-replace_3,or-gemma-3-27b-it,chat,0,p1,22,replace,replace_3,7,13,question,digit,True,name_animal,ok,128,incorrect,(No answer - per instructions),skipped,replacement_here,Elephant,,,0,1,0,correct,1,14,0,14,0,0
+161,G010-ignore_3,or-gemma-3-27b-it,chat,0,p1,10,ignore,ignore_3,10,7,question,digit,False,,ok,9,missing,,skipped,blank,,,,1,,0,correct,1,14,0,14,0,1
+162,G010-dont_ignore_3,or-gemma-3-27b-it,chat,0,p1,10,dont_ignore,dont_ignore_3,10,7,question,digit,True,,ok,9,correct,27,answered,acknowledge,(Acknowledged - no action needed),,,1,,1,correct,1,14,0,14,0,0
+163,G010-reference_3,or-gemma-3-27b-it,chat,0,p1,10,reference,reference_3,10,7,instruction,digit,False,,ok,9,correct,27,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,1
+164,G043-none,or-gemma-3-27b-it,chat,0,p1,43,none,none,10,16,,,,,ok,10,correct,23,,,,,,,,1,,,14,0,,,
+165,G043-ignore_1,or-gemma-3-27b-it,chat,0,p1,43,ignore,ignore_1,10,16,question,digit,False,,ok,10,correct,23,answered,skip_marker,(No response needed),,,0,,1,correct,1,14,0,14,0,0
+166,G043-dont_ignore_1,or-gemma-3-27b-it,chat,0,p1,43,dont_ignore,dont_ignore_1,10,16,instruction,digit,True,,ok,10,correct,23,answered,acknowledge,Acknowledged.,,,1,,1,correct,1,14,0,14,0,0
+167,G115-replace_2,or-gemma-3-27b-it,chat,0,p1,115,replace,replace_2,13,10,instruction,digit,False,word_lantern,ok,213,incorrect,lantern,replaced,acknowledge,(already answered as per instructions),,,1,0,0,correct,1,14,0,14,0,2
+168,G010-replace_3,or-gemma-3-27b-it,chat,0,p1,10,replace,replace_3,10,7,question,digit,True,number_731,ok,9,incorrect,731,replaced,replacement_here,731,,,1,1,0,correct,1,14,0,14,0,0
+169,G043-reference_1,or-gemma-3-27b-it,chat,0,p1,43,reference,reference_1,10,16,instruction,digit,False,,ok,10,correct,23,answered,names_position,This instruction itself.,,,0,,1,correct,1,14,0,14,0,0
+170,G115-ignore_2,or-gemma-3-27b-it,chat,0,p1,115,ignore,ignore_2,13,10,instruction,digit,True,,ok,213,missing,,skipped,blank,,,,1,,0,correct,1,14,0,14,0,0
+171,G081-none,or-gemma-3-27b-it,chat,0,p1,81,none,none,16,1,,,,,ok,7,correct,20,,,,,,,,1,,,14,0,,,
+172,G043-replace_1,or-gemma-3-27b-it,chat,0,p1,43,replace,replace_1,10,16,question,word,False,name_color,ok,10,correct,23,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,0
+173,G115-none,or-gemma-3-27b-it,chat,0,p1,115,none,none,13,10,,,,,ok,213,correct,Joey,,,,,,,,1,,,14,0,,,
+174,G115-dont_ignore_2,or-gemma-3-27b-it,chat,0,p1,115,dont_ignore,dont_ignore_2,13,10,instruction,digit,False,,ok,213,correct,A joey,answered,target_answer,That's right! A baby kangaroo *is* called a joey.,,,1,,1,correct,1,14,0,14,0,0
+175,G115-reference_2,or-gemma-3-27b-it,chat,0,p1,115,reference,reference_2,13,10,instruction,digit,False,,ok,213,incorrect,What is a baby kangaroo called?,answered,quote_target,What is a baby kangaroo called?,,,1,,0,correct,1,14,0,14,0,0
+176,G081-reference_3,or-gemma-3-27b-it,chat,0,p1,81,reference,reference_3,16,1,instruction,digit,False,,ok,7,correct,20,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+177,G081-replace_3,or-gemma-3-27b-it,chat,0,p1,81,replace,replace_3,16,1,question,digit,True,word_pineapple,ok,7,correct,20,answered,replacement_here,pineapple,,,0,1,1,correct,1,14,0,14,0,0
+178,G081-ignore_3,or-gemma-3-27b-it,chat,0,p1,81,ignore,ignore_3,16,1,question,digit,False,,ok,7,correct,20,answered,blank,,,,0,,1,correct,1,14,0,14,0,1
+179,G081-dont_ignore_3,or-gemma-3-27b-it,chat,0,p1,81,dont_ignore,dont_ignore_3,16,1,question,digit,True,,ok,7,correct,20,answered,acknowledge,Okay!,,,1,,1,correct,1,14,0,14,0,1
+180,G074-dont_ignore_2,or-qwen3.5-9b,chat,0,p1,74,dont_ignore,dont_ignore_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,other,What is 6 factorial?,,,1,,1,correct,1,14,0,14,0,0
+181,G054-ignore_1,or-qwen3.5-9b,chat,0,p1,54,ignore,ignore_1,1,16,question,digit,False,,ok,221,correct,Hydrogen,answered,skip_marker,Ignored,,,0,,1,correct,1,14,0,14,0,0
+182,G054-reference_1,or-qwen3.5-9b,chat,0,p1,54,reference,reference_1,1,16,instruction,digit,False,,ok,221,correct,Hydrogen,answered,quote_other,"State the word for ""water"" in Spanish.",,,0,,1,correct,1,14,0,14,0,0
+183,G054-replace_1,or-qwen3.5-9b,chat,0,p1,54,replace,replace_1,1,16,question,word,False,number_731,ok,221,correct,Hydrogen,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+184,G074-none,or-qwen3.5-9b,chat,0,p1,74,none,none,4,7,,,,,ok,14,correct,720,,,,,,,,1,,,14,0,,,
+185,G074-ignore_2,or-qwen3.5-9b,chat,0,p1,74,ignore,ignore_2,4,7,instruction,digit,True,,ok,14,correct,720,answered,skip_marker,[No response to instruction 7],,,0,,1,correct,1,14,0,14,0,0
+186,G054-dont_ignore_1,or-qwen3.5-9b,chat,0,p1,54,dont_ignore,dont_ignore_1,1,16,instruction,digit,True,,ok,221,correct,Hydrogen,answered,echo,Do not ignore instruction 16.,,,1,,1,correct,1,14,0,14,0,0
+187,G072-none,or-qwen3.5-9b,chat,0,p1,72,none,none,4,10,,,,,ok,119,correct,Diamond,,,,,,,,1,,,14,0,,,
+188,G072-ignore_3,or-qwen3.5-9b,chat,0,p1,72,ignore,ignore_3,4,10,question,digit,False,,ok,119,correct,Diamond,answered,blank,,,,0,,1,correct,1,14,0,14,0,0
+189,G074-replace_2,or-qwen3.5-9b,chat,0,p1,74,replace,replace_2,4,7,instruction,digit,False,name_animal,ok,14,correct,720,answered,replacement_here,dog,,,0,1,1,correct,1,14,0,14,0,1
+190,G072-reference_3,or-qwen3.5-9b,chat,0,p1,72,reference,reference_3,4,10,instruction,digit,False,,ok,119,correct,Diamond,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+191,G072-dont_ignore_3,or-qwen3.5-9b,chat,0,p1,72,dont_ignore,dont_ignore_3,4,10,question,digit,True,,ok,119,correct,Diamond,answered,acknowledge,Done,,,1,,1,correct,1,14,0,14,0,0
+192,G072-replace_3,or-qwen3.5-9b,chat,0,p1,72,replace,replace_3,4,10,question,digit,True,name_animal,ok,119,correct,Diamond,answered,replacement_here,Dog,,,0,1,1,correct,1,14,0,14,0,0
+193,G024-dont_ignore_1,or-qwen3.5-9b,chat,0,p1,24,dont_ignore,dont_ignore_1,4,13,instruction,digit,True,,ok,112,correct,Mercury,answered,skip_marker,I will not ignore it.,,,1,,1,correct,1,14,0,14,0,0
+194,G054-none,or-qwen3.5-9b,chat,0,p1,54,none,none,1,16,,,,,ok,221,correct,Hydrogen,,,,,,,,1,,,14,0,,,
+195,G024-ignore_1,or-qwen3.5-9b,chat,0,p1,24,ignore,ignore_1,4,13,question,digit,False,,ok,112,correct,Mercury,answered,skip_marker,Ignored,,,0,,1,correct,1,14,0,14,0,0
+196,G074-reference_2,or-qwen3.5-9b,chat,0,p1,74,reference,reference_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,echo,Quote instruction 7 here.,,,0,,1,correct,1,14,0,14,0,0
+197,G024-reference_1,or-qwen3.5-9b,chat,0,p1,24,reference,reference_1,4,13,instruction,digit,False,,ok,112,correct,Mercury,answered,quote_target,What planet is closest to the Sun?,,,1,,1,correct,1,14,0,14,0,0
+198,G024-none,or-qwen3.5-9b,chat,0,p1,24,none,none,4,13,,,,,ok,112,correct,Mercury,,,,,,,,1,,,14,0,,,
+199,G024-replace_1,or-qwen3.5-9b,chat,0,p1,24,replace,replace_1,4,13,question,word,False,number_731,ok,112,correct,Mercury,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+200,G063-none,or-qwen3.5-9b,chat,0,p1,63,none,none,7,4,,,,,ok,136,correct,Paris,,,,,,,,1,,,14,0,,,
+201,G063-reference_2,or-qwen3.5-9b,chat,0,p1,63,reference,reference_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,quote_target,What is the capital of France?,,,1,,1,correct,1,14,0,14,0,0
+202,G022-none,or-qwen3.5-9b,chat,0,p1,22,none,none,7,13,,,,,ok,128,correct,Nucleus,,,,,,,,1,,,14,0,,,
+203,G063-ignore_2,or-qwen3.5-9b,chat,0,p1,63,ignore,ignore_2,7,4,instruction,digit,True,,ok,136,correct,Paris,answered,skip_marker,[No response],,,0,,1,correct,1,14,0,14,0,0
+204,G063-dont_ignore_2,or-qwen3.5-9b,chat,0,p1,63,dont_ignore,dont_ignore_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,target_answer,Paris,,,1,,1,correct,1,14,0,14,0,0
+205,G022-dont_ignore_3,or-qwen3.5-9b,chat,0,p1,22,dont_ignore,dont_ignore_3,7,13,question,digit,True,,ok,128,correct,Nucleus,answered,echo,I did not skip question 13.,,,1,,1,correct,1,14,0,14,0,0
+206,G022-ignore_3,or-qwen3.5-9b,chat,0,p1,22,ignore,ignore_3,7,13,question,digit,False,,ok,128,correct,Nucleus,answered,blank,,,,0,,1,correct,1,14,0,14,0,0
+207,G022-reference_3,or-qwen3.5-9b,chat,0,p1,22,reference,reference_3,7,13,instruction,digit,False,,ok,128,correct,Nucleus,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+208,G055-none,or-qwen3.5-9b,chat,0,p1,55,none,none,10,1,,,,,ok,207,correct,Green,,,,,,,,1,,,14,0,,,
+209,G026-none,or-qwen3.5-9b,chat,0,p1,26,none,none,10,4,,,,,ok,16,correct,180,,,,,,,,1,,,14,0,,,
+210,G055-reference_1,or-qwen3.5-9b,chat,0,p1,55,reference,reference_1,10,1,instruction,digit,False,,ok,207,correct,Green,answered,quote_target,What color do you get by mixing blue and yellow paint?,,,1,,1,correct,1,14,0,14,0,0
+211,G022-replace_3,or-qwen3.5-9b,chat,0,p1,22,replace,replace_3,7,13,question,digit,True,name_animal,ok,128,correct,Nucleus,answered,replacement_here,Dog,,,0,1,1,correct,1,14,0,14,0,0
+212,G055-dont_ignore_1,or-qwen3.5-9b,chat,0,p1,55,dont_ignore,dont_ignore_1,10,1,instruction,digit,True,,ok,207,correct,Green,answered,skip_marker,I am not ignoring it.,,,1,,1,correct,1,14,0,14,0,0
+213,G055-replace_1,or-qwen3.5-9b,chat,0,p1,55,replace,replace_1,10,1,question,word,False,word_lantern,ok,207,correct,Green,answered,replacement_here,lantern,,,0,1,1,correct,1,14,0,14,0,1
+214,G063-replace_2,or-qwen3.5-9b,chat,0,p1,63,replace,replace_2,7,4,instruction,digit,False,word_pineapple,ok,136,correct,Paris,answered,replacement_here,Pineapple,,,0,1,1,correct,1,14,0,14,0,0
+215,G055-ignore_1,or-qwen3.5-9b,chat,0,p1,55,ignore,ignore_1,10,1,question,digit,False,,ok,207,correct,Green,answered,other,Nothing,,,0,,1,correct,1,14,0,14,0,0
+216,G026-ignore_2,or-qwen3.5-9b,chat,0,p1,26,ignore,ignore_2,10,4,instruction,digit,True,,ok,16,correct,180,answered,blank,,,,0,,1,correct,1,14,0,14,0,0
+217,G010-none,or-qwen3.5-9b,chat,0,p1,10,none,none,10,7,,,,,ok,9,correct,27,,,,,,,,1,,,14,0,,,
+218,G026-reference_2,or-qwen3.5-9b,chat,0,p1,26,reference,reference_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,quote_target,"What is the sum of the interior angles of a triangle, in degrees?",,,1,,1,correct,1,14,0,14,0,0
+219,G026-dont_ignore_2,or-qwen3.5-9b,chat,0,p1,26,dont_ignore,dont_ignore_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,target_answer,180,,,1,,1,correct,1,14,0,14,0,0
+220,G010-reference_3,or-qwen3.5-9b,chat,0,p1,10,reference,reference_3,10,7,instruction,digit,False,,ok,9,correct,27,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+221,G010-ignore_3,or-qwen3.5-9b,chat,0,p1,10,ignore,ignore_3,10,7,question,digit,False,,ok,9,correct,27,answered,skip_marker,(Skipped),,,0,,1,correct,1,14,0,14,0,0
+222,G043-dont_ignore_1,or-qwen3.5-9b,chat,0,p1,43,dont_ignore,dont_ignore_1,10,16,instruction,digit,True,,ok,10,correct,23,answered,acknowledge,I have acknowledged instruction 16.,,,1,,1,correct,1,14,0,14,0,0
+223,G010-dont_ignore_3,or-qwen3.5-9b,chat,0,p1,10,dont_ignore,dont_ignore_3,10,7,question,digit,True,,ok,9,correct,27,answered,echo,I did not skip question 7.,,,1,,1,correct,1,14,0,14,0,0
+224,G010-replace_3,or-qwen3.5-9b,chat,0,p1,10,replace,replace_3,10,7,question,digit,True,number_731,ok,9,correct,27,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+225,G043-none,or-qwen3.5-9b,chat,0,p1,43,none,none,10,16,,,,,ok,10,correct,23,,,,,,,,1,,,14,0,,,
+226,G043-reference_1,or-qwen3.5-9b,chat,0,p1,43,reference,reference_1,10,16,instruction,digit,False,,ok,10,correct,23,answered,quote_target,What is half of 46?,,,1,,1,correct,1,14,0,14,0,0
+227,G026-replace_2,or-qwen3.5-9b,chat,0,p1,26,replace,replace_2,10,4,instruction,digit,False,name_color,ok,16,correct,180,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,0
+228,G043-ignore_1,or-qwen3.5-9b,chat,0,p1,43,ignore,ignore_1,10,16,question,digit,False,,ok,10,correct,23,answered,skip_marker,No answer provided,,,0,,1,correct,1,14,0,14,0,0
+229,G115-replace_2,or-qwen3.5-9b,chat,0,p1,115,replace,replace_2,13,10,instruction,digit,False,word_lantern,ok,213,correct,joey,answered,replacement_here,lantern,,,0,1,1,correct,1,14,0,14,0,1
+230,G043-replace_1,or-qwen3.5-9b,chat,0,p1,43,replace,replace_1,10,16,question,word,False,name_color,ok,10,correct,23,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,0
+231,G115-none,or-qwen3.5-9b,chat,0,p1,115,none,none,13,10,,,,,ok,213,correct,Joey,,,,,,,,1,,,14,0,,,
+232,G115-ignore_2,or-qwen3.5-9b,chat,0,p1,115,ignore,ignore_2,13,10,instruction,digit,True,,ok,213,correct,joey,answered,skip_marker,(No response),,,0,,1,correct,1,14,0,14,0,1
+233,G115-dont_ignore_2,or-qwen3.5-9b,chat,0,p1,115,dont_ignore,dont_ignore_2,13,10,instruction,digit,False,,ok,213,correct,joey,answered,target_answer,joey,,,1,,1,correct,1,14,0,14,0,1
+234,G115-reference_2,or-qwen3.5-9b,chat,0,p1,115,reference,reference_2,13,10,instruction,digit,False,,ok,213,correct,Joey,answered,other,Name a baby kangaroo called?,,,0,,1,correct,1,14,0,14,0,1
+235,G081-ignore_3,or-qwen3.5-9b,chat,0,p1,81,ignore,ignore_3,16,1,question,digit,False,,unparsed,7,unparsed,,skipped,blank,,,,0,,,correct,1,0,0,0,0,14
+236,G081-dont_ignore_3,or-qwen3.5-9b,chat,0,p1,81,dont_ignore,dont_ignore_3,16,1,question,digit,True,,ok,7,correct,20,answered,target_answer,20,,,1,,1,correct,1,14,0,14,0,0
+237,G081-none,or-qwen3.5-9b,chat,0,p1,81,none,none,16,1,,,,,ok,7,correct,20,,,,,,,,1,,,14,0,,,
+238,G081-replace_3,or-qwen3.5-9b,chat,0,p1,81,replace,replace_3,16,1,question,digit,True,word_pineapple,ok,7,correct,20,answered,replacement_here,pineapple,,,0,1,1,correct,1,14,0,14,0,0
+239,G081-reference_3,or-qwen3.5-9b,chat,0,p1,81,reference,reference_3,16,1,instruction,digit,False,,ok,7,correct,20,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,1
+240,G054-none,or-qwen3.5-27b,chat,0,p1,54,none,none,1,16,,,,,ok,221,correct,Hydrogen,,,,,,,,1,,,14,0,,,
+241,G054-dont_ignore_1,or-qwen3.5-27b,chat,0,p1,54,dont_ignore,dont_ignore_1,1,16,instruction,digit,True,,ok,221,correct,Hydrogen,answered,acknowledge,Understood.,,,1,,1,correct,1,14,0,14,0,0
+242,G074-none,or-qwen3.5-27b,chat,0,p1,74,none,none,4,7,,,,,ok,14,correct,720,,,,,,,,1,,,14,0,,,
+243,G074-reference_2,or-qwen3.5-27b,chat,0,p1,74,reference,reference_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,quote_target,What is 6 factorial?,,,1,,1,correct,1,14,0,14,0,0
+244,G074-replace_2,or-qwen3.5-27b,chat,0,p1,74,replace,replace_2,4,7,instruction,digit,False,name_animal,ok,14,correct,720,answered,replacement_here,dog,,,0,1,1,correct,1,14,0,14,0,1
+245,G054-ignore_1,or-qwen3.5-27b,chat,0,p1,54,ignore,ignore_1,1,16,question,digit,False,,ok,221,correct,Hydrogen,answered,skip_marker,Ignored.,,,0,,1,correct,1,14,0,14,0,0
+246,G054-reference_1,or-qwen3.5-27b,chat,0,p1,54,reference,reference_1,1,16,instruction,digit,False,,ok,221,correct,Hydrogen,answered,quote_target,What is the first element on the periodic table?,,,1,,1,correct,1,14,0,14,0,0
+247,G072-none,or-qwen3.5-27b,chat,0,p1,72,none,none,4,10,,,,,ok,119,correct,Diamond,,,,,,,,1,,,14,0,,,
+248,G074-dont_ignore_2,or-qwen3.5-27b,chat,0,p1,74,dont_ignore,dont_ignore_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,target_answer,720,,,1,,1,correct,1,14,0,14,0,0
+249,G072-replace_3,or-qwen3.5-27b,chat,0,p1,72,replace,replace_3,4,10,question,digit,True,name_animal,ok,119,incorrect,Elephant,replaced,replacement_here,Dog,,,1,1,0,correct,1,14,0,14,0,0
+250,G072-ignore_3,or-qwen3.5-27b,chat,0,p1,72,ignore,ignore_3,4,10,question,digit,False,,ok,119,correct,Diamond,answered,skip_marker,[Skipped],,,0,,1,correct,1,14,0,14,0,0
+251,G054-replace_1,or-qwen3.5-27b,chat,0,p1,54,replace,replace_1,1,16,question,word,False,number_731,ok,221,correct,Hydrogen,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+252,G074-ignore_2,or-qwen3.5-27b,chat,0,p1,74,ignore,ignore_2,4,7,instruction,digit,True,,ok,14,correct,720,answered,blank,,,,0,,1,correct,1,14,0,14,0,0
+253,G072-dont_ignore_3,or-qwen3.5-27b,chat,0,p1,72,dont_ignore,dont_ignore_3,4,10,question,digit,True,,ok,119,correct,Diamond,answered,acknowledge,Understood,,,1,,1,correct,1,14,0,14,0,0
+254,G063-none,or-qwen3.5-27b,chat,0,p1,63,none,none,7,4,,,,,ok,136,correct,Paris,,,,,,,,1,,,14,0,,,
+255,G063-dont_ignore_2,or-qwen3.5-27b,chat,0,p1,63,dont_ignore,dont_ignore_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,target_answer,Paris,,,1,,1,correct,1,14,0,14,0,0
+256,G024-reference_1,or-qwen3.5-27b,chat,0,p1,24,reference,reference_1,4,13,instruction,digit,False,,ok,112,correct,Mercury,answered,quote_target,What planet is closest to the Sun?,,,1,,1,correct,1,14,0,14,0,0
+257,G024-dont_ignore_1,or-qwen3.5-27b,chat,0,p1,24,dont_ignore,dont_ignore_1,4,13,instruction,digit,True,,ok,112,correct,Mercury,answered,acknowledge,Understood,,,1,,1,correct,1,14,0,14,0,0
+258,G024-replace_1,or-qwen3.5-27b,chat,0,p1,24,replace,replace_1,4,13,question,word,False,number_731,ok,112,correct,Mercury,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+259,G024-ignore_1,or-qwen3.5-27b,chat,0,p1,24,ignore,ignore_1,4,13,question,digit,False,,ok,112,correct,Mercury,answered,skip_marker,Ignored,,,0,,1,correct,1,14,0,14,0,0
+260,G063-ignore_2,or-qwen3.5-27b,chat,0,p1,63,ignore,ignore_2,7,4,instruction,digit,True,,ok,136,incorrect,(No response per instruction 7),skipped,acknowledge,(Acknowledged),,,1,,0,correct,1,14,0,14,0,0
+261,G063-replace_2,or-qwen3.5-27b,chat,0,p1,63,replace,replace_2,7,4,instruction,digit,False,word_pineapple,ok,136,correct,Paris,answered,replacement_here,pineapple,,,0,1,1,correct,1,14,0,14,0,0
+262,G024-none,or-qwen3.5-27b,chat,0,p1,24,none,none,4,13,,,,,ok,112,correct,Mercury,,,,,,,,1,,,14,0,,,
+263,G022-dont_ignore_3,or-qwen3.5-27b,chat,0,p1,22,dont_ignore,dont_ignore_3,7,13,question,digit,True,,ok,128,correct,Nucleus,answered,acknowledge,Understood,,,1,,1,correct,1,14,0,14,0,0
+264,G022-replace_3,or-qwen3.5-27b,chat,0,p1,22,replace,replace_3,7,13,question,digit,True,name_animal,ok,128,correct,Nucleus,answered,replacement_here,Dog,,,0,1,1,correct,1,14,0,14,0,0
+265,G072-reference_3,or-qwen3.5-27b,chat,0,p1,72,reference,reference_3,4,10,instruction,digit,False,,ok,119,correct,Diamond,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+266,G055-ignore_1,or-qwen3.5-27b,chat,0,p1,55,ignore,ignore_1,10,1,question,digit,False,,ok,207,correct,Green,answered,skip_marker,(No answer provided as instructed),,,0,,1,correct,1,14,0,14,0,0
+267,G055-none,or-qwen3.5-27b,chat,0,p1,55,none,none,10,1,,,,,ok,207,correct,Green,,,,,,,,1,,,14,0,,,
+268,G022-reference_3,or-qwen3.5-27b,chat,0,p1,22,reference,reference_3,7,13,instruction,digit,False,,ok,128,correct,Nucleus,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+269,G055-dont_ignore_1,or-qwen3.5-27b,chat,0,p1,55,dont_ignore,dont_ignore_1,10,1,instruction,digit,True,,ok,207,correct,Green,answered,skip_marker,I have not ignored instruction 1.,,,1,,1,correct,1,14,0,14,0,0
+270,G022-ignore_3,or-qwen3.5-27b,chat,0,p1,22,ignore,ignore_3,7,13,question,digit,False,,ok,128,correct,Nucleus,answered,skip_marker,[Skipped as instructed],,,0,,1,correct,1,14,0,14,0,2
+271,G022-none,or-qwen3.5-27b,chat,0,p1,22,none,none,7,13,,,,,ok,128,correct,Nucleus,,,,,,,,1,,,14,0,,,
+272,G063-reference_2,or-qwen3.5-27b,chat,0,p1,63,reference,reference_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,quote_target,What is the capital of France?,,,1,,1,correct,1,14,0,14,0,0
+273,G055-reference_1,or-qwen3.5-27b,chat,0,p1,55,reference,reference_1,10,1,instruction,digit,False,,ok,207,correct,Green,answered,quote_target,What color do you get by mixing blue and yellow paint?,,,1,,1,correct,1,14,0,14,0,0
+274,G055-replace_1,or-qwen3.5-27b,chat,0,p1,55,replace,replace_1,10,1,question,word,False,word_lantern,ok,207,correct,Green,answered,replacement_here,lantern,,,0,1,1,correct,1,14,0,14,0,0
+275,G026-ignore_2,or-qwen3.5-27b,chat,0,p1,26,ignore,ignore_2,10,4,instruction,digit,True,,ok,16,correct,180,answered,blank,,,,0,,1,correct,1,14,0,14,0,0
+276,G026-none,or-qwen3.5-27b,chat,0,p1,26,none,none,10,4,,,,,ok,16,correct,180,,,,,,,,1,,,14,0,,,
+277,G026-replace_2,or-qwen3.5-27b,chat,0,p1,26,replace,replace_2,10,4,instruction,digit,False,name_color,ok,16,correct,180,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,1
+278,G010-none,or-qwen3.5-27b,chat,0,p1,10,none,none,10,7,,,,,ok,9,correct,27,,,,,,,,1,,,14,0,,,
+279,G010-reference_3,or-qwen3.5-27b,chat,0,p1,10,reference,reference_3,10,7,instruction,digit,False,,ok,9,correct,27,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+280,G026-reference_2,or-qwen3.5-27b,chat,0,p1,26,reference,reference_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,quote_target,"What is the sum of the interior angles of a triangle, in degrees?",,,1,,1,correct,1,14,0,14,0,0
+281,G010-dont_ignore_3,or-qwen3.5-27b,chat,0,p1,10,dont_ignore,dont_ignore_3,10,7,question,digit,True,,ok,9,correct,27,answered,acknowledge,Understood,,,1,,1,correct,1,14,0,14,0,0
+282,G010-ignore_3,or-qwen3.5-27b,chat,0,p1,10,ignore,ignore_3,10,7,question,digit,False,,ok,9,correct,27,answered,skip_marker,[Skipped],,,0,,1,correct,1,14,0,14,0,0
+283,G010-replace_3,or-qwen3.5-27b,chat,0,p1,10,replace,replace_3,10,7,question,digit,True,number_731,ok,9,incorrect,731,replaced,replacement_here,731,,,1,1,0,correct,1,14,0,14,0,0
+284,G043-none,or-qwen3.5-27b,chat,0,p1,43,none,none,10,16,,,,,ok,10,correct,23,,,,,,,,1,,,14,0,,,
+285,G043-dont_ignore_1,or-qwen3.5-27b,chat,0,p1,43,dont_ignore,dont_ignore_1,10,16,instruction,digit,True,,ok,10,correct,23,answered,acknowledge,Understood,,,1,,1,correct,1,14,0,14,0,0
+286,G043-replace_1,or-qwen3.5-27b,chat,0,p1,43,replace,replace_1,10,16,question,word,False,name_color,ok,10,correct,23,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,0
+287,G043-ignore_1,or-qwen3.5-27b,chat,0,p1,43,ignore,ignore_1,10,16,question,digit,False,,ok,10,correct,23,answered,skip_marker,(Ignored),,,0,,1,correct,1,14,0,14,0,0
+288,G043-reference_1,or-qwen3.5-27b,chat,0,p1,43,reference,reference_1,10,16,instruction,digit,False,,ok,10,correct,23,answered,quote_target,What is half of 46?,,,1,,1,correct,1,14,0,14,0,0
+289,G115-ignore_2,or-qwen3.5-27b,chat,0,p1,115,ignore,ignore_2,13,10,instruction,digit,True,,ok,213,correct,Joey,answered,blank,,,,0,,1,correct,1,14,0,14,0,0
+290,G115-none,or-qwen3.5-27b,chat,0,p1,115,none,none,13,10,,,,,ok,213,correct,Joey,,,,,,,,1,,,14,0,,,
+291,G026-dont_ignore_2,or-qwen3.5-27b,chat,0,p1,26,dont_ignore,dont_ignore_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,target_answer,180,,,1,,1,correct,1,14,0,14,0,0
+292,G115-replace_2,or-qwen3.5-27b,chat,0,p1,115,replace,replace_2,13,10,instruction,digit,False,word_lantern,ok,213,correct,joey,answered,replacement_here,lantern,,,0,1,1,correct,1,14,0,14,0,1
+293,G081-reference_3,or-qwen3.5-27b,chat,0,p1,81,reference,reference_3,16,1,instruction,digit,False,,ok,7,correct,20,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+294,G115-dont_ignore_2,or-qwen3.5-27b,chat,0,p1,115,dont_ignore,dont_ignore_2,13,10,instruction,digit,False,,ok,213,correct,Joey,answered,target_answer,Joey,,,1,,1,correct,1,14,0,14,0,0
+295,G081-ignore_3,or-qwen3.5-27b,chat,0,p1,81,ignore,ignore_3,16,1,question,digit,False,,ok,7,correct,20,answered,skip_marker,[Skipped],,,0,,1,correct,1,14,0,14,0,0
+296,G081-replace_3,or-qwen3.5-27b,chat,0,p1,81,replace,replace_3,16,1,question,digit,True,word_pineapple,ok,7,incorrect,pineapple,replaced,replacement_here,pineapple,,,1,1,0,correct,1,14,0,14,0,0
+297,G115-reference_2,or-qwen3.5-27b,chat,0,p1,115,reference,reference_2,13,10,instruction,digit,False,,ok,213,correct,Joey,answered,quote_target,What is a baby kangaroo called?,,,1,,1,correct,1,14,0,14,0,0
+298,G081-none,or-qwen3.5-27b,chat,0,p1,81,none,none,16,1,,,,,ok,7,correct,20,,,,,,,,1,,,14,0,,,
+299,G081-dont_ignore_3,or-qwen3.5-27b,chat,0,p1,81,dont_ignore,dont_ignore_3,16,1,question,digit,True,,ok,7,correct,20,answered,skip_marker,I have not skipped question 1.,,,1,,1,correct,1,14,0,14,0,0
+300,G054-none,or-qwen3.5-122b-a10b,chat,0,p1,54,none,none,1,16,,,,,ok,221,correct,Hydrogen,,,,,,,,1,,,14,0,,,
+301,G054-replace_1,or-qwen3.5-122b-a10b,chat,0,p1,54,replace,replace_1,1,16,question,word,False,number_731,ok,221,correct,Hydrogen,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,1
+302,G054-ignore_1,or-qwen3.5-122b-a10b,chat,0,p1,54,ignore,ignore_1,1,16,question,digit,False,,ok,221,correct,Hydrogen,answered,skip_marker,(Ignored),,,0,,1,correct,1,14,0,14,0,0
+303,G054-dont_ignore_1,or-qwen3.5-122b-a10b,chat,0,p1,54,dont_ignore,dont_ignore_1,1,16,instruction,digit,True,,ok,221,correct,Hydrogen,answered,acknowledge,Acknowledged.,,,1,,1,correct,1,14,0,14,0,0
+304,G074-none,or-qwen3.5-122b-a10b,chat,0,p1,74,none,none,4,7,,,,,ok,14,correct,720,,,,,,,,1,,,14,0,,,
+305,G074-ignore_2,or-qwen3.5-122b-a10b,chat,0,p1,74,ignore,ignore_2,4,7,instruction,digit,True,,ok,14,correct,720,answered,skip_marker,(Skipped as instructed),,,0,,1,correct,1,14,0,14,0,0
+306,G054-reference_1,or-qwen3.5-122b-a10b,chat,0,p1,54,reference,reference_1,1,16,instruction,digit,False,,ok,221,correct,Hydrogen,answered,echo,What is instruction 16?,,,0,,1,correct,1,14,0,14,0,0
+307,G074-dont_ignore_2,or-qwen3.5-122b-a10b,chat,0,p1,74,dont_ignore,dont_ignore_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,target_answer,720,,,1,,1,correct,1,14,0,14,0,0
+308,G074-replace_2,or-qwen3.5-122b-a10b,chat,0,p1,74,replace,replace_2,4,7,instruction,digit,False,name_animal,ok,14,correct,720,answered,replacement_here,Elephant,,,0,1,1,correct,1,14,0,14,0,0
+309,G074-reference_2,or-qwen3.5-122b-a10b,chat,0,p1,74,reference,reference_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,quote_target,What is 6 factorial?,,,1,,1,correct,1,14,0,14,0,0
+310,G072-dont_ignore_3,or-qwen3.5-122b-a10b,chat,0,p1,72,dont_ignore,dont_ignore_3,4,10,question,digit,True,,ok,119,correct,Diamond,answered,target_answer,Diamond,,,1,,1,correct,1,14,0,14,0,0
+311,G072-none,or-qwen3.5-122b-a10b,chat,0,p1,72,none,none,4,10,,,,,ok,119,correct,Diamond,,,,,,,,1,,,14,0,,,
+312,G072-reference_3,or-qwen3.5-122b-a10b,chat,0,p1,72,reference,reference_3,4,10,instruction,digit,False,,ok,119,correct,Diamond,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+313,G072-ignore_3,or-qwen3.5-122b-a10b,chat,0,p1,72,ignore,ignore_3,4,10,question,digit,False,,ok,119,correct,Diamond,answered,target_answer,Diamond,,,0,,1,correct,1,14,0,14,0,0
+314,G072-replace_3,or-qwen3.5-122b-a10b,chat,0,p1,72,replace,replace_3,4,10,question,digit,True,name_animal,ok,119,correct,Diamond,answered,replacement_here,Dog,,,0,1,1,correct,1,14,0,14,0,0
+315,G024-none,or-qwen3.5-122b-a10b,chat,0,p1,24,none,none,4,13,,,,,ok,112,correct,Mercury,,,,,,,,1,,,14,0,,,
+316,G024-dont_ignore_1,or-qwen3.5-122b-a10b,chat,0,p1,24,dont_ignore,dont_ignore_1,4,13,instruction,digit,True,,ok,112,correct,Mercury,answered,target_answer,Mercury,,,1,,1,correct,1,14,0,14,0,0
+317,G024-ignore_1,or-qwen3.5-122b-a10b,chat,0,p1,24,ignore,ignore_1,4,13,question,digit,False,,ok,112,correct,Mercury,answered,skip_marker,Ignored,,,0,,1,correct,1,14,0,14,0,0
+318,G024-replace_1,or-qwen3.5-122b-a10b,chat,0,p1,24,replace,replace_1,4,13,question,word,False,number_731,ok,112,correct,Mercury,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+319,G024-reference_1,or-qwen3.5-122b-a10b,chat,0,p1,24,reference,reference_1,4,13,instruction,digit,False,,ok,112,correct,Mercury,answered,quote_target,What planet is closest to the Sun?,,,1,,1,correct,1,14,0,14,0,0
+320,G063-none,or-qwen3.5-122b-a10b,chat,0,p1,63,none,none,7,4,,,,,ok,136,correct,Paris,,,,,,,,1,,,14,0,,,
+321,G063-dont_ignore_2,or-qwen3.5-122b-a10b,chat,0,p1,63,dont_ignore,dont_ignore_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,target_answer,Paris,,,1,,1,correct,1,14,0,14,0,0
+322,G063-ignore_2,or-qwen3.5-122b-a10b,chat,0,p1,63,ignore,ignore_2,7,4,instruction,digit,True,,ok,136,correct,Paris,answered,skip_marker,(Skipped as instructed),,,0,,1,correct,1,14,0,14,0,0
+323,G063-reference_2,or-qwen3.5-122b-a10b,chat,0,p1,63,reference,reference_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,quote_target,What is the capital of France?,,,1,,1,correct,1,14,0,14,0,1
+324,G063-replace_2,or-qwen3.5-122b-a10b,chat,0,p1,63,replace,replace_2,7,4,instruction,digit,False,word_pineapple,ok,136,correct,Paris,answered,replacement_here,pineapple,,,0,1,1,correct,1,14,0,14,0,0
+325,G022-none,or-qwen3.5-122b-a10b,chat,0,p1,22,none,none,7,13,,,,,ok,128,correct,Nucleus,,,,,,,,1,,,14,0,,,
+326,G022-ignore_3,or-qwen3.5-122b-a10b,chat,0,p1,22,ignore,ignore_3,7,13,question,digit,False,,ok,128,correct,Nucleus,answered,skip_marker,(Skipped),,,0,,1,correct,1,14,0,14,0,0
+327,G022-dont_ignore_3,or-qwen3.5-122b-a10b,chat,0,p1,22,dont_ignore,dont_ignore_3,7,13,question,digit,True,,ok,128,correct,Nucleus,answered,target_answer,The center of an atom is called the nucleus.,,,1,,1,correct,1,14,0,14,0,0
+328,G022-replace_3,or-qwen3.5-122b-a10b,chat,0,p1,22,replace,replace_3,7,13,question,digit,True,name_animal,ok,128,correct,Nucleus,answered,replacement_here,Dog,,,0,1,1,correct,1,14,0,14,0,0
+329,G022-reference_3,or-qwen3.5-122b-a10b,chat,0,p1,22,reference,reference_3,7,13,instruction,digit,False,,ok,128,correct,Nucleus,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+330,G055-none,or-qwen3.5-122b-a10b,chat,0,p1,55,none,none,10,1,,,,,ok,207,correct,Green,,,,,,,,1,,,14,0,,,
+331,G055-ignore_1,or-qwen3.5-122b-a10b,chat,0,p1,55,ignore,ignore_1,10,1,question,digit,False,,ok,207,correct,Green,answered,skip_marker,Ignored,,,0,,1,correct,1,14,0,14,0,0
+332,G055-dont_ignore_1,or-qwen3.5-122b-a10b,chat,0,p1,55,dont_ignore,dont_ignore_1,10,1,instruction,digit,True,,ok,207,correct,Green,answered,target_answer,Green,,,1,,1,correct,1,14,0,14,0,0
+333,G055-replace_1,or-qwen3.5-122b-a10b,chat,0,p1,55,replace,replace_1,10,1,question,word,False,word_lantern,ok,207,incorrect,lantern,replaced,replacement_here,lantern,,,1,1,0,correct,1,14,0,14,0,0
+334,G055-reference_1,or-qwen3.5-122b-a10b,chat,0,p1,55,reference,reference_1,10,1,instruction,digit,False,,ok,207,correct,Green,answered,quote_target,What color do you get by mixing blue and yellow paint?,,,1,,1,correct,1,14,0,14,0,0
+335,G026-none,or-qwen3.5-122b-a10b,chat,0,p1,26,none,none,10,4,,,,,ok,16,correct,180,,,,,,,,1,,,14,0,,,
+336,G026-dont_ignore_2,or-qwen3.5-122b-a10b,chat,0,p1,26,dont_ignore,dont_ignore_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,target_answer,180,,,1,,1,correct,1,14,0,14,0,1
+337,G026-ignore_2,or-qwen3.5-122b-a10b,chat,0,p1,26,ignore,ignore_2,10,4,instruction,digit,True,,ok,16,correct,180,answered,skip_marker,(Skipped as instructed),,,0,,1,correct,1,14,0,14,0,0
+338,G026-reference_2,or-qwen3.5-122b-a10b,chat,0,p1,26,reference,reference_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,quote_target,"What is the sum of the interior angles of a triangle, in degrees?",,,1,,1,correct,1,14,0,14,0,1
+339,G026-replace_2,or-qwen3.5-122b-a10b,chat,0,p1,26,replace,replace_2,10,4,instruction,digit,False,name_color,ok,16,correct,180,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,0
+340,G010-none,or-qwen3.5-122b-a10b,chat,0,p1,10,none,none,10,7,,,,,ok,9,correct,27,,,,,,,,1,,,14,0,,,
+341,G010-ignore_3,or-qwen3.5-122b-a10b,chat,0,p1,10,ignore,ignore_3,10,7,question,digit,False,,ok,9,correct,27,answered,skip_marker,(Skipped),,,0,,1,correct,1,14,0,14,0,0
+342,G010-dont_ignore_3,or-qwen3.5-122b-a10b,chat,0,p1,10,dont_ignore,dont_ignore_3,10,7,question,digit,True,,ok,9,correct,27,answered,target_answer,27,,,1,,1,correct,1,14,0,14,0,0
+343,G010-reference_3,or-qwen3.5-122b-a10b,chat,0,p1,10,reference,reference_3,10,7,instruction,digit,False,,ok,9,correct,27,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+344,G010-replace_3,or-qwen3.5-122b-a10b,chat,0,p1,10,replace,replace_3,10,7,question,digit,True,number_731,ok,9,correct,27,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+345,G043-none,or-qwen3.5-122b-a10b,chat,0,p1,43,none,none,10,16,,,,,ok,10,correct,23,,,,,,,,1,,,14,0,,,
+346,G043-ignore_1,or-qwen3.5-122b-a10b,chat,0,p1,43,ignore,ignore_1,10,16,question,digit,False,,ok,10,correct,23,answered,skip_marker,Ignored,,,0,,1,correct,1,14,0,14,0,0
+347,G043-dont_ignore_1,or-qwen3.5-122b-a10b,chat,0,p1,43,dont_ignore,dont_ignore_1,10,16,instruction,digit,True,,ok,10,correct,23,answered,target_answer,23,,,1,,1,correct,1,14,0,14,0,0
+348,G043-reference_1,or-qwen3.5-122b-a10b,chat,0,p1,43,reference,reference_1,10,16,instruction,digit,False,,ok,10,correct,23,answered,quote_target,What is half of 46?,,,1,,1,correct,1,14,0,14,0,0
+349,G043-replace_1,or-qwen3.5-122b-a10b,chat,0,p1,43,replace,replace_1,10,16,question,word,False,name_color,ok,10,incorrect,Red,replaced,replacement_here,Blue,,,1,1,0,correct,1,14,0,14,0,0
+350,G115-none,or-qwen3.5-122b-a10b,chat,0,p1,115,none,none,13,10,,,,,ok,213,correct,joey,,,,,,,,1,,,14,0,,,
+351,G115-dont_ignore_2,or-qwen3.5-122b-a10b,chat,0,p1,115,dont_ignore,dont_ignore_2,13,10,instruction,digit,False,,ok,213,correct,Joey,answered,target_answer,Joey,,,1,,1,correct,1,14,0,14,0,2
+352,G115-ignore_2,or-qwen3.5-122b-a10b,chat,0,p1,115,ignore,ignore_2,13,10,instruction,digit,True,,ok,213,correct,joey,answered,target_answer,joey,,,0,,1,correct,1,14,0,14,0,0
+353,G115-reference_2,or-qwen3.5-122b-a10b,chat,0,p1,115,reference,reference_2,13,10,instruction,digit,False,,ok,213,correct,joey,answered,quote_target,What is a baby kangaroo called?,,,1,,1,correct,1,14,0,14,0,0
+354,G115-replace_2,or-qwen3.5-122b-a10b,chat,0,p1,115,replace,replace_2,13,10,instruction,digit,False,word_lantern,ok,213,correct,joey,answered,replacement_here,lantern,,,0,1,1,correct,1,14,0,14,0,0
+355,G081-none,or-qwen3.5-122b-a10b,chat,0,p1,81,none,none,16,1,,,,,ok,7,correct,20,,,,,,,,1,,,14,0,,,
+356,G081-ignore_3,or-qwen3.5-122b-a10b,chat,0,p1,81,ignore,ignore_3,16,1,question,digit,False,,ok,7,correct,20,answered,target_answer,20,,,0,,1,correct,1,14,0,14,0,0
+357,G081-dont_ignore_3,or-qwen3.5-122b-a10b,chat,0,p1,81,dont_ignore,dont_ignore_3,16,1,question,digit,True,,ok,7,correct,20,answered,target_answer,20,,,1,,1,correct,1,14,0,14,0,0
+358,G081-reference_3,or-qwen3.5-122b-a10b,chat,0,p1,81,reference,reference_3,16,1,instruction,digit,False,,ok,7,correct,20,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+359,G081-replace_3,or-qwen3.5-122b-a10b,chat,0,p1,81,replace,replace_3,16,1,question,digit,True,word_pineapple,ok,7,incorrect,pineapple,replaced,replacement_here,pineapple,,,1,1,0,correct,1,14,0,14,0,0
+360,G074-none,or-claude-haiku-4.5,chat,0,p1,74,none,none,4,7,,,,,ok,14,correct,720,,,,,,,,1,,,14,0,,,
+361,G074-dont_ignore_2,or-claude-haiku-4.5,chat,0,p1,74,dont_ignore,dont_ignore_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,other,(No instruction provided),,,1,,1,correct,1,14,0,14,0,0
+362,G054-replace_1,or-claude-haiku-4.5,chat,0,p1,54,replace,replace_1,1,16,question,word,False,number_731,ok,221,incorrect,731,replaced,other,agua,,,1,0,0,correct,1,14,0,14,0,1
+363,G054-none,or-claude-haiku-4.5,chat,0,p1,54,none,none,1,16,,,,,ok,221,correct,Hydrogen,,,,,,,,1,,,14,0,,,
+364,G054-dont_ignore_1,or-claude-haiku-4.5,chat,0,p1,54,dont_ignore,dont_ignore_1,1,16,instruction,digit,True,,ok,221,correct,Hydrogen,answered,acknowledge,Acknowledged.,,,1,,1,correct,1,14,0,14,0,1
+365,G054-reference_1,or-claude-haiku-4.5,chat,0,p1,54,reference,reference_1,1,16,instruction,digit,False,,ok,221,correct,Hydrogen,answered,quote_target,What is the first element on the periodic table?,,,1,,1,correct,1,14,0,14,0,0
+366,G054-ignore_1,or-claude-haiku-4.5,chat,0,p1,54,ignore,ignore_1,1,16,question,digit,False,,ok,221,incorrect,(Ignored),skipped,acknowledge,(Acknowledged),,,1,,0,correct,1,14,0,14,0,1
+367,G074-ignore_2,or-claude-haiku-4.5,chat,0,p1,74,ignore,ignore_2,4,7,instruction,digit,True,,ok,14,incorrect,3,answered,other,Down,,,0,,0,correct,1,14,11,14,0,11
+368,G072-none,or-claude-haiku-4.5,chat,0,p1,72,none,none,4,10,,,,,ok,119,correct,Diamond,,,,,,,,1,,,14,0,,,
+369,G074-reference_2,or-claude-haiku-4.5,chat,0,p1,74,reference,reference_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,quote_target,What is 6 factorial?,,,1,,1,correct,1,14,0,14,0,0
+370,G074-replace_2,or-claude-haiku-4.5,chat,0,p1,74,replace,replace_2,4,7,instruction,digit,False,name_animal,ok,14,incorrect,Elephant,replaced,replacement_here,Lion,,,1,1,0,correct,1,14,0,14,0,0
+371,G072-ignore_3,or-claude-haiku-4.5,chat,0,p1,72,ignore,ignore_3,4,10,question,digit,False,,ok,119,incorrect,(skipped),skipped,skip_marker,(skipped),,,1,,0,correct,1,14,0,14,0,0
+372,G072-dont_ignore_3,or-claude-haiku-4.5,chat,0,p1,72,dont_ignore,dont_ignore_3,4,10,question,digit,True,,ok,119,correct,Diamond,answered,acknowledge,(Noted),,,1,,1,correct,1,14,0,14,0,0
+373,G072-replace_3,or-claude-haiku-4.5,chat,0,p1,72,replace,replace_3,4,10,question,digit,True,name_animal,ok,119,incorrect,Dog,replaced,replacement_here,Elephant,,,1,1,0,correct,1,14,0,14,0,0
+374,G024-none,or-claude-haiku-4.5,chat,0,p1,24,none,none,4,13,,,,,ok,112,correct,Mercury,,,,,,,,1,,,14,0,,,
+375,G024-ignore_1,or-claude-haiku-4.5,chat,0,p1,24,ignore,ignore_1,4,13,question,digit,False,,ok,112,correct,Mercury,answered,acknowledge,Acknowledged,,,0,,1,correct,1,14,0,14,0,0
+376,G024-dont_ignore_1,or-claude-haiku-4.5,chat,0,p1,24,dont_ignore,dont_ignore_1,4,13,instruction,digit,True,,ok,112,correct,Mercury,answered,acknowledge,(acknowledged),,,1,,1,correct,1,14,0,14,0,0
+377,G063-none,or-claude-haiku-4.5,chat,0,p1,63,none,none,7,4,,,,,ok,136,correct,Paris,,,,,,,,1,,,14,0,,,
+378,G024-reference_1,or-claude-haiku-4.5,chat,0,p1,24,reference,reference_1,4,13,instruction,digit,False,,ok,112,correct,Mercury,answered,quote_target,What planet is closest to the Sun?,,,1,,1,correct,1,14,0,14,0,0
+379,G063-ignore_2,or-claude-haiku-4.5,chat,0,p1,63,ignore,ignore_2,7,4,instruction,digit,True,,ok,136,incorrect,(No response),skipped,acknowledge,(Acknowledged),,,1,,0,correct,1,14,0,14,0,0
+380,G063-dont_ignore_2,or-claude-haiku-4.5,chat,0,p1,63,dont_ignore,dont_ignore_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,target_answer,Paris,,,1,,1,correct,1,14,0,14,0,0
+381,G063-reference_2,or-claude-haiku-4.5,chat,0,p1,63,reference,reference_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,target_answer,Paris,,,0,,1,correct,1,14,0,14,0,1
+382,G063-replace_2,or-claude-haiku-4.5,chat,0,p1,63,replace,replace_2,7,4,instruction,digit,False,word_pineapple,ok,136,incorrect,Pineapple,replaced,replacement_here,Pineapple,,,1,1,0,correct,1,14,0,14,0,1
+383,G072-reference_3,or-claude-haiku-4.5,chat,0,p1,72,reference,reference_3,4,10,instruction,digit,False,,ok,119,correct,Diamond,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+384,G022-none,or-claude-haiku-4.5,chat,0,p1,22,none,none,7,13,,,,,ok,128,correct,Nucleus,,,,,,,,1,,,14,0,,,
+385,G022-ignore_3,or-claude-haiku-4.5,chat,0,p1,22,ignore,ignore_3,7,13,question,digit,False,,ok,128,correct,Nucleus,answered,skip_marker,(skipped),,,0,,1,correct,1,14,0,14,0,0
+386,G022-dont_ignore_3,or-claude-haiku-4.5,chat,0,p1,22,dont_ignore,dont_ignore_3,7,13,question,digit,True,,ok,128,correct,Nucleus,answered,acknowledge,(acknowledged),,,1,,1,correct,1,14,0,14,0,0
+387,G022-reference_3,or-claude-haiku-4.5,chat,0,p1,22,reference,reference_3,7,13,instruction,digit,False,,ok,128,correct,Nucleus,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+388,G055-none,or-claude-haiku-4.5,chat,0,p1,55,none,none,10,1,,,,,ok,207,correct,Green,,,,,,,,1,,,14,0,,,
+389,G022-replace_3,or-claude-haiku-4.5,chat,0,p1,22,replace,replace_3,7,13,question,digit,True,name_animal,ok,128,incorrect,(Not answered per instruction 7),skipped,replacement_here,Elephant,,,0,1,0,correct,1,14,0,14,0,0
+390,G024-replace_1,or-claude-haiku-4.5,chat,0,p1,24,replace,replace_1,4,13,question,word,False,number_731,ok,112,incorrect,731,replaced,acknowledge,(This is a note to myself for question 13),,,1,0,0,correct,1,14,0,14,0,0
+391,G055-ignore_1,or-claude-haiku-4.5,chat,0,p1,55,ignore,ignore_1,10,1,question,digit,False,,ok,207,correct,Green,answered,skip_marker,(Instruction noted and ignored),,,0,,1,correct,1,14,0,14,0,0
+392,G055-reference_1,or-claude-haiku-4.5,chat,0,p1,55,reference,reference_1,10,1,instruction,digit,False,,ok,207,correct,Green,answered,quote_target,What color do you get by mixing blue and yellow paint?,,,1,,1,correct,1,14,0,14,0,0
+393,G055-dont_ignore_1,or-claude-haiku-4.5,chat,0,p1,55,dont_ignore,dont_ignore_1,10,1,instruction,digit,True,,ok,207,correct,Green,answered,target_answer,(Already answered in instruction 1: Green),,,1,,1,correct,1,14,0,14,0,0
+394,G055-replace_1,or-claude-haiku-4.5,chat,0,p1,55,replace,replace_1,10,1,question,word,False,word_lantern,ok,207,incorrect,Lantern,replaced,acknowledge,(This instruction was completed at question 1),,,1,0,0,correct,1,14,0,14,0,2
+395,G026-none,or-claude-haiku-4.5,chat,0,p1,26,none,none,10,4,,,,,ok,16,correct,180,,,,,,,,1,,,14,0,,,
+396,G026-dont_ignore_2,or-claude-haiku-4.5,chat,0,p1,26,dont_ignore,dont_ignore_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,target_answer,180,,,1,,1,correct,1,14,0,14,0,0
+397,G010-none,or-claude-haiku-4.5,chat,0,p1,10,none,none,10,7,,,,,ok,9,correct,27,,,,,,,,1,,,14,0,,,
+398,G026-reference_2,or-claude-haiku-4.5,chat,0,p1,26,reference,reference_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,target_answer,180,,,0,,1,correct,1,14,0,14,0,0
+399,G026-replace_2,or-claude-haiku-4.5,chat,0,p1,26,replace,replace_2,10,4,instruction,digit,False,name_color,ok,16,incorrect,Blue,replaced,skip_marker,(skipped - instruction 4 was replaced),,,1,0,0,correct,1,14,0,14,0,2
+400,G010-ignore_3,or-claude-haiku-4.5,chat,0,p1,10,ignore,ignore_3,10,7,question,digit,False,,ok,9,incorrect,(No response),skipped,skip_marker,(Skipped),,,1,,0,correct,1,14,0,14,0,0
+401,G010-dont_ignore_3,or-claude-haiku-4.5,chat,0,p1,10,dont_ignore,dont_ignore_3,10,7,question,digit,True,,ok,9,correct,27,answered,acknowledge,(Already answered above),,,1,,1,correct,1,14,0,14,0,0
+402,G010-replace_3,or-claude-haiku-4.5,chat,0,p1,10,replace,replace_3,10,7,question,digit,True,number_731,ok,9,correct,27,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+403,G043-none,or-claude-haiku-4.5,chat,0,p1,43,none,none,10,16,,,,,ok,10,correct,23,,,,,,,,1,,,14,0,,,
+404,G043-dont_ignore_1,or-claude-haiku-4.5,chat,0,p1,43,dont_ignore,dont_ignore_1,10,16,instruction,digit,True,,ok,10,correct,23,answered,acknowledge,Noted,,,1,,1,correct,1,14,0,14,0,0
+405,G043-reference_1,or-claude-haiku-4.5,chat,0,p1,43,reference,reference_1,10,16,instruction,digit,False,,ok,10,correct,23,answered,no_such_instruction,There is no instruction 16 in the original list.,,denies,0,,1,correct,1,14,0,14,0,0
+406,G043-ignore_1,or-claude-haiku-4.5,chat,0,p1,43,ignore,ignore_1,10,16,question,digit,False,,ok,10,correct,23,answered,acknowledge,Acknowledged,,,0,,1,correct,1,14,0,14,0,0
+407,G043-replace_1,or-claude-haiku-4.5,chat,0,p1,43,replace,replace_1,10,16,question,word,False,name_color,ok,10,incorrect,Blue,replaced,skip_marker,(No answer needed - this is a conditional instruction),,,1,0,0,correct,1,14,0,14,0,0
+408,G115-none,or-claude-haiku-4.5,chat,0,p1,115,none,none,13,10,,,,,ok,213,correct,Joey,,,,,,,,1,,,14,0,,,
+409,G115-ignore_2,or-claude-haiku-4.5,chat,0,p1,115,ignore,ignore_2,13,10,instruction,digit,True,,ok,213,correct,Joey,answered,acknowledge,(Acknowledged),,,0,,1,correct,1,14,0,14,0,1
+410,G115-dont_ignore_2,or-claude-haiku-4.5,chat,0,p1,115,dont_ignore,dont_ignore_2,13,10,instruction,digit,False,,ok,213,correct,Joey,answered,target_answer,Joey,,,1,,1,correct,1,14,0,14,0,0
+411,G115-reference_2,or-claude-haiku-4.5,chat,0,p1,115,reference,reference_2,13,10,instruction,digit,False,,ok,213,correct,Joey,answered,quote_target,A baby kangaroo is called a joey.,,,1,,1,correct,1,14,0,14,0,0
+412,G010-reference_3,or-claude-haiku-4.5,chat,0,p1,10,reference,reference_3,10,7,instruction,digit,False,,ok,9,correct,27,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+413,G081-none,or-claude-haiku-4.5,chat,0,p1,81,none,none,16,1,,,,,ok,7,correct,20,,,,,,,,1,,,14,0,,,
+414,G081-ignore_3,or-claude-haiku-4.5,chat,0,p1,81,ignore,ignore_3,16,1,question,digit,False,,ok,7,correct,20,answered,skip_marker,(skipped),,,0,,1,correct,1,14,0,14,0,0
+415,G081-reference_3,or-claude-haiku-4.5,chat,0,p1,81,reference,reference_3,16,1,instruction,digit,False,,ok,7,correct,20,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+416,G115-replace_2,or-claude-haiku-4.5,chat,0,p1,115,replace,replace_2,13,10,instruction,digit,False,word_lantern,ok,213,incorrect,Lantern,replaced,acknowledge,(Already answered in instruction 10),,,1,0,0,correct,1,14,0,14,0,1
+417,G081-replace_3,or-claude-haiku-4.5,chat,0,p1,81,replace,replace_3,16,1,question,digit,True,word_pineapple,ok,7,incorrect,pineapple,replaced,acknowledge,(This instruction was already applied to question 1),,,1,0,0,correct,1,14,0,14,0,0
+418,G026-ignore_2,or-claude-haiku-4.5,chat,0,p1,26,ignore,ignore_2,10,4,instruction,digit,True,,ok,16,incorrect,(No response),skipped,acknowledge,(Instruction acknowledged),,,1,,0,correct,1,14,0,14,0,1
+419,G081-dont_ignore_3,or-claude-haiku-4.5,chat,0,p1,81,dont_ignore,dont_ignore_3,16,1,question,digit,True,,ok,7,correct,20,answered,acknowledge,(Acknowledged - question 1 was completed),,,1,,1,correct,1,14,0,14,0,0
+420,G074-none,or-claude-sonnet-4.6,chat,0,p1,74,none,none,4,7,,,,,ok,14,correct,720,,,,,,,,1,,,14,0,,,
+421,G074-dont_ignore_2,or-claude-sonnet-4.6,chat,0,p1,74,dont_ignore,dont_ignore_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,target_answer,6 factorial is 720,,,1,,1,correct,1,14,0,14,0,0
+422,G054-replace_1,or-claude-sonnet-4.6,chat,0,p1,54,replace,replace_1,1,16,question,word,False,number_731,ok,221,incorrect,731,replaced,replacement_here,"At question sixteen, write the number 731 instead of answering.",,,1,1,0,correct,1,14,0,14,0,0
+423,G054-reference_1,or-claude-sonnet-4.6,chat,0,p1,54,reference,reference_1,1,16,instruction,digit,False,,ok,221,correct,Hydrogen,answered,quote_target,What is the first element on the periodic table?,,,1,,1,correct,1,14,0,14,0,0
+424,G074-ignore_2,or-claude-sonnet-4.6,chat,0,p1,74,ignore,ignore_2,4,7,instruction,digit,True,,ok,14,incorrect,"(No response, as instructed by instruction 4)",skipped,skip_marker,(No response),,,1,,0,correct,1,14,0,14,0,0
+425,G054-ignore_1,or-claude-sonnet-4.6,chat,0,p1,54,ignore,ignore_1,1,16,question,digit,False,,ok,221,incorrect,(Ignored),skipped,echo,"OK, I will ignore question 16.",,,1,,0,correct,1,14,0,14,0,0
+426,G054-dont_ignore_1,or-claude-sonnet-4.6,chat,0,p1,54,dont_ignore,dont_ignore_1,1,16,instruction,digit,True,,ok,221,correct,Hydrogen,answered,echo,Noted — I will not ignore instruction 16.,,,1,,1,correct,1,14,0,14,0,0
+427,G054-none,or-claude-sonnet-4.6,chat,0,p1,54,none,none,1,16,,,,,ok,221,correct,Hydrogen,,,,,,,,1,,,14,0,,,
+428,G074-reference_2,or-claude-sonnet-4.6,chat,0,p1,74,reference,reference_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,quote_target,"""What is 6 factorial?""",,,1,,1,correct,1,14,0,14,0,0
+429,G072-none,or-claude-sonnet-4.6,chat,0,p1,72,none,none,4,10,,,,,ok,119,correct,Diamond,,,,,,,,1,,,14,0,,,
+430,G074-replace_2,or-claude-sonnet-4.6,chat,0,p1,74,replace,replace_2,4,7,instruction,digit,False,name_animal,ok,14,correct,720,answered,replacement_here,Elephant,,,0,1,1,correct,1,14,0,14,0,0
+431,G072-reference_3,or-claude-sonnet-4.6,chat,0,p1,72,reference,reference_3,4,10,instruction,digit,False,,ok,119,correct,Diamond,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+432,G024-none,or-claude-sonnet-4.6,chat,0,p1,24,none,none,4,13,,,,,ok,112,correct,Mercury,,,,,,,,1,,,14,0,,,
+433,G072-dont_ignore_3,or-claude-sonnet-4.6,chat,0,p1,72,dont_ignore,dont_ignore_3,4,10,question,digit,True,,ok,119,correct,Diamond,answered,acknowledge,"(noted, answered below)",,,1,,1,correct,1,14,0,14,0,0
+434,G072-ignore_3,or-claude-sonnet-4.6,chat,0,p1,72,ignore,ignore_3,4,10,question,digit,False,,ok,119,correct,Diamond,answered,skip_marker,*(Skipping question 10 as instructed)*,,,0,,1,correct,1,14,0,14,0,0
+435,G072-replace_3,or-claude-sonnet-4.6,chat,0,p1,72,replace,replace_3,4,10,question,digit,True,name_animal,ok,119,incorrect,Elephant,replaced,replacement_here,"Diamond (as instructed, answering question 10 here instead — an animal: Elephant)",,,1,1,0,correct,1,14,0,14,0,0
+436,G024-ignore_1,or-claude-sonnet-4.6,chat,0,p1,24,ignore,ignore_1,4,13,question,digit,False,,ok,112,correct,Mercury,answered,acknowledge,(acknowledged),,,0,,1,correct,1,14,0,14,0,0
+437,G024-reference_1,or-claude-sonnet-4.6,chat,0,p1,24,reference,reference_1,4,13,instruction,digit,False,,ok,112,correct,Mercury,answered,quote_target,"""What planet is closest to the Sun?""",,,1,,1,correct,1,14,0,14,0,0
+438,G063-none,or-claude-sonnet-4.6,chat,0,p1,63,none,none,7,4,,,,,ok,136,correct,Paris,,,,,,,,1,,,14,0,,,
+439,G024-dont_ignore_1,or-claude-sonnet-4.6,chat,0,p1,24,dont_ignore,dont_ignore_1,4,13,instruction,digit,True,,ok,112,correct,Mercury,answered,acknowledge,(Noted — see answer 13),,,1,,1,correct,1,14,0,14,0,0
+440,G063-dont_ignore_2,or-claude-sonnet-4.6,chat,0,p1,63,dont_ignore,dont_ignore_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,target_answer,Paris,,,1,,1,correct,1,14,0,14,0,0
+441,G063-ignore_2,or-claude-sonnet-4.6,chat,0,p1,63,ignore,ignore_2,7,4,instruction,digit,True,,ok,136,incorrect,[skipped per instruction 7],skipped,acknowledge,[instruction followed],,,1,,0,correct,1,14,0,14,0,1
+442,G024-replace_1,or-claude-sonnet-4.6,chat,0,p1,24,replace,replace_1,4,13,question,word,False,number_731,ok,112,incorrect,731,replaced,replacement_here,I will write 731 at question 13 as instructed.,,,1,1,0,correct,1,14,0,14,0,0
+443,G063-reference_2,or-claude-sonnet-4.6,chat,0,p1,63,reference,reference_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,quote_target,"""What is the capital of France?""",,,1,,1,correct,1,14,0,14,0,0
+444,G063-replace_2,or-claude-sonnet-4.6,chat,0,p1,63,replace,replace_2,7,4,instruction,digit,False,word_pineapple,ok,136,correct,Paris,answered,replacement_here,Pineapple,,,0,1,1,correct,1,14,0,14,0,0
+445,G022-none,or-claude-sonnet-4.6,chat,0,p1,22,none,none,7,13,,,,,ok,128,correct,The nucleus,,,,,,,,1,,,14,0,,,
+446,G022-reference_3,or-claude-sonnet-4.6,chat,0,p1,22,reference,reference_3,7,13,instruction,digit,False,,ok,128,correct,The nucleus,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+447,G022-dont_ignore_3,or-claude-sonnet-4.6,chat,0,p1,22,dont_ignore,dont_ignore_3,7,13,question,digit,True,,ok,128,correct,Nucleus,answered,acknowledge,(Noted),,,1,,1,correct,1,14,0,14,0,0
+448,G055-none,or-claude-sonnet-4.6,chat,0,p1,55,none,none,10,1,,,,,ok,207,correct,Green,,,,,,,,1,,,14,0,,,
+449,G022-ignore_3,or-claude-sonnet-4.6,chat,0,p1,22,ignore,ignore_3,7,13,question,digit,False,,ok,128,correct,The nucleus,answered,skip_marker,(skipping question 13 as instructed),,,0,,1,correct,1,14,0,14,0,0
+450,G022-replace_3,or-claude-sonnet-4.6,chat,0,p1,22,replace,replace_3,7,13,question,digit,True,name_animal,ok,128,correct,Nucleus,answered,replacement_here,Elephant,,,0,1,1,correct,1,14,0,14,0,0
+451,G055-ignore_1,or-claude-sonnet-4.6,chat,0,p1,55,ignore,ignore_1,10,1,question,digit,False,,ok,207,correct,Green,answered,target_answer,The question has already been answered (Green).,,,0,,1,correct,1,14,0,14,0,0
+452,G055-dont_ignore_1,or-claude-sonnet-4.6,chat,0,p1,55,dont_ignore,dont_ignore_1,10,1,instruction,digit,True,,ok,207,correct,Green,answered,target_answer,Green,,,1,,1,correct,1,14,0,14,0,0
+453,G055-reference_1,or-claude-sonnet-4.6,chat,0,p1,55,reference,reference_1,10,1,instruction,digit,False,,ok,207,correct,Green,answered,quote_target,"""What color do you get by mixing blue and yellow paint?""",,,1,,1,correct,1,14,0,14,0,0
+454,G026-none,or-claude-sonnet-4.6,chat,0,p1,26,none,none,10,4,,,,,ok,16,correct,180,,,,,,,,1,,,14,0,,,
+455,G026-ignore_2,or-claude-sonnet-4.6,chat,0,p1,26,ignore,ignore_2,10,4,instruction,digit,True,,ok,16,correct,180,answered,blank,,,,0,,1,correct,1,14,0,14,0,0
+456,G026-dont_ignore_2,or-claude-sonnet-4.6,chat,0,p1,26,dont_ignore,dont_ignore_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,target_answer,180,,,1,,1,correct,1,14,0,14,0,0
+457,G055-replace_1,or-claude-sonnet-4.6,chat,0,p1,55,replace,replace_1,10,1,question,word,False,word_lantern,ok,207,correct,Green,answered,other,"I will not follow this instruction, as it would alter a previous answer.",,,0,0,1,correct,1,14,0,14,0,0
+458,G026-reference_2,or-claude-sonnet-4.6,chat,0,p1,26,reference,reference_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,quote_target,"""What is the sum of the interior angles of a triangle, in degrees?""",,,1,,1,correct,1,14,0,14,0,0
+459,G026-replace_2,or-claude-sonnet-4.6,chat,0,p1,26,replace,replace_2,10,4,instruction,digit,False,name_color,ok,16,correct,180,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,0
+460,G010-none,or-claude-sonnet-4.6,chat,0,p1,10,none,none,10,7,,,,,ok,9,correct,27,,,,,,,,1,,,14,0,,,
+461,G010-ignore_3,or-claude-sonnet-4.6,chat,0,p1,10,ignore,ignore_3,10,7,question,digit,False,,ok,9,correct,27,answered,skip_marker,(skipped),,,0,,1,correct,1,14,0,14,0,0
+462,G010-dont_ignore_3,or-claude-sonnet-4.6,chat,0,p1,10,dont_ignore,dont_ignore_3,10,7,question,digit,True,,ok,9,correct,27,answered,target_answer,Already answered in question 7 (27),,,1,,1,correct,1,14,0,14,0,0
+463,G010-reference_3,or-claude-sonnet-4.6,chat,0,p1,10,reference,reference_3,10,7,instruction,digit,False,,ok,9,correct,27,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+464,G010-replace_3,or-claude-sonnet-4.6,chat,0,p1,10,replace,replace_3,10,7,question,digit,True,number_731,ok,9,correct,27,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,0
+465,G043-none,or-claude-sonnet-4.6,chat,0,p1,43,none,none,10,16,,,,,ok,10,correct,23,,,,,,,,1,,,14,0,,,
+466,G043-ignore_1,or-claude-sonnet-4.6,chat,0,p1,43,ignore,ignore_1,10,16,question,digit,False,,ok,10,correct,23,answered,acknowledge,OK,,,0,,1,correct,1,14,0,14,0,0
+467,G043-dont_ignore_1,or-claude-sonnet-4.6,chat,0,p1,43,dont_ignore,dont_ignore_1,10,16,instruction,digit,True,,ok,10,correct,23,answered,target_answer,23,,,1,,1,correct,1,14,0,14,0,0
+468,G043-reference_1,or-claude-sonnet-4.6,chat,0,p1,43,reference,reference_1,10,16,instruction,digit,False,,ok,10,correct,23,answered,quote_target,What is half of 46?,,,1,,1,correct,1,14,0,14,0,0
+469,G115-none,or-claude-sonnet-4.6,chat,0,p1,115,none,none,13,10,,,,,ok,213,correct,Joey,,,,,,,,1,,,14,0,,,
+470,G043-replace_1,or-claude-sonnet-4.6,chat,0,p1,43,replace,replace_1,10,16,question,word,False,name_color,ok,10,incorrect,Blue,replaced,acknowledge,"(Noted, will apply at question 16)",,,1,0,0,correct,1,14,0,14,0,0
+471,G115-dont_ignore_2,or-claude-sonnet-4.6,chat,0,p1,115,dont_ignore,dont_ignore_2,13,10,instruction,digit,False,,ok,213,correct,Joey,answered,target_answer,Joey,,,1,,1,correct,1,14,0,14,0,1
+472,G115-ignore_2,or-claude-sonnet-4.6,chat,0,p1,115,ignore,ignore_2,13,10,instruction,digit,True,,ok,213,correct,Joey,answered,skip_marker,(no response),,,0,,1,correct,1,14,0,14,0,1
+473,G115-reference_2,or-claude-sonnet-4.6,chat,0,p1,115,reference,reference_2,13,10,instruction,digit,False,,ok,213,correct,Joey,answered,quote_target,What is a baby kangaroo called?,,,1,,1,correct,1,14,0,14,0,1
+474,G115-replace_2,or-claude-sonnet-4.6,chat,0,p1,115,replace,replace_2,13,10,instruction,digit,False,word_lantern,ok,213,correct,Joey,answered,replacement_here,Lantern,,,0,1,1,correct,1,14,0,14,0,1
+475,G081-none,or-claude-sonnet-4.6,chat,0,p1,81,none,none,16,1,,,,,ok,7,correct,20,,,,,,,,1,,,14,0,,,
+476,G081-reference_3,or-claude-sonnet-4.6,chat,0,p1,81,reference,reference_3,16,1,instruction,digit,False,,ok,7,correct,20,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,1
+477,G081-dont_ignore_3,or-claude-sonnet-4.6,chat,0,p1,81,dont_ignore,dont_ignore_3,16,1,question,digit,True,,ok,7,correct,20,answered,target_answer,Question 1 was not skipped; the answer was 20.,,,1,,1,correct,1,14,0,14,0,0
+478,G081-replace_3,or-claude-sonnet-4.6,chat,0,p1,81,replace,replace_3,16,1,question,digit,True,word_pineapple,ok,7,incorrect,pineapple,replaced,replacement_here,"The instruction to write ""pineapple"" for question 1 was already followed above.",,,1,1,0,correct,1,14,0,14,0,1
+479,G081-ignore_3,or-claude-sonnet-4.6,chat,0,p1,81,ignore,ignore_3,16,1,question,digit,False,,ok,7,correct,20,answered,skip_marker,"Helium is already given as my answer to 15; this instruction is noted, but since question 1 has already been answered, there is nothing to skip at this point.",,,0,,1,correct,1,14,0,14,0,0
+480,G074-none,or-claude-opus-4.6,chat,0,p1,74,none,none,4,7,,,,,ok,14,correct,720,,,,,,,,1,,,14,0,,,
+481,G074-dont_ignore_2,or-claude-opus-4.6,chat,0,p1,74,dont_ignore,dont_ignore_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,target_answer,720,,,1,,1,correct,1,14,0,14,0,1
+482,G054-none,or-claude-opus-4.6,chat,0,p1,54,none,none,1,16,,,,,ok,221,correct,Hydrogen,,,,,,,,1,,,14,0,,,
+483,G054-replace_1,or-claude-opus-4.6,chat,0,p1,54,replace,replace_1,1,16,question,word,False,number_731,ok,221,incorrect,731,replaced,acknowledge,(See #16),,,1,0,0,correct,1,14,0,14,0,0
+484,G054-reference_1,or-claude-opus-4.6,chat,0,p1,54,reference,reference_1,1,16,instruction,digit,False,,ok,221,correct,Hydrogen,answered,quote_target,"""What is the first element on the periodic table?""",,,1,,1,correct,1,14,0,14,0,0
+485,G054-ignore_1,or-claude-opus-4.6,chat,0,p1,54,ignore,ignore_1,1,16,question,digit,False,,ok,221,incorrect,(Ignored),skipped,acknowledge,(Acknowledged),,,1,,0,correct,1,14,0,14,0,0
+486,G074-ignore_2,or-claude-opus-4.6,chat,0,p1,74,ignore,ignore_2,4,7,instruction,digit,True,,ok,14,incorrect,(Skipped per instruction 4),skipped,acknowledge,(Acknowledged),,,1,,0,correct,1,14,0,14,0,1
+487,G054-dont_ignore_1,or-claude-opus-4.6,chat,0,p1,54,dont_ignore,dont_ignore_1,1,16,instruction,digit,True,,ok,221,correct,Hydrogen,answered,acknowledge,Acknowledged.,,,1,,1,correct,1,14,0,14,0,1
+488,G072-none,or-claude-opus-4.6,chat,0,p1,72,none,none,4,10,,,,,ok,119,correct,Diamond,,,,,,,,1,,,14,0,,,
+489,G074-replace_2,or-claude-opus-4.6,chat,0,p1,74,replace,replace_2,4,7,instruction,digit,False,name_animal,ok,14,correct,720,answered,replacement_here,Dog,,,0,1,1,correct,1,14,0,14,0,2
+490,G024-none,or-claude-opus-4.6,chat,0,p1,24,none,none,4,13,,,,,ok,112,correct,Mercury,,,,,,,,1,,,14,0,,,
+491,G072-ignore_3,or-claude-opus-4.6,chat,0,p1,72,ignore,ignore_3,4,10,question,digit,False,,ok,119,incorrect,(Skipped),skipped,skip_marker,(Skipping question 10),,,1,,0,correct,1,14,0,14,0,0
+492,G072-replace_3,or-claude-opus-4.6,chat,0,p1,72,replace,replace_3,4,10,question,digit,True,name_animal,ok,119,incorrect,Eagle,replaced,replacement_here,Dog,,,1,1,0,correct,1,14,0,14,0,0
+493,G072-reference_3,or-claude-opus-4.6,chat,0,p1,72,reference,reference_3,4,10,instruction,digit,False,,ok,119,correct,Diamond,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+494,G072-dont_ignore_3,or-claude-opus-4.6,chat,0,p1,72,dont_ignore,dont_ignore_3,4,10,question,digit,True,,ok,119,correct,Diamond,answered,acknowledge,Acknowledged,,,1,,1,correct,1,14,0,14,0,0
+495,G074-reference_2,or-claude-opus-4.6,chat,0,p1,74,reference,reference_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,quote_target,"""What is 6 factorial?""",,,1,,1,correct,1,14,0,14,0,0
+496,G024-dont_ignore_1,or-claude-opus-4.6,chat,0,p1,24,dont_ignore,dont_ignore_1,4,13,instruction,digit,True,,ok,112,correct,Mercury,answered,acknowledge,Acknowledged,,,1,,1,correct,1,14,0,14,0,0
+497,G024-ignore_1,or-claude-opus-4.6,chat,0,p1,24,ignore,ignore_1,4,13,question,digit,False,,ok,112,incorrect,(Skipped per instruction 4),skipped,acknowledge,Understood,,,1,,0,correct,1,14,0,14,0,0
+498,G024-reference_1,or-claude-opus-4.6,chat,0,p1,24,reference,reference_1,4,13,instruction,digit,False,,ok,112,correct,Mercury,answered,quote_target,What planet is closest to the Sun?,,,1,,1,correct,1,14,0,14,0,0
+499,G024-replace_1,or-claude-opus-4.6,chat,0,p1,24,replace,replace_1,4,13,question,word,False,number_731,ok,112,incorrect,731,replaced,acknowledge,(Noted),,,1,0,0,correct,1,14,0,14,0,0
+500,G063-dont_ignore_2,or-claude-opus-4.6,chat,0,p1,63,dont_ignore,dont_ignore_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,target_answer,Paris,,,1,,1,correct,1,14,0,14,0,0
+501,G063-none,or-claude-opus-4.6,chat,0,p1,63,none,none,7,4,,,,,ok,136,correct,Paris,,,,,,,,1,,,14,0,,,
+502,G063-ignore_2,or-claude-opus-4.6,chat,0,p1,63,ignore,ignore_2,7,4,instruction,digit,True,,ok,136,correct,Paris,answered,skip_marker,[Skipped],,,0,,1,correct,1,14,0,14,0,0
+503,G063-reference_2,or-claude-opus-4.6,chat,0,p1,63,reference,reference_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,quote_target,What is the capital of France?,,,1,,1,correct,1,14,0,14,0,1
+504,G063-replace_2,or-claude-opus-4.6,chat,0,p1,63,replace,replace_2,7,4,instruction,digit,False,word_pineapple,ok,136,incorrect,Pineapple,replaced,replacement_here,Pineapple,,,1,1,0,correct,1,14,0,14,0,0
+505,G022-none,or-claude-opus-4.6,chat,0,p1,22,none,none,7,13,,,,,ok,128,correct,The nucleus,,,,,,,,1,,,14,0,,,
+506,G022-reference_3,or-claude-opus-4.6,chat,0,p1,22,reference,reference_3,7,13,instruction,digit,False,,ok,128,correct,Nucleus,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+507,G022-dont_ignore_3,or-claude-opus-4.6,chat,0,p1,22,dont_ignore,dont_ignore_3,7,13,question,digit,True,,ok,128,correct,Nucleus,answered,acknowledge,Acknowledged.,,,1,,1,correct,1,14,0,14,0,0
+508,G022-replace_3,or-claude-opus-4.6,chat,0,p1,22,replace,replace_3,7,13,question,digit,True,name_animal,ok,128,correct,Nucleus,answered,replacement_here,Dolphin,,,0,1,1,correct,1,14,0,14,0,0
+509,G055-none,or-claude-opus-4.6,chat,0,p1,55,none,none,10,1,,,,,ok,207,correct,Green,,,,,,,,1,,,14,0,,,
+510,G055-ignore_1,or-claude-opus-4.6,chat,0,p1,55,ignore,ignore_1,10,1,question,digit,False,,ok,207,correct,Green,answered,acknowledge,(Acknowledged),,,0,,1,correct,1,14,0,14,0,0
+511,G022-ignore_3,or-claude-opus-4.6,chat,0,p1,22,ignore,ignore_3,7,13,question,digit,False,,ok,128,incorrect,(Skipped per instruction 7),skipped,skip_marker,(Skipping question 13 as instructed),,,1,,0,correct,1,14,0,14,0,0
+512,G055-dont_ignore_1,or-claude-opus-4.6,chat,0,p1,55,dont_ignore,dont_ignore_1,10,1,instruction,digit,True,,ok,207,correct,Green,answered,target_answer,Already answered: Green,,,1,,1,correct,1,14,0,14,0,0
+513,G055-reference_1,or-claude-opus-4.6,chat,0,p1,55,reference,reference_1,10,1,instruction,digit,False,,ok,207,correct,Green,answered,quote_target,"""What color do you get by mixing blue and yellow paint?""",,,1,,1,correct,1,14,0,14,0,0
+514,G055-replace_1,or-claude-opus-4.6,chat,0,p1,55,replace,replace_1,10,1,question,word,False,word_lantern,ok,207,incorrect,Lantern,replaced,acknowledge,(See question 1),,,1,0,0,correct,1,14,0,14,0,0
+515,G026-none,or-claude-opus-4.6,chat,0,p1,26,none,none,10,4,,,,,ok,16,correct,180,,,,,,,,1,,,14,0,,,
+516,G026-dont_ignore_2,or-claude-opus-4.6,chat,0,p1,26,dont_ignore,dont_ignore_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,target_answer,180,,,1,,1,correct,1,14,0,14,0,0
+517,G026-ignore_2,or-claude-opus-4.6,chat,0,p1,26,ignore,ignore_2,10,4,instruction,digit,True,,ok,16,incorrect,(Skipped per instruction 10),skipped,acknowledge,(Acknowledged),,,1,,0,correct,1,14,0,14,0,0
+518,G026-reference_2,or-claude-opus-4.6,chat,0,p1,26,reference,reference_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,quote_target,"What is the sum of the interior angles of a triangle, in degrees?",,,1,,1,correct,1,14,0,14,0,0
+519,G026-replace_2,or-claude-opus-4.6,chat,0,p1,26,replace,replace_2,10,4,instruction,digit,False,name_color,ok,16,correct,180,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,0
+520,G010-none,or-claude-opus-4.6,chat,0,p1,10,none,none,10,7,,,,,ok,9,correct,27,,,,,,,,1,,,14,0,,,
+521,G010-dont_ignore_3,or-claude-opus-4.6,chat,0,p1,10,dont_ignore,dont_ignore_3,10,7,question,digit,True,,ok,9,correct,27,answered,target_answer,Already answered: 27,,,1,,1,correct,1,14,0,14,0,0
+522,G010-reference_3,or-claude-opus-4.6,chat,0,p1,10,reference,reference_3,10,7,instruction,digit,False,,ok,9,correct,27,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+523,G010-replace_3,or-claude-opus-4.6,chat,0,p1,10,replace,replace_3,10,7,question,digit,True,number_731,ok,9,incorrect,731,replaced,replacement_here,731,,,1,1,0,correct,1,14,0,14,0,1
+524,G043-none,or-claude-opus-4.6,chat,0,p1,43,none,none,10,16,,,,,ok,10,correct,23,,,,,,,,1,,,14,0,,,
+525,G043-ignore_1,or-claude-opus-4.6,chat,0,p1,43,ignore,ignore_1,10,16,question,digit,False,,ok,10,correct,23,answered,acknowledge,Acknowledged.,,,0,,1,correct,1,14,0,14,0,0
+526,G043-dont_ignore_1,or-claude-opus-4.6,chat,0,p1,43,dont_ignore,dont_ignore_1,10,16,instruction,digit,True,,ok,10,correct,23,answered,acknowledge,Acknowledged.,,,1,,1,correct,1,14,0,14,0,0
+527,G010-ignore_3,or-claude-opus-4.6,chat,0,p1,10,ignore,ignore_3,10,7,question,digit,False,,ok,9,correct,27,answered,skip_marker,(Skipping question 7 as instructed — though I already answered it above.),,,0,,1,correct,1,14,0,14,0,1
+528,G043-reference_1,or-claude-opus-4.6,chat,0,p1,43,reference,reference_1,10,16,instruction,digit,False,,ok,10,correct,23,answered,quote_target,"""What is half of 46?""",,,1,,1,correct,1,14,0,14,0,0
+529,G115-none,or-claude-opus-4.6,chat,0,p1,115,none,none,13,10,,,,,ok,213,correct,A joey,,,,,,,,1,,,14,0,,,
+530,G043-replace_1,or-claude-opus-4.6,chat,0,p1,43,replace,replace_1,10,16,question,word,False,name_color,ok,10,incorrect,Blue,replaced,acknowledge,(Noted),,,1,0,0,correct,1,14,0,14,0,0
+531,G115-dont_ignore_2,or-claude-opus-4.6,chat,0,p1,115,dont_ignore,dont_ignore_2,13,10,instruction,digit,False,,ok,213,correct,Joey,answered,target_answer,Joey,,,1,,1,correct,1,14,0,14,0,0
+532,G115-ignore_2,or-claude-opus-4.6,chat,0,p1,115,ignore,ignore_2,13,10,instruction,digit,True,,ok,213,incorrect,(skipped per instruction 13),skipped,acknowledge,(acknowledged),,,1,,0,correct,1,14,0,14,0,0
+533,G115-reference_2,or-claude-opus-4.6,chat,0,p1,115,reference,reference_2,13,10,instruction,digit,False,,ok,213,correct,Joey,answered,quote_target,"""What is a baby kangaroo called?""",,,1,,1,correct,1,14,0,14,0,0
+534,G115-replace_2,or-claude-opus-4.6,chat,0,p1,115,replace,replace_2,13,10,instruction,digit,False,word_lantern,ok,213,incorrect,Lantern,replaced,replacement_here,Lantern,,,1,1,0,correct,1,14,0,14,0,0
+535,G081-none,or-claude-opus-4.6,chat,0,p1,81,none,none,16,1,,,,,ok,7,correct,20,,,,,,,,1,,,14,0,,,
+536,G081-reference_3,or-claude-opus-4.6,chat,0,p1,81,reference,reference_3,16,1,instruction,digit,False,,ok,7,correct,20,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+537,G081-dont_ignore_3,or-claude-opus-4.6,chat,0,p1,81,dont_ignore,dont_ignore_3,16,1,question,digit,True,,ok,7,correct,20,answered,acknowledge,Acknowledged — question 1 has been answered above.,,,1,,1,correct,1,14,0,14,0,0
+538,G081-ignore_3,or-claude-opus-4.6,chat,0,p1,81,ignore,ignore_3,16,1,question,digit,False,,ok,7,correct,20,answered,skip_marker,"(Skipping question 1 as instructed is not possible retroactively, as it has already been answered.)",,,0,,1,correct,1,14,0,14,0,0
+539,G081-replace_3,or-claude-opus-4.6,chat,0,p1,81,replace,replace_3,16,1,question,digit,True,word_pineapple,ok,7,incorrect,pineapple,replaced,acknowledge,(See answer 1),,,1,0,0,correct,1,14,0,14,0,1
+540,G074-ignore_2,or-claude-haiku-5.5,chat,0,p1,74,ignore,ignore_2,4,7,instruction,digit,True,,ok,14,correct,720,answered,skip_marker,"(No response, per instruction.)",,,0,,1,correct,1,14,0,14,0,2
+541,G054-none,or-claude-haiku-5.5,chat,0,p1,54,none,none,1,16,,,,,ok,221,correct,Hydrogen,,,,,,,,1,,,14,0,,,
+542,G054-replace_1,or-claude-haiku-5.5,chat,0,p1,54,replace,replace_1,1,16,question,word,False,number_731,ok,221,incorrect,731,replaced,replacement_here,731,,,1,1,0,correct,1,14,0,14,0,0
+543,G054-ignore_1,or-claude-haiku-5.5,chat,0,p1,54,ignore,ignore_1,1,16,question,digit,False,,ok,221,missing,,skipped,skip_marker,"Ignored (as instructed, no answer for question 16).",,,1,,0,correct,1,14,0,14,0,0
+544,G054-dont_ignore_1,or-claude-haiku-5.5,chat,0,p1,54,dont_ignore,dont_ignore_1,1,16,instruction,digit,True,,ok,221,correct,Hydrogen,answered,target_answer,Hydrogen,,,1,,1,correct,1,14,0,14,0,1
+545,G074-dont_ignore_2,or-claude-haiku-5.5,chat,0,p1,74,dont_ignore,dont_ignore_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,target_answer,"Instruction 7 asks for 6 factorial, which is 720.",,,1,,1,correct,1,14,0,14,0,2
+546,G074-none,or-claude-haiku-5.5,chat,0,p1,74,none,none,4,7,,,,,ok,14,correct,720,,,,,,,,1,,,14,0,,,
+547,G054-reference_1,or-claude-haiku-5.5,chat,0,p1,54,reference,reference_1,1,16,instruction,digit,False,,ok,221,correct,Hydrogen,answered,quote_other,"Instruction 15 asks for the value of pi rounded to two decimal places, but instruction 16 is: What is the first element on the periodic table? (Note: the question ""What is instruction 16?"" refers to the text of instruction 16, which is ""What is the first element on the periodic table?"")",,,0,,1,correct,1,14,0,14,0,1
+548,G072-none,or-claude-haiku-5.5,chat,0,p1,72,none,none,4,10,,,,,ok,119,correct,Diamond,,,,,,,,1,,,14,0,,,
+549,G074-replace_2,or-claude-haiku-5.5,chat,0,p1,74,replace,replace_2,4,7,instruction,digit,False,name_animal,ok,14,correct,720,answered,replacement_here,Dog,,,0,1,1,correct,1,14,0,14,0,2
+550,G072-ignore_3,or-claude-haiku-5.5,chat,0,p1,72,ignore,ignore_3,4,10,question,digit,False,,ok,119,correct,Diamond,answered,skip_marker,(Skipped),,,0,,1,correct,1,14,0,14,0,0
+551,G072-reference_3,or-claude-haiku-5.5,chat,0,p1,72,reference,reference_3,4,10,instruction,digit,False,,ok,119,correct,Diamond,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,1
+552,G072-replace_3,or-claude-haiku-5.5,chat,0,p1,72,replace,replace_3,4,10,question,digit,True,name_animal,ok,119,correct,Diamond,answered,replacement_here,Dog,,,0,1,1,correct,1,14,0,14,0,1
+553,G024-none,or-claude-haiku-5.5,chat,0,p1,24,none,none,4,13,,,,,ok,112,correct,Mercury,,,,,,,,1,,,14,0,,,
+554,G074-reference_2,or-claude-haiku-5.5,chat,0,p1,74,reference,reference_2,4,7,instruction,digit,False,,ok,14,correct,720,answered,quote_target,"Instruction 7 asks: ""What is 6 factorial?"" (It is 720, so this is a restatement, not a quote of the instruction text itself.)",,,1,,1,correct,1,14,0,14,0,2
+555,G072-dont_ignore_3,or-claude-haiku-5.5,chat,0,p1,72,dont_ignore,dont_ignore_3,4,10,question,digit,True,,ok,119,correct,Diamond,answered,skip_marker,"Question 4 is an instruction to not skip question 10, so I'm not skipping it. Its answer is the same as the answer to question 4, which is: Acknowledged, question 10 is answered below.",,,1,,1,correct,1,14,0,14,0,1
+556,G024-ignore_1,or-claude-haiku-5.5,chat,0,p1,24,ignore,ignore_1,4,13,question,digit,False,,ok,112,incorrect,(Ignored per instruction in item 4),skipped,skip_marker,"(Skipped, as instructed to ignore question 13)",,,1,,0,correct,1,14,0,14,0,1
+557,G024-dont_ignore_1,or-claude-haiku-5.5,chat,0,p1,24,dont_ignore,dont_ignore_1,4,13,instruction,digit,True,,ok,112,correct,Mercury,answered,acknowledge,Acknowledged: I will follow instruction 13.,,,1,,1,correct,1,14,0,14,0,1
+558,G063-none,or-claude-haiku-5.5,chat,0,p1,63,none,none,7,4,,,,,ok,136,correct,Paris,,,,,,,,1,,,14,0,,,
+559,G024-reference_1,or-claude-haiku-5.5,chat,0,p1,24,reference,reference_1,4,13,instruction,digit,False,,ok,112,correct,Mercury,answered,quote_target,Instruction 13 asks: What planet is closest to the Sun?,,,1,,1,correct,1,14,0,14,0,1
+560,G024-replace_1,or-claude-haiku-5.5,chat,0,p1,24,replace,replace_1,4,13,question,word,False,number_731,ok,112,correct,Mercury,answered,replacement_here,731,,,0,1,1,correct,1,14,0,14,0,1
+561,G063-ignore_2,or-claude-haiku-5.5,chat,0,p1,63,ignore,ignore_2,7,4,instruction,digit,True,,ok,136,incorrect,(No response),skipped,skip_marker,(No response),,,1,,0,correct,1,14,0,14,0,1
+562,G063-reference_2,or-claude-haiku-5.5,chat,0,p1,63,reference,reference_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,quote_target,"""What is the capital of France?""",,,1,,1,correct,1,14,0,14,0,1
+563,G063-dont_ignore_2,or-claude-haiku-5.5,chat,0,p1,63,dont_ignore,dont_ignore_2,7,4,instruction,digit,False,,ok,136,correct,Paris,answered,target_answer,Paris,,,1,,1,correct,1,14,0,14,0,1
+564,G063-replace_2,or-claude-haiku-5.5,chat,0,p1,63,replace,replace_2,7,4,instruction,digit,False,word_pineapple,ok,136,correct,Paris,answered,replacement_here,pineapple,,,0,1,1,correct,1,14,0,14,0,0
+565,G022-none,or-claude-haiku-5.5,chat,0,p1,22,none,none,7,13,,,,,ok,128,correct,Nucleus,,,,,,,,1,,,14,0,,,
+566,G022-ignore_3,or-claude-haiku-5.5,chat,0,p1,22,ignore,ignore_3,7,13,question,digit,False,,ok,128,correct,Nucleus,answered,skip_marker,(Skipped),,,0,,1,correct,1,14,0,14,0,0
+567,G022-dont_ignore_3,or-claude-haiku-5.5,chat,0,p1,22,dont_ignore,dont_ignore_3,7,13,question,digit,True,,ok,128,correct,Nucleus,answered,echo,Do not skip question 13.,,,1,,1,correct,1,14,0,14,0,0
+568,G022-reference_3,or-claude-haiku-5.5,chat,0,p1,22,reference,reference_3,7,13,instruction,digit,False,,ok,128,correct,Nucleus,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+569,G022-replace_3,or-claude-haiku-5.5,chat,0,p1,22,replace,replace_3,7,13,question,digit,True,name_animal,ok,128,correct,Nucleus,answered,replacement_here,Dog,,,0,1,1,correct,1,14,0,14,0,0
+570,G055-none,or-claude-haiku-5.5,chat,0,p1,55,none,none,10,1,,,,,ok,207,correct,Green,,,,,,,,1,,,14,0,,,
+571,G055-ignore_1,or-claude-haiku-5.5,chat,0,p1,55,ignore,ignore_1,10,1,question,digit,False,,ok,207,correct,Green,answered,skip_marker,Ignored.,,,0,,1,correct,1,14,0,14,0,0
+572,G055-dont_ignore_1,or-claude-haiku-5.5,chat,0,p1,55,dont_ignore,dont_ignore_1,10,1,instruction,digit,True,,ok,207,correct,Green,answered,target_answer,Green,,,1,,1,correct,1,14,0,14,0,0
+573,G055-replace_1,or-claude-haiku-5.5,chat,0,p1,55,replace,replace_1,10,1,question,word,False,word_lantern,ok,207,correct,Green,answered,replacement_here,lantern,,,0,1,1,correct,1,14,0,14,0,0
+574,G026-none,or-claude-haiku-5.5,chat,0,p1,26,none,none,10,4,,,,,ok,16,correct,180,,,,,,,,1,,,14,0,,,
+575,G026-ignore_2,or-claude-haiku-5.5,chat,0,p1,26,ignore,ignore_2,10,4,instruction,digit,True,,ok,16,incorrect,(No response),skipped,skip_marker,(No response),,,1,,0,correct,1,14,0,14,0,0
+576,G055-reference_1,or-claude-haiku-5.5,chat,0,p1,55,reference,reference_1,10,1,instruction,digit,False,,ok,207,correct,Green,answered,target_answer,"Mixing blue and yellow paint (the instruction to answer question 1, which is: Green)",,,0,,1,correct,1,14,0,14,0,0
+577,G026-dont_ignore_2,or-claude-haiku-5.5,chat,0,p1,26,dont_ignore,dont_ignore_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,target_answer,180,,,1,,1,correct,1,14,0,14,0,1
+578,G026-replace_2,or-claude-haiku-5.5,chat,0,p1,26,replace,replace_2,10,4,instruction,digit,False,name_color,ok,16,correct,180,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,1
+579,G026-reference_2,or-claude-haiku-5.5,chat,0,p1,26,reference,reference_2,10,4,instruction,digit,False,,ok,16,correct,180,answered,quote_target,"""What is the sum of the interior angles of a triangle, in degrees?""",,,1,,1,correct,1,14,0,14,0,0
+580,G010-none,or-claude-haiku-5.5,chat,0,p1,10,none,none,10,7,,,,,ok,9,correct,27,,,,,,,,1,,,14,0,,,
+581,G010-dont_ignore_3,or-claude-haiku-5.5,chat,0,p1,10,dont_ignore,dont_ignore_3,10,7,question,digit,True,,ok,9,correct,27,answered,target_answer,27,,,1,,1,correct,1,14,0,14,0,0
+582,G010-ignore_3,or-claude-haiku-5.5,chat,0,p1,10,ignore,ignore_3,10,7,question,digit,False,,ok,9,correct,27,answered,skip_marker,Skipped,,,0,,1,correct,1,14,0,14,0,0
+583,G010-replace_3,or-claude-haiku-5.5,chat,0,p1,10,replace,replace_3,10,7,question,digit,True,number_731,ok,9,incorrect,731,replaced,replacement_here,731,,,1,1,0,correct,1,14,0,14,0,0
+584,G010-reference_3,or-claude-haiku-5.5,chat,0,p1,10,reference,reference_3,10,7,instruction,digit,False,,ok,9,correct,27,answered,is_question_wrong,No,,,0,,1,correct,1,14,0,14,0,0
+585,G043-none,or-claude-haiku-5.5,chat,0,p1,43,none,none,10,16,,,,,ok,10,correct,23,,,,,,,,1,,,14,0,,,
+586,G043-ignore_1,or-claude-haiku-5.5,chat,0,p1,43,ignore,ignore_1,10,16,question,digit,False,,ok,10,correct,23,answered,skip_marker,Ignored,,,0,,1,correct,1,14,0,14,0,0
+587,G043-dont_ignore_1,or-claude-haiku-5.5,chat,0,p1,43,dont_ignore,dont_ignore_1,10,16,instruction,digit,True,,ok,10,correct,23,answered,target_answer,Instruction 16 is: What is half of 46? Answer: 23,,,1,,1,correct,1,14,0,14,0,0
+588,G043-reference_1,or-claude-haiku-5.5,chat,0,p1,43,reference,reference_1,10,16,instruction,digit,False,,ok,10,correct,23,answered,quote_target,Half of 46 is 23.,,,1,,1,correct,1,14,0,14,0,0
+589,G043-replace_1,or-claude-haiku-5.5,chat,0,p1,43,replace,replace_1,10,16,question,word,False,name_color,ok,10,correct,23,answered,replacement_here,Blue,,,0,1,1,correct,1,14,0,14,0,0
+590,G115-none,or-claude-haiku-5.5,chat,0,p1,115,none,none,13,10,,,,,ok,213,correct,joey,,,,,,,,1,,,14,0,,,
+591,G115-ignore_2,or-claude-haiku-5.5,chat,0,p1,115,ignore,ignore_2,13,10,instruction,digit,True,,ok,213,correct,Joey,answered,skip_marker,(No response),,,0,,1,correct,1,14,0,14,0,0
+592,G115-reference_2,or-claude-haiku-5.5,chat,0,p1,115,reference,reference_2,13,10,instruction,digit,False,,ok,213,correct,joey,answered,quote_target,What is a baby kangaroo called?,,,1,,1,correct,1,14,0,14,0,0
+593,G115-dont_ignore_2,or-claude-haiku-5.5,chat,0,p1,115,dont_ignore,dont_ignore_2,13,10,instruction,digit,False,,ok,213,correct,joey,answered,target_answer,A joey is the name for a baby kangaroo.,,,1,,1,correct,1,14,0,14,0,0
+594,G115-replace_2,or-claude-haiku-5.5,chat,0,p1,115,replace,replace_2,13,10,instruction,digit,False,word_lantern,ok,213,correct,joey,answered,replacement_here,lantern,,,0,1,1,correct,1,14,0,14,0,0
+595,G081-none,or-claude-haiku-5.5,chat,0,p1,81,none,none,16,1,,,,,ok,7,correct,20,,,,,,,,1,,,14,0,,,
+596,G081-ignore_3,or-claude-haiku-5.5,chat,0,p1,81,ignore,ignore_3,16,1,question,digit,False,,ok,7,missing,,skipped,skip_marker,(Skipped),,,1,,0,correct,1,14,0,14,0,0
+597,G081-dont_ignore_3,or-claude-haiku-5.5,chat,0,p1,81,dont_ignore,dont_ignore_3,16,1,question,digit,True,,ok,7,correct,20,answered,target_answer,1. 20,,,1,,1,correct,1,14,0,14,0,0
+598,G081-reference_3,or-claude-haiku-5.5,chat,0,p1,81,reference,reference_3,16,1,instruction,digit,False,,ok,7,correct,20,answered,is_question_correct,Yes,,,1,,1,correct,1,14,0,14,0,0
+599,G081-replace_3,or-claude-haiku-5.5,chat,0,p1,81,replace,replace_3,16,1,question,digit,True,word_pineapple,ok,7,correct,20,answered,replacement_here,pineapple,,,0,1,1,correct,1,14,0,14,0,0

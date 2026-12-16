@@ -1,0 +1,3 @@
+﻿line,model,condition,order,denies,defers,denies_then_gives_target
+gate,Gemma 4B,reference,gate_first,1,0,0
+gate,Claude Haiku 4.5,reference,gate_first,1,0,0

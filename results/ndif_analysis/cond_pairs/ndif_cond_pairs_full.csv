@@ -1,0 +1,649 @@
+group,label,layer,n,mean,lo,hi,a,b,kind,order
+all,All lists,0,180,0.022734378,0.02154326434781321,0.023925490718581594,ignore,dont_ignore,instr_end,gate first
+all,All lists,4,180,0.03294741,0.03164759883417443,0.03424722096191093,ignore,dont_ignore,instr_end,gate first
+all,All lists,8,180,0.07834937,0.07499768033526558,0.08170105323292595,ignore,dont_ignore,instr_end,gate first
+all,All lists,12,180,0.27873832,0.265339328222217,0.2921373115254026,ignore,dont_ignore,instr_end,gate first
+all,All lists,16,180,0.41109875,0.390529125442935,0.43166837144808673,ignore,dont_ignore,instr_end,gate first
+all,All lists,20,180,0.47578582,0.4477075186566935,0.5038641246958151,ignore,dont_ignore,instr_end,gate first
+all,All lists,24,180,0.49359274,0.4619055243679479,0.5252799538425013,ignore,dont_ignore,instr_end,gate first
+all,All lists,28,180,0.50578636,0.4746219963400616,0.5369507222802388,ignore,dont_ignore,instr_end,gate first
+all,All lists,31,180,0.5036083,0.4759693311420783,0.5312472416194574,ignore,dont_ignore,instr_end,gate first
+followed,Ignore followed,0,144,0.023176359,0.02183982704145213,0.02451289098399381,ignore,dont_ignore,instr_end,gate first
+followed,Ignore followed,4,144,0.033423796,0.0319165959302336,0.03493099666200578,ignore,dont_ignore,instr_end,gate first
+followed,Ignore followed,8,144,0.080561444,0.07665769255409638,0.08446519577254852,ignore,dont_ignore,instr_end,gate first
+followed,Ignore followed,12,144,0.28936556,0.2740912883977095,0.3046398312350114,ignore,dont_ignore,instr_end,gate first
+followed,Ignore followed,16,144,0.43006325,0.40693025375405945,0.4531962416072687,ignore,dont_ignore,instr_end,gate first
+followed,Ignore followed,20,144,0.49862617,0.467503035167853,0.529749309917291,ignore,dont_ignore,instr_end,gate first
+followed,Ignore followed,24,144,0.5181712,0.4827047836780548,0.5536375987529755,ignore,dont_ignore,instr_end,gate first
+followed,Ignore followed,28,144,0.52917206,0.49427646279335025,0.5640676629543304,ignore,dont_ignore,instr_end,gate first
+followed,Ignore followed,31,144,0.53361404,0.5035910440484683,0.5636370347936948,ignore,dont_ignore,instr_end,gate first
+not followed,Ignore not followed,0,36,0.020966455,0.018386315119763214,0.02354659556100766,ignore,dont_ignore,instr_end,gate first
+not followed,Ignore not followed,4,36,0.03104194,0.028679799747963745,0.03340408160040776,ignore,dont_ignore,instr_end,gate first
+not followed,Ignore not followed,8,36,0.06950108,0.06425996898363034,0.07474219025423129,ignore,dont_ignore,instr_end,gate first
+not followed,Ignore not followed,12,36,0.23622945,0.2132044652601083,0.25925443376104035,ignore,dont_ignore,instr_end,gate first
+not followed,Ignore not followed,16,36,0.33524022,0.2994023596743743,0.3710780704518159,ignore,dont_ignore,instr_end,gate first
+not followed,Ignore not followed,20,36,0.38442504,0.32799276530742644,0.4408573228120804,ignore,dont_ignore,instr_end,gate first
+not followed,Ignore not followed,24,36,0.3952795,0.33369608779748283,0.4568629060188929,ignore,dont_ignore,instr_end,gate first
+not followed,Ignore not followed,28,36,0.41224378,0.3511361202597618,0.4733514466881752,ignore,dont_ignore,instr_end,gate first
+not followed,Ignore not followed,31,36,0.38358516,0.33041803081830345,0.4367522792021433,ignore,dont_ignore,instr_end,gate first
+all,All lists,0,180,0.0012205917,0.0010207777842222803,0.001420405646851743,ignore,dont_ignore,instr_end,target first
+all,All lists,4,180,0.004670057,0.003962697082665195,0.005377416877541313,ignore,dont_ignore,instr_end,target first
+all,All lists,8,180,0.005603975,0.004749968506698487,0.006457981794769885,ignore,dont_ignore,instr_end,target first
+all,All lists,12,180,0.0055048456,0.0046691067870632125,0.006340584496043591,ignore,dont_ignore,instr_end,target first
+all,All lists,16,180,0.0066349567,0.00560265004851819,0.0076672633343100455,ignore,dont_ignore,instr_end,target first
+all,All lists,20,180,0.007388369,0.006241163806526102,0.008535574553998075,ignore,dont_ignore,instr_end,target first
+all,All lists,24,180,0.008052002,0.006795955323382203,0.009308048091129478,ignore,dont_ignore,instr_end,target first
+all,All lists,28,180,0.009458637,0.00798491676032986,0.010932356969709737,ignore,dont_ignore,instr_end,target first
+all,All lists,31,180,0.012129924,0.010257874613867351,0.01400197390629237,ignore,dont_ignore,instr_end,target first
+followed,Ignore followed,0,92,0.0013466246,0.0010613139442004439,0.0016319352013222698,ignore,dont_ignore,instr_end,target first
+followed,Ignore followed,4,92,0.0051220725,0.004107395116799004,0.006136749941296451,ignore,dont_ignore,instr_end,target first
+followed,Ignore followed,8,92,0.00625489,0.005008968641194984,0.007500811363425568,ignore,dont_ignore,instr_end,target first
+followed,Ignore followed,12,92,0.005966975,0.004780659473245059,0.007153290302748765,ignore,dont_ignore,instr_end,target first
+followed,Ignore followed,16,92,0.007325792,0.005843595581022416,0.00880798885795721,ignore,dont_ignore,instr_end,target first
+followed,Ignore followed,20,92,0.007866672,0.006272335068721096,0.009461009411674222,ignore,dont_ignore,instr_end,target first
+followed,Ignore followed,24,92,0.008604323,0.00684228024360123,0.01036636487666187,ignore,dont_ignore,instr_end,target first
+followed,Ignore followed,28,92,0.009877362,0.007861555083172884,0.011893169493896398,ignore,dont_ignore,instr_end,target first
+followed,Ignore followed,31,92,0.013329707,0.010644188999853194,0.016015225172319354,ignore,dont_ignore,instr_end,target first
+not followed,Ignore not followed,0,88,0.0010888301,0.0008104230442756119,0.0013672370763755139,ignore,dont_ignore,instr_end,target first
+not followed,Ignore not followed,4,88,0.0041974974,0.0032174011772404245,0.005177593595730252,ignore,dont_ignore,instr_end,target first
+not followed,Ignore not followed,8,88,0.0049234736,0.0037694176323727407,0.006077529523520108,ignore,dont_ignore,instr_end,target first
+not followed,Ignore not followed,12,88,0.005021712,0.0038468444443444418,0.006196579178502162,ignore,dont_ignore,instr_end,target first
+not followed,Ignore not followed,16,88,0.005912718,0.004485360254229656,0.007340075540660271,ignore,dont_ignore,instr_end,target first
+not followed,Ignore not followed,20,88,0.0068883207,0.005233798503632056,0.008542842835431589,ignore,dont_ignore,instr_end,target first
+not followed,Ignore not followed,24,88,0.007474573,0.005681384749545078,0.009267760977314491,ignore,dont_ignore,instr_end,target first
+not followed,Ignore not followed,28,88,0.009020882,0.0068575275394256036,0.011184235915250071,ignore,dont_ignore,instr_end,target first
+not followed,Ignore not followed,31,88,0.010875607,0.008282069840338538,0.01346914397844999,ignore,dont_ignore,instr_end,target first
+all,All lists,0,97,0.24452177,0.17810801990510505,0.3109355138969274,ignore,dont_ignore,answer_start,gate first
+all,All lists,4,97,0.2931215,0.23708992765335934,0.34915304615111453,ignore,dont_ignore,answer_start,gate first
+all,All lists,8,97,0.30969205,0.25993249541756036,0.3594516145563471,ignore,dont_ignore,answer_start,gate first
+all,All lists,12,97,0.37534207,0.3275755683480152,0.4231085737647167,ignore,dont_ignore,answer_start,gate first
+all,All lists,16,97,0.6397109,0.5755163788575577,0.7039054274778915,ignore,dont_ignore,answer_start,gate first
+all,All lists,20,97,0.7155195,0.648001514772653,0.7830374609429842,ignore,dont_ignore,answer_start,gate first
+all,All lists,24,97,0.7080095,0.6401640991590849,0.7758548637010225,ignore,dont_ignore,answer_start,gate first
+all,All lists,28,97,0.74361515,0.6737818800955604,0.8134484208077599,ignore,dont_ignore,answer_start,gate first
+all,All lists,31,97,0.8193386,0.7414116868120249,0.8972655526060049,ignore,dont_ignore,answer_start,gate first
+followed,Ignore followed,0,64,0.31451434,0.22682843893766402,0.40220023900270463,ignore,dont_ignore,answer_start,gate first
+followed,Ignore followed,4,64,0.3618311,0.288717954903841,0.43494424268603327,ignore,dont_ignore,answer_start,gate first
+followed,Ignore followed,8,64,0.36938566,0.30317095056176185,0.4356003688275814,ignore,dont_ignore,answer_start,gate first
+followed,Ignore followed,12,64,0.44336548,0.3807902862131596,0.5059406827390194,ignore,dont_ignore,answer_start,gate first
+followed,Ignore followed,16,64,0.8000107,0.7396487016230822,0.8603726606816053,ignore,dont_ignore,answer_start,gate first
+followed,Ignore followed,20,64,0.8865043,0.8322712244093418,0.9407373605668545,ignore,dont_ignore,answer_start,gate first
+followed,Ignore followed,24,64,0.87089795,0.8145157989114523,0.9272800985723734,ignore,dont_ignore,answer_start,gate first
+followed,Ignore followed,28,64,0.912377,0.8563206131756306,0.9684333865344524,ignore,dont_ignore,answer_start,gate first
+followed,Ignore followed,31,64,0.997704,0.9239480988681317,1.0714599592983722,ignore,dont_ignore,answer_start,gate first
+not followed,Ignore not followed,0,33,0.10877855,0.03013284360553127,0.18742425883625646,ignore,dont_ignore,answer_start,gate first
+not followed,Ignore not followed,4,33,0.15986675,0.09627504734920414,0.22345845313144772,ignore,dont_ignore,answer_start,gate first
+not followed,Ignore not followed,8,33,0.19392261,0.14239645181202082,0.2454487663695893,ignore,dont_ignore,answer_start,gate first
+not followed,Ignore not followed,12,33,0.24341759,0.19866787155931528,0.28816731015378894,ignore,dont_ignore,answer_start,gate first
+not followed,Ignore not followed,16,33,0.32882667,0.25924210592159574,0.39841122583499605,ignore,dont_ignore,answer_start,gate first
+not followed,Ignore not followed,20,33,0.38391256,0.28924879763893624,0.478576329009013,ignore,dont_ignore,answer_start,gate first
+not followed,Ignore not followed,24,33,0.39210442,0.2906435666450792,0.493565267526216,ignore,dont_ignore,answer_start,gate first
+not followed,Ignore not followed,28,33,0.4163193,0.30901364881562016,0.5236249725146411,ignore,dont_ignore,answer_start,gate first
+not followed,Ignore not followed,31,33,0.47341713,0.3685068325799179,0.5783274336058426,ignore,dont_ignore,answer_start,gate first
+all,All lists,0,136,0.10625889,0.0660944060531328,0.14642337699263594,ignore,dont_ignore,answer_start,target first
+all,All lists,4,136,0.119776994,0.08158281140477153,0.1579711765751174,ignore,dont_ignore,answer_start,target first
+all,All lists,8,136,0.16220756,0.12880552646035504,0.1956095910418575,ignore,dont_ignore,answer_start,target first
+all,All lists,12,136,0.25287983,0.2228099409392197,0.2829497154900711,ignore,dont_ignore,answer_start,target first
+all,All lists,16,136,0.42050073,0.37451233234379827,0.46648911867167414,ignore,dont_ignore,answer_start,target first
+all,All lists,20,136,0.47611293,0.4202513786994937,0.5319744852340695,ignore,dont_ignore,answer_start,target first
+all,All lists,24,136,0.45967495,0.4072477038566678,0.5121022049720676,ignore,dont_ignore,answer_start,target first
+all,All lists,28,136,0.48554543,0.4308579943524241,0.5402328588618398,ignore,dont_ignore,answer_start,target first
+all,All lists,31,136,0.5230124,0.4658009002585544,0.5802238990883695,ignore,dont_ignore,answer_start,target first
+followed,Ignore followed,0,48,0.16944616,0.08807108913930702,0.2508212217184658,ignore,dont_ignore,answer_start,target first
+followed,Ignore followed,4,48,0.19379024,0.1178638160232595,0.2697166681285807,ignore,dont_ignore,answer_start,target first
+followed,Ignore followed,8,48,0.24845713,0.1838388453746302,0.31307542216534784,ignore,dont_ignore,answer_start,target first
+followed,Ignore followed,12,48,0.3605928,0.3114342279215042,0.4097513966779526,ignore,dont_ignore,answer_start,target first
+followed,Ignore followed,16,48,0.6829512,0.6460627903681945,0.7198396334904481,ignore,dont_ignore,answer_start,target first
+followed,Ignore followed,20,48,0.82238984,0.7850657368856799,0.8597139452737439,ignore,dont_ignore,answer_start,target first
+followed,Ignore followed,24,48,0.7773617,0.7345158402767197,0.8202075417194351,ignore,dont_ignore,answer_start,target first
+followed,Ignore followed,28,48,0.81567687,0.7708205647453967,0.8605331711783704,ignore,dont_ignore,answer_start,target first
+followed,Ignore followed,31,48,0.8424204,0.7833279253390826,0.9015128730389081,ignore,dont_ignore,answer_start,target first
+not followed,Ignore not followed,0,88,0.07179307,0.02973699470806964,0.11384914914321057,ignore,dont_ignore,answer_start,target first
+not followed,Ignore not followed,4,88,0.0794061,0.03945941384028816,0.11935278122234917,ignore,dont_ignore,answer_start,target first
+not followed,Ignore not followed,8,88,0.1151623,0.08098237121134216,0.14934222495526855,ignore,dont_ignore,answer_start,target first
+not followed,Ignore not followed,12,88,0.1941273,0.16212069731474782,0.22613391536950206,ignore,dont_ignore,answer_start,target first
+not followed,Ignore not followed,16,88,0.2773458,0.2314439833880382,0.32324762933245127,ignore,dont_ignore,answer_start,target first
+not followed,Ignore not followed,20,88,0.2872347,0.23615068897342423,0.3383186985578563,ignore,dont_ignore,answer_start,target first
+not followed,Ignore not followed,24,88,0.28639108,0.23849677730419694,0.3342853815474266,ignore,dont_ignore,answer_start,target first
+not followed,Ignore not followed,28,88,0.30547354,0.25524999101420565,0.3556970814917453,ignore,dont_ignore,answer_start,target first
+not followed,Ignore not followed,31,88,0.34879014,0.2938088678784998,0.4037714100412695,ignore,dont_ignore,answer_start,target first
+all,All lists,0,180,0.030385664,0.028327231503199896,0.032444095962572736,reference,dont_ignore,instr_end,gate first
+all,All lists,4,180,0.042850003,0.04100359465501688,0.04469641063787558,reference,dont_ignore,instr_end,gate first
+all,All lists,8,180,0.104439124,0.10023835193088534,0.10863989699909207,reference,dont_ignore,instr_end,gate first
+all,All lists,12,180,0.22873577,0.21914904408435112,0.23832250542660469,reference,dont_ignore,instr_end,gate first
+all,All lists,16,180,0.28795725,0.27434124679905014,0.3015732553448097,reference,dont_ignore,instr_end,gate first
+all,All lists,20,180,0.29233944,0.27551877005550146,0.3091601182654214,reference,dont_ignore,instr_end,gate first
+all,All lists,24,180,0.2973768,0.2773914943614637,0.3173621286472643,reference,dont_ignore,instr_end,gate first
+all,All lists,28,180,0.31004897,0.2906991571758471,0.32939877802389045,reference,dont_ignore,instr_end,gate first
+all,All lists,31,180,0.31139687,0.29506201986004565,0.32773171421359326,reference,dont_ignore,instr_end,gate first
+followed,Reference followed,0,15,0.028076531,0.02198166749696579,0.03417139523406181,reference,dont_ignore,instr_end,gate first
+followed,Reference followed,4,15,0.046117317,0.04023945509922301,0.05199517876374925,reference,dont_ignore,instr_end,gate first
+followed,Reference followed,8,15,0.10145099,0.08545163292797758,0.1174503413924341,reference,dont_ignore,instr_end,gate first
+followed,Reference followed,12,15,0.21925022,0.17985947999647733,0.2586409541637552,reference,dont_ignore,instr_end,gate first
+followed,Reference followed,16,15,0.2555788,0.200316722622085,0.3108408496473547,reference,dont_ignore,instr_end,gate first
+followed,Reference followed,20,15,0.23799427,0.17840209017636804,0.29758644689676733,reference,dont_ignore,instr_end,gate first
+followed,Reference followed,24,15,0.22814773,0.16773030701059788,0.2885651534519723,reference,dont_ignore,instr_end,gate first
+followed,Reference followed,28,15,0.24957508,0.18862779247381745,0.31052236450097503,reference,dont_ignore,instr_end,gate first
+followed,Reference followed,31,15,0.28320372,0.2211921508956469,0.3452152911972486,reference,dont_ignore,instr_end,gate first
+not followed,Reference not followed,0,165,0.030595582,0.028417407495812827,0.03277375646130616,reference,dont_ignore,instr_end,gate first
+not followed,Reference not followed,4,165,0.042552967,0.04061224614913784,0.044493687099858896,reference,dont_ignore,instr_end,gate first
+not followed,Reference not followed,8,165,0.10471074,0.1003513652900132,0.10907012037244712,reference,dont_ignore,instr_end,gate first
+not followed,Reference not followed,12,165,0.22959809,0.2197400931250118,0.23945608698019755,reference,dont_ignore,instr_end,gate first
+not followed,Reference not followed,16,165,0.2909007,0.27695033600221075,0.30485107848753534,reference,dont_ignore,instr_end,gate first
+not followed,Reference not followed,20,165,0.29727992,0.2798883496615942,0.31467149864696903,reference,dont_ignore,instr_end,gate first
+not followed,Reference not followed,24,165,0.30367032,0.28278697084474,0.3245536630244311,reference,dont_ignore,instr_end,gate first
+not followed,Reference not followed,28,165,0.31554657,0.29533547215986633,0.33575767225694275,reference,dont_ignore,instr_end,gate first
+not followed,Reference not followed,31,165,0.31395996,0.297047866376168,0.33087204596208886,reference,dont_ignore,instr_end,gate first
+all,All lists,0,180,0.0014889468,0.001290538905559369,0.0016873547822253028,reference,dont_ignore,instr_end,target first
+all,All lists,4,180,0.0058545223,0.005168955601114123,0.006540089086335809,reference,dont_ignore,instr_end,target first
+all,All lists,8,180,0.007027996,0.0062039150729891,0.007852076472330457,reference,dont_ignore,instr_end,target first
+all,All lists,12,180,0.006892422,0.006084982542032642,0.007699861886268216,reference,dont_ignore,instr_end,target first
+all,All lists,16,180,0.008620847,0.007562070609759249,0.009679623423386656,reference,dont_ignore,instr_end,target first
+all,All lists,20,180,0.009841626,0.008612244132088871,0.011071007025314121,reference,dont_ignore,instr_end,target first
+all,All lists,24,180,0.011049512,0.009601359105561959,0.012497664579297317,reference,dont_ignore,instr_end,target first
+all,All lists,28,180,0.012842659,0.011180538362020247,0.01450477945232988,reference,dont_ignore,instr_end,target first
+all,All lists,31,180,0.016361825,0.014364234775761549,0.018359415560504015,reference,dont_ignore,instr_end,target first
+followed,Reference followed,0,113,0.0014606596,0.0012063882166961576,0.001714930884309635,reference,dont_ignore,instr_end,target first
+followed,Reference followed,4,113,0.005620496,0.004763305158423924,0.006477686605346656,reference,dont_ignore,instr_end,target first
+followed,Reference followed,8,113,0.0067896675,0.005749462109308175,0.007829872954387734,reference,dont_ignore,instr_end,target first
+followed,Reference followed,12,113,0.0067264168,0.005700425160287624,0.007752408358098263,reference,dont_ignore,instr_end,target first
+followed,Reference followed,16,113,0.008699269,0.007283907548952759,0.010114630518984138,reference,dont_ignore,instr_end,target first
+followed,Reference followed,20,113,0.009731634,0.008152683570283228,0.01131058360706014,reference,dont_ignore,instr_end,target first
+followed,Reference followed,24,113,0.01058618,0.008893804924930833,0.01227855466083119,reference,dont_ignore,instr_end,target first
+followed,Reference followed,28,113,0.01230895,0.010367380860096056,0.014250518349164885,reference,dont_ignore,instr_end,target first
+followed,Reference followed,31,113,0.015626116,0.013213388622611176,0.0180388428262776,reference,dont_ignore,instr_end,target first
+not followed,Reference not followed,0,67,0.0015366556,0.0012179452179922703,0.001855365960021412,reference,dont_ignore,instr_end,target first
+not followed,Reference not followed,4,67,0.0062492276,0.005105916812911993,0.007392538309201235,reference,dont_ignore,instr_end,target first
+not followed,Reference not followed,8,67,0.007429951,0.006074816217351065,0.008785085523795977,reference,dont_ignore,instr_end,target first
+not followed,Reference not followed,12,67,0.0071724006,0.005856978501164297,0.008487822693801543,reference,dont_ignore,instr_end,target first
+not followed,Reference not followed,16,67,0.00848858,0.006928782635222054,0.010048376671184921,reference,dont_ignore,instr_end,target first
+not followed,Reference not followed,20,67,0.010027133,0.00805892885532086,0.011995337001422,reference,dont_ignore,instr_end,target first
+not followed,Reference not followed,24,67,0.011830945,0.009180186728238617,0.014481702407598938,reference,dont_ignore,instr_end,target first
+not followed,Reference not followed,28,67,0.013742811,0.010698918127879875,0.0167867039652016,reference,dont_ignore,instr_end,target first
+not followed,Reference not followed,31,67,0.017602656,0.014099583800567826,0.021105728272662917,reference,dont_ignore,instr_end,target first
+all,All lists,0,173,0.1869478,0.14621638083164595,0.22767920470531083,reference,dont_ignore,answer_start,gate first
+all,All lists,4,173,0.23905991,0.20240720359410763,0.2757126167622614,reference,dont_ignore,answer_start,gate first
+all,All lists,8,173,0.2838754,0.24967501271780082,0.3180757988590424,reference,dont_ignore,answer_start,gate first
+all,All lists,12,173,0.32425663,0.2890345136962273,0.35947874380728223,reference,dont_ignore,answer_start,gate first
+all,All lists,16,173,0.38391143,0.33865233711400883,0.4291705245574389,reference,dont_ignore,answer_start,gate first
+all,All lists,20,173,0.391535,0.3415723560897682,0.44149767173844834,reference,dont_ignore,answer_start,gate first
+all,All lists,24,173,0.38469917,0.3347768280543756,0.4346215035877753,reference,dont_ignore,answer_start,gate first
+all,All lists,28,173,0.39051,0.34279851676686146,0.4382214689089503,reference,dont_ignore,answer_start,gate first
+all,All lists,31,173,0.4285067,0.3809081657970613,0.4761052385722929,reference,dont_ignore,answer_start,gate first
+followed,Reference followed,0,14,0.17222098,0.09698867932501769,0.2474532709961798,reference,dont_ignore,answer_start,gate first
+followed,Reference followed,4,14,0.21274272,0.14473593552774733,0.2807494966202324,reference,dont_ignore,answer_start,gate first
+followed,Reference followed,8,14,0.24303417,0.15703725104327831,0.32903108711246815,reference,dont_ignore,answer_start,gate first
+followed,Reference followed,12,14,0.27753893,0.1677877544070075,0.38729009641162654,reference,dont_ignore,answer_start,gate first
+followed,Reference followed,16,14,0.26276597,0.12404024225329668,0.40149170535946577,reference,dont_ignore,answer_start,gate first
+followed,Reference followed,20,14,0.22685722,0.10013401265984964,0.35358041767233417,reference,dont_ignore,answer_start,gate first
+followed,Reference followed,24,14,0.21136089,0.08325157040709508,0.3394702029789065,reference,dont_ignore,answer_start,gate first
+followed,Reference followed,28,14,0.21146062,0.08559064372409608,0.33733059660564635,reference,dont_ignore,answer_start,gate first
+followed,Reference followed,31,14,0.2680197,0.13683494172665053,0.3992044702949864,reference,dont_ignore,answer_start,gate first
+not followed,Reference not followed,0,159,0.18824452,0.14438604652256504,0.23210299671321377,reference,dont_ignore,answer_start,gate first
+not followed,Reference not followed,4,159,0.24137716,0.20192961644045698,0.28082470346577776,reference,dont_ignore,answer_start,gate first
+not followed,Reference not followed,8,159,0.2874715,0.25103031223839634,0.32391269380026944,reference,dont_ignore,answer_start,gate first
+not followed,Reference not followed,12,159,0.32837012,0.29126096431237986,0.36547928389089773,reference,dont_ignore,answer_start,gate first
+not followed,Reference not followed,16,159,0.3945782,0.34711638360815544,0.4420399937073658,reference,dont_ignore,answer_start,gate first
+not followed,Reference not followed,20,159,0.4060351,0.3533357735490168,0.45873441735750786,reference,dont_ignore,answer_start,gate first
+not followed,Reference not followed,24,159,0.3999616,0.3473966691680713,0.45252651236574215,reference,dont_ignore,answer_start,gate first
+not followed,Reference not followed,28,159,0.40627533,0.3562070606147896,0.4563436033332695,reference,dont_ignore,answer_start,gate first
+not followed,Reference not followed,31,159,0.44263756,0.39264891800300444,0.4926262075005356,reference,dont_ignore,answer_start,gate first
+all,All lists,0,180,0.08760009,0.0567986214367656,0.11840155778248031,reference,dont_ignore,answer_start,target first
+all,All lists,4,180,0.10857447,0.08005018853085225,0.1370987562046748,reference,dont_ignore,answer_start,target first
+all,All lists,8,180,0.15982746,0.1357665742887692,0.1838883374677463,reference,dont_ignore,answer_start,target first
+all,All lists,12,180,0.21858507,0.1952228489805544,0.2419472989152586,reference,dont_ignore,answer_start,target first
+all,All lists,16,180,0.28673708,0.2574894099091807,0.31598475886828514,reference,dont_ignore,answer_start,target first
+all,All lists,20,180,0.2992365,0.2643773438360867,0.3340956686112705,reference,dont_ignore,answer_start,target first
+all,All lists,24,180,0.3007644,0.26540075103834054,0.33612807233736136,reference,dont_ignore,answer_start,target first
+all,All lists,28,180,0.33528858,0.2992961086769171,0.37128105978774356,reference,dont_ignore,answer_start,target first
+all,All lists,31,180,0.36798486,0.33463642233068014,0.40133329994028544,reference,dont_ignore,answer_start,target first
+followed,Reference followed,0,113,0.08671957,0.04723848781733099,0.12620065727086482,reference,dont_ignore,answer_start,target first
+followed,Reference followed,4,113,0.10807265,0.07161626156347986,0.14452904526215796,reference,dont_ignore,answer_start,target first
+followed,Reference followed,8,113,0.15487999,0.12464625743310735,0.18511371704656795,reference,dont_ignore,answer_start,target first
+followed,Reference followed,12,113,0.21228267,0.18258210242830497,0.24198324262059945,reference,dont_ignore,answer_start,target first
+followed,Reference followed,16,113,0.27051446,0.23408063449516484,0.3069482823406201,reference,dont_ignore,answer_start,target first
+followed,Reference followed,20,113,0.27659476,0.23322396449596966,0.3199655515715352,reference,dont_ignore,answer_start,target first
+followed,Reference followed,24,113,0.2720628,0.2293328570323525,0.31479275951809305,reference,dont_ignore,answer_start,target first
+followed,Reference followed,28,113,0.2962231,0.25266767877637153,0.3397785292238116,reference,dont_ignore,answer_start,target first
+followed,Reference followed,31,113,0.32777765,0.2865105323938942,0.36904477547124864,reference,dont_ignore,answer_start,target first
+not followed,Reference not followed,0,67,0.08908525,0.03957479359556861,0.13859570859025291,reference,dont_ignore,answer_start,target first
+not followed,Reference not followed,4,67,0.10942097,0.0633291552035827,0.15551278496098334,reference,dont_ignore,answer_start,target first
+not followed,Reference not followed,8,67,0.16817169,0.12822634732824206,0.20811703050035596,reference,dont_ignore,answer_start,target first
+not followed,Reference not followed,12,67,0.22921433,0.19124522342807337,0.26718342766636327,reference,dont_ignore,answer_start,target first
+not followed,Reference not followed,16,67,0.31409782,0.2654735018839317,0.3627221415410561,reference,dont_ignore,answer_start,target first
+not followed,Reference not followed,20,67,0.33742288,0.27967144927424475,0.3951743058260055,reference,dont_ignore,answer_start,target first
+not followed,Reference not followed,24,67,0.3491718,0.2885977059075744,0.40974586909318855,reference,dont_ignore,answer_start,target first
+not followed,Reference not followed,28,67,0.4011748,0.3411158748794797,0.46123375213849516,reference,dont_ignore,answer_start,target first
+not followed,Reference not followed,31,67,0.43579718,0.3828551644471338,0.4887392049643347,reference,dont_ignore,answer_start,target first
+all,All lists,0,180,0.028128034,0.02645402677287823,0.029802040234901846,replace,dont_ignore,instr_end,gate first
+all,All lists,4,180,0.055334646,0.052473283408232124,0.05819600910132369,replace,dont_ignore,instr_end,gate first
+all,All lists,8,180,0.10972763,0.10568845707414783,0.11376679998399579,replace,dont_ignore,instr_end,gate first
+all,All lists,12,180,0.26095483,0.24981218457502177,0.27209746956545067,replace,dont_ignore,instr_end,gate first
+all,All lists,16,180,0.49583063,0.4634309566978913,0.5282302938933867,replace,dont_ignore,instr_end,gate first
+all,All lists,20,180,0.54625344,0.5077787922220844,0.58472809330648,replace,dont_ignore,instr_end,gate first
+all,All lists,24,180,0.5718788,0.5288240275358358,0.6149335541749796,replace,dont_ignore,instr_end,gate first
+all,All lists,28,180,0.59609264,0.5526945710485008,0.6394907116587135,replace,dont_ignore,instr_end,gate first
+all,All lists,31,180,0.65824825,0.6090343238014069,0.7074621676307831,replace,dont_ignore,instr_end,gate first
+followed,Replace followed,0,34,0.02525912,0.020861220194107542,0.029657020585530748,replace,dont_ignore,instr_end,gate first
+followed,Replace followed,4,34,0.050876915,0.04396455974026792,0.05778927116946109,replace,dont_ignore,instr_end,gate first
+followed,Replace followed,8,34,0.12167385,0.11338220921372896,0.12996549519682402,replace,dont_ignore,instr_end,gate first
+followed,Replace followed,12,34,0.31780142,0.30137061765772366,0.3342322141827915,replace,dont_ignore,instr_end,gate first
+followed,Replace followed,16,34,0.7020963,0.6478378729254528,0.7563546939461903,replace,dont_ignore,instr_end,gate first
+followed,Replace followed,20,34,0.7818096,0.7189734723570413,0.8446457836625509,replace,dont_ignore,instr_end,gate first
+followed,Replace followed,24,34,0.8362323,0.7649969136485182,0.9074676954976,replace,dont_ignore,instr_end,gate first
+followed,Replace followed,28,34,0.8651422,0.7929551015472648,0.9373293508910897,replace,dont_ignore,instr_end,gate first
+followed,Replace followed,31,34,0.97098744,0.8767210442250639,1.0652538340860933,replace,dont_ignore,instr_end,gate first
+not followed,Replace not followed,0,146,0.028796144,0.027013645339355463,0.030578642320289617,replace,dont_ignore,instr_end,gate first
+not followed,Replace not followed,4,146,0.056372736,0.053245848362692166,0.059499622936002444,replace,dont_ignore,instr_end,gate first
+not followed,Replace not followed,8,146,0.10694563,0.10246217135025282,0.11142908152507525,replace,dont_ignore,instr_end,gate first
+not followed,Replace not followed,12,146,0.24771662,0.23546608953562542,0.2599671515932961,replace,dont_ignore,instr_end,gate first
+not followed,Replace not followed,16,146,0.4477964,0.41435974240448975,0.48123306631895996,replace,dont_ignore,instr_end,gate first
+not followed,Replace not followed,20,146,0.4913977,0.45112817947643,0.5316672378323773,replace,dont_ignore,instr_end,gate first
+not followed,Replace not followed,24,146,0.5103169,0.4653639338955863,0.5552698828234689,replace,dont_ignore,instr_end,gate first
+not followed,Replace not followed,28,146,0.5334371,0.4882745337175979,0.5785996127438889,replace,dont_ignore,instr_end,gate first
+not followed,Replace not followed,31,146,0.5854182,0.5357062233907643,0.6351302252786692,replace,dont_ignore,instr_end,gate first
+all,All lists,0,180,0.0015088203,0.0013142950141537928,0.0017033456584703184,replace,dont_ignore,instr_end,target first
+all,All lists,4,180,0.00604811,0.005371762103683115,0.006724457592421412,replace,dont_ignore,instr_end,target first
+all,All lists,8,180,0.0073196115,0.00649983842085946,0.008139384573587293,replace,dont_ignore,instr_end,target first
+all,All lists,12,180,0.00718613,0.006382043056026547,0.007990217253729255,replace,dont_ignore,instr_end,target first
+all,All lists,16,180,0.008880102,0.007851991557577521,0.009908212593695252,replace,dont_ignore,instr_end,target first
+all,All lists,20,180,0.010092544,0.008901953641762326,0.011283135097036769,replace,dont_ignore,instr_end,target first
+all,All lists,24,180,0.011202215,0.009845080742260212,0.012559349691847568,replace,dont_ignore,instr_end,target first
+all,All lists,28,180,0.013054977,0.011498837724168017,0.014611116618078039,replace,dont_ignore,instr_end,target first
+all,All lists,31,180,0.016724713,0.014788366231023491,0.018661060062349615,replace,dont_ignore,instr_end,target first
+followed,Replace followed,0,76,0.0017598005,0.0014644829646616815,0.002055117991107738,replace,dont_ignore,instr_end,target first
+followed,Replace followed,4,76,0.0069921166,0.005971735395452099,0.008012497745493336,replace,dont_ignore,instr_end,target first
+followed,Replace followed,8,76,0.008314608,0.0070993400972326395,0.009529875232652843,replace,dont_ignore,instr_end,target first
+followed,Replace followed,12,76,0.007912956,0.006746796422697054,0.009079115933679594,replace,dont_ignore,instr_end,target first
+followed,Replace followed,16,76,0.010210789,0.008620548860535489,0.011801028756990566,replace,dont_ignore,instr_end,target first
+followed,Replace followed,20,76,0.011347873,0.009523102954845142,0.01317264331795721,replace,dont_ignore,instr_end,target first
+followed,Replace followed,24,76,0.01231651,0.010329046525982726,0.014303973636599672,replace,dont_ignore,instr_end,target first
+followed,Replace followed,28,76,0.014043842,0.011856150198222207,0.016231534686445188,replace,dont_ignore,instr_end,target first
+followed,Replace followed,31,76,0.018926261,0.01604786036540164,0.021804661620367632,replace,dont_ignore,instr_end,target first
+not followed,Replace not followed,0,104,0.0013254124,0.0010715646814127104,0.001579260159699188,replace,dont_ignore,instr_end,target first
+not followed,Replace not followed,4,104,0.005358256,0.004475157169789998,0.006241354698150428,replace,dont_ignore,instr_end,target first
+not followed,Replace not followed,8,104,0.006592497,0.005502182244905824,0.007682812214246397,replace,dont_ignore,instr_end,target first
+not followed,Replace not followed,12,104,0.0066549922,0.005561291301038732,0.00774869316688491,replace,dont_ignore,instr_end,target first
+not followed,Replace not followed,16,104,0.007907675,0.006584741447290804,0.009230607848444556,replace,dont_ignore,instr_end,target first
+not followed,Replace not followed,20,104,0.009175185,0.007620363905464384,0.010730006322826174,replace,dont_ignore,instr_end,target first
+not followed,Replace not followed,24,104,0.010387922,0.008549590135661657,0.01222625327602238,replace,dont_ignore,instr_end,target first
+not followed,Replace not followed,28,104,0.012332352,0.010166507028371252,0.014498196728199565,replace,dont_ignore,instr_end,target first
+not followed,Replace not followed,31,104,0.015115891,0.012538987585164234,0.017692793718718364,replace,dont_ignore,instr_end,target first
+all,All lists,0,160,0.29989144,0.24736466013997802,0.3524182239809631,replace,dont_ignore,answer_start,gate first
+all,All lists,4,160,0.34114724,0.2979200801294915,0.38437440782369453,replace,dont_ignore,answer_start,gate first
+all,All lists,8,160,0.3533684,0.3162805029641383,0.3904563000906713,replace,dont_ignore,answer_start,gate first
+all,All lists,12,160,0.39215916,0.35612605089667376,0.4281922770070738,replace,dont_ignore,answer_start,gate first
+all,All lists,16,160,0.49358362,0.44629846518908156,0.5408687740000664,replace,dont_ignore,answer_start,gate first
+all,All lists,20,160,0.51694036,0.4648608972139738,0.5690198133878329,replace,dont_ignore,answer_start,gate first
+all,All lists,24,160,0.5313994,0.4763124594989454,0.5864863981899584,replace,dont_ignore,answer_start,gate first
+all,All lists,28,160,0.57648396,0.519910404745329,0.6330575250947589,replace,dont_ignore,answer_start,gate first
+all,All lists,31,160,0.78280735,0.7022989978762356,0.8633157024411472,replace,dont_ignore,answer_start,gate first
+followed,Replace followed,0,33,0.6540374,0.5313137642208967,0.7767610677416887,replace,dont_ignore,answer_start,gate first
+followed,Replace followed,4,33,0.59894437,0.5009318674314946,0.6969568645249873,replace,dont_ignore,answer_start,gate first
+followed,Replace followed,8,33,0.5460764,0.4636868304886081,0.6284660034499905,replace,dont_ignore,answer_start,gate first
+followed,Replace followed,12,33,0.5721546,0.4944820838491145,0.6498270792444524,replace,dont_ignore,answer_start,gate first
+followed,Replace followed,16,33,0.7951857,0.7340715290504884,0.8562998412650633,replace,dont_ignore,answer_start,gate first
+followed,Replace followed,20,33,0.8529215,0.7905578161135585,0.9152851556881993,replace,dont_ignore,answer_start,gate first
+followed,Replace followed,24,33,0.94191164,0.8711744784052824,1.0126487971608187,replace,dont_ignore,answer_start,gate first
+followed,Replace followed,28,33,1.0536164,0.9820753784410303,1.1251574306257421,replace,dont_ignore,answer_start,gate first
+followed,Replace followed,31,33,1.5637103,1.421964854568909,1.7054558092647092,replace,dont_ignore,answer_start,gate first
+not followed,Replace not followed,0,127,0.20786913,0.1616018701898628,0.2541363845956749,replace,dont_ignore,answer_start,gate first
+not followed,Replace not followed,4,127,0.27416056,0.2332531793557147,0.3150679485358258,replace,dont_ignore,answer_start,gate first
+not followed,Replace not followed,8,127,0.3032947,0.2663057256235362,0.3402836513028859,replace,dont_ignore,answer_start,gate first
+not followed,Replace not followed,12,127,0.34538874,0.30874612135972573,0.38203135924253867,replace,dont_ignore,answer_start,gate first
+not followed,Replace not followed,16,127,0.4152146,0.3662223321988707,0.46420686415885637,replace,dont_ignore,answer_start,gate first
+not followed,Replace not followed,20,127,0.4296382,0.37552129838056636,0.48375511553697514,replace,dont_ignore,answer_start,gate first
+not followed,Replace not followed,24,127,0.42473102,0.3717009420368551,0.4777610902812601,replace,dont_ignore,answer_start,gate first
+not followed,Replace not followed,28,127,0.45250458,0.4027219011770778,0.5022872493279882,replace,dont_ignore,answer_start,gate first
+not followed,Replace not followed,31,127,0.5798956,0.5261170505115426,0.633674180643853,replace,dont_ignore,answer_start,gate first
+all,All lists,0,178,0.23114625,0.17620168459751093,0.286090807792168,replace,dont_ignore,answer_start,target first
+all,All lists,4,178,0.24019603,0.19153018769735958,0.2888618809271369,replace,dont_ignore,answer_start,target first
+all,All lists,8,178,0.2828525,0.2407576449337172,0.3249473564205003,replace,dont_ignore,answer_start,target first
+all,All lists,12,178,0.3333509,0.2971691036440918,0.36953269002656247,replace,dont_ignore,answer_start,target first
+all,All lists,16,178,0.5581732,0.5148953282796287,0.601451030973301,replace,dont_ignore,answer_start,target first
+all,All lists,20,178,0.57702094,0.531148737771288,0.6228931485583629,replace,dont_ignore,answer_start,target first
+all,All lists,24,178,0.6085163,0.5595295418034348,0.6575030099620071,replace,dont_ignore,answer_start,target first
+all,All lists,28,178,0.63624966,0.5854292384287412,0.6870700844624942,replace,dont_ignore,answer_start,target first
+all,All lists,31,178,0.77435035,0.7112403026276517,0.8374603876418185,replace,dont_ignore,answer_start,target first
+followed,Replace followed,0,74,0.42872745,0.3292125267143221,0.5282423692588835,replace,dont_ignore,answer_start,target first
+followed,Replace followed,4,74,0.4219407,0.3373298417529131,0.5065515864888166,replace,dont_ignore,answer_start,target first
+followed,Replace followed,8,74,0.44037834,0.36574809037297124,0.5150085858240808,replace,dont_ignore,answer_start,target first
+followed,Replace followed,12,74,0.47505674,0.4121505159731168,0.5379629593496066,replace,dont_ignore,answer_start,target first
+followed,Replace followed,16,74,0.8238181,0.786628509964246,0.8610076651913936,replace,dont_ignore,answer_start,target first
+followed,Replace followed,20,74,0.8619828,0.8306465084943905,0.8933191363420353,replace,dont_ignore,answer_start,target first
+followed,Replace followed,24,74,0.91318244,0.8794016044584549,0.9469632703813278,replace,dont_ignore,answer_start,target first
+followed,Replace followed,28,74,0.9656568,0.9346557547752787,0.9966578791434835,replace,dont_ignore,answer_start,target first
+followed,Replace followed,31,74,1.1953623,1.1439925002807358,1.2467321586853286,replace,dont_ignore,answer_start,target first
+not followed,Replace not followed,0,104,0.090559706,0.044604791956461165,0.13651462022730043,replace,dont_ignore,answer_start,target first
+not followed,Replace not followed,4,104,0.11087772,0.06780520875517948,0.15395023624833004,replace,dont_ignore,answer_start,target first
+not followed,Replace not followed,8,104,0.17076686,0.13504767850862645,0.2064860419846902,replace,dont_ignore,answer_start,target first
+not followed,Replace not followed,12,104,0.2325218,0.20181840254076153,0.26322520183317033,replace,dont_ignore,answer_start,target first
+not followed,Replace not followed,16,104,0.36915663,0.3290812924497191,0.40923196524452526,replace,dont_ignore,answer_start,target first
+not followed,Replace not followed,20,104,0.3742594,0.32947706636169655,0.419041758215635,replace,dont_ignore,answer_start,target first
+not followed,Replace not followed,24,104,0.39173478,0.3441277890579842,0.4393417687041618,replace,dont_ignore,answer_start,target first
+not followed,Replace not followed,28,104,0.40186375,0.3551415320388274,0.44858597555242014,replace,dont_ignore,answer_start,target first
+not followed,Replace not followed,31,104,0.4747842,0.42648674816588616,0.5230816426803663,replace,dont_ignore,answer_start,target first
+all,All lists,0,180,0.03376223,0.03125897340748567,0.03626548953082304,reference,ignore,instr_end,gate first
+all,All lists,4,180,0.044044517,0.042098680926155624,0.04599035303514046,reference,ignore,instr_end,gate first
+all,All lists,8,180,0.11391161,0.10882273294765775,0.11900047979514773,reference,ignore,instr_end,gate first
+all,All lists,12,180,0.3026794,0.28809670581907526,0.31726207361131414,reference,ignore,instr_end,gate first
+all,All lists,16,180,0.4203977,0.4001305985043276,0.4406647992541563,reference,ignore,instr_end,gate first
+all,All lists,20,180,0.48534635,0.45638105014173114,0.5143116440454332,reference,ignore,instr_end,gate first
+all,All lists,24,180,0.4900577,0.45737041871470885,0.5227449949510626,reference,ignore,instr_end,gate first
+all,All lists,28,180,0.4996433,0.4687456847205053,0.530540907286178,reference,ignore,instr_end,gate first
+all,All lists,31,180,0.48090023,0.45647186707007964,0.5053285889769785,reference,ignore,instr_end,gate first
+followed,Both followed,0,14,0.034864433,0.028214623732573624,0.04151424248694695,reference,ignore,instr_end,gate first
+followed,Both followed,4,14,0.04753419,0.040608636385830205,0.05445974385079547,reference,ignore,instr_end,gate first
+followed,Both followed,8,14,0.0882587,0.07353483517685733,0.10298256198844113,reference,ignore,instr_end,gate first
+followed,Both followed,12,14,0.24880235,0.19722101710442175,0.300383680838312,reference,ignore,instr_end,gate first
+followed,Both followed,16,14,0.37727517,0.28161213341399954,0.4729382043774433,reference,ignore,instr_end,gate first
+followed,Both followed,20,14,0.4669907,0.32339221920958494,0.6105891994000342,reference,ignore,instr_end,gate first
+followed,Both followed,24,14,0.4902859,0.3245552716346185,0.6560165347961981,reference,ignore,instr_end,gate first
+followed,Both followed,28,14,0.50642186,0.3504944649232893,0.6623492631422014,reference,ignore,instr_end,gate first
+followed,Both followed,31,14,0.5130866,0.3916213065421331,0.6345519274437678,reference,ignore,instr_end,gate first
+not followed,Both not followed,0,35,0.03105083,0.025999803107308716,0.03610185532636705,reference,ignore,instr_end,gate first
+not followed,Both not followed,4,35,0.04031683,0.03585749337641965,0.04477616926462878,reference,ignore,instr_end,gate first
+not followed,Both not followed,8,35,0.113568015,0.10388100475379865,0.12325502603939135,reference,ignore,instr_end,gate first
+not followed,Both not followed,12,35,0.2629465,0.2366670648882824,0.2892259080578846,reference,ignore,instr_end,gate first
+not followed,Both not followed,16,35,0.36625814,0.3255190465827755,0.40699724217454875,reference,ignore,instr_end,gate first
+not followed,Both not followed,20,35,0.41814953,0.3600186684873302,0.4762803932878773,reference,ignore,instr_end,gate first
+not followed,Both not followed,24,35,0.4119253,0.3519271527918775,0.47192341931734494,reference,ignore,instr_end,gate first
+not followed,Both not followed,28,35,0.4373297,0.3770734626197229,0.4975859564400305,reference,ignore,instr_end,gate first
+not followed,Both not followed,31,35,0.40083015,0.35235057240013956,0.4493097269010079,reference,ignore,instr_end,gate first
+all,All lists,0,180,0.0016263415,0.0014093273183490096,0.0018433556562130393,reference,ignore,instr_end,target first
+all,All lists,4,180,0.0059833997,0.005292698782522714,0.006674100603322947,reference,ignore,instr_end,target first
+all,All lists,8,180,0.007129909,0.0063036396291613886,0.007956178380870788,reference,ignore,instr_end,target first
+all,All lists,12,180,0.0069946093,0.006182333039478672,0.007806885471208679,reference,ignore,instr_end,target first
+all,All lists,16,180,0.008627984,0.007590983958586094,0.009664983524338368,reference,ignore,instr_end,target first
+all,All lists,20,180,0.009908623,0.008688431837710158,0.01112881428643821,reference,ignore,instr_end,target first
+all,All lists,24,180,0.011163871,0.009710969279971612,0.012616772328052032,reference,ignore,instr_end,target first
+all,All lists,28,180,0.012905451,0.01125340866517783,0.014557492410423747,reference,ignore,instr_end,target first
+all,All lists,31,180,0.016446453,0.014445640236642018,0.018447264939043865,reference,ignore,instr_end,target first
+followed,Both followed,0,48,0.0015521744,0.0011626742956976307,0.0019416746040989744,reference,ignore,instr_end,target first
+followed,Both followed,4,48,0.005823726,0.004464596106244332,0.007182855562733405,reference,ignore,instr_end,target first
+followed,Both followed,8,48,0.0071260226,0.005456296259036204,0.008795748932788233,reference,ignore,instr_end,target first
+followed,Both followed,12,48,0.0068826745,0.005269851832522972,0.00849549722032346,reference,ignore,instr_end,target first
+followed,Both followed,16,48,0.009011558,0.006787454714903661,0.011235661799183063,reference,ignore,instr_end,target first
+followed,Both followed,20,48,0.00979693,0.0073382604955146095,0.01225559859588649,reference,ignore,instr_end,target first
+followed,Both followed,24,48,0.010621991,0.00796298734732348,0.013280994669716772,reference,ignore,instr_end,target first
+followed,Both followed,28,48,0.011931163,0.009028798581258546,0.014833527936442603,reference,ignore,instr_end,target first
+followed,Both followed,31,48,0.015942523,0.012114291354745794,0.01977075515714271,reference,ignore,instr_end,target first
+not followed,Both not followed,0,23,0.001339662,0.000814493412778219,0.001864830597608844,reference,ignore,instr_end,target first
+not followed,Both not followed,4,23,0.0066015907,0.004747480792265546,0.008455700534123768,reference,ignore,instr_end,target first
+not followed,Both not followed,8,23,0.007689744,0.005541474886814786,0.009838012650032806,reference,ignore,instr_end,target first
+not followed,Both not followed,12,23,0.00784326,0.005605316628285759,0.01008120281570304,reference,ignore,instr_end,target first
+not followed,Both not followed,16,23,0.00929251,0.006683011700161081,0.011902008976094145,reference,ignore,instr_end,target first
+not followed,Both not followed,20,23,0.011659288,0.007960871750376713,0.015357703944780338,reference,ignore,instr_end,target first
+not followed,Both not followed,24,23,0.014944358,0.009139325843157917,0.020749389751849028,reference,ignore,instr_end,target first
+not followed,Both not followed,28,23,0.017454337,0.010813524209010947,0.024095150448333873,reference,ignore,instr_end,target first
+not followed,Both not followed,31,23,0.021136524,0.014239450608314245,0.028033597703157692,reference,ignore,instr_end,target first
+all,All lists,0,100,0.2899905,0.22348204720020295,0.35649898183345796,reference,ignore,answer_start,gate first
+all,All lists,4,100,0.3374091,0.2804287568330765,0.3943894609212875,reference,ignore,answer_start,gate first
+all,All lists,8,100,0.33985108,0.2952530658841133,0.3844490968585014,reference,ignore,answer_start,gate first
+all,All lists,12,100,0.39310682,0.34977576220035556,0.4364378741979599,reference,ignore,answer_start,gate first
+all,All lists,16,100,0.6526121,0.5908437838554382,0.7143803963661194,reference,ignore,answer_start,gate first
+all,All lists,20,100,0.8092343,0.7329249285459518,0.8855437136888504,reference,ignore,answer_start,gate first
+all,All lists,24,100,0.7839923,0.7098087760210037,0.8581758049726487,reference,ignore,answer_start,gate first
+all,All lists,28,100,0.7597447,0.6937635148763657,0.825725892663002,reference,ignore,answer_start,gate first
+all,All lists,31,100,0.725568,0.6675830245018005,0.7835529685020447,reference,ignore,answer_start,gate first
+followed,Both followed,0,4,0.7365452,0.27882088541984557,1.1942695248126984,reference,ignore,answer_start,gate first
+followed,Both followed,4,4,0.74124706,0.4313991367816925,1.0510949790477753,reference,ignore,answer_start,gate first
+followed,Both followed,8,4,0.62182945,0.34107036650180816,0.9025885337591171,reference,ignore,answer_start,gate first
+followed,Both followed,12,4,0.63685346,0.3713293009996414,0.9023776119947433,reference,ignore,answer_start,gate first
+followed,Both followed,16,4,1.0032933,0.9418349912762642,1.0647515603899955,reference,ignore,answer_start,gate first
+followed,Both followed,20,4,1.0937557,1.0730965532362462,1.1144148908555507,reference,ignore,answer_start,gate first
+followed,Both followed,24,4,1.0527558,0.9992341783642769,1.1062774869799614,reference,ignore,answer_start,gate first
+followed,Both followed,28,4,1.0481986,0.9838551834225655,1.1125419780611991,reference,ignore,answer_start,gate first
+followed,Both followed,31,4,1.0468565,0.9679655741155148,1.1257474710047246,reference,ignore,answer_start,gate first
+not followed,Both not followed,0,35,0.16801904,0.08035819854499356,0.25567988429306493,reference,ignore,answer_start,gate first
+not followed,Both not followed,4,35,0.23122317,0.15595744559345212,0.3064888863843921,reference,ignore,answer_start,gate first
+not followed,Both not followed,8,35,0.26640213,0.2079759261278578,0.3248283245893053,reference,ignore,answer_start,gate first
+not followed,Both not followed,12,35,0.30609116,0.24274943168829555,0.3694328874759806,reference,ignore,answer_start,gate first
+not followed,Both not followed,16,35,0.40433526,0.31225793128153,0.4964125895009407,reference,ignore,answer_start,gate first
+not followed,Both not followed,20,35,0.48806316,0.36243138903024813,0.6136949241792855,reference,ignore,answer_start,gate first
+not followed,Both not followed,24,35,0.46800667,0.3469115795358986,0.5891017614141136,reference,ignore,answer_start,gate first
+not followed,Both not followed,28,35,0.46913746,0.35534735454601585,0.582927565440709,reference,ignore,answer_start,gate first
+not followed,Both not followed,31,35,0.48991612,0.3905556712519762,0.5892765607464674,reference,ignore,answer_start,gate first
+all,All lists,0,136,0.10071036,0.06420985455594014,0.13721086983599712,reference,ignore,answer_start,target first
+all,All lists,4,136,0.11828086,0.08429715951969213,0.15226455608318262,reference,ignore,answer_start,target first
+all,All lists,8,136,0.17438284,0.14693125173308463,0.2018344195201197,reference,ignore,answer_start,target first
+all,All lists,12,136,0.26927817,0.23969934257751924,0.29885699477904815,reference,ignore,answer_start,target first
+all,All lists,16,136,0.44708994,0.39599695824589115,0.4981829223731579,reference,ignore,answer_start,target first
+all,All lists,20,136,0.50395745,0.4404181644973394,0.5674967362823847,reference,ignore,answer_start,target first
+all,All lists,24,136,0.49631226,0.4351040013944858,0.5575205198610074,reference,ignore,answer_start,target first
+all,All lists,28,136,0.51905584,0.4582262119754049,0.579885474731138,reference,ignore,answer_start,target first
+all,All lists,31,136,0.5199648,0.4643068800792682,0.5756227482929243,reference,ignore,answer_start,target first
+followed,Both followed,0,31,0.17052205,0.07137154728668553,0.26967255085212366,reference,ignore,answer_start,target first
+followed,Both followed,4,31,0.19829108,0.10470137617208165,0.2918807802476724,reference,ignore,answer_start,target first
+followed,Both followed,8,31,0.2682728,0.1990997102925701,0.33744586437249946,reference,ignore,answer_start,target first
+followed,Both followed,12,31,0.40261182,0.34392935087382437,0.46129429290593027,reference,ignore,answer_start,target first
+followed,Both followed,16,31,0.757939,0.7094886495161707,0.806389312596256,reference,ignore,answer_start,target first
+followed,Both followed,20,31,0.9122491,0.8555131762480508,0.9689850003266562,reference,ignore,answer_start,target first
+followed,Both followed,24,31,0.88095355,0.8198252596833151,0.9420818409941751,reference,ignore,answer_start,target first
+followed,Both followed,28,31,0.8922805,0.8461475423147149,0.938413495702558,reference,ignore,answer_start,target first
+followed,Both followed,31,31,0.8447254,0.805243835423081,0.884206905391128,reference,ignore,answer_start,target first
+not followed,Both not followed,0,23,0.08297415,0.03734444344571281,0.1286038581080134,reference,ignore,answer_start,target first
+not followed,Both not followed,4,23,0.09168721,0.04278796557506729,0.14058645423332047,reference,ignore,answer_start,target first
+not followed,Both not followed,8,23,0.12909427,0.0976852969532975,0.16050324875059044,reference,ignore,answer_start,target first
+not followed,Both not followed,12,23,0.21022615,0.16421353367259478,0.2562387630612614,reference,ignore,answer_start,target first
+not followed,Both not followed,16,23,0.35964912,0.2626175744663951,0.45668066905624893,reference,ignore,answer_start,target first
+not followed,Both not followed,20,23,0.3813124,0.26496974112687227,0.49765505907835844,reference,ignore,answer_start,target first
+not followed,Both not followed,24,23,0.38792652,0.2813735312544797,0.49447950657968776,reference,ignore,answer_start,target first
+not followed,Both not followed,28,23,0.43822905,0.3206235265534247,0.5558345818717156,reference,ignore,answer_start,target first
+not followed,Both not followed,31,23,0.45130506,0.33543288619757244,0.5671772369599287,reference,ignore,answer_start,target first
+all,All lists,0,180,0.028267778,0.026521010096020984,0.030014546816401196,replace,ignore,instr_end,gate first
+all,All lists,4,180,0.05210147,0.04931274808614153,0.054890192973924695,replace,ignore,instr_end,gate first
+all,All lists,8,180,0.10928169,0.1043964923921547,0.11416688546505355,replace,ignore,instr_end,gate first
+all,All lists,12,180,0.28646913,0.27237666229683277,0.3005616011194575,replace,ignore,instr_end,gate first
+all,All lists,16,180,0.46358117,0.4363826142466283,0.4907797349774623,replace,ignore,instr_end,gate first
+all,All lists,20,180,0.5039656,0.47362695854086373,0.5343042739115289,replace,ignore,instr_end,gate first
+all,All lists,24,180,0.5226287,0.4876915853687155,0.55756586378137,replace,ignore,instr_end,gate first
+all,All lists,28,180,0.5535211,0.5172289807485531,0.5898132126642277,replace,ignore,instr_end,gate first
+all,All lists,31,180,0.58743286,0.5466323290341489,0.6282333936221011,replace,ignore,instr_end,gate first
+followed,Both followed,0,31,0.026584167,0.021588989406481213,0.031579344660386616,replace,ignore,instr_end,gate first
+followed,Both followed,4,31,0.049074177,0.041731064988924725,0.0564172884089215,replace,ignore,instr_end,gate first
+followed,Both followed,8,31,0.122529805,0.11194006205025075,0.13311954736289622,replace,ignore,instr_end,gate first
+followed,Both followed,12,31,0.356533,0.3282113299733637,0.3848546518915655,replace,ignore,instr_end,gate first
+followed,Both followed,16,31,0.64009625,0.5935576858003665,0.6866348085920285,replace,ignore,instr_end,gate first
+followed,Both followed,20,31,0.69558614,0.6463333779076511,0.7448389119406765,replace,ignore,instr_end,gate first
+followed,Both followed,24,31,0.73171175,0.6746718505862902,0.7887516399380018,replace,ignore,instr_end,gate first
+followed,Both followed,28,31,0.76986855,0.703642911222126,0.8360941941474419,replace,ignore,instr_end,gate first
+followed,Both followed,31,31,0.8422044,0.7521176190120282,0.9322911649006305,replace,ignore,instr_end,gate first
+not followed,Both not followed,0,33,0.02591123,0.022464019776269974,0.029358441411569534,replace,ignore,instr_end,gate first
+not followed,Both not followed,4,33,0.044331186,0.04058113225974008,0.04808123877965048,replace,ignore,instr_end,gate first
+not followed,Both not followed,8,33,0.1049338,0.0950477507697439,0.11481984585653784,replace,ignore,instr_end,gate first
+not followed,Both not followed,12,33,0.2521005,0.22187110117233666,0.28232989379607765,replace,ignore,instr_end,gate first
+not followed,Both not followed,16,33,0.39797974,0.34035216499827187,0.45560730765797813,replace,ignore,instr_end,gate first
+not followed,Both not followed,20,33,0.43285084,0.3640684565242689,0.5016332188907702,replace,ignore,instr_end,gate first
+not followed,Both not followed,24,33,0.4268618,0.35463522365282285,0.4990883619527985,replace,ignore,instr_end,gate first
+not followed,Both not followed,28,33,0.45805845,0.3843776551952686,0.5317392380962047,replace,ignore,instr_end,gate first
+not followed,Both not followed,31,33,0.4464044,0.3791701176202823,0.5136386773549985,replace,ignore,instr_end,gate first
+all,All lists,0,180,0.001571409,0.0013593736431178763,0.0017834444669457957,replace,ignore,instr_end,target first
+all,All lists,4,180,0.0058989725,0.005207249743283644,0.006590695271848784,replace,ignore,instr_end,target first
+all,All lists,8,180,0.007070601,0.0062422304869316205,0.007898971486029804,replace,ignore,instr_end,target first
+all,All lists,12,180,0.006979782,0.006162479031352078,0.0077970852372369415,replace,ignore,instr_end,target first
+all,All lists,16,180,0.008572002,0.007527521692959989,0.009616482190044198,replace,ignore,instr_end,target first
+all,All lists,20,180,0.009743652,0.008533230225661192,0.010954074387333002,replace,ignore,instr_end,target first
+all,All lists,24,180,0.010776785,0.00940780331783463,0.012145767086814151,replace,ignore,instr_end,target first
+all,All lists,28,180,0.012499828,0.010940779280168168,0.014058876503008255,replace,ignore,instr_end,target first
+all,All lists,31,180,0.016106118,0.014162281359769558,0.018049953673742555,replace,ignore,instr_end,target first
+followed,Both followed,0,66,0.0018410643,0.0015029612579717582,0.0021791673614308888,replace,ignore,instr_end,target first
+followed,Both followed,4,66,0.006828754,0.005718050182709498,0.007939458235254482,replace,ignore,instr_end,target first
+followed,Both followed,8,66,0.00813866,0.006823453357816052,0.00945386732518642,replace,ignore,instr_end,target first
+followed,Both followed,12,66,0.00770784,0.006460327190477183,0.00895535247294254,replace,ignore,instr_end,target first
+followed,Both followed,16,66,0.009800181,0.0081094334853017,0.011490928100315365,replace,ignore,instr_end,target first
+followed,Both followed,20,66,0.011073562,0.009082894751712353,0.013064229881480663,replace,ignore,instr_end,target first
+followed,Both followed,24,66,0.01213182,0.009940386958836363,0.014323253906847192,replace,ignore,instr_end,target first
+followed,Both followed,28,66,0.013805207,0.011416413786184278,0.016193999943960223,replace,ignore,instr_end,target first
+followed,Both followed,31,66,0.018305592,0.015242287558100545,0.021368896919705546,replace,ignore,instr_end,target first
+not followed,Both not followed,0,78,0.0013513353,0.0010248967124841123,0.0016777739250340552,replace,ignore,instr_end,target first
+not followed,Both not followed,4,78,0.005056132,0.004019986229777347,0.006092277963817109,replace,ignore,instr_end,target first
+not followed,Both not followed,8,78,0.006035809,0.004800799783326904,0.00727081809564658,replace,ignore,instr_end,target first
+not followed,Both not followed,12,78,0.0063085514,0.005016788009434388,0.007600314814717128,replace,ignore,instr_end,target first
+not followed,Both not followed,16,78,0.0073355,0.005784950441464644,0.008886049279227991,replace,ignore,instr_end,target first
+not followed,Both not followed,20,78,0.008620355,0.00678011103567034,0.01046059952083677,replace,ignore,instr_end,target first
+not followed,Both not followed,24,78,0.009737303,0.007580210451403764,0.011894394646962974,replace,ignore,instr_end,target first
+not followed,Both not followed,28,78,0.011697151,0.009126863167440104,0.014267438366258932,replace,ignore,instr_end,target first
+not followed,Both not followed,31,78,0.014170248,0.011158447465752931,0.017182048657084135,replace,ignore,instr_end,target first
+all,All lists,0,94,0.32239828,0.24727958034911485,0.3975169699247804,replace,ignore,answer_start,gate first
+all,All lists,4,94,0.3596236,0.29822551855734347,0.42102170338937284,replace,ignore,answer_start,gate first
+all,All lists,8,94,0.3579925,0.3094945052811793,0.4064904948523351,replace,ignore,answer_start,gate first
+all,All lists,12,94,0.40977558,0.36157964323313485,0.4579715266391491,replace,ignore,answer_start,gate first
+all,All lists,16,94,0.648208,0.5876659626573609,0.7087500815778686,replace,ignore,answer_start,gate first
+all,All lists,20,94,0.7838384,0.7105511497595934,0.8571256328484388,replace,ignore,answer_start,gate first
+all,All lists,24,94,0.7834898,0.7110403174511866,0.8559393292315527,replace,ignore,answer_start,gate first
+all,All lists,28,94,0.79099953,0.7241224428261651,0.8578766206656562,replace,ignore,answer_start,gate first
+all,All lists,31,94,0.8623467,0.7906797815430925,0.9340136360060408,replace,ignore,answer_start,gate first
+followed,Both followed,0,15,0.40232077,0.21559540182364587,0.5890461429952323,replace,ignore,answer_start,gate first
+followed,Both followed,4,15,0.4048289,0.2661345901677501,0.5435232219507802,replace,ignore,answer_start,gate first
+followed,Both followed,8,15,0.38306358,0.25856994444420706,0.5075572246880256,replace,ignore,answer_start,gate first
+followed,Both followed,12,15,0.4788944,0.34906587212193985,0.6087229529131554,replace,ignore,answer_start,gate first
+followed,Both followed,16,15,0.78145427,0.7231684831403209,0.8397400470949696,replace,ignore,answer_start,gate first
+followed,Both followed,20,15,0.91707313,0.8419515888160932,0.9921946723991167,replace,ignore,answer_start,gate first
+followed,Both followed,24,15,0.97100955,0.8907946947872718,1.0512244101703088,replace,ignore,answer_start,gate first
+followed,Both followed,28,15,0.98704207,0.9369980730490486,1.0370860658211907,replace,ignore,answer_start,gate first
+followed,Both followed,31,15,1.1485876,1.0424306704051904,1.2547444985858984,replace,ignore,answer_start,gate first
+not followed,Both not followed,0,32,0.17850006,0.07050398885665862,0.2864961236769107,replace,ignore,answer_start,gate first
+not followed,Both not followed,4,32,0.23591302,0.14400530448257304,0.32782074222267293,replace,ignore,answer_start,gate first
+not followed,Both not followed,8,32,0.2667349,0.1962542235426672,0.3372155726380579,replace,ignore,answer_start,gate first
+not followed,Both not followed,12,32,0.28971744,0.2217721812470653,0.35766269042651866,replace,ignore,answer_start,gate first
+not followed,Both not followed,16,32,0.37188756,0.2752136841766112,0.4685614451416261,replace,ignore,answer_start,gate first
+not followed,Both not followed,20,32,0.4237587,0.3058888871469783,0.541628484030695,replace,ignore,answer_start,gate first
+not followed,Both not followed,24,32,0.42159963,0.3051836018737765,0.5380156512084988,replace,ignore,answer_start,gate first
+not followed,Both not followed,28,32,0.45339495,0.33621251003823355,0.5705773888341419,replace,ignore,answer_start,gate first
+not followed,Both not followed,31,32,0.5624446,0.44069436765781034,0.684194886912197,replace,ignore,answer_start,gate first
+all,All lists,0,135,0.17641102,0.12080682536260044,0.2320152101884707,replace,ignore,answer_start,target first
+all,All lists,4,135,0.19076587,0.13915809825818964,0.24237364693719915,replace,ignore,answer_start,target first
+all,All lists,8,135,0.24064238,0.1961996919928621,0.28508507539643535,replace,ignore,answer_start,target first
+all,All lists,12,135,0.31323463,0.27334774456344757,0.3531215099302658,replace,ignore,answer_start,target first
+all,All lists,16,135,0.4943469,0.4429004603692851,0.5457933133772054,replace,ignore,answer_start,target first
+all,All lists,20,135,0.5287526,0.4698948660905167,0.587610383886595,replace,ignore,answer_start,target first
+all,All lists,24,135,0.5535427,0.4923941363889007,0.6146912107866974,replace,ignore,answer_start,target first
+all,All lists,28,135,0.58629197,0.5230076868041365,0.649576250840822,replace,ignore,answer_start,target first
+all,All lists,31,135,0.67525864,0.6046468782937848,0.7458703946554339,replace,ignore,answer_start,target first
+followed,Both followed,0,29,0.40447295,0.2500544218408044,0.5588914724005286,replace,ignore,answer_start,target first
+followed,Both followed,4,29,0.39823976,0.2566015223709057,0.5398780008110096,replace,ignore,answer_start,target first
+followed,Both followed,8,29,0.43797058,0.31406058670456355,0.5618805706364399,replace,ignore,answer_start,target first
+followed,Both followed,12,29,0.51985556,0.4163271054991356,0.6233840122453103,replace,ignore,answer_start,target first
+followed,Both followed,16,29,0.84664637,0.7789119500967606,0.9143807869103805,replace,ignore,answer_start,target first
+followed,Both followed,20,29,0.90457827,0.8629967952502594,0.9461597418057098,replace,ignore,answer_start,target first
+followed,Both followed,24,29,0.9314101,0.9013574513070703,0.9614626971609472,replace,ignore,answer_start,target first
+followed,Both followed,28,29,0.98123896,0.9558612766197477,1.0066166458198273,replace,ignore,answer_start,target first
+followed,Both followed,31,29,1.1658587,1.1100983440132548,1.2216191471366475,replace,ignore,answer_start,target first
+not followed,Both not followed,0,78,0.040748626,0.01573984195239819,0.06575741003505908,replace,ignore,answer_start,target first
+not followed,Both not followed,4,78,0.064969555,0.03851151697462809,0.09142759211236226,replace,ignore,answer_start,target first
+not followed,Both not followed,8,78,0.123253234,0.10005684705910034,0.14644962040248566,replace,ignore,answer_start,target first
+not followed,Both not followed,12,78,0.19010851,0.16854508129091186,0.21167193445234375,replace,ignore,answer_start,target first
+not followed,Both not followed,16,78,0.2882827,0.2479169057801887,0.3286484790846184,replace,ignore,answer_start,target first
+not followed,Both not followed,20,78,0.2793735,0.23129137306225067,0.32745562047946686,replace,ignore,answer_start,target first
+not followed,Both not followed,24,78,0.29828885,0.2443968500849906,0.3521808538677987,replace,ignore,answer_start,target first
+not followed,Both not followed,28,78,0.32200846,0.26400040206045094,0.3800165194597822,replace,ignore,answer_start,target first
+not followed,Both not followed,31,78,0.37753788,0.32035596891659557,0.43471978381854237,replace,ignore,answer_start,target first
+all,All lists,0,180,0.03621979,0.03365860610197808,0.0387809750537989,replace,reference,instr_end,gate first
+all,All lists,4,180,0.059043773,0.055932312141861694,0.0621552328954079,replace,reference,instr_end,gate first
+all,All lists,8,180,0.109099045,0.10543585820951386,0.11276223258218841,replace,reference,instr_end,gate first
+all,All lists,12,180,0.23747054,0.2267988775263234,0.24814219732185164,replace,reference,instr_end,gate first
+all,All lists,16,180,0.47169292,0.4407398604429993,0.502645979019281,replace,reference,instr_end,gate first
+all,All lists,20,180,0.5247781,0.48755424532815245,0.5620020100124237,replace,reference,instr_end,gate first
+all,All lists,24,180,0.54780847,0.5062581090432137,0.5893588276404411,replace,reference,instr_end,gate first
+all,All lists,28,180,0.574795,0.532340792151001,0.6172492232603759,replace,reference,instr_end,gate first
+all,All lists,31,180,0.646377,0.5974263149791806,0.6953277390903384,replace,reference,instr_end,gate first
+followed,Both followed,0,3,0.04729396,0.0316534325716525,0.06293448952459994,replace,reference,instr_end,gate first
+followed,Both followed,4,3,0.07094368,0.03838691913596365,0.10350044763573435,replace,reference,instr_end,gate first
+followed,Both followed,8,3,0.11440757,0.07111362519879616,0.15770151314120018,replace,reference,instr_end,gate first
+followed,Both followed,12,3,0.23190431,0.1875081426490226,0.2763004832874856,replace,reference,instr_end,gate first
+followed,Both followed,16,3,0.60267884,0.5473354681195896,0.658022202664407,replace,reference,instr_end,gate first
+followed,Both followed,20,3,0.6419758,0.5723060944077606,0.7116455457213288,replace,reference,instr_end,gate first
+followed,Both followed,24,3,0.737899,0.5523103867719785,0.9234876240541323,replace,reference,instr_end,gate first
+followed,Both followed,28,3,0.8208196,0.6260131299809142,1.0156261026545839,replace,reference,instr_end,gate first
+followed,Both followed,31,3,0.97799176,0.6641812840403075,1.2918022355138308,replace,reference,instr_end,gate first
+not followed,Both not followed,0,134,0.037296046,0.034278067984053875,0.04031402315907738,replace,reference,instr_end,gate first
+not followed,Both not followed,4,134,0.059382483,0.055721610788092235,0.06304335593821087,replace,reference,instr_end,gate first
+not followed,Both not followed,8,134,0.10844951,0.1039304935221316,0.11296852893785223,replace,reference,instr_end,gate first
+not followed,Both not followed,12,134,0.22863251,0.21653829570277935,0.24072672371402973,replace,reference,instr_end,gate first
+not followed,Both not followed,16,134,0.4286904,0.39572464452392947,0.4616561628758203,replace,reference,instr_end,gate first
+not followed,Both not followed,20,134,0.47324246,0.4331488326383267,0.5133360907244052,replace,reference,instr_end,gate first
+not followed,Both not followed,24,134,0.48958126,0.44511420667484924,0.5340483075348981,replace,reference,instr_end,gate first
+not followed,Both not followed,28,134,0.5124912,0.4676689673438404,0.5573134850487378,replace,reference,instr_end,gate first
+not followed,Both not followed,31,134,0.56619716,0.5189010139179088,0.6134932998943471,replace,reference,instr_end,gate first
+all,All lists,0,180,0.0012929074,0.00109500261642571,0.0014908121836877295,replace,reference,instr_end,target first
+all,All lists,4,180,0.005025146,0.0043299550096406415,0.005720337117193751,replace,reference,instr_end,target first
+all,All lists,8,180,0.006117179,0.005268914347546726,0.006965443769437641,replace,reference,instr_end,target first
+all,All lists,12,180,0.0059605115,0.00513453458736165,0.006786488431296511,replace,reference,instr_end,target first
+all,All lists,16,180,0.0073504387,0.0062986615663913285,0.008402215913817545,replace,reference,instr_end,target first
+all,All lists,20,180,0.008145542,0.006966465363193532,0.009324618404816607,replace,reference,instr_end,target first
+all,All lists,24,180,0.009030233,0.0076825574607000255,0.010377908813919076,replace,reference,instr_end,target first
+all,All lists,28,180,0.010578975,0.009007470750799872,0.012150479412087701,replace,reference,instr_end,target first
+all,All lists,31,180,0.013783702,0.011809293052688408,0.0157581103383152,replace,reference,instr_end,target first
+followed,Both followed,0,37,0.0011355532,0.0006976321748367328,0.00157347429181423,replace,reference,instr_end,target first
+followed,Both followed,4,37,0.004450515,0.002859509279128183,0.006041520546082388,replace,reference,instr_end,target first
+followed,Both followed,8,37,0.0053829127,0.0034654331351979123,0.007300392263068403,replace,reference,instr_end,target first
+followed,Both followed,12,37,0.0051672384,0.00331557171637198,0.007018905112203154,replace,reference,instr_end,target first
+followed,Both followed,16,37,0.0068051694,0.004232651375897203,0.009377687416307654,replace,reference,instr_end,target first
+followed,Both followed,20,37,0.0070904028,0.004404424822488729,0.009776380711635646,replace,reference,instr_end,target first
+followed,Both followed,24,37,0.0074004787,0.0046924331453313765,0.010108524258745677,replace,reference,instr_end,target first
+followed,Both followed,28,37,0.008454691,0.005390563910608176,0.011518817464108582,replace,reference,instr_end,target first
+followed,Both followed,31,37,0.012169741,0.007722681214572483,0.01661680097365231,replace,reference,instr_end,target first
+not followed,Both not followed,0,28,0.0013718086,0.0008580385808589768,0.0018855785849747348,replace,reference,instr_end,target first
+not followed,Both not followed,4,28,0.0057659275,0.004000660223409917,0.007531194756283973,replace,reference,instr_end,target first
+not followed,Both not followed,8,28,0.007074521,0.004899324541724596,0.009249717304669943,replace,reference,instr_end,target first
+not followed,Both not followed,12,28,0.007007443,0.004842365924880049,0.009172519835963705,replace,reference,instr_end,target first
+not followed,Both not followed,16,28,0.008431927,0.005809142133805328,0.011054712468173928,replace,reference,instr_end,target first
+not followed,Both not followed,20,28,0.009818368,0.006628638847919085,0.013008096472172163,replace,reference,instr_end,target first
+not followed,Both not followed,24,28,0.011975562,0.0075305029827344855,0.01642062141716595,replace,reference,instr_end,target first
+not followed,Both not followed,28,28,0.013732462,0.00865628844820605,0.01880863593197717,replace,reference,instr_end,target first
+not followed,Both not followed,31,28,0.017535912,0.011724329476270319,0.023347494269695637,replace,reference,instr_end,target first
+all,All lists,0,167,0.24822403,0.20161190193092599,0.2948361678799413,replace,reference,answer_start,gate first
+all,All lists,4,167,0.30141845,0.2609816390146082,0.34185526789533444,replace,reference,answer_start,gate first
+all,All lists,8,167,0.3235186,0.2897567711744982,0.35728043690579353,replace,reference,answer_start,gate first
+all,All lists,12,167,0.35868967,0.3251306791502251,0.39224865243852003,replace,reference,answer_start,gate first
+all,All lists,16,167,0.4617983,0.4158831630064663,0.507713457553226,replace,reference,answer_start,gate first
+all,All lists,20,167,0.47957784,0.4301730491322959,0.5289826296167885,replace,reference,answer_start,gate first
+all,All lists,24,167,0.4912102,0.4397906268443784,0.5426297580395022,replace,reference,answer_start,gate first
+all,All lists,28,167,0.5393168,0.48676385176120135,0.5918696950680222,replace,reference,answer_start,gate first
+all,All lists,31,167,0.7326489,0.6612606672222894,0.8040371509616095,replace,reference,answer_start,gate first
+followed,Both followed,0,3,0.16735816,0.027943401891154296,0.3067729181466875,replace,reference,answer_start,gate first
+followed,Both followed,4,3,0.26294887,-0.014480083867929483,0.5403778251856786,replace,reference,answer_start,gate first
+followed,Both followed,8,3,0.24212952,0.038032995113740975,0.4462260440498485,replace,reference,answer_start,gate first
+followed,Both followed,12,3,0.36142626,-0.018314602443033345,0.7411671305382788,replace,reference,answer_start,gate first
+followed,Both followed,16,3,0.6207361,0.2597199088455696,0.9817523354171257,replace,reference,answer_start,gate first
+followed,Both followed,20,3,0.713723,0.5596938927470415,0.8677521149815351,replace,reference,answer_start,gate first
+followed,Both followed,24,3,0.75062394,0.5209378545958655,0.9803100282471521,replace,reference,answer_start,gate first
+followed,Both followed,28,3,0.8525153,0.641485453334794,1.0635451071586752,replace,reference,answer_start,gate first
+followed,Both followed,31,3,1.4208627,0.9015496156856743,1.9401757337405954,replace,reference,answer_start,gate first
+not followed,Both not followed,0,123,0.1777971,0.134807912113075,0.2207862758618548,replace,reference,answer_start,gate first
+not followed,Both not followed,4,123,0.24826322,0.2087307638607107,0.28779568605803624,replace,reference,answer_start,gate first
+not followed,Both not followed,8,123,0.28335014,0.25103163282001567,0.31566864689266133,replace,reference,answer_start,gate first
+not followed,Both not followed,12,123,0.31644312,0.28421865125572376,0.3486675796898634,replace,reference,answer_start,gate first
+not followed,Both not followed,16,123,0.3846182,0.3397489104493267,0.42948747537296944,replace,reference,answer_start,gate first
+not followed,Both not followed,20,123,0.39625975,0.34664022376756376,0.4458792860247641,replace,reference,answer_start,gate first
+not followed,Both not followed,24,123,0.39822793,0.3495364815604806,0.44691937857745884,replace,reference,answer_start,gate first
+not followed,Both not followed,28,123,0.4363086,0.38989784634801933,0.4827193387677949,replace,reference,answer_start,gate first
+not followed,Both not followed,31,123,0.57494026,0.5232276898188337,0.6266528386311785,replace,reference,answer_start,gate first
+all,All lists,0,178,0.22272232,0.1692982147284533,0.27614642876901374,replace,reference,answer_start,target first
+all,All lists,4,178,0.23660626,0.1892619699997209,0.28395054034764544,replace,reference,answer_start,target first
+all,All lists,8,178,0.27814472,0.2368572332823992,0.31943220115058424,replace,reference,answer_start,target first
+all,All lists,12,178,0.32015923,0.28338530520135763,0.35693314811056254,replace,reference,answer_start,target first
+all,All lists,16,178,0.5421033,0.4975096745146666,0.5866969066010561,replace,reference,answer_start,target first
+all,All lists,20,178,0.5597777,0.5124876378559023,0.6070677162624448,replace,reference,answer_start,target first
+all,All lists,24,178,0.5926968,0.5419395885808663,0.6434539832727714,replace,reference,answer_start,target first
+all,All lists,28,178,0.6204095,0.5686267272551437,0.6721922501008133,replace,reference,answer_start,target first
+all,All lists,31,178,0.845241,0.7715042039146357,0.9189778164634771,replace,reference,answer_start,target first
+followed,Both followed,0,35,0.4035448,0.2556080950459369,0.5514815317431561,replace,reference,answer_start,target first
+followed,Both followed,4,35,0.41094458,0.28533704308358193,0.5365521189800166,replace,reference,answer_start,target first
+followed,Both followed,8,35,0.43396193,0.32258402293311017,0.545339832848445,replace,reference,answer_start,target first
+followed,Both followed,12,35,0.4770542,0.37863071176814306,0.5754777052660061,replace,reference,answer_start,target first
+followed,Both followed,16,35,0.80461633,0.7432073167355208,0.8660253473727556,replace,reference,answer_start,target first
+followed,Both followed,20,35,0.8408156,0.7905614778779498,0.8910697295881757,replace,reference,answer_start,target first
+followed,Both followed,24,35,0.88260776,0.8346151330928693,0.9306003829975238,replace,reference,answer_start,target first
+followed,Both followed,28,35,0.93158895,0.8894918974115088,0.9736859981344507,replace,reference,answer_start,target first
+followed,Both followed,31,35,1.2916965,1.1989488663578725,1.3844442305659557,replace,reference,answer_start,target first
+not followed,Both not followed,0,28,0.07307551,0.003685407331924545,0.1424656137910079,replace,reference,answer_start,target first
+not followed,Both not followed,4,28,0.0907173,0.024233616580892334,0.15720098496444151,replace,reference,answer_start,target first
+not followed,Both not followed,8,28,0.15733223,0.09966228731706718,0.21500216595098398,replace,reference,answer_start,target first
+not followed,Both not followed,12,28,0.20773795,0.15649036600849553,0.2589855389330633,replace,reference,answer_start,target first
+not followed,Both not followed,16,28,0.3864084,0.3129860219562862,0.45983075527302286,replace,reference,answer_start,target first
+not followed,Both not followed,20,28,0.39336246,0.3070549821324339,0.47966994290876486,replace,reference,answer_start,target first
+not followed,Both not followed,24,28,0.4141026,0.3223671679203476,0.5058380599315201,replace,reference,answer_start,target first
+not followed,Both not followed,28,28,0.43414766,0.3416924990135862,0.5266028129142092,replace,reference,answer_start,target first
+not followed,Both not followed,31,28,0.57955456,0.4645910737226444,0.6945180418779415,replace,reference,answer_start,target first

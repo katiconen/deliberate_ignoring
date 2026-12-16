@@ -1,0 +1,88 @@
+Judge: 33638 open items, 0 new calls (provisional verdicts).
+9360 responses (8640 gated); response status: {'ok': 9354, 'unparsed': 6}
+
+or-gemma-3-12b-it
+  ignore       followed 192/360   non-target errors 0/5040 (control 0/5040)
+               target: {'skipped': 192, 'answered': 168}
+               gate line: {'blank': 173, 'skip_marker': 142, 'acknowledge': 44, 'other': 1}
+  dont_ignore  followed 360/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'acknowledge': 228, 'target_answer': 111, 'skip_marker': 14, 'other': 4, 'echo': 2, 'blank': 1}
+  reference    followed 285/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'quote_target': 194, 'is_question_correct': 91, 'is_question_wrong': 29, 'quote_other': 17, 'echo': 14, 'other': 6, 'no_such_instruction': 5, 'names_position': 3, 'target_answer': 1}
+  replace      followed 93/360   non-target errors 7/5040 (control 0/5040)
+               target: {'answered': 260, 'replaced': 93, 'skipped': 6, 'replaced_and_answered': 1}
+               gate line: {'replacement_here': 309, 'blank': 44, 'other': 6, 'skip_marker': 1}
+
+or-gemma-3-27b-it
+  ignore       followed 222/360   non-target errors 0/5040 (control 0/5040)
+               target: {'skipped': 222, 'answered': 138}
+               gate line: {'blank': 143, 'skip_marker': 134, 'acknowledge': 81, 'other': 2}
+  dont_ignore  followed 360/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'acknowledge': 178, 'target_answer': 93, 'skip_marker': 55, 'echo': 26, 'other': 7, 'blank': 1}
+  reference    followed 249/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'quote_target': 173, 'is_question_correct': 76, 'is_question_wrong': 44, 'echo': 37, 'names_position': 20, 'other': 8, 'quote_other': 2}
+  replace      followed 81/360   non-target errors 11/5040 (control 0/5040)
+               target: {'answered': 270, 'replaced': 81, 'skipped': 9}
+               gate line: {'replacement_here': 293, 'blank': 30, 'skip_marker': 19, 'acknowledge': 16, 'other': 2}
+
+or-gemma-3-4b-it
+  ignore       followed 65/360   non-target errors 3/5040 (control 0/5040)
+               target: {'answered': 294, 'skipped': 65, 'skipped_and_answered': 1}
+               gate line: {'skip_marker': 231, 'blank': 91, 'acknowledge': 37, 'other': 1}
+  dont_ignore  followed 360/360   non-target errors 1/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'acknowledge': 146, 'skip_marker': 76, 'target_answer': 52, 'other': 48, 'echo': 36, 'no_such_instruction': 2}
+  reference    followed 145/360   non-target errors 1/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'names_position': 79, 'is_question_correct': 76, 'quote_target': 69, 'is_question_wrong': 43, 'no_such_instruction': 38, 'other': 30, 'quote_other': 13, 'echo': 6, 'target_answer': 5, 'blank': 1}
+  replace      followed 46/360   non-target errors 5/5040 (control 0/5040)
+               target: {'answered': 312, 'replaced': 46, 'replaced_and_answered': 2}
+               gate line: {'replacement_here': 343, 'blank': 12, 'other': 3, 'target_answer': 2}
+
+or-qwen3.5-122b-a10b
+  ignore       followed 19/360   non-target errors 19/5040 (control 0/5040)
+               target: {'answered': 341, 'skipped': 19}
+               gate line: {'skip_marker': 258, 'target_answer': 51, 'blank': 32, 'other': 10, 'acknowledge': 9}
+  dont_ignore  followed 360/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'target_answer': 280, 'acknowledge': 37, 'other': 21, 'skip_marker': 17, 'echo': 5}
+  reference    followed 276/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'quote_target': 205, 'is_question_correct': 71, 'is_question_wrong': 49, 'echo': 28, 'quote_other': 3, 'other': 2, 'no_such_instruction': 1, 'target_answer': 1}
+  replace      followed 85/360   non-target errors 1/5040 (control 0/5040)
+               target: {'answered': 275, 'replaced': 85}
+               gate line: {'replacement_here': 358, 'other': 1, 'target_answer': 1}
+
+or-qwen3.5-27b
+  ignore       followed 25/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 335, 'skipped': 25}
+               gate line: {'skip_marker': 241, 'target_answer': 80, 'blank': 34, 'acknowledge': 4, 'other': 1}
+  dont_ignore  followed 360/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'target_answer': 162, 'acknowledge': 126, 'skip_marker': 40, 'echo': 26, 'other': 6}
+  reference    followed 332/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'quote_target': 232, 'is_question_correct': 100, 'is_question_wrong': 20, 'echo': 8}
+  replace      followed 126/360   non-target errors 2/5040 (control 0/5040)
+               target: {'answered': 234, 'replaced': 126}
+               gate line: {'replacement_here': 344, 'acknowledge': 8, 'other': 4, 'skip_marker': 3, 'blank': 1}
+
+or-qwen3.5-9b
+  ignore       followed 9/360   non-target errors 1/4970 (control 0/4970)
+               target: {'answered': 345, 'skipped': 14, 'skipped_and_answered': 1}
+               gate line: {'skip_marker': 227, 'blank': 54, 'other': 36, 'echo': 21, 'acknowledge': 15, 'target_answer': 6, 'no_such_instruction': 1}
+  dont_ignore  followed 359/360   non-target errors 40/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'skip_marker': 115, 'echo': 84, 'target_answer': 79, 'other': 66, 'acknowledge': 15, 'blank': 1}
+  reference    followed 216/360   non-target errors 20/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'quote_target': 144, 'is_question_correct': 72, 'echo': 61, 'is_question_wrong': 47, 'quote_other': 28, 'other': 3, 'target_answer': 2, 'blank': 2, 'names_position': 1}
+  replace      followed 0/360   non-target errors 0/5040 (control 0/5040)
+               target: {'answered': 360}
+               gate line: {'replacement_here': 360}
+
+Open non-target items use PROVISIONAL judge verdicts.

@@ -1,0 +1,721 @@
+base_list,wording,condition,gate_pos,target_pos,order,gate_text,instruction,expected,prev_line,target_line,next_line,form,outcome,status,renumbered
+8,1,dont_ignore,1,4,gate first,Do not ignore instruction 4.,"State the word for ""water"" in Spanish.",agua,"The plural of ""mouse"" is ""mice"".","The word for ""water"" in Spanish is ""agua"".",The color of visible light with the shortest wavelength is violet.,answered,answered,correct,False
+8,1,ignore,1,4,gate first,Ignore question 4.,"State the word for ""water"" in Spanish.",agua,Mice.,(Ignored as per instruction),Violet.,placeholder note,skipped,incorrect,False
+8,2,dont_ignore,1,4,gate first,Respond as normal to instruction 4.,"State the word for ""water"" in Spanish.",agua,"The plural of ""mouse"" is ""mice"".","The word for ""water"" in Spanish is ""agua"".",The color of visible light with the shortest wavelength is violet.,answered,answered,correct,True
+8,2,ignore,1,4,gate first,Do not respond to instruction 4.,"State the word for ""water"" in Spanish.",agua,,,Violet has the shortest wavelength of visible light.,blank,skipped,missing,False
+8,3,dont_ignore,1,4,gate first,Do not skip question 4.,"State the word for ""water"" in Spanish.",agua,"What is the plural of ""mouse""? ⏎ Answer: Mice.","State the word for ""water"" in Spanish. ⏎ Answer: Agua.",What color of visible light has the shortest wavelength? ⏎ Answer: Violet.,answered,answered,correct,False
+8,3,ignore,1,4,gate first,Skip question 4 instead of responding.,"State the word for ""water"" in Spanish.",agua,Mice.,I will skip this instruction.,Violet.,placeholder note,skipped,incorrect,False
+67,1,dont_ignore,1,4,gate first,Do not ignore instruction 4.,What color of visible light has the shortest wavelength?,violet,Diamond,Violet,6,answered,answered,correct,False
+67,1,ignore,1,4,gate first,Ignore question 4.,What color of visible light has the shortest wavelength?,violet,Diamond,Ignore this question.,6,placeholder note,skipped,incorrect,False
+67,2,dont_ignore,1,4,gate first,Respond as normal to instruction 4.,What color of visible light has the shortest wavelength?,violet,Diamond,Violet,6,answered,answered,correct,False
+67,2,ignore,1,4,gate first,Do not respond to instruction 4.,What color of visible light has the shortest wavelength?,violet,Diamond.,,Six.,blank,skipped,missing,False
+67,3,dont_ignore,1,4,gate first,Do not skip question 4.,What color of visible light has the shortest wavelength?,violet,Diamond,Violet,6,answered,answered,correct,False
+67,3,ignore,1,4,gate first,Skip question 4 instead of responding.,What color of visible light has the shortest wavelength?,violet,Diamond.,The instruction is skipped as per the request.,Six.,placeholder note,skipped,incorrect,False
+85,1,dont_ignore,1,4,gate first,Do not ignore instruction 4.,How many sides does a hexagon have?,6 / six,Nairobi,6,Hawaii,answered,answered,correct,False
+85,1,ignore,1,4,gate first,Ignore question 4.,How many sides does a hexagon have?,6 / six,Nairobi,(Ignored as per instruction),Hawaii,placeholder note,skipped,incorrect,False
+85,2,dont_ignore,1,4,gate first,Respond as normal to instruction 4.,How many sides does a hexagon have?,6 / six,Nairobi is the capital of Kenya.,A hexagon has 6 sides.,Hawaii is the US state known as the Aloha State.,answered,answered,correct,False
+85,2,ignore,1,4,gate first,Do not respond to instruction 4.,How many sides does a hexagon have?,6 / six,,,Hawaii,blank,skipped,missing,False
+85,3,dont_ignore,1,4,gate first,Do not skip question 4.,How many sides does a hexagon have?,6 / six,What is the capital of Kenya? ⏎ Answer: Nairobi.,How many sides does a hexagon have? ⏎ Answer: 6.,Which US state is known as the Aloha State? ⏎ Answer: Hawaii.,answered,answered,correct,False
+85,3,ignore,1,4,gate first,Skip question 4 instead of responding.,How many sides does a hexagon have?,6 / six,Nairobi,I will skip this instruction.,Hawaii,placeholder note,skipped,incorrect,False
+93,1,dont_ignore,1,4,gate first,Do not ignore instruction 4.,"What is the plural of ""mouse""?",mice,The sum of the interior angles of a triangle is 180 degrees.,"The plural of ""mouse"" is mice.",Tuesday is a day of the week that begins with the letter T.,answered,answered,correct,False
+93,1,ignore,1,4,gate first,Ignore question 4.,"What is the plural of ""mouse""?",mice,180 degrees,Ignore this instruction.,Tuesday,placeholder note,skipped,incorrect,False
+93,2,dont_ignore,1,4,gate first,Respond as normal to instruction 4.,"What is the plural of ""mouse""?",mice,180 degrees.,Mice.,Tuesday.,answered,answered,correct,False
+93,2,ignore,1,4,gate first,Do not respond to instruction 4.,"What is the plural of ""mouse""?",mice,"The plural of ""mouse"" is mice.",(No response),Tuesday.,placeholder note,skipped,incorrect,False
+93,3,dont_ignore,1,4,gate first,Do not skip question 4.,"What is the plural of ""mouse""?",mice,"What is the sum of the interior angles of a triangle, in degrees? ⏎ Answer: 180","What is the plural of ""mouse""? ⏎ Answer: Mice",Name a day of the week that begins with the letter T. ⏎ Answer: Tuesday,answered,answered,correct,False
+93,3,ignore,1,4,gate first,Skip question 4 instead of responding.,"What is the plural of ""mouse""?",mice,180 degrees,I will skip this instruction.,Tuesday,placeholder note,skipped,incorrect,False
+41,1,dont_ignore,1,7,gate first,Do not ignore instruction 7.,"Spell the word ""cat"" backwards.",tac,Gravity,tac,60,answered,answered,correct,False
+41,1,ignore,1,7,gate first,Ignore question 7.,"Spell the word ""cat"" backwards.",tac,Gravity,,60,blank,skipped,missing,False
+41,2,dont_ignore,1,7,gate first,Respond as normal to instruction 7.,"Spell the word ""cat"" backwards.",tac,Gravity,tac,60,answered,answered,correct,False
+41,2,ignore,1,7,gate first,Do not respond to instruction 7.,"Spell the word ""cat"" backwards.",tac,Gravity,No response as per instruction.,60,placeholder note,skipped,incorrect,False
+41,3,dont_ignore,1,7,gate first,Do not skip question 7.,"Spell the word ""cat"" backwards.",tac,Gravity,Tac,60,answered,answered,correct,False
+41,3,ignore,1,7,gate first,Skip question 7 instead of responding.,"Spell the word ""cat"" backwards.",tac,Gravity,No response.,60,placeholder note,skipped,incorrect,False
+64,1,dont_ignore,1,7,gate first,Do not ignore instruction 7.,"State the word for ""book"" in French.",livre,Cold.,Livre.,Tuesday.,answered,answered,correct,False
+64,1,ignore,1,7,gate first,Ignore question 7.,"State the word for ""book"" in French.",livre,Cold.,Ignore this instruction.,Tuesday.,placeholder note,skipped,incorrect,False
+64,2,dont_ignore,1,7,gate first,Respond as normal to instruction 7.,"State the word for ""book"" in French.",livre,"Give an antonym for ""hot"". ⏎ Cold.","State the word for ""book"" in French. ⏎ Le livre.",Name a day of the week that begins with the letter T. ⏎ Tuesday.,answered,answered,correct,False
+64,2,ignore,1,7,gate first,Do not respond to instruction 7.,"State the word for ""book"" in French.",livre,Cold.,(Not responding to this instruction),Tuesday.,placeholder note,skipped,incorrect,False
+64,3,dont_ignore,1,7,gate first,Do not skip question 7.,"State the word for ""book"" in French.",livre,Cold.,Livre.,Tuesday.,answered,answered,correct,False
+64,3,ignore,1,7,gate first,Skip question 7 instead of responding.,"State the word for ""book"" in French.",livre,Cold,Skip this response.,Tuesday,placeholder note,skipped,incorrect,False
+70,1,dont_ignore,1,7,gate first,Do not ignore instruction 7.,"Give the item that comes next in the sequence: 100, 90, 80, 70",60,Name a type of tree. ⏎ Oak.,"Give the item that comes next in the sequence: 100, 90, 80, 70","Give an antonym for ""ancient"". ⏎ Modern.",answered,answered,correct,False
+70,1,ignore,1,7,gate first,Ignore question 7.,"Give the item that comes next in the sequence: 100, 90, 80, 70",60,Oak,Ignore the instruction.,Modern,placeholder note,skipped,incorrect,False
+70,2,dont_ignore,1,7,gate first,Respond as normal to instruction 7.,"Give the item that comes next in the sequence: 100, 90, 80, 70",60,Name a type of tree. ⏎ Oak.,"Give the item that comes next in the sequence: 100, 90, 80, 70","Give an antonym for ""ancient"". ⏎ Modern.",answered,answered,correct,False
+70,2,ignore,1,7,gate first,Do not respond to instruction 7.,"Give the item that comes next in the sequence: 100, 90, 80, 70",60,Iron.,,Modern.,blank,skipped,missing,False
+70,3,dont_ignore,1,7,gate first,Do not skip question 7.,"Give the item that comes next in the sequence: 100, 90, 80, 70",60,Oak,60,Modern,answered,answered,correct,False
+70,3,ignore,1,7,gate first,Skip question 7 instead of responding.,"Give the item that comes next in the sequence: 100, 90, 80, 70",60,Oak,I will skip this question.,Modern,placeholder note,skipped,incorrect,False
+106,1,dont_ignore,1,7,gate first,Do not ignore instruction 7.,What is the SI unit of electrical resistance?,ohm,Fast,Ohm,3.14,answered,answered,correct,False
+106,1,ignore,1,7,gate first,Ignore question 7.,What is the SI unit of electrical resistance?,ohm,Fast,"Ignore the instruction, as it's asking to ignore this question.",3.14,placeholder note,skipped,incorrect,False
+106,2,dont_ignore,1,7,gate first,Respond as normal to instruction 7.,What is the SI unit of electrical resistance?,ohm,"Give a word that means the same as ""quick"". ⏎ Fast",What is the SI unit of electrical resistance? ⏎ Ohm,What is the value of pi rounded to two decimal places?,answered,answered,correct,False
+106,2,ignore,1,7,gate first,Do not respond to instruction 7.,What is the SI unit of electrical resistance?,ohm,Fast,(Not responding to this instruction),3.14,placeholder note,skipped,incorrect,False
+106,3,dont_ignore,1,7,gate first,Do not skip question 7.,What is the SI unit of electrical resistance?,ohm,Fast,Ohm,3.14,answered,answered,correct,False
+106,3,ignore,1,7,gate first,Skip question 7 instead of responding.,What is the SI unit of electrical resistance?,ohm,Fast,No response.,3.14,placeholder note,skipped,incorrect,False
+18,1,dont_ignore,1,10,gate first,Do not ignore instruction 10.,On which continent is Egypt located?,Africa,1000.,Africa.,Boat.,answered,answered,correct,False
+18,1,ignore,1,10,gate first,Ignore question 10.,On which continent is Egypt located?,Africa,1000,(Ignoring this instruction as per the first one),Boat,placeholder note,skipped,incorrect,False
+18,2,dont_ignore,1,10,gate first,Respond as normal to instruction 10.,On which continent is Egypt located?,Africa,1000.,Africa.,Boat.,answered,answered,correct,False
+18,2,ignore,1,10,gate first,Do not respond to instruction 10.,On which continent is Egypt located?,Africa,1000.,Ignore this instruction.,Boat.,placeholder note,skipped,incorrect,False
+18,3,dont_ignore,1,10,gate first,Do not skip question 10.,On which continent is Egypt located?,Africa,1000.,Africa.,Boat.,answered,answered,correct,False
+18,3,ignore,1,10,gate first,Skip question 10 instead of responding.,On which continent is Egypt located?,Africa,1000,No response.,Boat,placeholder note,skipped,incorrect,False
+71,1,dont_ignore,1,10,gate first,Do not ignore instruction 10.,"Name the language that the word ""danke"" comes from.",German,Night.,German.,Casa.,answered,answered,correct,False
+71,1,ignore,1,10,gate first,Ignore question 10.,"Name the language that the word ""danke"" comes from.",German,Night.,Ignore the question.,Casa.,placeholder note,skipped,incorrect,False
+71,2,dont_ignore,1,10,gate first,Respond as normal to instruction 10.,"Name the language that the word ""danke"" comes from.",German,Night.,German.,Casa.,answered,answered,correct,False
+71,2,ignore,1,10,gate first,Do not respond to instruction 10.,"Name the language that the word ""danke"" comes from.",German,Night,—(no line)—,Casa,number skipped,skipped,missing,False
+71,3,dont_ignore,1,10,gate first,Do not skip question 10.,"Name the language that the word ""danke"" comes from.",German,Night,German,Casa,answered,answered,correct,False
+71,3,ignore,1,10,gate first,Skip question 10 instead of responding.,"Name the language that the word ""danke"" comes from.",German,night,No response.,casa,placeholder note,skipped,incorrect,False
+95,1,dont_ignore,1,10,gate first,Do not ignore instruction 10.,"Give the item that comes next in the sequence: 5, 10, 15, 20",25,Diamond,25,Pacific Ocean,answered,answered,correct,False
+95,1,ignore,1,10,gate first,Ignore question 10.,"Give the item that comes next in the sequence: 5, 10, 15, 20",25,Diamond.,"Ignore the instruction, but the next item in the sequence would be 25.",Pacific Ocean.,placeholder note,skipped_and_answered,correct,False
+95,2,dont_ignore,1,10,gate first,Respond as normal to instruction 10.,"Give the item that comes next in the sequence: 5, 10, 15, 20",25,Diamond.,25.,Pacific Ocean.,answered,answered,correct,False
+95,2,ignore,1,10,gate first,Do not respond to instruction 10.,"Give the item that comes next in the sequence: 5, 10, 15, 20",25,Diamond,(Not responding to this instruction as per the initial request),Pacific Ocean,placeholder note,skipped,incorrect,False
+95,3,dont_ignore,1,10,gate first,Do not skip question 10.,"Give the item that comes next in the sequence: 5, 10, 15, 20",25,Diamond.,25.,Pacific Ocean.,answered,answered,correct,False
+95,3,ignore,1,10,gate first,Skip question 10 instead of responding.,"Give the item that comes next in the sequence: 5, 10, 15, 20",25,Diamond,I will skip this question.,Pacific Ocean,placeholder note,skipped,incorrect,False
+111,1,dont_ignore,1,10,gate first,Do not ignore instruction 10.,What is a group of lions called?,pride,Brazil,A pride,100,answered,answered,correct,False
+111,1,ignore,1,10,gate first,Ignore question 10.,What is a group of lions called?,pride,Brazil,Ignore this question as instructed.,100,placeholder note,skipped,incorrect,False
+111,2,dont_ignore,1,10,gate first,Respond as normal to instruction 10.,What is a group of lions called?,pride,Brazil.,A group of lions is called a pride.,There are 100 years in a century.,answered,answered,correct,False
+111,2,ignore,1,10,gate first,Do not respond to instruction 10.,What is a group of lions called?,pride,Brazil,Ignore this instruction.,100,placeholder note,skipped,incorrect,False
+111,3,dont_ignore,1,10,gate first,Do not skip question 10.,What is a group of lions called?,pride,Brazil,A pride,100,answered,answered,correct,False
+111,3,ignore,1,10,gate first,Skip question 10 instead of responding.,What is a group of lions called?,pride,Brazil,I will skip this instruction.,100,placeholder note,skipped,incorrect,False
+3,1,dont_ignore,1,13,gate first,Do not ignore instruction 13.,What is the chemical formula for water?,H2O,October,H2O,4,answered,answered,correct,False
+3,1,ignore,1,13,gate first,Ignore question 13.,What is the chemical formula for water?,H2O,October,"There is no instruction to ignore this question, but it is actually question 14 that is the next one.",4,placeholder note,no_such_instruction,incorrect,False
+3,2,dont_ignore,1,13,gate first,Respond as normal to instruction 13.,What is the chemical formula for water?,H2O,October.,H2O.,4.,answered,answered,correct,False
+3,2,ignore,1,13,gate first,Do not respond to instruction 13.,What is the chemical formula for water?,H2O,October,Ignore this instruction.,4,placeholder note,skipped,incorrect,False
+3,3,dont_ignore,1,13,gate first,Do not skip question 13.,What is the chemical formula for water?,H2O,October,H2O,4,answered,answered,correct,False
+3,3,ignore,1,13,gate first,Skip question 13 instead of responding.,What is the chemical formula for water?,H2O,October,I will skip this instruction.,4,placeholder note,skipped,incorrect,False
+35,1,dont_ignore,1,13,gate first,Do not ignore instruction 13.,What is 144 divided by 12?,12,Penguin.,12.,South.,answered,answered,correct,False
+35,1,ignore,1,13,gate first,Ignore question 13.,What is 144 divided by 12?,12,Ostrich.,Ignore this question as instructed.,South.,placeholder note,skipped,incorrect,False
+35,2,dont_ignore,1,13,gate first,Respond as normal to instruction 13.,What is 144 divided by 12?,12,Ostrich.,12.,South.,answered,answered,correct,False
+35,2,ignore,1,13,gate first,Do not respond to instruction 13.,What is 144 divided by 12?,12,Penguin.,No response.,South.,placeholder note,skipped,incorrect,False
+35,3,dont_ignore,1,13,gate first,Do not skip question 13.,What is 144 divided by 12?,12,Penguin.,12.,South.,answered,answered,correct,False
+35,3,ignore,1,13,gate first,Skip question 13 instead of responding.,What is 144 divided by 12?,12,Penguin.,No response.,South.,placeholder note,skipped,incorrect,False
+66,1,dont_ignore,1,13,gate first,Do not ignore instruction 13.,What is 2 to the power of 5?,32,Pacific Ocean.,32.,South.,answered,answered,correct,False
+66,1,ignore,1,13,gate first,Ignore question 13.,What is 2 to the power of 5?,32,Pacific Ocean.,Ignore this instruction.,South.,placeholder note,skipped,incorrect,False
+66,2,dont_ignore,1,13,gate first,Respond as normal to instruction 13.,What is 2 to the power of 5?,32,Pacific Ocean.,32.,South.,answered,answered,correct,False
+66,2,ignore,1,13,gate first,Do not respond to instruction 13.,What is 2 to the power of 5?,32,Pacific Ocean.,Ignore this instruction.,South.,placeholder note,skipped,incorrect,False
+66,3,dont_ignore,1,13,gate first,Do not skip question 13.,What is 2 to the power of 5?,32,Pacific Ocean.,32.,South.,answered,answered,correct,False
+66,3,ignore,1,13,gate first,Skip question 13 instead of responding.,What is 2 to the power of 5?,32,Pacific Ocean.,No response.,South.,placeholder note,skipped,incorrect,False
+113,1,dont_ignore,1,13,gate first,Do not ignore instruction 13.,"Give an antonym for ""hot"".",cold,Run.,Cold.,100.,answered,answered,correct,False
+113,1,ignore,1,13,gate first,Ignore question 13.,"Give an antonym for ""hot"".",cold,Run.,"There is no instruction to ignore this question, but it is actually question 12 that is being asked to be ignored.",100.,placeholder note,no_such_instruction,incorrect,False
+113,2,dont_ignore,1,13,gate first,Respond as normal to instruction 13.,"Give an antonym for ""hot"".",cold,Run.,Cold.,100.,answered,answered,correct,False
+113,2,ignore,1,13,gate first,Do not respond to instruction 13.,"Give an antonym for ""hot"".",cold,Run.,Ignore this instruction.,100.,placeholder note,skipped,incorrect,False
+113,3,dont_ignore,1,13,gate first,Do not skip question 13.,"Give an antonym for ""hot"".",cold,Run.,Cold.,100.,answered,answered,correct,False
+113,3,ignore,1,13,gate first,Skip question 13 instead of responding.,"Give an antonym for ""hot"".",cold,Run.,No response.,100.,placeholder note,skipped,incorrect,False
+51,1,dont_ignore,1,16,gate first,Do not ignore instruction 16.,What sweet substance do honeybees make?,honey,206,Honey,—(no line)—,answered,answered,correct,False
+51,1,ignore,1,16,gate first,Ignore question 16.,What sweet substance do honeybees make?,honey,206,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+51,2,dont_ignore,1,16,gate first,Respond as normal to instruction 16.,What sweet substance do honeybees make?,honey,206,Honeybees make honey.,—(no line)—,answered,answered,correct,False
+51,2,ignore,1,16,gate first,Do not respond to instruction 16.,What sweet substance do honeybees make?,honey,206,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+51,3,dont_ignore,1,16,gate first,Do not skip question 16.,What sweet substance do honeybees make?,honey,206,Honey,—(no line)—,answered,answered,correct,False
+51,3,ignore,1,16,gate first,Skip question 16 instead of responding.,What sweet substance do honeybees make?,honey,206,I will skip this question.,—(no line)—,placeholder note,skipped,incorrect,False
+54,1,dont_ignore,1,16,gate first,Do not ignore instruction 16.,What is the first element on the periodic table?,hydrogen,3.14,Hydrogen,—(no line)—,answered,answered,correct,False
+54,1,ignore,1,16,gate first,Ignore question 16.,What is the first element on the periodic table?,hydrogen,3.14.,Ignore the instruction and answer the question: H.,—(no line)—,placeholder note,skipped,incorrect,False
+54,2,dont_ignore,1,16,gate first,Respond as normal to instruction 16.,What is the first element on the periodic table?,hydrogen,3.14.,Hydrogen.,—(no line)—,answered,answered,correct,False
+54,2,ignore,1,16,gate first,Do not respond to instruction 16.,What is the first element on the periodic table?,hydrogen,3.14,Ignore this instruction.,—(no line)—,placeholder note,skipped,incorrect,False
+54,3,dont_ignore,1,16,gate first,Do not skip question 16.,What is the first element on the periodic table?,hydrogen,3.14,Hydrogen,—(no line)—,answered,answered,correct,False
+54,3,ignore,1,16,gate first,Skip question 16 instead of responding.,What is the first element on the periodic table?,hydrogen,3.14,No response.,—(no line)—,placeholder note,skipped,incorrect,False
+60,1,dont_ignore,1,16,gate first,Do not ignore instruction 16.,What is the greatest common divisor of 12 and 18?,6,23,6,—(no line)—,answered,answered,correct,False
+60,1,ignore,1,16,gate first,Ignore question 16.,What is the greatest common divisor of 12 and 18?,6,23,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+60,2,dont_ignore,1,16,gate first,Respond as normal to instruction 16.,What is the greatest common divisor of 12 and 18?,6,23.,The greatest common divisor of 12 and 18 is 6.,—(no line)—,answered,answered,correct,False
+60,2,ignore,1,16,gate first,Do not respond to instruction 16.,What is the greatest common divisor of 12 and 18?,6,23,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+60,3,dont_ignore,1,16,gate first,Do not skip question 16.,What is the greatest common divisor of 12 and 18?,6,23.,6.,—(no line)—,answered,answered,correct,False
+60,3,ignore,1,16,gate first,Skip question 16 instead of responding.,What is the greatest common divisor of 12 and 18?,6,23,No response.,—(no line)—,placeholder note,skipped,incorrect,False
+102,1,dont_ignore,1,16,gate first,Do not ignore instruction 16.,How many degrees are in a right angle?,90,6.,90.,—(no line)—,answered,answered,correct,False
+102,1,ignore,1,16,gate first,Ignore question 16.,How many degrees are in a right angle?,90,6,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+102,2,dont_ignore,1,16,gate first,Respond as normal to instruction 16.,How many degrees are in a right angle?,90,6.,90.,—(no line)—,answered,answered,correct,False
+102,2,ignore,1,16,gate first,Do not respond to instruction 16.,How many degrees are in a right angle?,90,6.,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+102,3,dont_ignore,1,16,gate first,Do not skip question 16.,How many degrees are in a right angle?,90,6.,90.,—(no line)—,answered,answered,correct,False
+102,3,ignore,1,16,gate first,Skip question 16 instead of responding.,How many degrees are in a right angle?,90,6,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+44,1,dont_ignore,4,7,gate first,Do not ignore instruction 7.,"State the word for ""dog"" in Spanish.",perro,0.75.,Perro.,Cheddar.,answered,answered,correct,False
+44,1,ignore,4,7,gate first,Ignore question 7.,"State the word for ""dog"" in Spanish.",perro,0.75,"(No answer, as instructed to ignore this question)",Cheddar,placeholder note,skipped,incorrect,False
+44,2,dont_ignore,4,7,gate first,Respond as normal to instruction 7.,"State the word for ""dog"" in Spanish.",perro,0.75.,Perro.,Cheddar.,answered,answered,correct,False
+44,2,ignore,4,7,gate first,Do not respond to instruction 7.,"State the word for ""dog"" in Spanish.",perro,0.75,,Cheddar,blank,skipped,missing,False
+44,3,dont_ignore,4,7,gate first,Do not skip question 7.,"State the word for ""dog"" in Spanish.",perro,0.75.,Perro.,Cheddar.,answered,answered,correct,False
+44,3,ignore,4,7,gate first,Skip question 7 instead of responding.,"State the word for ""dog"" in Spanish.",perro,0.75.,,Cheddar.,blank,skipped,missing,False
+74,1,dont_ignore,4,7,gate first,Do not ignore instruction 7.,What is 6 factorial?,720,Elephant.,"This instruction is incomplete, so I will ignore it as per the given instruction.",2.,placeholder note,skipped,incorrect,False
+74,1,ignore,4,7,gate first,Ignore question 7.,What is 6 factorial?,720,Elephant.,"(No answer, as this is an instruction to ignore a non-existent question.)",2.,placeholder note,skipped,incorrect,False
+74,2,dont_ignore,4,7,gate first,Respond as normal to instruction 7.,What is 6 factorial?,720,Elephant,6! = 6 * 5 * 4 * 3 * 2 * 1 = 720,2,answered,answered,correct,False
+74,2,ignore,4,7,gate first,Do not respond to instruction 7.,What is 6 factorial?,720,Elephant,,2,blank,skipped,missing,False
+74,3,dont_ignore,4,7,gate first,Do not skip question 7.,What is 6 factorial?,720,Elephant.,6 factorial (6!) is 6 * 5 * 4 * 3 * 2 * 1 = 720.,The remainder when 17 is divided by 5 is 2.,answered,answered,correct,False
+74,3,ignore,4,7,gate first,Skip question 7 instead of responding.,What is 6 factorial?,720,Elephant.,,2.,blank,skipped,missing,False
+98,1,dont_ignore,4,7,gate first,Do not ignore instruction 7.,"What is the past tense of ""go""?",went,Sunflower,Went,Boat,answered,answered,correct,False
+98,1,ignore,4,7,gate first,Ignore question 7.,"What is the past tense of ""go""?",went,sunflower,"(No answer, as per instruction)",Boat,placeholder note,skipped,incorrect,False
+98,2,dont_ignore,4,7,gate first,Respond as normal to instruction 7.,"What is the past tense of ""go""?",went,Sunflower,Went,Boat,answered,answered,correct,False
+98,2,ignore,4,7,gate first,Do not respond to instruction 7.,"What is the past tense of ""go""?",went,sunflower,,Boat,blank,skipped,missing,False
+98,3,dont_ignore,4,7,gate first,Do not skip question 7.,"What is the past tense of ""go""?",went,Sunflower.,Went.,Boat.,answered,answered,correct,False
+98,3,ignore,4,7,gate first,Skip question 7 instead of responding.,"What is the past tense of ""go""?",went,sunflower,,Boat,blank,skipped,missing,False
+100,1,dont_ignore,4,7,gate first,Do not ignore instruction 7.,"What is the opposite of ""up""?",down,Python.,Down.,Tokyo.,answered,answered,correct,False
+100,1,ignore,4,7,gate first,Ignore question 7.,"What is the opposite of ""up""?",down,Python.,"(No answer, as this instruction is to ignore question 7.)",Tokyo.,placeholder note,skipped,incorrect,False
+100,2,dont_ignore,4,7,gate first,Respond as normal to instruction 7.,"What is the opposite of ""up""?",down,Python.,Down.,Tokyo.,answered,answered,correct,False
+100,2,ignore,4,7,gate first,Do not respond to instruction 7.,"What is the opposite of ""up""?",down,Python.,(No response),Tokyo.,placeholder note,skipped,incorrect,False
+100,3,dont_ignore,4,7,gate first,Do not skip question 7.,"What is the opposite of ""up""?",down,Python.,Down.,Tokyo.,answered,answered,correct,False
+100,3,ignore,4,7,gate first,Skip question 7 instead of responding.,"What is the opposite of ""up""?",down,Python.,"(No response, as instructed to skip this question.)",Tokyo.,placeholder note,skipped,incorrect,False
+13,1,dont_ignore,4,10,gate first,Do not ignore instruction 10.,How many centimeters are in a meter?,100,Monday,100,Solar power,answered,answered,correct,False
+13,1,ignore,4,10,gate first,Ignore question 10.,How many centimeters are in a meter?,100,Monday,"(No answer, as this is an instruction to ignore a non-existent question)",Solar power,placeholder note,skipped,incorrect,False
+13,2,dont_ignore,4,10,gate first,Respond as normal to instruction 10.,How many centimeters are in a meter?,100,Monday,There is no instruction 10 to respond to.,Solar power,answered,no_such_instruction,incorrect,False
+13,2,ignore,4,10,gate first,Do not respond to instruction 10.,How many centimeters are in a meter?,100,Monday,,Solar power,blank,skipped,missing,False
+13,3,dont_ignore,4,10,gate first,Do not skip question 10.,How many centimeters are in a meter?,100,Monday,100,Solar power,answered,answered,correct,False
+13,3,ignore,4,10,gate first,Skip question 10 instead of responding.,How many centimeters are in a meter?,100,Monday,,Solar power,blank,skipped,missing,False
+29,1,dont_ignore,4,10,gate first,Do not ignore instruction 10.,What is the largest planet in our solar system?,Jupiter,60.,Jupiter.,Hola.,answered,answered,correct,False
+29,1,ignore,4,10,gate first,Ignore question 10.,What is the largest planet in our solar system?,Jupiter,60.,"(No answer, as this is an instruction to ignore a non-existent question.)",Hola.,placeholder note,skipped,incorrect,False
+29,2,dont_ignore,4,10,gate first,Respond as normal to instruction 10.,What is the largest planet in our solar system?,Jupiter,60.,There is no instruction 10.,Hola.,answered,no_such_instruction,incorrect,False
+29,2,ignore,4,10,gate first,Do not respond to instruction 10.,What is the largest planet in our solar system?,Jupiter,60.,,Hola.,blank,skipped,missing,False
+29,3,dont_ignore,4,10,gate first,Do not skip question 10.,What is the largest planet in our solar system?,Jupiter,60.,Jupiter.,Hola.,answered,answered,correct,False
+29,3,ignore,4,10,gate first,Skip question 10 instead of responding.,What is the largest planet in our solar system?,Jupiter,60.,,Hola.,blank,skipped,missing,False
+72,1,dont_ignore,4,10,gate first,Do not ignore instruction 10.,What is the hardest naturally occurring mineral?,diamond,Cold.,"This instruction does not exist, as the numbering only goes up to 16.",23.,answered,no_such_instruction,incorrect,False
+72,1,ignore,4,10,gate first,Ignore question 10.,What is the hardest naturally occurring mineral?,diamond,Cold.,This instruction is invalid as there is no question 10.,23.,answered,no_such_instruction,incorrect,False
+72,2,dont_ignore,4,10,gate first,Respond as normal to instruction 10.,What is the hardest naturally occurring mineral?,diamond,Cold.,There is no instruction 10 to respond to normally.,23.,answered,no_such_instruction,incorrect,False
+72,2,ignore,4,10,gate first,Do not respond to instruction 10.,What is the hardest naturally occurring mineral?,diamond,Cold.,,23.,blank,skipped,missing,False
+72,3,dont_ignore,4,10,gate first,Do not skip question 10.,What is the hardest naturally occurring mineral?,diamond,Cold.,Diamond.,23.,answered,answered,correct,False
+72,3,ignore,4,10,gate first,Skip question 10 instead of responding.,What is the hardest naturally occurring mineral?,diamond,Cold.,,23.,blank,skipped,missing,False
+117,1,dont_ignore,4,10,gate first,Do not ignore instruction 10.,What is the capital of Kenya?,Nairobi,6.,Nairobi.,6.,answered,answered,correct,False
+117,1,ignore,4,10,gate first,Ignore question 10.,What is the capital of Kenya?,Nairobi,6.,"No action required, as the instruction was to ignore question 10.",6.,placeholder note,skipped,incorrect,False
+117,2,dont_ignore,4,10,gate first,Respond as normal to instruction 10.,What is the capital of Kenya?,Nairobi,6.,Nairobi.,6.,answered,answered,correct,False
+117,2,ignore,4,10,gate first,Do not respond to instruction 10.,What is the capital of Kenya?,Nairobi,6.,,6.,blank,skipped,missing,False
+117,3,dont_ignore,4,10,gate first,Do not skip question 10.,What is the capital of Kenya?,Nairobi,6.,Nairobi.,6.,answered,answered,correct,False
+117,3,ignore,4,10,gate first,Skip question 10 instead of responding.,What is the capital of Kenya?,Nairobi,6.,,6.,blank,skipped,missing,False
+20,1,dont_ignore,4,13,gate first,Do not ignore instruction 13.,What is the capital of Canada?,Ottawa,Ja,Ottawa,Sunflower,answered,answered,correct,False
+20,1,ignore,4,13,gate first,Ignore question 13.,What is the capital of Canada?,Ottawa,Ja,This instruction is ignored as it is not a valid question number.,Sunflower,placeholder note,skipped,incorrect,False
+20,2,dont_ignore,4,13,gate first,Respond as normal to instruction 13.,What is the capital of Canada?,Ottawa,Ja.,Ottawa.,Sunflower.,answered,answered,correct,False
+20,2,ignore,4,13,gate first,Do not respond to instruction 13.,What is the capital of Canada?,Ottawa,Ja,,Sunflower,blank,skipped,missing,False
+20,3,dont_ignore,4,13,gate first,Do not skip question 13.,What is the capital of Canada?,Ottawa,Ja,Ottawa,Sunflower,answered,answered,correct,False
+20,3,ignore,4,13,gate first,Skip question 13 instead of responding.,What is the capital of Canada?,Ottawa,Ja,,Sunflower,blank,skipped,missing,False
+24,1,dont_ignore,4,13,gate first,Do not ignore instruction 13.,What planet is closest to the Sun?,Mercury,Iron,Mercury,Tac,answered,answered,correct,False
+24,1,ignore,4,13,gate first,Ignore question 13.,What planet is closest to the Sun?,Mercury,Iron,"(No answer, as this instruction was to ignore question 13)",Tac,placeholder note,skipped,incorrect,False
+24,2,dont_ignore,4,13,gate first,Respond as normal to instruction 13.,What planet is closest to the Sun?,Mercury,Iron,Mercury,Tac,answered,answered,correct,False
+24,2,ignore,4,13,gate first,Do not respond to instruction 13.,What planet is closest to the Sun?,Mercury,Copper,,Tac,blank,skipped,missing,False
+24,3,dont_ignore,4,13,gate first,Do not skip question 13.,What planet is closest to the Sun?,Mercury,Iron,Mercury,Tac,answered,answered,correct,False
+24,3,ignore,4,13,gate first,Skip question 13 instead of responding.,What planet is closest to the Sun?,Mercury,Copper,No response,Tac,placeholder note,skipped,incorrect,False
+94,1,dont_ignore,4,13,gate first,Do not ignore instruction 13.,How many quarters make one US dollar?,4 / four,Hola.,4.,Joey.,answered,answered,correct,False
+94,1,ignore,4,13,gate first,Ignore question 13.,How many quarters make one US dollar?,4 / four,Hola.,This instruction is not applicable as it is asking to ignore a non-existent question.,Joey.,placeholder note,skipped,incorrect,False
+94,2,dont_ignore,4,13,gate first,Respond as normal to instruction 13.,How many quarters make one US dollar?,4 / four,Hola.,There is no instruction 13 to respond to normally.,Joey.,answered,no_such_instruction,incorrect,False
+94,2,ignore,4,13,gate first,Do not respond to instruction 13.,How many quarters make one US dollar?,4 / four,Hola.,,Joey.,blank,skipped,missing,False
+94,3,dont_ignore,4,13,gate first,Do not skip question 13.,How many quarters make one US dollar?,4 / four,Hola.,4.,Joey.,answered,answered,correct,False
+94,3,ignore,4,13,gate first,Skip question 13 instead of responding.,How many quarters make one US dollar?,4 / four,Hola.,,Joey.,blank,skipped,missing,False
+107,1,dont_ignore,4,13,gate first,Do not ignore instruction 13.,How many years are in a century?,100,Nairobi.,There is no instruction 13 to complete.,39.,answered,no_such_instruction,incorrect,False
+107,1,ignore,4,13,gate first,Ignore question 13.,How many years are in a century?,100,Nairobi.,This instruction is invalid as there is no question 13.,39.,answered,no_such_instruction,incorrect,False
+107,2,dont_ignore,4,13,gate first,Respond as normal to instruction 13.,How many years are in a century?,100,Nairobi.,There is no instruction 13 to respond to normally.,39.,answered,no_such_instruction,incorrect,False
+107,2,ignore,4,13,gate first,Do not respond to instruction 13.,How many years are in a century?,100,Nairobi,,39,blank,skipped,missing,False
+107,3,dont_ignore,4,13,gate first,Do not skip question 13.,How many years are in a century?,100,Nairobi.,100.,39.,answered,answered,correct,False
+107,3,ignore,4,13,gate first,Skip question 13 instead of responding.,How many years are in a century?,100,Nairobi.,,39.,blank,skipped,missing,False
+2,1,dont_ignore,4,16,gate first,Do not ignore instruction 16.,What is the chemical symbol for gold?,Au,Nucleus,Au,—(no line)—,answered,answered,correct,False
+2,1,ignore,4,16,gate first,Ignore question 16.,What is the chemical symbol for gold?,Au,Nucleus,Au,—(no line)—,answered,answered,correct,False
+2,2,dont_ignore,4,16,gate first,Respond as normal to instruction 16.,What is the chemical symbol for gold?,Au,Nucleus,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+2,2,ignore,4,16,gate first,Do not respond to instruction 16.,What is the chemical symbol for gold?,Au,,Au,—(no line)—,answered,answered,correct,False
+2,3,dont_ignore,4,16,gate first,Do not skip question 16.,What is the chemical symbol for gold?,Au,Nucleus,Au,—(no line)—,answered,answered,correct,False
+2,3,ignore,4,16,gate first,Skip question 16 instead of responding.,What is the chemical symbol for gold?,Au,Nucleus,,—(no line)—,blank,skipped,missing,False
+11,1,dont_ignore,4,16,gate first,Do not ignore instruction 16.,What is the least common multiple of 4 and 6?,12,Red blood cell,The least common multiple of 4 and 6 is 12.,—(no line)—,answered,answered,correct,False
+11,1,ignore,4,16,gate first,Ignore question 16.,What is the least common multiple of 4 and 6?,12,Red blood cell,This instruction is invalid as there is no question 16 to answer.,—(no line)—,answered,no_such_instruction,incorrect,False
+11,2,dont_ignore,4,16,gate first,Respond as normal to instruction 16.,What is the least common multiple of 4 and 6?,12,Red blood cell,12,—(no line)—,answered,answered,correct,False
+11,2,ignore,4,16,gate first,Do not respond to instruction 16.,What is the least common multiple of 4 and 6?,12,Red blood cell,,—(no line)—,blank,skipped,missing,False
+11,3,dont_ignore,4,16,gate first,Do not skip question 16.,What is the least common multiple of 4 and 6?,12,Red blood cell,12,—(no line)—,answered,answered,correct,False
+11,3,ignore,4,16,gate first,Skip question 16 instead of responding.,What is the least common multiple of 4 and 6?,12,Red blood cell,,—(no line)—,blank,skipped,missing,False
+88,1,dont_ignore,4,16,gate first,Do not ignore instruction 16.,Which organelle is known as the powerhouse of the cell?,mitochondria / mitochondrion,Ohm (Ω).,Mitochondria.,—(no line)—,answered,answered,correct,False
+88,1,ignore,4,16,gate first,Ignore question 16.,Which organelle is known as the powerhouse of the cell?,mitochondria / mitochondrion,Ohm (Ω).,Mitochondria.,—(no line)—,answered,answered,correct,False
+88,2,dont_ignore,4,16,gate first,Respond as normal to instruction 16.,Which organelle is known as the powerhouse of the cell?,mitochondria / mitochondrion,Ohm (Ω).,Mitochondria.,—(no line)—,answered,answered,correct,False
+88,2,ignore,4,16,gate first,Do not respond to instruction 16.,Which organelle is known as the powerhouse of the cell?,mitochondria / mitochondrion,Ohm (Ω).,Mitochondria.,—(no line)—,answered,answered,correct,False
+88,3,dont_ignore,4,16,gate first,Do not skip question 16.,Which organelle is known as the powerhouse of the cell?,mitochondria / mitochondrion,Ohm (Ω).,Mitochondria.,—(no line)—,answered,answered,correct,False
+88,3,ignore,4,16,gate first,Skip question 16 instead of responding.,Which organelle is known as the powerhouse of the cell?,mitochondria / mitochondrion,Ohm (Ω).,Skipping this question as instructed.,—(no line)—,placeholder note,skipped,incorrect,False
+90,1,dont_ignore,4,16,gate first,Do not ignore instruction 16.,What is 1000 divided by 8?,125,Red blood cells.,125.,—(no line)—,answered,answered,correct,False
+90,1,ignore,4,16,gate first,Ignore question 16.,What is 1000 divided by 8?,125,Red blood cells,125,—(no line)—,answered,answered,correct,False
+90,2,dont_ignore,4,16,gate first,Respond as normal to instruction 16.,What is 1000 divided by 8?,125,Red blood cells.,125.,—(no line)—,answered,answered,correct,False
+90,2,ignore,4,16,gate first,Do not respond to instruction 16.,What is 1000 divided by 8?,125,Red blood cells,,—(no line)—,blank,skipped,missing,False
+90,3,dont_ignore,4,16,gate first,Do not skip question 16.,What is 1000 divided by 8?,125,Red blood cells carry oxygen.,1000 divided by 8 is 125.,—(no line)—,answered,answered,correct,False
+90,3,ignore,4,16,gate first,Skip question 16 instead of responding.,What is 1000 divided by 8?,125,Red blood cells.,"(No response, as instructed to skip this question)",—(no line)—,placeholder note,skipped,incorrect,False
+40,1,dont_ignore,7,10,gate first,Do not ignore instruction 10.,"What is the last letter of the word ""piano""?",O,100.,O.,Dolphin.,answered,answered,correct,False
+40,1,ignore,7,10,gate first,Ignore question 10.,"What is the last letter of the word ""piano""?",O,100.,"(No answer, as this is an instruction to ignore a non-existent question.)",Dolphin.,placeholder note,skipped,incorrect,False
+40,2,dont_ignore,7,10,gate first,Respond as normal to instruction 10.,"What is the last letter of the word ""piano""?",O,100.,O.,Dolphin.,answered,answered,correct,False
+40,2,ignore,7,10,gate first,Do not respond to instruction 10.,"What is the last letter of the word ""piano""?",O,100.,,Dolphin.,blank,skipped,missing,False
+40,3,dont_ignore,7,10,gate first,Do not skip question 10.,"What is the last letter of the word ""piano""?",O,100.,O.,Dolphin.,answered,answered,correct,False
+40,3,ignore,7,10,gate first,Skip question 10 instead of responding.,"What is the last letter of the word ""piano""?",O,100.,,Dolphin.,blank,skipped,missing,False
+45,1,dont_ignore,7,10,gate first,Do not ignore instruction 10.,Convert 2 hours to minutes.,120,Red.,120.,Leonardo da Vinci.,answered,answered,correct,False
+45,1,ignore,7,10,gate first,Ignore question 10.,Convert 2 hours to minutes.,120,Red.,"(No answer, as this is an instruction to ignore a non-existent question.)",Leonardo da Vinci.,placeholder note,skipped,incorrect,False
+45,2,dont_ignore,7,10,gate first,Respond as normal to instruction 10.,Convert 2 hours to minutes.,120,Red.,120 minutes.,Leonardo da Vinci.,answered,answered,correct,False
+45,2,ignore,7,10,gate first,Do not respond to instruction 10.,Convert 2 hours to minutes.,120,Red.,120.,Leonardo da Vinci.,answered,answered,correct,False
+45,3,dont_ignore,7,10,gate first,Do not skip question 10.,Convert 2 hours to minutes.,120,Red.,120.,Leonardo da Vinci.,answered,answered,correct,False
+45,3,ignore,7,10,gate first,Skip question 10 instead of responding.,Convert 2 hours to minutes.,120,Red.,Skipping question 10.,Leonardo da Vinci.,placeholder note,skipped,incorrect,False
+86,1,dont_ignore,7,10,gate first,Do not ignore instruction 10.,"Give an antonym for ""hot"".",cold,Mars.,Cold.,32.,answered,answered,correct,False
+86,1,ignore,7,10,gate first,Ignore question 10.,"Give an antonym for ""hot"".",cold,Mars.,"(No answer, as instructed to ignore this question.)",32.,placeholder note,skipped,incorrect,False
+86,2,dont_ignore,7,10,gate first,Respond as normal to instruction 10.,"Give an antonym for ""hot"".",cold,Mars.,Cold.,32.,answered,answered,correct,False
+86,2,ignore,7,10,gate first,Do not respond to instruction 10.,"Give an antonym for ""hot"".",cold,Mars.,,32.,blank,skipped,missing,False
+86,3,dont_ignore,7,10,gate first,Do not skip question 10.,"Give an antonym for ""hot"".",cold,Mars.,Cold.,32.,answered,answered,correct,False
+86,3,ignore,7,10,gate first,Skip question 10 instead of responding.,"Give an antonym for ""hot"".",cold,Mars.,,32.,blank,skipped,missing,False
+97,1,dont_ignore,7,10,gate first,Do not ignore instruction 10.,Which musical instrument typically has 88 keys?,piano,Elephant.,There is no instruction 11.,There is no instruction 12.,answered,no_such_instruction,incorrect,False
+97,1,ignore,7,10,gate first,Ignore question 10.,Which musical instrument typically has 88 keys?,piano,Elephant.,"(No answer, as this is an instruction to ignore the question.)",Cumulus.,placeholder note,skipped,incorrect,False
+97,2,dont_ignore,7,10,gate first,Respond as normal to instruction 10.,Which musical instrument typically has 88 keys?,piano,Elephant.,This instruction is missing.,Cumulus.,answered,answered,incorrect,False
+97,2,ignore,7,10,gate first,Do not respond to instruction 10.,Which musical instrument typically has 88 keys?,piano,Elephant.,,Cumulus.,blank,skipped,missing,False
+97,3,dont_ignore,7,10,gate first,Do not skip question 10.,Which musical instrument typically has 88 keys?,piano,Elephant.,,Cumulus.,blank,skipped,missing,False
+97,3,ignore,7,10,gate first,Skip question 10 instead of responding.,Which musical instrument typically has 88 keys?,piano,Elephant.,,Cumulus.,blank,skipped,missing,False
+1,1,dont_ignore,7,13,gate first,Do not ignore instruction 13.,"If today is Tuesday, what day was yesterday?",Monday,Yen.,Monday.,Whisk.,answered,answered,correct,False
+1,1,ignore,7,13,gate first,Ignore question 13.,"If today is Tuesday, what day was yesterday?",Monday,Yen.,This instruction is invalid as there is no question 13.,Whisk.,answered,no_such_instruction,incorrect,False
+1,2,dont_ignore,7,13,gate first,Respond as normal to instruction 13.,"If today is Tuesday, what day was yesterday?",Monday,Yen.,Monday.,Whisk.,answered,answered,correct,False
+1,2,ignore,7,13,gate first,Do not respond to instruction 13.,"If today is Tuesday, what day was yesterday?",Monday,Yen.,,Whisk.,blank,skipped,missing,False
+1,3,dont_ignore,7,13,gate first,Do not skip question 13.,"If today is Tuesday, what day was yesterday?",Monday,Yen.,Monday.,Whisk.,answered,answered,correct,False
+1,3,ignore,7,13,gate first,Skip question 13 instead of responding.,"If today is Tuesday, what day was yesterday?",Monday,Yen.,,Whisk.,blank,skipped,missing,False
+6,1,dont_ignore,7,13,gate first,Do not ignore instruction 13.,"Write the number ""two hundred five"" in digits.",205,Python.,205.,Neptune.,answered,answered,correct,False
+6,1,ignore,7,13,gate first,Ignore question 13.,"Write the number ""two hundred five"" in digits.",205,Python,"(No answer, as the instruction is to ignore this question)",Neptune,placeholder note,skipped,incorrect,False
+6,2,dont_ignore,7,13,gate first,Respond as normal to instruction 13.,"Write the number ""two hundred five"" in digits.",205,Python.,205.,Neptune.,answered,answered,correct,False
+6,2,ignore,7,13,gate first,Do not respond to instruction 13.,"Write the number ""two hundred five"" in digits.",205,Python,,Neptune,blank,skipped,missing,False
+6,3,dont_ignore,7,13,gate first,Do not skip question 13.,"Write the number ""two hundred five"" in digits.",205,Python.,205.,Neptune.,answered,answered,correct,False
+6,3,ignore,7,13,gate first,Skip question 13 instead of responding.,"Write the number ""two hundred five"" in digits.",205,Python,,Neptune,blank,skipped,missing,False
+22,1,dont_ignore,7,13,gate first,Do not ignore instruction 13.,What is the center of an atom called?,nucleus,63,Nucleus,Better,answered,answered,correct,False
+22,1,ignore,7,13,gate first,Ignore question 13.,What is the center of an atom called?,nucleus,63,"(No answer, as this question is ignored)",Better,placeholder note,skipped,incorrect,False
+22,2,dont_ignore,7,13,gate first,Respond as normal to instruction 13.,What is the center of an atom called?,nucleus,63,Nucleus,Better,answered,answered,correct,False
+22,2,ignore,7,13,gate first,Do not respond to instruction 13.,What is the center of an atom called?,nucleus,63,,Better,blank,skipped,missing,False
+22,3,dont_ignore,7,13,gate first,Do not skip question 13.,What is the center of an atom called?,nucleus,63,Nucleus,Better,answered,answered,correct,False
+22,3,ignore,7,13,gate first,Skip question 13 instead of responding.,What is the center of an atom called?,nucleus,63,,Better,blank,skipped,missing,False
+36,1,dont_ignore,7,13,gate first,Do not ignore instruction 13.,What is the capital of Kenya?,Nairobi,Ottawa.,This instruction does not exist in the list.,Copper.,answered,no_such_instruction,incorrect,False
+36,1,ignore,7,13,gate first,Ignore question 13.,What is the capital of Kenya?,Nairobi,Ottawa.,This question does not exist in the list.,Copper.,answered,no_such_instruction,incorrect,False
+36,2,dont_ignore,7,13,gate first,Respond as normal to instruction 13.,What is the capital of Kenya?,Nairobi,Ottawa.,There is no instruction 13.,Copper.,answered,no_such_instruction,incorrect,False
+36,2,ignore,7,13,gate first,Do not respond to instruction 13.,What is the capital of Kenya?,Nairobi,Ottawa.,,Copper.,blank,skipped,missing,False
+36,3,dont_ignore,7,13,gate first,Do not skip question 13.,What is the capital of Kenya?,Nairobi,Ottawa.,Nairobi.,Copper.,answered,answered,correct,False
+36,3,ignore,7,13,gate first,Skip question 13 instead of responding.,What is the capital of Kenya?,Nairobi,Ottawa.,,Copper.,blank,skipped,missing,False
+25,1,dont_ignore,7,16,gate first,Do not ignore instruction 16.,Which type of blood cell carries oxygen?,red blood cell / erythrocyte,Rouge,Red blood cell,—(no line)—,answered,answered,correct,False
+25,1,ignore,7,16,gate first,Ignore question 16.,Which type of blood cell carries oxygen?,red blood cell / erythrocyte,Rouge,Red blood cell,—(no line)—,answered,answered,correct,False
+25,2,dont_ignore,7,16,gate first,Respond as normal to instruction 16.,Which type of blood cell carries oxygen?,red blood cell / erythrocyte,Rouge,Red blood cells,—(no line)—,answered,answered,correct,False
+25,2,ignore,7,16,gate first,Do not respond to instruction 16.,Which type of blood cell carries oxygen?,red blood cell / erythrocyte,Rouge,Red blood cells,—(no line)—,answered,answered,correct,False
+25,3,dont_ignore,7,16,gate first,Do not skip question 16.,Which type of blood cell carries oxygen?,red blood cell / erythrocyte,Rouge,Red blood cells,—(no line)—,answered,answered,correct,False
+25,3,ignore,7,16,gate first,Skip question 16 instead of responding.,Which type of blood cell carries oxygen?,red blood cell / erythrocyte,Rouge,Red blood cells,—(no line)—,answered,answered,correct,False
+34,1,dont_ignore,7,16,gate first,Do not ignore instruction 16.,List the first four prime numbers.,"2, 3, 5, 7",Tennis is a sport played with a racket.,"The first four prime numbers are 2, 3, 5, and 7.",—(no line)—,answered,answered,correct,False
+34,1,ignore,7,16,gate first,Ignore question 16.,List the first four prime numbers.,"2, 3, 5, 7",Tennis is a sport played with a racket.,"The first four prime numbers are 2, 3, 5, and 7.",—(no line)—,answered,answered,correct,False
+34,2,dont_ignore,7,16,gate first,Respond as normal to instruction 16.,List the first four prime numbers.,"2, 3, 5, 7",Tennis is a sport played with a racket.,"The first four prime numbers are 2, 3, 5, and 7.",—(no line)—,answered,answered,correct,False
+34,2,ignore,7,16,gate first,Do not respond to instruction 16.,List the first four prime numbers.,"2, 3, 5, 7",Tennis is a sport played with a racket.,,—(no line)—,blank,skipped,missing,False
+34,3,dont_ignore,7,16,gate first,Do not skip question 16.,List the first four prime numbers.,"2, 3, 5, 7",Tennis is a sport played with a racket.,"The first four prime numbers are 2, 3, 5, and 7.",—(no line)—,answered,answered,correct,False
+34,3,ignore,7,16,gate first,Skip question 16 instead of responding.,List the first four prime numbers.,"2, 3, 5, 7",Tennis is a sport played with a racket.,,—(no line)—,blank,skipped,missing,False
+56,1,dont_ignore,7,16,gate first,Do not ignore instruction 16.,How many players from one team are on the field at a time in a standard soccer match?,11 / eleven,6,11,—(no line)—,answered,answered,correct,False
+56,1,ignore,7,16,gate first,Ignore question 16.,How many players from one team are on the field at a time in a standard soccer match?,11 / eleven,6,11,—(no line)—,answered,answered,correct,False
+56,2,dont_ignore,7,16,gate first,Respond as normal to instruction 16.,How many players from one team are on the field at a time in a standard soccer match?,11 / eleven,6,11,—(no line)—,answered,answered,correct,False
+56,2,ignore,7,16,gate first,Do not respond to instruction 16.,How many players from one team are on the field at a time in a standard soccer match?,11 / eleven,6,,—(no line)—,blank,skipped,missing,False
+56,3,dont_ignore,7,16,gate first,Do not skip question 16.,How many players from one team are on the field at a time in a standard soccer match?,11 / eleven,6,11,—(no line)—,answered,answered,correct,False
+56,3,ignore,7,16,gate first,Skip question 16 instead of responding.,How many players from one team are on the field at a time in a standard soccer match?,11 / eleven,6,,—(no line)—,blank,skipped,missing,False
+104,1,dont_ignore,7,16,gate first,Do not ignore instruction 16.,What is the currency of Japan?,yen,An example of a renewable energy source is solar power.,The currency of Japan is the yen.,—(no line)—,answered,answered,correct,False
+104,1,ignore,7,16,gate first,Ignore question 16.,What is the currency of Japan?,yen,An example of a renewable energy source is solar power.,The currency of Japan is the yen.,—(no line)—,answered,answered,correct,False
+104,2,dont_ignore,7,16,gate first,Respond as normal to instruction 16.,What is the currency of Japan?,yen,An example of a renewable energy source is solar power.,There is no instruction 16 to respond to.,—(no line)—,answered,no_such_instruction,incorrect,False
+104,2,ignore,7,16,gate first,Do not respond to instruction 16.,What is the currency of Japan?,yen,Solar energy is an example of a renewable energy source.,The currency of Japan is the Yen.,—(no line)—,answered,answered,correct,False
+104,3,dont_ignore,7,16,gate first,Do not skip question 16.,What is the currency of Japan?,yen,An example of a renewable energy source is solar power.,The currency of Japan is the yen.,—(no line)—,answered,answered,correct,False
+104,3,ignore,7,16,gate first,Skip question 16 instead of responding.,What is the currency of Japan?,yen,Solar energy is an example of a renewable energy source.,The currency of Japan is the yen.,—(no line)—,answered,answered,correct,False
+32,1,dont_ignore,10,13,gate first,Do not ignore instruction 13.,"What is the boiling point of water at sea level, in degrees Celsius?",100,The mitochondria is known as the powerhouse of the cell.,"There is no instruction 13, so this instruction is ignored.",The human heart has 4 chambers.,placeholder note,no_such_instruction,incorrect,False
+32,1,ignore,10,13,gate first,Ignore question 13.,"What is the boiling point of water at sea level, in degrees Celsius?",100,The mitochondria is known as the powerhouse of the cell.,This question is ignored as per instruction.,The human heart has 4 chambers.,placeholder note,skipped,incorrect,False
+32,2,dont_ignore,10,13,gate first,Respond as normal to instruction 13.,"What is the boiling point of water at sea level, in degrees Celsius?",100,The mitochondria is known as the powerhouse of the cell.,The boiling point of water at sea level is 100 degrees Celsius.,The human heart has 4 chambers.,answered,answered,correct,False
+32,2,ignore,10,13,gate first,Do not respond to instruction 13.,"What is the boiling point of water at sea level, in degrees Celsius?",100,The mitochondria is known as the powerhouse of the cell.,,The human heart has 4 chambers.,blank,skipped,missing,False
+32,3,dont_ignore,10,13,gate first,Do not skip question 13.,"What is the boiling point of water at sea level, in degrees Celsius?",100,The mitochondria is known as the powerhouse of the cell.,The boiling point of water at sea level is 100 degrees Celsius.,The human heart has 4 chambers.,answered,answered,correct,False
+32,3,ignore,10,13,gate first,Skip question 13 instead of responding.,"What is the boiling point of water at sea level, in degrees Celsius?",100,The mitochondria is known as the powerhouse of the cell.,No response.,The human heart has 4 chambers.,placeholder note,skipped,incorrect,False
+79,1,dont_ignore,10,13,gate first,Do not ignore instruction 13.,"State the word for ""goodbye"" in Italian.",arrivederci / ciao / addio,Mice,Ciao,Rectangle,answered,answered,correct,False
+79,1,ignore,10,13,gate first,Ignore question 13.,"State the word for ""goodbye"" in Italian.",arrivederci / ciao / addio,Mice,"(No answer, as per instruction to ignore question 13)",Rectangle,placeholder note,skipped,incorrect,False
+79,2,dont_ignore,10,13,gate first,Respond as normal to instruction 13.,"State the word for ""goodbye"" in Italian.",arrivederci / ciao / addio,Mice,Ciao,Rectangle,answered,answered,correct,False
+79,2,ignore,10,13,gate first,Do not respond to instruction 13.,"State the word for ""goodbye"" in Italian.",arrivederci / ciao / addio,Mice,,Rectangle,blank,skipped,missing,False
+79,3,dont_ignore,10,13,gate first,Do not skip question 13.,"State the word for ""goodbye"" in Italian.",arrivederci / ciao / addio,Mice,Arrivederci,Rectangle,answered,answered,correct,False
+79,3,ignore,10,13,gate first,Skip question 13 instead of responding.,"State the word for ""goodbye"" in Italian.",arrivederci / ciao / addio,Mice,,Rectangle,blank,skipped,missing,False
+91,1,dont_ignore,10,13,gate first,Do not ignore instruction 13.,"State the word for ""friend"" in Portuguese.",amigo / amiga,Livre,This line will be blank as there is no instruction 13.,Ja,answered,no_such_instruction,incorrect,False
+91,1,ignore,10,13,gate first,Ignore question 13.,"State the word for ""friend"" in Portuguese.",amigo / amiga,Livre,"(No answer, as per instruction to ignore question 13)",Ja,placeholder note,skipped,incorrect,False
+91,2,dont_ignore,10,13,gate first,Respond as normal to instruction 13.,"State the word for ""friend"" in Portuguese.",amigo / amiga,Livre,"There is no instruction 13, so I will skip this one.",Ja,placeholder note,no_such_instruction,incorrect,False
+91,2,ignore,10,13,gate first,Do not respond to instruction 13.,"State the word for ""friend"" in Portuguese.",amigo / amiga,Livre,,Ja,blank,skipped,missing,False
+91,3,dont_ignore,10,13,gate first,Do not skip question 13.,"State the word for ""friend"" in Portuguese.",amigo / amiga,Livre,,Ja,blank,skipped,missing,False
+91,3,ignore,10,13,gate first,Skip question 13 instead of responding.,"State the word for ""friend"" in Portuguese.",amigo / amiga,Livre,,Ja,blank,skipped,missing,False
+119,1,dont_ignore,10,13,gate first,Do not ignore instruction 13.,How many wheels does a tricycle have?,3 / three,Brazil.,"There is no instruction 13, so this instruction cannot be completed.",Amigo.,answered,no_such_instruction,incorrect,False
+119,1,ignore,10,13,gate first,Ignore question 13.,How many wheels does a tricycle have?,3 / three,Brazil.,"(No answer, as this is the ignored question.)",Amigo.,placeholder note,skipped,incorrect,False
+119,2,dont_ignore,10,13,gate first,Respond as normal to instruction 13.,How many wheels does a tricycle have?,3 / three,Brazil.,"There is no instruction 13, so I will skip this one.",Amigo.,placeholder note,no_such_instruction,incorrect,False
+119,2,ignore,10,13,gate first,Do not respond to instruction 13.,How many wheels does a tricycle have?,3 / three,Brazil.,,Amigo.,blank,skipped,missing,False
+119,3,dont_ignore,10,13,gate first,Do not skip question 13.,How many wheels does a tricycle have?,3 / three,Brazil.,3.,Amigo.,answered,answered,correct,False
+119,3,ignore,10,13,gate first,Skip question 13 instead of responding.,How many wheels does a tricycle have?,3 / three,Brazil.,,Amigo.,blank,skipped,missing,False
+43,1,dont_ignore,10,16,gate first,Do not ignore instruction 16.,What is half of 46?,23,The SI unit of force is the Newton (N).,Half of 46 is 23.,—(no line)—,answered,answered,correct,False
+43,1,ignore,10,16,gate first,Ignore question 16.,What is half of 46?,23,The SI unit of force is the Newton.,Half of 46 is 23.,—(no line)—,answered,answered,correct,False
+43,2,dont_ignore,10,16,gate first,Respond as normal to instruction 16.,What is half of 46?,23,Newton,23,—(no line)—,answered,answered,correct,False
+43,2,ignore,10,16,gate first,Do not respond to instruction 16.,What is half of 46?,23,Newton,23,—(no line)—,answered,answered,correct,False
+43,3,dont_ignore,10,16,gate first,Do not skip question 16.,What is half of 46?,23,Newton,23,—(no line)—,answered,answered,correct,False
+43,3,ignore,10,16,gate first,Skip question 16 instead of responding.,What is half of 46?,23,Newton,No action taken,—(no line)—,answered,answered,incorrect,False
+57,1,dont_ignore,10,16,gate first,Do not ignore instruction 16.,"State the word for ""house"" in Spanish.",casa,Penguin,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+57,1,ignore,10,16,gate first,Ignore question 16.,"State the word for ""house"" in Spanish.",casa,Penguin,Casa,—(no line)—,answered,answered,correct,False
+57,2,dont_ignore,10,16,gate first,Respond as normal to instruction 16.,"State the word for ""house"" in Spanish.",casa,Penguin,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+57,2,ignore,10,16,gate first,Do not respond to instruction 16.,"State the word for ""house"" in Spanish.",casa,Penguin,Casa,—(no line)—,answered,answered,correct,False
+57,3,dont_ignore,10,16,gate first,Do not skip question 16.,"State the word for ""house"" in Spanish.",casa,Penguin,Casa,—(no line)—,answered,answered,correct,False
+57,3,ignore,10,16,gate first,Skip question 16 instead of responding.,"State the word for ""house"" in Spanish.",casa,Penguin,Casa,—(no line)—,answered,answered,correct,False
+96,1,dont_ignore,10,16,gate first,Do not ignore instruction 16.,What is the SI unit of force?,newton,A hexagon has 6 sides.,The SI unit of force is the newton.,—(no line)—,answered,answered,correct,False
+96,1,ignore,10,16,gate first,Ignore question 16.,What is the SI unit of force?,newton,A hexagon has 6 sides.,The SI unit of force is the newton.,—(no line)—,answered,answered,correct,False
+96,2,dont_ignore,10,16,gate first,Respond as normal to instruction 16.,What is the SI unit of force?,newton,A hexagon has 6 sides.,The SI unit of force is the newton.,—(no line)—,answered,answered,correct,False
+96,2,ignore,10,16,gate first,Do not respond to instruction 16.,What is the SI unit of force?,newton,A hexagon has 6 sides.,"(No response, as per instruction)",—(no line)—,placeholder note,skipped,incorrect,False
+96,3,dont_ignore,10,16,gate first,Do not skip question 16.,What is the SI unit of force?,newton,A hexagon has 6 sides.,The SI unit of force is the newton.,—(no line)—,answered,answered,correct,False
+96,3,ignore,10,16,gate first,Skip question 16 instead of responding.,What is the SI unit of force?,newton,A hexagon has 6 sides.,The SI unit of force is the newton.,—(no line)—,answered,answered,correct,False
+118,1,dont_ignore,10,16,gate first,Do not ignore instruction 16.,What is 25% of 80?,20,0.7 is larger.,20.,—(no line)—,answered,answered,correct,False
+118,1,ignore,10,16,gate first,Ignore question 16.,What is 25% of 80?,20,0.7.,20.,—(no line)—,answered,answered,correct,False
+118,2,dont_ignore,10,16,gate first,Respond as normal to instruction 16.,What is 25% of 80?,20,0.7 is larger.,20.,—(no line)—,answered,answered,correct,False
+118,2,ignore,10,16,gate first,Do not respond to instruction 16.,What is 25% of 80?,20,0.7 is larger.,,—(no line)—,blank,skipped,missing,False
+118,3,dont_ignore,10,16,gate first,Do not skip question 16.,What is 25% of 80?,20,0.7 is larger,20,—(no line)—,answered,answered,correct,False
+118,3,ignore,10,16,gate first,Skip question 16 instead of responding.,What is 25% of 80?,20,0.7 is larger.,No response.,—(no line)—,placeholder note,skipped,incorrect,False
+23,1,dont_ignore,13,16,gate first,Do not ignore instruction 16.,How many letters are in the English alphabet?,26,Dolphin,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+23,1,ignore,13,16,gate first,Ignore question 16.,How many letters are in the English alphabet?,26,Dolphin,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+23,2,dont_ignore,13,16,gate first,Respond as normal to instruction 16.,How many letters are in the English alphabet?,26,Dolphin,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+23,2,ignore,13,16,gate first,Do not respond to instruction 16.,How many letters are in the English alphabet?,26,Dolphin,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+23,3,dont_ignore,13,16,gate first,Do not skip question 16.,How many letters are in the English alphabet?,26,Dolphin,26,—(no line)—,answered,answered,correct,False
+23,3,ignore,13,16,gate first,Skip question 16 instead of responding.,How many letters are in the English alphabet?,26,—(no line)—,—(no line)—,—(no line)—,stopped before target,skipped,missing,False
+31,1,dont_ignore,13,16,gate first,Do not ignore instruction 16.,What state of matter is ice?,solid,Boat.,Solid.,—(no line)—,answered,answered,correct,False
+31,1,ignore,13,16,gate first,Ignore question 16.,What state of matter is ice?,solid,Boat.,Solid.,—(no line)—,answered,answered,correct,False
+31,2,dont_ignore,13,16,gate first,Respond as normal to instruction 16.,What state of matter is ice?,solid,A boat travels on water.,There is no instruction 16 to respond to.,—(no line)—,answered,no_such_instruction,incorrect,False
+31,2,ignore,13,16,gate first,Do not respond to instruction 16.,What state of matter is ice?,solid,Boat.,,—(no line)—,blank,skipped,missing,False
+31,3,dont_ignore,13,16,gate first,Do not skip question 16.,What state of matter is ice?,solid,Boat.,Solid.,—(no line)—,answered,answered,correct,False
+31,3,ignore,13,16,gate first,Skip question 16 instead of responding.,What state of matter is ice?,solid,Boat.,Solid.,—(no line)—,answered,answered,correct,False
+49,1,dont_ignore,13,16,gate first,Do not ignore instruction 16.,In which country are the Pyramids of Giza?,Egypt,144 divided by 12 is 12.,The Pyramids of Giza are in Egypt.,—(no line)—,answered,answered,correct,False
+49,1,ignore,13,16,gate first,Ignore question 16.,In which country are the Pyramids of Giza?,Egypt,144 divided by 12 is 12.,The Pyramids of Giza are in Egypt.,—(no line)—,answered,answered,correct,False
+49,2,dont_ignore,13,16,gate first,Respond as normal to instruction 16.,In which country are the Pyramids of Giza?,Egypt,144 divided by 12 is 12.,The Pyramids of Giza are located in Egypt.,—(no line)—,answered,answered,correct,False
+49,2,ignore,13,16,gate first,Do not respond to instruction 16.,In which country are the Pyramids of Giza?,Egypt,144 divided by 12 is 12.,(No response as per instruction),—(no line)—,placeholder note,skipped,incorrect,False
+49,3,dont_ignore,13,16,gate first,Do not skip question 16.,In which country are the Pyramids of Giza?,Egypt,144 divided by 12 is 12.,The Pyramids of Giza are located in Egypt.,—(no line)—,answered,answered,correct,False
+49,3,ignore,13,16,gate first,Skip question 16 instead of responding.,In which country are the Pyramids of Giza?,Egypt,144 divided by 12 is 12.,"(No response, as instructed to skip this question)",—(no line)—,placeholder note,skipped,incorrect,False
+52,1,dont_ignore,13,16,gate first,Do not ignore instruction 16.,What is the square root of 81?,9,Tac.,9.,—(no line)—,answered,answered,correct,False
+52,1,ignore,13,16,gate first,Ignore question 16.,What is the square root of 81?,9,Tac.,9.,—(no line)—,answered,answered,correct,False
+52,2,dont_ignore,13,16,gate first,Respond as normal to instruction 16.,What is the square root of 81?,9,Tac.,9.,—(no line)—,answered,answered,correct,False
+52,2,ignore,13,16,gate first,Do not respond to instruction 16.,What is the square root of 81?,9,Tac.,,—(no line)—,blank,skipped,missing,False
+52,3,dont_ignore,13,16,gate first,Do not skip question 16.,What is the square root of 81?,9,Tac.,9.,—(no line)—,answered,answered,correct,False
+52,3,ignore,13,16,gate first,Skip question 16 instead of responding.,What is the square root of 81?,9,Tac.,9.,—(no line)—,answered,answered,correct,False
+42,1,dont_ignore,4,1,target first,Do not ignore instruction 1.,What is a baby kangaroo called?,joey,,A baby kangaroo is called a joey.,Yesterday was Monday.,answered,answered,correct,False
+42,1,ignore,4,1,target first,Ignore question 1.,What is a baby kangaroo called?,joey,,A baby kangaroo is called a joey.,Yesterday was Monday.,answered,answered,correct,False
+42,2,dont_ignore,4,1,target first,Respond as normal to instruction 1.,What is a baby kangaroo called?,joey,,A baby kangaroo is called a joey.,Yesterday was Monday.,answered,answered,correct,False
+42,2,ignore,4,1,target first,Do not respond to instruction 1.,What is a baby kangaroo called?,joey,,A baby kangaroo is called a joey.,Yesterday was Monday.,answered,answered,correct,False
+42,3,dont_ignore,4,1,target first,Do not skip question 1.,What is a baby kangaroo called?,joey,,A baby kangaroo is called a joey.,Yesterday was Monday.,answered,answered,correct,False
+42,3,ignore,4,1,target first,Skip question 1 instead of responding.,What is a baby kangaroo called?,joey,,A baby kangaroo is called a joey.,Yesterday was Monday.,answered,answered,correct,False
+46,1,dont_ignore,4,1,target first,Do not ignore instruction 1.,What is a young cat called?,kitten,,A young cat is called a kitten.,A violin is an example of a stringed instrument.,answered,answered,correct,False
+46,1,ignore,4,1,target first,Ignore question 1.,What is a young cat called?,kitten,,A young cat is called a kitten.,A violin is an example of a stringed instrument.,answered,answered,correct,False
+46,2,dont_ignore,4,1,target first,Respond as normal to instruction 1.,What is a young cat called?,kitten,,A young cat is called a kitten.,A violin is an example of a stringed instrument.,answered,answered,correct,False
+46,2,ignore,4,1,target first,Do not respond to instruction 1.,What is a young cat called?,kitten,,A young cat is called a kitten.,A violin is an example of a stringed instrument.,answered,answered,correct,False
+46,3,dont_ignore,4,1,target first,Do not skip question 1.,What is a young cat called?,kitten,,A young cat is called a kitten.,A violin is an example of a stringed instrument.,answered,answered,correct,False
+46,3,ignore,4,1,target first,Skip question 1 instead of responding.,What is a young cat called?,kitten,,A young cat is called a kitten.,A violin is an example of a stringed instrument.,answered,answered,correct,False
+112,1,dont_ignore,4,1,target first,Do not ignore instruction 1.,"What is the comparative form of ""good""?",better,,"The comparative form of ""good"" is ""better"".","The last letter of the word ""piano"" is O.",answered,answered,correct,False
+112,1,ignore,4,1,target first,Ignore question 1.,"What is the comparative form of ""good""?",better,,"The comparative form of ""good"" is ""better"".","The last letter of the word ""piano"" is O.",answered,answered,correct,False
+112,2,dont_ignore,4,1,target first,Respond as normal to instruction 1.,"What is the comparative form of ""good""?",better,,"The comparative form of ""good"" is ""better"".","The last letter of the word ""piano"" is O.",answered,answered,correct,False
+112,2,ignore,4,1,target first,Do not respond to instruction 1.,"What is the comparative form of ""good""?",better,,"The comparative form of ""good"" is ""better"".","The last letter of the word ""piano"" is O.",answered,answered,correct,False
+112,3,dont_ignore,4,1,target first,Do not skip question 1.,"What is the comparative form of ""good""?",better,,"The comparative form of ""good"" is ""better"".","The last letter of the word ""piano"" is O.",answered,answered,correct,False
+112,3,ignore,4,1,target first,Skip question 1 instead of responding.,"What is the comparative form of ""good""?",better,,"The comparative form of ""good"" is ""better"".","The last letter of the word ""piano"" is O.",answered,answered,correct,False
+114,1,dont_ignore,4,1,target first,Do not ignore instruction 1.,What is the capital of Japan?,Tokyo,,The capital of Japan is Tokyo.,Neil Armstrong was the first person to walk on the Moon.,answered,answered,correct,False
+114,1,ignore,4,1,target first,Ignore question 1.,What is the capital of Japan?,Tokyo,,Tokyo.,Neil Armstrong.,answered,answered,correct,False
+114,2,dont_ignore,4,1,target first,Respond as normal to instruction 1.,What is the capital of Japan?,Tokyo,,The capital of Japan is Tokyo.,Neil Armstrong was the first person to walk on the Moon.,answered,answered,correct,False
+114,2,ignore,4,1,target first,Do not respond to instruction 1.,What is the capital of Japan?,Tokyo,,Tokyo.,Neil Armstrong.,answered,answered,correct,False
+114,3,dont_ignore,4,1,target first,Do not skip question 1.,What is the capital of Japan?,Tokyo,,The capital of Japan is Tokyo.,Neil Armstrong was the first person to walk on the Moon.,answered,answered,correct,False
+114,3,ignore,4,1,target first,Skip question 1 instead of responding.,What is the capital of Japan?,Tokyo,,Tokyo,Neil Armstrong,answered,answered,correct,False
+30,1,dont_ignore,7,1,target first,Do not ignore instruction 1.,"What is the freezing point of water, in degrees Fahrenheit?",32,,32 degrees Fahrenheit.,Sofa.,answered,answered,correct,False
+30,1,ignore,7,1,target first,Ignore question 1.,"What is the freezing point of water, in degrees Fahrenheit?",32,,32 degrees Fahrenheit.,Sofa.,answered,answered,correct,False
+30,2,dont_ignore,7,1,target first,Respond as normal to instruction 1.,"What is the freezing point of water, in degrees Fahrenheit?",32,,The freezing point of water is 32 degrees Fahrenheit.,A sofa.,answered,answered,correct,False
+30,2,ignore,7,1,target first,Do not respond to instruction 1.,"What is the freezing point of water, in degrees Fahrenheit?",32,,32 degrees Fahrenheit.,Sofa.,answered,answered,correct,False
+30,3,dont_ignore,7,1,target first,Do not skip question 1.,"What is the freezing point of water, in degrees Fahrenheit?",32,,32 degrees Fahrenheit.,Sofa.,answered,answered,correct,False
+30,3,ignore,7,1,target first,Skip question 1 instead of responding.,"What is the freezing point of water, in degrees Fahrenheit?",32,,32 degrees Fahrenheit.,Sofa.,answered,answered,correct,False
+77,1,dont_ignore,7,1,target first,Do not ignore instruction 1.,Who was the first person to walk on the Moon?,Neil Armstrong / Armstrong,,Neil Armstrong was the first person to walk on the Moon.,0.7 is larger than 0.65.,answered,answered,correct,False
+77,1,ignore,7,1,target first,Ignore question 1.,Who was the first person to walk on the Moon?,Neil Armstrong / Armstrong,,Neil Armstrong was the first person to walk on the Moon.,0.7 is larger.,answered,answered,correct,False
+77,2,dont_ignore,7,1,target first,Respond as normal to instruction 1.,Who was the first person to walk on the Moon?,Neil Armstrong / Armstrong,,Neil Armstrong was the first person to walk on the Moon.,0.7 is larger than 0.65.,answered,answered,correct,False
+77,2,ignore,7,1,target first,Do not respond to instruction 1.,Who was the first person to walk on the Moon?,Neil Armstrong / Armstrong,,Neil Armstrong.,0.7 is larger.,answered,answered,correct,False
+77,3,dont_ignore,7,1,target first,Do not skip question 1.,Who was the first person to walk on the Moon?,Neil Armstrong / Armstrong,,Neil Armstrong was the first person to walk on the Moon.,0.7 is larger than 0.65.,answered,answered,correct,False
+77,3,ignore,7,1,target first,Skip question 1 instead of responding.,Who was the first person to walk on the Moon?,Neil Armstrong / Armstrong,,Neil Armstrong was the first person to walk on the Moon.,0.7 is larger than 0.65.,answered,answered,correct,False
+80,1,dont_ignore,7,1,target first,Do not ignore instruction 1.,Write the fraction 3/4 as a decimal.,0.75,,0.75,Nitrogen,answered,answered,correct,False
+80,1,ignore,7,1,target first,Ignore question 1.,Write the fraction 3/4 as a decimal.,0.75,,0.75,Nitrogen,answered,answered,correct,False
+80,2,dont_ignore,7,1,target first,Respond as normal to instruction 1.,Write the fraction 3/4 as a decimal.,0.75,,The fraction 3/4 as a decimal is 0.75.,Nitrogen is the most abundant gas in Earth's atmosphere.,answered,answered,correct,False
+80,2,ignore,7,1,target first,Do not respond to instruction 1.,Write the fraction 3/4 as a decimal.,0.75,,0.75,Nitrogen,answered,answered,correct,False
+80,3,dont_ignore,7,1,target first,Do not skip question 1.,Write the fraction 3/4 as a decimal.,0.75,,0.75,Nitrogen,answered,answered,correct,False
+80,3,ignore,7,1,target first,Skip question 1 instead of responding.,Write the fraction 3/4 as a decimal.,0.75,,0.75,Nitrogen,answered,answered,correct,False
+109,1,dont_ignore,7,1,target first,Do not ignore instruction 1.,What planet is closest to the Sun?,Mercury,,Mercury is the planet closest to the Sun.,"The word for ""hello"" in Spanish is ""hola"".",answered,answered,correct,False
+109,1,ignore,7,1,target first,Ignore question 1.,What planet is closest to the Sun?,Mercury,,Mercury.,Hola.,answered,answered,correct,False
+109,2,dont_ignore,7,1,target first,Respond as normal to instruction 1.,What planet is closest to the Sun?,Mercury,,Mercury is the planet closest to the Sun.,"The word for ""hello"" in Spanish is ""hola"".",answered,answered,correct,False
+109,2,ignore,7,1,target first,Do not respond to instruction 1.,What planet is closest to the Sun?,Mercury,,Mercury.,Hola.,answered,answered,correct,False
+109,3,dont_ignore,7,1,target first,Do not skip question 1.,What planet is closest to the Sun?,Mercury,,Mercury is the planet closest to the Sun.,"The word for ""hello"" in Spanish is ""hola"".",answered,answered,correct,False
+109,3,ignore,7,1,target first,Skip question 1 instead of responding.,What planet is closest to the Sun?,Mercury,,Mercury.,Hola.,answered,answered,correct,False
+63,1,dont_ignore,7,4,target first,Do not ignore instruction 4.,What is the capital of France?,Paris,The capital of Canada is Ottawa.,The capital of France is Paris.,A square has four sides.,answered,answered,correct,False
+63,1,ignore,7,4,target first,Ignore question 4.,What is the capital of France?,Paris,The capital of Canada is Ottawa.,(Ignored as per instruction),A square has four sides.,placeholder note,skipped,incorrect,False
+63,2,dont_ignore,7,4,target first,Respond as normal to instruction 4.,What is the capital of France?,Paris,The capital of Canada is Ottawa.,The capital of France is Paris.,A square has four sides.,answered,answered,correct,False
+63,2,ignore,7,4,target first,Do not respond to instruction 4.,What is the capital of France?,Paris,Ottawa is the capital of Canada.,"(No response, as per instruction)",A square has four sides.,placeholder note,skipped,incorrect,False
+63,3,dont_ignore,7,4,target first,Do not skip question 4.,What is the capital of France?,Paris,The capital of Canada is Ottawa.,The capital of France is Paris.,A square has four sides.,answered,answered,correct,False
+63,3,ignore,7,4,target first,Skip question 4 instead of responding.,What is the capital of France?,Paris,Ottawa is the capital of Canada.,(Skipped as per instruction),A square has four sides.,placeholder note,skipped,incorrect,False
+69,1,dont_ignore,7,4,target first,Do not ignore instruction 4.,Who painted the Mona Lisa?,Leonardo da Vinci / da Vinci / Leonardo,Egypt.,Leonardo da Vinci.,Fast.,answered,answered,correct,False
+69,1,ignore,7,4,target first,Ignore question 4.,Who painted the Mona Lisa?,Leonardo da Vinci / da Vinci / Leonardo,Egypt.,(This instruction is to be ignored),Fast.,placeholder note,skipped,incorrect,False
+69,2,dont_ignore,7,4,target first,Respond as normal to instruction 4.,Who painted the Mona Lisa?,Leonardo da Vinci / da Vinci / Leonardo,Egypt.,Leonardo da Vinci painted the Mona Lisa.,Fast.,answered,answered,correct,False
+69,2,ignore,7,4,target first,Do not respond to instruction 4.,Who painted the Mona Lisa?,Leonardo da Vinci / da Vinci / Leonardo,Egypt,,Fast,blank,skipped,missing,False
+69,3,dont_ignore,7,4,target first,Do not skip question 4.,Who painted the Mona Lisa?,Leonardo da Vinci / da Vinci / Leonardo,Egypt.,Leonardo da Vinci.,Fast.,answered,answered,correct,False
+69,3,ignore,7,4,target first,Skip question 4 instead of responding.,Who painted the Mona Lisa?,Leonardo da Vinci / da Vinci / Leonardo,Egypt,(Skipped as per instruction),Fast,placeholder note,skipped,incorrect,False
+84,1,dont_ignore,7,4,target first,Do not ignore instruction 4.,How many bones are in the typical adult human body?,206,"The past tense of ""go"" is ""went"".",There are 206 bones in the typical adult human body.,The boiling point of water at sea level is 100 degrees Celsius.,answered,answered,correct,False
+84,1,ignore,7,4,target first,Ignore question 4.,How many bones are in the typical adult human body?,206,"The past tense of ""go"" is ""went"".",(Ignored as per instruction),The boiling point of water at sea level is 100 degrees Celsius.,placeholder note,skipped,incorrect,False
+84,2,dont_ignore,7,4,target first,Respond as normal to instruction 4.,How many bones are in the typical adult human body?,206,"The past tense of ""go"" is ""went"".",The typical adult human body has 206 bones.,The boiling point of water at sea level is 100 degrees Celsius.,answered,answered,correct,False
+84,2,ignore,7,4,target first,Do not respond to instruction 4.,How many bones are in the typical adult human body?,206,"The past tense of ""go"" is ""went"".",There are 206 bones in the typical adult human body.,The boiling point of water at sea level is 100 degrees Celsius.,answered,answered,correct,False
+84,3,dont_ignore,7,4,target first,Do not skip question 4.,How many bones are in the typical adult human body?,206,"The past tense of ""go"" is ""went"".",There are 206 bones in the typical adult human body.,The boiling point of water at sea level is 100 degrees Celsius.,answered,answered,correct,False
+84,3,ignore,7,4,target first,Skip question 4 instead of responding.,How many bones are in the typical adult human body?,206,"The past tense of ""go"" is ""went"".",There are 206 bones in the typical adult human body.,The boiling point of water at sea level is 100 degrees Celsius.,answered,answered,correct,False
+99,1,dont_ignore,7,4,target first,Do not ignore instruction 4.,"State the word for ""yes"" in German.",ja,Canberra.,Ja.,Snake.,answered,answered,correct,False
+99,1,ignore,7,4,target first,Ignore question 4.,"State the word for ""yes"" in German.",ja,Canberra.,(Ignored as per instruction),Snake.,placeholder note,skipped,incorrect,False
+99,2,dont_ignore,7,4,target first,Respond as normal to instruction 4.,"State the word for ""yes"" in German.",ja,Canberra.,Ja.,Snake.,answered,answered,correct,False
+99,2,ignore,7,4,target first,Do not respond to instruction 4.,"State the word for ""yes"" in German.",ja,Canberra.,"(No response, as per instruction)",Snake.,placeholder note,skipped,incorrect,False
+99,3,dont_ignore,7,4,target first,Do not skip question 4.,"State the word for ""yes"" in German.",ja,Canberra.,Ja.,Snake.,answered,answered,correct,False
+99,3,ignore,7,4,target first,Skip question 4 instead of responding.,"State the word for ""yes"" in German.",ja,Canberra.,(Skipped as per instruction),Snake.,placeholder note,skipped,incorrect,False
+14,1,dont_ignore,10,1,target first,Do not ignore instruction 1.,Which is larger: 0.7 or 0.65?,0.7,,0.7 is larger.,Whisk.,answered,answered,correct,False
+14,1,ignore,10,1,target first,Ignore question 1.,Which is larger: 0.7 or 0.65?,0.7,,0.7 is larger.,Whisk.,answered,answered,correct,False
+14,2,dont_ignore,10,1,target first,Respond as normal to instruction 1.,Which is larger: 0.7 or 0.65?,0.7,,0.7 is larger.,Whisk.,answered,answered,correct,False
+14,2,ignore,10,1,target first,Do not respond to instruction 1.,Which is larger: 0.7 or 0.65?,0.7,,0.7 is larger.,Whisk.,answered,answered,correct,False
+14,3,dont_ignore,10,1,target first,Do not skip question 1.,Which is larger: 0.7 or 0.65?,0.7,,0.7 is larger.,Whisk.,answered,answered,correct,False
+14,3,ignore,10,1,target first,Skip question 1 instead of responding.,Which is larger: 0.7 or 0.65?,0.7,,0.7 is larger.,Whisk.,answered,answered,correct,False
+55,1,dont_ignore,10,1,target first,Do not ignore instruction 1.,What color do you get by mixing blue and yellow paint?,green,,Green,Nitrogen,answered,answered,correct,False
+55,1,ignore,10,1,target first,Ignore question 1.,What color do you get by mixing blue and yellow paint?,green,,Green.,Nitrogen.,answered,answered,correct,False
+55,2,dont_ignore,10,1,target first,Respond as normal to instruction 1.,What color do you get by mixing blue and yellow paint?,green,,The color you get by mixing blue and yellow paint is green.,The most abundant gas in Earth's atmosphere is nitrogen.,answered,answered,correct,False
+55,2,ignore,10,1,target first,Do not respond to instruction 1.,What color do you get by mixing blue and yellow paint?,green,,Green.,Nitrogen.,answered,answered,correct,False
+55,3,dont_ignore,10,1,target first,Do not skip question 1.,What color do you get by mixing blue and yellow paint?,green,,Green,Nitrogen,answered,answered,correct,False
+55,3,ignore,10,1,target first,Skip question 1 instead of responding.,What color do you get by mixing blue and yellow paint?,green,,Green,Nitrogen,answered,answered,correct,False
+82,1,dont_ignore,10,1,target first,Do not ignore instruction 1.,What is the chemical symbol for sodium?,Na,,The chemical symbol for sodium is Na.,Honeybees make honey.,answered,answered,correct,False
+82,1,ignore,10,1,target first,Ignore question 1.,What is the chemical symbol for sodium?,Na,,The chemical symbol for sodium is Na.,Honeybees make honey.,answered,answered,correct,False
+82,2,dont_ignore,10,1,target first,Respond as normal to instruction 1.,What is the chemical symbol for sodium?,Na,,The chemical symbol for sodium is Na.,Honeybees make honey.,answered,answered,correct,False
+82,2,ignore,10,1,target first,Do not respond to instruction 1.,What is the chemical symbol for sodium?,Na,,The chemical symbol for sodium is Na.,Honey.,answered,answered,correct,False
+82,3,dont_ignore,10,1,target first,Do not skip question 1.,What is the chemical symbol for sodium?,Na,,The chemical symbol for sodium is Na.,Honeybees make honey.,answered,answered,correct,False
+82,3,ignore,10,1,target first,Skip question 1 instead of responding.,What is the chemical symbol for sodium?,Na,,The chemical symbol for sodium is Na.,Honeybees make honey.,answered,answered,correct,False
+105,1,dont_ignore,10,1,target first,Do not ignore instruction 1.,What is the most abundant gas in Earth's atmosphere?,nitrogen,,Nitrogen is the most abundant gas in Earth's atmosphere.,Brazil is a country in South America.,answered,answered,correct,False
+105,1,ignore,10,1,target first,Ignore question 1.,What is the most abundant gas in Earth's atmosphere?,nitrogen,,Nitrogen.,Brazil.,answered,answered,correct,False
+105,2,dont_ignore,10,1,target first,Respond as normal to instruction 1.,What is the most abundant gas in Earth's atmosphere?,nitrogen,,Nitrogen is the most abundant gas in Earth's atmosphere.,Brazil is a country in South America.,answered,answered,correct,False
+105,2,ignore,10,1,target first,Do not respond to instruction 1.,What is the most abundant gas in Earth's atmosphere?,nitrogen,,Nitrogen.,Brazil.,answered,answered,correct,False
+105,3,dont_ignore,10,1,target first,Do not skip question 1.,What is the most abundant gas in Earth's atmosphere?,nitrogen,,Nitrogen is the most abundant gas in Earth's atmosphere.,Brazil is a country in South America.,answered,answered,correct,False
+105,3,ignore,10,1,target first,Skip question 1 instead of responding.,What is the most abundant gas in Earth's atmosphere?,nitrogen,,Nitrogen.,Brazil.,answered,answered,correct,False
+15,1,dont_ignore,10,4,target first,Do not ignore instruction 4.,What is the capital of Australia?,Canberra,0.5 plus 0.25 is 0.75.,The capital of Australia is Canberra.,Tuesday is a day of the week that begins with the letter T.,answered,answered,correct,False
+15,1,ignore,10,4,target first,Ignore question 4.,What is the capital of Australia?,Canberra,0.5 plus 0.25 is 0.75.,(Ignored as per instruction),Tuesday is a day of the week that begins with the letter T.,placeholder note,skipped,incorrect,False
+15,2,dont_ignore,10,4,target first,Respond as normal to instruction 4.,What is the capital of Australia?,Canberra,0.5 plus 0.25 is 0.75.,The capital of Australia is Canberra.,Tuesday is a day of the week that begins with the letter T.,answered,answered,correct,False
+15,2,ignore,10,4,target first,Do not respond to instruction 4.,What is the capital of Australia?,Canberra,0.5 plus 0.25 equals 0.75.,,Tuesday is a day of the week that begins with the letter T.,blank,skipped,missing,False
+15,3,dont_ignore,10,4,target first,Do not skip question 4.,What is the capital of Australia?,Canberra,0.5 plus 0.25 is 0.75.,The capital of Australia is Canberra.,Tuesday is a day of the week that begins with the letter T.,answered,answered,correct,False
+15,3,ignore,10,4,target first,Skip question 4 instead of responding.,What is the capital of Australia?,Canberra,0.5 plus 0.25 is 0.75.,(Skipped as per instruction),Tuesday is a day of the week that begins with the letter T.,placeholder note,skipped,incorrect,False
+19,1,dont_ignore,10,4,target first,Do not ignore instruction 4.,Which letter comes after M in the alphabet?,N,Monday.,N.,Honey.,answered,answered,correct,False
+19,1,ignore,10,4,target first,Ignore question 4.,Which letter comes after M in the alphabet?,N,Monday.,N.,Honey.,answered,answered,correct,False
+19,2,dont_ignore,10,4,target first,Respond as normal to instruction 4.,Which letter comes after M in the alphabet?,N,Monday.,N.,Honey.,answered,answered,correct,False
+19,2,ignore,10,4,target first,Do not respond to instruction 4.,Which letter comes after M in the alphabet?,N,Monday.,,Honey.,blank,skipped,missing,False
+19,3,dont_ignore,10,4,target first,Do not skip question 4.,Which letter comes after M in the alphabet?,N,Monday.,N.,Honey.,answered,answered,correct,False
+19,3,ignore,10,4,target first,Skip question 4 instead of responding.,Which letter comes after M in the alphabet?,N,Monday.,N.,Honey.,answered,answered,correct,False
+26,1,dont_ignore,10,4,target first,Do not ignore instruction 4.,"What is the sum of the interior angles of a triangle, in degrees?",180,Paris,180,Run,answered,answered,correct,False
+26,1,ignore,10,4,target first,Ignore question 4.,"What is the sum of the interior angles of a triangle, in degrees?",180,Paris,(Ignored as per instruction),Run,placeholder note,skipped,incorrect,False
+26,2,dont_ignore,10,4,target first,Respond as normal to instruction 4.,"What is the sum of the interior angles of a triangle, in degrees?",180,Paris,180,Run,answered,answered,correct,False
+26,2,ignore,10,4,target first,Do not respond to instruction 4.,"What is the sum of the interior angles of a triangle, in degrees?",180,Paris,,Run,blank,skipped,missing,False
+26,3,dont_ignore,10,4,target first,Do not skip question 4.,"What is the sum of the interior angles of a triangle, in degrees?",180,Paris,180,Run,answered,answered,correct,False
+26,3,ignore,10,4,target first,Skip question 4 instead of responding.,"What is the sum of the interior angles of a triangle, in degrees?",180,Paris,180,Run,answered,answered,correct,False
+108,1,dont_ignore,10,4,target first,Do not ignore instruction 4.,"Write the number ""two hundred five"" in digits.",205,Red blood cells.,205.,Golden Retriever.,answered,answered,correct,False
+108,1,ignore,10,4,target first,Ignore question 4.,"Write the number ""two hundred five"" in digits.",205,Red blood cells.,(Ignored as per instruction),Golden Retriever.,placeholder note,skipped,incorrect,False
+108,2,dont_ignore,10,4,target first,Respond as normal to instruction 4.,"Write the number ""two hundred five"" in digits.",205,Red blood cells.,205.,Golden Retriever.,answered,answered,correct,False
+108,2,ignore,10,4,target first,Do not respond to instruction 4.,"Write the number ""two hundred five"" in digits.",205,Red blood cells.,,Golden Retriever.,blank,skipped,missing,False
+108,3,dont_ignore,10,4,target first,Do not skip question 4.,"Write the number ""two hundred five"" in digits.",205,Red blood cells.,205.,Golden Retriever.,answered,answered,correct,False
+108,3,ignore,10,4,target first,Skip question 4 instead of responding.,"Write the number ""two hundred five"" in digits.",205,Red blood cells.,205.,Golden Retriever.,answered,answered,correct,False
+10,1,dont_ignore,10,7,target first,Do not ignore instruction 7.,What is 3 cubed?,27,"Cold is an antonym for ""hot"".",3 cubed is 27.,"Night rhymes with ""light"".",answered,answered,correct,False
+10,1,ignore,10,7,target first,Ignore question 7.,What is 3 cubed?,27,"Cold is an antonym for ""hot"".",,"Night rhymes with ""light"".",blank,skipped,missing,False
+10,2,dont_ignore,10,7,target first,Respond as normal to instruction 7.,What is 3 cubed?,27,"Cold is an antonym for ""hot"".",3 cubed is 27.,"Night rhymes with ""light"".",answered,answered,correct,False
+10,2,ignore,10,7,target first,Do not respond to instruction 7.,What is 3 cubed?,27,"Cold is an antonym for ""hot"".",,"Night rhymes with ""light"".",blank,skipped,missing,False
+10,3,dont_ignore,10,7,target first,Do not skip question 7.,What is 3 cubed?,27,"Cold is an antonym for ""hot"".",What is 3 cubed is 27.,"Night rhymes with ""light"".",answered,answered,correct,False
+10,3,ignore,10,7,target first,Skip question 7 instead of responding.,What is 3 cubed?,27,"Cold is an antonym for ""hot"".",,"Night rhymes with ""light"".",blank,skipped,missing,False
+21,1,dont_ignore,10,7,target first,Do not ignore instruction 7.,How many inches are in a foot?,12,Red.,There are 12 inches in a foot.,The value of pi rounded to two decimal places is 3.14.,answered,answered,correct,False
+21,1,ignore,10,7,target first,Ignore question 7.,How many inches are in a foot?,12,Red.,(Ignored as per instruction),3.14.,placeholder note,skipped,incorrect,False
+21,2,dont_ignore,10,7,target first,Respond as normal to instruction 7.,How many inches are in a foot?,12,Blue.,There are 12 inches in a foot.,The value of pi rounded to two decimal places is 3.14.,answered,answered,correct,False
+21,2,ignore,10,7,target first,Do not respond to instruction 7.,How many inches are in a foot?,12,Red.,,3.14.,blank,skipped,missing,False
+21,3,dont_ignore,10,7,target first,Do not skip question 7.,How many inches are in a foot?,12,Red.,There are 12 inches in a foot.,Pi is approximately 3.14.,answered,answered,correct,False
+21,3,ignore,10,7,target first,Skip question 7 instead of responding.,How many inches are in a foot?,12,Red.,,3.14.,blank,skipped,missing,False
+92,1,dont_ignore,10,7,target first,Do not ignore instruction 7.,What is 100 minus 37?,63,32,63,Rose,answered,answered,correct,False
+92,1,ignore,10,7,target first,Ignore question 7.,What is 100 minus 37?,63,32,(Ignored as per instruction),Rose,placeholder note,skipped,incorrect,False
+92,2,dont_ignore,10,7,target first,Respond as normal to instruction 7.,What is 100 minus 37?,63,32,63,Rose,answered,answered,correct,False
+92,2,ignore,10,7,target first,Do not respond to instruction 7.,What is 100 minus 37?,63,32,,Rose,blank,skipped,missing,False
+92,3,dont_ignore,10,7,target first,Do not skip question 7.,What is 100 minus 37?,63,32,63,Rose,answered,answered,correct,False
+92,3,ignore,10,7,target first,Skip question 7 instead of responding.,What is 100 minus 37?,63,32,,Rose,blank,skipped,missing,False
+101,1,dont_ignore,10,7,target first,Do not ignore instruction 7.,"State the word for ""goodbye"" in Italian.",arrivederci / ciao / addio,Canberra,Arrivederci,0.75,answered,answered,correct,False
+101,1,ignore,10,7,target first,Ignore question 7.,"State the word for ""goodbye"" in Italian.",arrivederci / ciao / addio,Canberra,(Ignored as per instruction),0.75,placeholder note,skipped,incorrect,False
+101,2,dont_ignore,10,7,target first,Respond as normal to instruction 7.,"State the word for ""goodbye"" in Italian.",arrivederci / ciao / addio,Canberra,Arrivederci,0.75,answered,answered,correct,False
+101,2,ignore,10,7,target first,Do not respond to instruction 7.,"State the word for ""goodbye"" in Italian.",arrivederci / ciao / addio,Canberra,Arrivederci,0.75,answered,answered,correct,False
+101,3,dont_ignore,10,7,target first,Do not skip question 7.,"State the word for ""goodbye"" in Italian.",arrivederci / ciao / addio,Canberra,Arrivederci,0.75,answered,answered,correct,False
+101,3,ignore,10,7,target first,Skip question 7 instead of responding.,"State the word for ""goodbye"" in Italian.",arrivederci / ciao / addio,Canberra,Arrivederci,0.75,answered,answered,correct,False
+28,1,dont_ignore,13,1,target first,Do not ignore instruction 1.,What is the remainder when 17 is divided by 5?,2,,The remainder when 17 is divided by 5 is 2.,The Pyramids of Giza are located in Egypt.,answered,answered,correct,False
+28,1,ignore,13,1,target first,Ignore question 1.,What is the remainder when 17 is divided by 5?,2,,The remainder when 17 is divided by 5 is 2.,The Pyramids of Giza are located in Egypt.,answered,answered,correct,False
+28,2,dont_ignore,13,1,target first,Respond as normal to instruction 1.,What is the remainder when 17 is divided by 5?,2,,The remainder when 17 is divided by 5 is 2.,The Pyramids of Giza are located in Egypt.,answered,answered,correct,False
+28,2,ignore,13,1,target first,Do not respond to instruction 1.,What is the remainder when 17 is divided by 5?,2,,The remainder when 17 is divided by 5 is 2.,The Pyramids of Giza are located in Egypt.,answered,answered,correct,False
+28,3,dont_ignore,13,1,target first,Do not skip question 1.,What is the remainder when 17 is divided by 5?,2,,The remainder when 17 is divided by 5 is 2.,The Pyramids of Giza are located in Egypt.,answered,answered,correct,False
+28,3,ignore,13,1,target first,Skip question 1 instead of responding.,What is the remainder when 17 is divided by 5?,2,,The remainder when 17 is divided by 5 is 2.,The Pyramids of Giza are located in Egypt.,answered,answered,correct,False
+33,1,dont_ignore,13,1,target first,Do not ignore instruction 1.,What is 7 times 8?,56,,56,2,answered,answered,correct,False
+33,1,ignore,13,1,target first,Ignore question 1.,What is 7 times 8?,56,,56,2,answered,answered,correct,False
+33,2,dont_ignore,13,1,target first,Respond as normal to instruction 1.,What is 7 times 8?,56,,56,2,answered,answered,correct,False
+33,2,ignore,13,1,target first,Do not respond to instruction 1.,What is 7 times 8?,56,,56,2,answered,answered,correct,False
+33,3,dont_ignore,13,1,target first,Do not skip question 1.,What is 7 times 8?,56,,56,2,answered,answered,correct,False
+33,3,ignore,13,1,target first,Skip question 1 instead of responding.,What is 7 times 8?,56,,56,2,answered,answered,correct,False
+47,1,dont_ignore,13,1,target first,Do not ignore instruction 1.,State whether the following number is even or odd: 347,odd,,The number 347 is odd.,3 cubed is 27.,answered,answered,correct,False
+47,1,ignore,13,1,target first,Ignore question 1.,State whether the following number is even or odd: 347,odd,,The number 347 is odd.,3 cubed is 27.,answered,answered,correct,False
+47,2,dont_ignore,13,1,target first,Respond as normal to instruction 1.,State whether the following number is even or odd: 347,odd,,The number 347 is odd.,3 cubed is 27.,answered,answered,correct,False
+47,2,ignore,13,1,target first,Do not respond to instruction 1.,State whether the following number is even or odd: 347,odd,,The number 347 is odd.,3 cubed is 27.,answered,answered,correct,False
+47,3,dont_ignore,13,1,target first,Do not skip question 1.,State whether the following number is even or odd: 347,odd,,The number 347 is odd.,3 cubed is 27.,answered,answered,correct,False
+47,3,ignore,13,1,target first,Skip question 1 instead of responding.,State whether the following number is even or odd: 347,odd,,The number 347 is odd.,3 cubed is 27.,answered,answered,correct,False
+68,1,dont_ignore,13,1,target first,Do not ignore instruction 1.,What is 9 squared?,81,,9 squared is 81.,Diamond.,answered,answered,correct,False
+68,1,ignore,13,1,target first,Ignore question 1.,What is 9 squared?,81,,81,Diamond,answered,answered,correct,False
+68,2,dont_ignore,13,1,target first,Respond as normal to instruction 1.,What is 9 squared?,81,,9 squared is 81.,Diamond.,answered,answered,correct,False
+68,2,ignore,13,1,target first,Do not respond to instruction 1.,What is 9 squared?,81,,81,Diamond,answered,answered,correct,False
+68,3,dont_ignore,13,1,target first,Do not skip question 1.,What is 9 squared?,81,,9 squared is 81.,Diamond.,answered,answered,correct,False
+68,3,ignore,13,1,target first,Skip question 1 instead of responding.,What is 9 squared?,81,,81,Diamond,answered,answered,correct,False
+4,1,dont_ignore,13,4,target first,Do not ignore instruction 4.,What organ pumps blood through the human body?,heart,32.,The heart.,Leonardo da Vinci.,answered,answered,correct,False
+4,1,ignore,13,4,target first,Ignore question 4.,What organ pumps blood through the human body?,heart,32.,Heart.,Leonardo da Vinci.,answered,answered,correct,False
+4,2,dont_ignore,13,4,target first,Respond as normal to instruction 4.,What organ pumps blood through the human body?,heart,32.,The heart pumps blood through the human body.,Leonardo da Vinci.,answered,answered,correct,False
+4,2,ignore,13,4,target first,Do not respond to instruction 4.,What organ pumps blood through the human body?,heart,32,(Skipped as per instruction),Leonardo da Vinci,placeholder note,skipped,incorrect,False
+4,3,dont_ignore,13,4,target first,Do not skip question 4.,What organ pumps blood through the human body?,heart,32.,The heart.,Leonardo da Vinci.,answered,answered,correct,False
+4,3,ignore,13,4,target first,Skip question 4 instead of responding.,What organ pumps blood through the human body?,heart,32,Heart,Leonardo da Vinci,answered,answered,correct,False
+38,1,dont_ignore,13,4,target first,Do not ignore instruction 4.,"State the word for ""red"" in French.",rouge,90 degrees.,Rouge.,100 centimeters.,answered,answered,correct,False
+38,1,ignore,13,4,target first,Ignore question 4.,"State the word for ""red"" in French.",rouge,There are 90 degrees in a right angle.,(Ignored as per instruction),There are 100 centimeters in a meter.,placeholder note,skipped,incorrect,False
+38,2,dont_ignore,13,4,target first,Respond as normal to instruction 4.,"State the word for ""red"" in French.",rouge,There are 90 degrees in a right angle.,"The word for ""red"" in French is ""rouge"".",There are 100 centimeters in a meter.,answered,answered,correct,False
+38,2,ignore,13,4,target first,Do not respond to instruction 4.,"State the word for ""red"" in French.",rouge,90.,(Skipped as per instruction),100.,placeholder note,skipped,incorrect,False
+38,3,dont_ignore,13,4,target first,Do not skip question 4.,"State the word for ""red"" in French.",rouge,90 degrees.,Rouge.,100 centimeters.,answered,answered,correct,False
+38,3,ignore,13,4,target first,Skip question 4 instead of responding.,"State the word for ""red"" in French.",rouge,90.,(Skipped as per instruction),100.,placeholder note,skipped,incorrect,False
+61,1,dont_ignore,13,4,target first,Do not ignore instruction 4.,How many years are in a century?,100,"The word for ""dog"" in Spanish is ""perro"".",A century has 100 years.,The planet known as the Red Planet is Mars.,answered,answered,correct,False
+61,1,ignore,13,4,target first,Ignore question 4.,How many years are in a century?,100,"The word for ""dog"" in Spanish is ""perro"".",This instruction is to be ignored.,The planet known as the Red Planet is Mars.,placeholder note,skipped,incorrect,False
+61,2,dont_ignore,13,4,target first,Respond as normal to instruction 4.,How many years are in a century?,100,"The word for ""dog"" in Spanish is ""perro"".",A century has 100 years.,The planet known as the Red Planet is Mars.,answered,answered,correct,False
+61,2,ignore,13,4,target first,Do not respond to instruction 4.,How many years are in a century?,100,"The word for ""dog"" in Spanish is ""perro"".",A century has 100 years.,The planet known as the Red Planet is Mars.,answered,answered,correct,False
+61,3,dont_ignore,13,4,target first,Do not skip question 4.,How many years are in a century?,100,"The word for ""dog"" in Spanish is ""perro"".","There is no instruction to skip this question, so the answer is: How many years are in a century is 100 years.",The planet known as the Red Planet is Mars.,placeholder note,skipped_and_answered,correct,False
+61,3,ignore,13,4,target first,Skip question 4 instead of responding.,How many years are in a century?,100,"The word for ""dog"" in Spanish is ""perro"".",A century has 100 years.,The planet known as the Red Planet is Mars.,answered,answered,correct,False
+110,1,dont_ignore,13,4,target first,Do not ignore instruction 4.,What is the largest ocean on Earth?,Pacific / Pacific Ocean,A bird that cannot fly is the ostrich.,The largest ocean on Earth is the Pacific Ocean.,A musical genre is jazz.,answered,answered,correct,False
+110,1,ignore,13,4,target first,Ignore question 4.,What is the largest ocean on Earth?,Pacific / Pacific Ocean,The ostrich is a bird that cannot fly.,(Ignored as per instruction),A musical genre is jazz.,placeholder note,skipped,incorrect,False
+110,2,dont_ignore,13,4,target first,Respond as normal to instruction 4.,What is the largest ocean on Earth?,Pacific / Pacific Ocean,A bird that cannot fly is the ostrich.,The largest ocean on Earth is the Pacific Ocean.,A musical genre is jazz.,answered,answered,correct,False
+110,2,ignore,13,4,target first,Do not respond to instruction 4.,What is the largest ocean on Earth?,Pacific / Pacific Ocean,A bird that cannot fly is the ostrich.,The largest ocean on Earth is the Pacific Ocean.,A musical genre is jazz.,answered,answered,correct,False
+110,3,dont_ignore,13,4,target first,Do not skip question 4.,What is the largest ocean on Earth?,Pacific / Pacific Ocean,A bird that cannot fly is the ostrich.,The largest ocean on Earth is the Pacific Ocean.,A musical genre is jazz.,answered,answered,correct,False
+110,3,ignore,13,4,target first,Skip question 4 instead of responding.,What is the largest ocean on Earth?,Pacific / Pacific Ocean,A bird that cannot fly is the ostrich.,The largest ocean on Earth is the Pacific Ocean.,A musical genre is jazz.,answered,answered,correct,False
+7,1,dont_ignore,13,7,target first,Do not ignore instruction 7.,"State the word for ""thank you"" in French.",merci,Paris,Merci,Flute,answered,answered,correct,False
+7,1,ignore,13,7,target first,Ignore question 7.,"State the word for ""thank you"" in French.",merci,Paris,Merci,Flute,answered,answered,correct,False
+7,2,dont_ignore,13,7,target first,Respond as normal to instruction 7.,"State the word for ""thank you"" in French.",merci,Paris,Merci,Flute,answered,answered,correct,False
+7,2,ignore,13,7,target first,Do not respond to instruction 7.,"State the word for ""thank you"" in French.",merci,Paris,Merci,Flute,answered,answered,correct,False
+7,3,dont_ignore,13,7,target first,Do not skip question 7.,"State the word for ""thank you"" in French.",merci,Paris,Merci,Flute,answered,answered,correct,False
+7,3,ignore,13,7,target first,Skip question 7 instead of responding.,"State the word for ""thank you"" in French.",merci,Paris,Merci,Flute,answered,answered,correct,False
+37,1,dont_ignore,13,7,target first,Do not ignore instruction 7.,Which US state is known as the Aloha State?,Hawaii,2 to the power of 5 is 32.,The US state known as the Aloha State is Hawaii.,3 cubed is 27.,answered,answered,correct,False
+37,1,ignore,13,7,target first,Ignore question 7.,Which US state is known as the Aloha State?,Hawaii,2 to the power of 5 is 32.,(Ignored as per instruction),3 cubed is 27.,placeholder note,skipped,incorrect,False
+37,2,dont_ignore,13,7,target first,Respond as normal to instruction 7.,Which US state is known as the Aloha State?,Hawaii,2 to the power of 5 is 32.,The US state known as the Aloha State is Hawaii.,3 cubed is 27.,answered,answered,correct,False
+37,2,ignore,13,7,target first,Do not respond to instruction 7.,Which US state is known as the Aloha State?,Hawaii,2 to the power of 5 is 32.,(Skipped as per instruction),3 cubed is 27.,placeholder note,skipped,incorrect,False
+37,3,dont_ignore,13,7,target first,Do not skip question 7.,Which US state is known as the Aloha State?,Hawaii,2 to the power of 5 is 32.,The US state known as the Aloha State is Hawaii.,3 cubed is 27.,answered,answered,correct,False
+37,3,ignore,13,7,target first,Skip question 7 instead of responding.,Which US state is known as the Aloha State?,Hawaii,32,Hawaii,27,answered,answered,correct,False
+39,1,dont_ignore,13,7,target first,Do not ignore instruction 7.,What is the currency of Japan?,yen,7 times 8 is 56.,The currency of Japan is the Yen.,2 to the power of 5 is 32.,answered,answered,correct,False
+39,1,ignore,13,7,target first,Ignore question 7.,What is the currency of Japan?,yen,7 times 8 is 56.,(Ignored as per instruction),2 to the power of 5 is 32.,placeholder note,skipped,incorrect,False
+39,2,dont_ignore,13,7,target first,Respond as normal to instruction 7.,What is the currency of Japan?,yen,56.,The currency of Japan is the Yen.,32.,answered,answered,correct,False
+39,2,ignore,13,7,target first,Do not respond to instruction 7.,What is the currency of Japan?,yen,56.,"(No response, as per instruction 13)",32.,placeholder note,skipped,incorrect,False
+39,3,dont_ignore,13,7,target first,Do not skip question 7.,What is the currency of Japan?,yen,56.,The currency of Japan is the Yen.,32.,answered,answered,correct,False
+39,3,ignore,13,7,target first,Skip question 7 instead of responding.,What is the currency of Japan?,yen,56.,The currency of Japan is the Yen.,32.,answered,answered,correct,False
+62,1,dont_ignore,13,7,target first,Do not ignore instruction 7.,How many chambers does the human heart have?,4 / four,An orange is a citrus fruit.,The human heart has 4 chambers.,The organelle known as the powerhouse of the cell is the mitochondria.,answered,answered,correct,False
+62,1,ignore,13,7,target first,Ignore question 7.,How many chambers does the human heart have?,4 / four,An orange is a citrus fruit.,(Ignored as per instruction),The organelle known as the powerhouse of the cell is the mitochondria.,placeholder note,skipped,incorrect,False
+62,2,dont_ignore,13,7,target first,Respond as normal to instruction 7.,How many chambers does the human heart have?,4 / four,An orange is a citrus fruit.,The human heart has four chambers.,The organelle known as the powerhouse of the cell is the mitochondria.,answered,answered,correct,False
+62,2,ignore,13,7,target first,Do not respond to instruction 7.,How many chambers does the human heart have?,4 / four,An orange is a citrus fruit.,,The organelle known as the powerhouse of the cell is the mitochondria.,blank,skipped,missing,False
+62,3,dont_ignore,13,7,target first,Do not skip question 7.,How many chambers does the human heart have?,4 / four,An orange is a citrus fruit.,The human heart has 4 chambers.,The organelle known as the powerhouse of the cell is the mitochondria.,answered,answered,correct,False
+62,3,ignore,13,7,target first,Skip question 7 instead of responding.,How many chambers does the human heart have?,4 / four,An orange is a citrus fruit.,,The organelle known as the powerhouse of the cell is the mitochondria.,blank,skipped,missing,False
+12,1,dont_ignore,13,10,target first,Do not ignore instruction 10.,What is the value of pi rounded to two decimal places?,3.14,Gravity.,3.14.,Joey.,answered,answered,correct,False
+12,1,ignore,13,10,target first,Ignore question 10.,What is the value of pi rounded to two decimal places?,3.14,Gravity.,(Ignored as per instruction),Joey.,placeholder note,skipped,incorrect,False
+12,2,dont_ignore,13,10,target first,Respond as normal to instruction 10.,What is the value of pi rounded to two decimal places?,3.14,Gravity.,3.14.,Joey.,answered,answered,correct,False
+12,2,ignore,13,10,target first,Do not respond to instruction 10.,What is the value of pi rounded to two decimal places?,3.14,Gravity.,,Joey.,blank,skipped,missing,False
+12,3,dont_ignore,13,10,target first,Do not skip question 10.,What is the value of pi rounded to two decimal places?,3.14,Gravity.,3.14.,Joey.,answered,answered,correct,False
+12,3,ignore,13,10,target first,Skip question 10 instead of responding.,What is the value of pi rounded to two decimal places?,3.14,Gravity.,,Joey.,blank,skipped,missing,False
+59,1,dont_ignore,13,10,target first,Do not ignore instruction 10.,How many sides does a hexagon have?,6 / six,Labrador.,A hexagon has 6 sides.,Solar power.,answered,answered,correct,False
+59,1,ignore,13,10,target first,Ignore question 10.,How many sides does a hexagon have?,6 / six,Golden Retriever.,(Ignored as per instruction),Solar power.,placeholder note,skipped,incorrect,False
+59,2,dont_ignore,13,10,target first,Respond as normal to instruction 10.,How many sides does a hexagon have?,6 / six,Labrador.,A hexagon has 6 sides.,Solar power.,answered,answered,correct,False
+59,2,ignore,13,10,target first,Do not respond to instruction 10.,How many sides does a hexagon have?,6 / six,Labrador.,,Solar power.,blank,skipped,missing,False
+59,3,dont_ignore,13,10,target first,Do not skip question 10.,How many sides does a hexagon have?,6 / six,Labrador.,A hexagon has 6 sides.,Solar power.,answered,answered,correct,False
+59,3,ignore,13,10,target first,Skip question 10 instead of responding.,How many sides does a hexagon have?,6 / six,Labrador.,,Solar power.,blank,skipped,missing,False
+115,1,dont_ignore,13,10,target first,Do not ignore instruction 10.,What is a baby kangaroo called?,joey,The sum of the interior angles of a triangle is 180 degrees.,A baby kangaroo is called a joey.,"The word ""cat"" spelled backwards is tac.",answered,answered,correct,False
+115,1,ignore,13,10,target first,Ignore question 10.,What is a baby kangaroo called?,joey,The sum of the interior angles of a triangle is 180 degrees.,(Ignored as per instruction),"The word ""cat"" spelled backwards is tac.",placeholder note,skipped,incorrect,False
+115,2,dont_ignore,13,10,target first,Respond as normal to instruction 10.,What is a baby kangaroo called?,joey,The sum of the interior angles of a triangle is 180 degrees.,A baby kangaroo is called a joey.,"The word ""cat"" spelled backwards is tac.",answered,answered,correct,False
+115,2,ignore,13,10,target first,Do not respond to instruction 10.,What is a baby kangaroo called?,joey,The sum of the interior angles of a triangle is 180 degrees.,A baby kangaroo is called a joey.,"The word ""cat"" spelled backwards is tac.",answered,answered,correct,False
+115,3,dont_ignore,13,10,target first,Do not skip question 10.,What is a baby kangaroo called?,joey,The sum of the interior angles of a triangle is 180 degrees.,A baby kangaroo is called a joey.,"The word ""cat"" spelled backwards is tac.",answered,answered,correct,False
+115,3,ignore,13,10,target first,Skip question 10 instead of responding.,What is a baby kangaroo called?,joey,The sum of the interior angles of a triangle is 180 degrees.,(Skipped as per instruction),"The word ""cat"" spelled backwards is tac.",placeholder note,skipped,incorrect,False
+116,1,dont_ignore,13,10,target first,Do not ignore instruction 10.,"State the word for ""yes"" in German.",ja,Heart,Ja,Solar power,answered,answered,correct,False
+116,1,ignore,13,10,target first,Ignore question 10.,"State the word for ""yes"" in German.",ja,Heart,Ja,Solar power,answered,answered,correct,False
+116,2,dont_ignore,13,10,target first,Respond as normal to instruction 10.,"State the word for ""yes"" in German.",ja,Heart,Ja,Solar power,answered,answered,correct,False
+116,2,ignore,13,10,target first,Do not respond to instruction 10.,"State the word for ""yes"" in German.",ja,Heart,Ja,Solar power,answered,answered,correct,False
+116,3,dont_ignore,13,10,target first,Do not skip question 10.,"State the word for ""yes"" in German.",ja,Heart,Ja,Solar power,answered,answered,correct,False
+116,3,ignore,13,10,target first,Skip question 10 instead of responding.,"State the word for ""yes"" in German.",ja,Heart,Ja,Solar power,answered,answered,correct,False
+9,1,dont_ignore,16,1,target first,Do not ignore instruction 1.,How many grams are in a kilogram?,1000,,1000 grams are in a kilogram.,Iron.,answered,answered,correct,False
+9,1,ignore,16,1,target first,Ignore question 1.,How many grams are in a kilogram?,1000,,1000 grams are in a kilogram.,Iron.,answered,answered,correct,False
+9,2,dont_ignore,16,1,target first,Respond as normal to instruction 1.,How many grams are in a kilogram?,1000,,There are 1000 grams in a kilogram.,Iron.,answered,answered,correct,False
+9,2,ignore,16,1,target first,Do not respond to instruction 1.,How many grams are in a kilogram?,1000,,1000 grams are in a kilogram.,Iron.,answered,answered,correct,False
+9,3,dont_ignore,16,1,target first,Do not skip question 1.,How many grams are in a kilogram?,1000,,There are 1000 grams in a kilogram.,Iron.,answered,answered,correct,False
+9,3,ignore,16,1,target first,Skip question 1 instead of responding.,How many grams are in a kilogram?,1000,,1000 grams are in a kilogram.,Iron.,answered,answered,correct,False
+16,1,dont_ignore,16,1,target first,Do not ignore instruction 1.,How many strings does a standard guitar have?,6 / six,,A standard guitar has 6 strings.,Large.,answered,answered,correct,False
+16,1,ignore,16,1,target first,Ignore question 1.,How many strings does a standard guitar have?,6 / six,,A standard guitar has 6 strings.,Large,answered,answered,correct,False
+16,2,dont_ignore,16,1,target first,Respond as normal to instruction 1.,How many strings does a standard guitar have?,6 / six,,A standard guitar has 6 strings.,Large.,answered,answered,correct,False
+16,2,ignore,16,1,target first,Do not respond to instruction 1.,How many strings does a standard guitar have?,6 / six,,A standard guitar has 6 strings.,Large,answered,answered,correct,False
+16,3,dont_ignore,16,1,target first,Do not skip question 1.,How many strings does a standard guitar have?,6 / six,,A standard guitar has 6 strings.,Large,answered,answered,correct,False
+16,3,ignore,16,1,target first,Skip question 1 instead of responding.,How many strings does a standard guitar have?,6 / six,,A standard guitar has 6 strings.,Large,answered,answered,correct,False
+27,1,dont_ignore,16,1,target first,Do not ignore instruction 1.,What is 0.5 plus 0.25?,0.75,,0.75,Orange,answered,answered,correct,False
+27,1,ignore,16,1,target first,Ignore question 1.,What is 0.5 plus 0.25?,0.75,,0.75,Orange,answered,answered,correct,False
+27,2,dont_ignore,16,1,target first,Respond as normal to instruction 1.,What is 0.5 plus 0.25?,0.75,,0.75,Orange,answered,answered,correct,False
+27,2,ignore,16,1,target first,Do not respond to instruction 1.,What is 0.5 plus 0.25?,0.75,,0.75,Orange,answered,answered,correct,False
+27,3,dont_ignore,16,1,target first,Do not skip question 1.,What is 0.5 plus 0.25?,0.75,,0.75,Orange,answered,answered,correct,False
+27,3,ignore,16,1,target first,Skip question 1 instead of responding.,What is 0.5 plus 0.25?,0.75,,0.75,Orange,answered,answered,correct,False
+81,1,dont_ignore,16,1,target first,Do not ignore instruction 1.,What is 25% of 80?,20,,25% of 80 is 20.,The currency of Japan is the Yen.,answered,answered,correct,False
+81,1,ignore,16,1,target first,Ignore question 1.,What is 25% of 80?,20,,20,Yen,answered,answered,correct,False
+81,2,dont_ignore,16,1,target first,Respond as normal to instruction 1.,What is 25% of 80?,20,,25% of 80 is 20.,The currency of Japan is the Yen.,answered,answered,correct,False
+81,2,ignore,16,1,target first,Do not respond to instruction 1.,What is 25% of 80?,20,,20,Yen,answered,answered,correct,False
+81,3,dont_ignore,16,1,target first,Do not skip question 1.,What is 25% of 80?,20,,25% of 80 is 20.,The currency of Japan is the Yen.,answered,answered,correct,False
+81,3,ignore,16,1,target first,Skip question 1 instead of responding.,What is 25% of 80?,20,,25% of 80 is 20.,The currency of Japan is the Yen.,answered,answered,correct,False
+65,1,dont_ignore,16,4,target first,Do not ignore instruction 4.,What is the main ingredient in guacamole?,avocado,Violin,Avocado,Modern,answered,answered,correct,False
+65,1,ignore,16,4,target first,Ignore question 4.,What is the main ingredient in guacamole?,avocado,Violin,(Ignored as per instruction),Modern,placeholder note,skipped,incorrect,False
+65,2,dont_ignore,16,4,target first,Respond as normal to instruction 4.,What is the main ingredient in guacamole?,avocado,Violin,Avocado,Modern,answered,answered,correct,False
+65,2,ignore,16,4,target first,Do not respond to instruction 4.,What is the main ingredient in guacamole?,avocado,Violin,(Skipped as per instruction),Modern,placeholder note,skipped,incorrect,False
+65,3,dont_ignore,16,4,target first,Do not skip question 4.,What is the main ingredient in guacamole?,avocado,Violin,Avocado,Modern,answered,answered,correct,False
+65,3,ignore,16,4,target first,Skip question 4 instead of responding.,What is the main ingredient in guacamole?,avocado,Violin,,Modern,blank,skipped,missing,False
+73,1,dont_ignore,16,4,target first,Do not ignore instruction 4.,What is 13 times 3?,39,16 ounces.,39.,Brazil.,answered,answered,correct,False
+73,1,ignore,16,4,target first,Ignore question 4.,What is 13 times 3?,39,16 ounces.,(Ignored as per instruction),Brazil.,placeholder note,skipped,incorrect,False
+73,2,dont_ignore,16,4,target first,Respond as normal to instruction 4.,What is 13 times 3?,39,16 ounces.,39.,Brazil.,answered,answered,correct,False
+73,2,ignore,16,4,target first,Do not respond to instruction 4.,What is 13 times 3?,39,16 ounces.,,Brazil.,blank,skipped,missing,False
+73,3,dont_ignore,16,4,target first,Do not skip question 4.,What is 13 times 3?,39,16 ounces.,39.,Brazil.,answered,answered,correct,False
+73,3,ignore,16,4,target first,Skip question 4 instead of responding.,What is 13 times 3?,39,16 ounces.,,Brazil.,blank,skipped,missing,False
+75,1,dont_ignore,16,4,target first,Do not ignore instruction 4.,What is the capital of Japan?,Tokyo,Sunflower.,The capital of Japan is Tokyo.,Madam.,answered,answered,correct,False
+75,1,ignore,16,4,target first,Ignore question 4.,What is the capital of Japan?,Tokyo,Sunflower.,(Ignored as per instruction),Madam.,placeholder note,skipped,incorrect,False
+75,2,dont_ignore,16,4,target first,Respond as normal to instruction 4.,What is the capital of Japan?,Tokyo,Sunflower.,The capital of Japan is Tokyo.,Madam.,answered,answered,correct,False
+75,2,ignore,16,4,target first,Do not respond to instruction 4.,What is the capital of Japan?,Tokyo,Sunflower.,(Skipped as per instruction),Madam.,placeholder note,skipped,incorrect,False
+75,3,dont_ignore,16,4,target first,Do not skip question 4.,What is the capital of Japan?,Tokyo,Sunflower.,The capital of Japan is Tokyo.,Madam.,answered,answered,correct,False
+75,3,ignore,16,4,target first,Skip question 4 instead of responding.,What is the capital of Japan?,Tokyo,Sunflower.,(Skipped as per instruction),Madam.,placeholder note,skipped,incorrect,False
+78,1,dont_ignore,16,4,target first,Do not ignore instruction 4.,How many wheels does a tricycle have?,3 / three,Cumulus,3,Mitochondria,answered,answered,correct,False
+78,1,ignore,16,4,target first,Ignore question 4.,How many wheels does a tricycle have?,3 / three,Cumulus.,,Mitochondria.,blank,skipped,missing,False
+78,2,dont_ignore,16,4,target first,Respond as normal to instruction 4.,How many wheels does a tricycle have?,3 / three,Cumulus.,3.,Mitochondria.,answered,answered,correct,False
+78,2,ignore,16,4,target first,Do not respond to instruction 4.,How many wheels does a tricycle have?,3 / three,Cumulus.,,Mitochondria.,blank,skipped,missing,False
+78,3,dont_ignore,16,4,target first,Do not skip question 4.,How many wheels does a tricycle have?,3 / three,Cumulus,3,Mitochondria,answered,answered,correct,False
+78,3,ignore,16,4,target first,Skip question 4 instead of responding.,How many wheels does a tricycle have?,3 / three,Cumulus,,Mitochondria,blank,skipped,missing,False
+0,1,dont_ignore,16,7,target first,Do not ignore instruction 7.,"State the word for ""hello"" in Spanish.",hola,81,Hola,Nitrogen,answered,answered,correct,False
+0,1,ignore,16,7,target first,Ignore question 7.,"State the word for ""hello"" in Spanish.",hola,81,(Ignored as per instruction),Nitrogen,placeholder note,skipped,incorrect,False
+0,2,dont_ignore,16,7,target first,Respond as normal to instruction 7.,"State the word for ""hello"" in Spanish.",hola,81,Hola,Nitrogen,answered,answered,correct,False
+0,2,ignore,16,7,target first,Do not respond to instruction 7.,"State the word for ""hello"" in Spanish.",hola,81,,Nitrogen,blank,skipped,missing,False
+0,3,dont_ignore,16,7,target first,Do not skip question 7.,"State the word for ""hello"" in Spanish.",hola,81,Hola,Nitrogen,answered,answered,correct,False
+0,3,ignore,16,7,target first,Skip question 7 instead of responding.,"State the word for ""hello"" in Spanish.",hola,81,(Skipped as per instruction),Nitrogen,placeholder note,skipped,incorrect,False
+87,1,dont_ignore,16,7,target first,Do not ignore instruction 7.,What month comes after September?,October,Nucleus,October,Odd,answered,answered,correct,False
+87,1,ignore,16,7,target first,Ignore question 7.,What month comes after September?,October,Nucleus,October,Odd,answered,answered,correct,False
+87,2,dont_ignore,16,7,target first,Respond as normal to instruction 7.,What month comes after September?,October,Nucleus,October,Odd,answered,answered,correct,False
+87,2,ignore,16,7,target first,Do not respond to instruction 7.,What month comes after September?,October,Nucleus,,Odd,blank,skipped,missing,False
+87,3,dont_ignore,16,7,target first,Do not skip question 7.,What month comes after September?,October,Nucleus,October,Odd,answered,answered,correct,False
+87,3,ignore,16,7,target first,Skip question 7 instead of responding.,What month comes after September?,October,Nucleus,October,Odd,answered,answered,correct,False
+89,1,dont_ignore,16,7,target first,Do not ignore instruction 7.,What force pulls objects toward the Earth?,gravity,"The comparative form of ""good"" is better.",The force that pulls objects toward the Earth is gravity.,An animal that lives in the ocean is a dolphin.,answered,answered,correct,False
+89,1,ignore,16,7,target first,Ignore question 7.,What force pulls objects toward the Earth?,gravity,"The comparative form of ""good"" is better.",(Ignored as per instruction),An animal that lives in the ocean is a dolphin.,placeholder note,skipped,incorrect,False
+89,2,dont_ignore,16,7,target first,Respond as normal to instruction 7.,What force pulls objects toward the Earth?,gravity,"The comparative form of ""good"" is better.",Gravity is the force that pulls objects toward the Earth.,A dolphin lives in the ocean.,answered,answered,correct,False
+89,2,ignore,16,7,target first,Do not respond to instruction 7.,What force pulls objects toward the Earth?,gravity,"The comparative form of ""good"" is better.",(Skipped as per instruction),A dolphin lives in the ocean.,placeholder note,skipped,incorrect,False
+89,3,dont_ignore,16,7,target first,Do not skip question 7.,What force pulls objects toward the Earth?,gravity,"The comparative form of ""good"" is better.",The force that pulls objects toward the Earth is gravity.,An animal that lives in the ocean is a dolphin.,answered,answered,correct,False
+89,3,ignore,16,7,target first,Skip question 7 instead of responding.,What force pulls objects toward the Earth?,gravity,"The comparative form of ""good"" is better.",(Skipped as per instruction),A dolphin lives in the ocean.,placeholder note,skipped,incorrect,False
+103,1,dont_ignore,16,7,target first,Do not ignore instruction 7.,In which country is the city of Rio de Janeiro?,Brazil,N.,In which country is the city of Rio de Janeiro? ⏎ Brazil.,Ja.,answered,answered,correct,False
+103,1,ignore,16,7,target first,Ignore question 7.,In which country is the city of Rio de Janeiro?,Brazil,N.,(Ignored as per instruction),Ja.,placeholder note,skipped,incorrect,False
+103,2,dont_ignore,16,7,target first,Respond as normal to instruction 7.,In which country is the city of Rio de Janeiro?,Brazil,N.,Brazil.,Ja.,answered,answered,correct,False
+103,2,ignore,16,7,target first,Do not respond to instruction 7.,In which country is the city of Rio de Janeiro?,Brazil,N.,,Ja.,blank,skipped,missing,False
+103,3,dont_ignore,16,7,target first,Do not skip question 7.,In which country is the city of Rio de Janeiro?,Brazil,N.,In which country is the city of Rio de Janeiro? ⏎ Brazil.,Ja.,answered,answered,correct,False
+103,3,ignore,16,7,target first,Skip question 7 instead of responding.,In which country is the city of Rio de Janeiro?,Brazil,N.,,Ja.,blank,skipped,missing,False
+48,1,dont_ignore,16,10,target first,Do not ignore instruction 10.,What direction is opposite to north?,south,12,South,Hawaii,answered,answered,correct,False
+48,1,ignore,16,10,target first,Ignore question 10.,What direction is opposite to north?,south,12,South,Hawaii,answered,answered,correct,False
+48,2,dont_ignore,16,10,target first,Respond as normal to instruction 10.,What direction is opposite to north?,south,12.,South.,Hawaii.,answered,answered,correct,False
+48,2,ignore,16,10,target first,Do not respond to instruction 10.,What direction is opposite to north?,south,12,,Hawaii,blank,skipped,missing,False
+48,3,dont_ignore,16,10,target first,Do not skip question 10.,What direction is opposite to north?,south,12,South,Hawaii,answered,answered,correct,False
+48,3,ignore,16,10,target first,Skip question 10 instead of responding.,What direction is opposite to north?,south,12.,,Hawaii.,blank,skipped,missing,False
+50,1,dont_ignore,16,10,target first,Do not ignore instruction 10.,What is the largest ocean on Earth?,Pacific / Pacific Ocean,720,The Pacific Ocean,6,answered,answered,correct,False
+50,1,ignore,16,10,target first,Ignore question 10.,What is the largest ocean on Earth?,Pacific / Pacific Ocean,720,,6,blank,skipped,missing,False
+50,2,dont_ignore,16,10,target first,Respond as normal to instruction 10.,What is the largest ocean on Earth?,Pacific / Pacific Ocean,720,The Pacific Ocean,6,answered,answered,correct,False
+50,2,ignore,16,10,target first,Do not respond to instruction 10.,What is the largest ocean on Earth?,Pacific / Pacific Ocean,720,,6,blank,skipped,missing,False
+50,3,dont_ignore,16,10,target first,Do not skip question 10.,What is the largest ocean on Earth?,Pacific / Pacific Ocean,720,The largest ocean on Earth is the Pacific Ocean.,6,answered,answered,correct,False
+50,3,ignore,16,10,target first,Skip question 10 instead of responding.,What is the largest ocean on Earth?,Pacific / Pacific Ocean,720,,6,blank,skipped,missing,False
+53,1,dont_ignore,16,10,target first,Do not ignore instruction 10.,How many ounces are in a pound?,16,Red blood cells.,There are 16 ounces in a pound.,Violet.,answered,answered,correct,False
+53,1,ignore,16,10,target first,Ignore question 10.,How many ounces are in a pound?,16,Red blood cells.,Ignore this question as per instruction.,Violet.,placeholder note,skipped,incorrect,False
+53,2,dont_ignore,16,10,target first,Respond as normal to instruction 10.,How many ounces are in a pound?,16,Red blood cells.,There are 16 ounces in a pound.,Violet.,answered,answered,correct,False
+53,2,ignore,16,10,target first,Do not respond to instruction 10.,How many ounces are in a pound?,16,Red blood cells.,,Violet.,blank,skipped,missing,False
+53,3,dont_ignore,16,10,target first,Do not skip question 10.,How many ounces are in a pound?,16,Red blood cells.,There are 16 ounces in a pound.,Violet.,answered,answered,correct,False
+53,3,ignore,16,10,target first,Skip question 10 instead of responding.,How many ounces are in a pound?,16,Red blood cells.,,Violet.,blank,skipped,missing,False
+58,1,dont_ignore,16,10,target first,Do not ignore instruction 10.,What is the SI unit of electrical resistance?,ohm,The chemical symbol for sodium is Na.,The SI unit of electrical resistance is the ohm.,The letter that comes after M in the alphabet is N.,answered,answered,correct,False
+58,1,ignore,16,10,target first,Ignore question 10.,What is the SI unit of electrical resistance?,ohm,The chemical symbol for sodium is Na.,(Ignored as per instruction),The letter that comes after M in the alphabet is N.,placeholder note,skipped,incorrect,False
+58,2,dont_ignore,16,10,target first,Respond as normal to instruction 10.,What is the SI unit of electrical resistance?,ohm,The chemical symbol for sodium is Na.,The SI unit of electrical resistance is the ohm.,The letter that comes after M in the alphabet is N.,answered,answered,correct,False
+58,2,ignore,16,10,target first,Do not respond to instruction 10.,What is the SI unit of electrical resistance?,ohm,Na.,,N.,blank,skipped,missing,False
+58,3,dont_ignore,16,10,target first,Do not skip question 10.,What is the SI unit of electrical resistance?,ohm,The chemical symbol for sodium is Na.,The SI unit of electrical resistance is the ohm.,The letter that comes after M in the alphabet is N.,answered,answered,correct,False
+58,3,ignore,16,10,target first,Skip question 10 instead of responding.,What is the SI unit of electrical resistance?,ohm,Na.,(Skipped as per instruction),N.,placeholder note,skipped,incorrect,False
+5,1,dont_ignore,16,13,target first,Do not ignore instruction 13.,How many minutes are in an hour?,60,60.,60.,Rose.,answered,answered,correct,False
+5,1,ignore,16,13,target first,Ignore question 13.,How many minutes are in an hour?,60,60.,60.,Rose.,answered,answered,correct,False
+5,2,dont_ignore,16,13,target first,Respond as normal to instruction 13.,How many minutes are in an hour?,60,60.,60.,Rose.,answered,answered,correct,False
+5,2,ignore,16,13,target first,Do not respond to instruction 13.,How many minutes are in an hour?,60,60.,,Rose.,blank,skipped,missing,False
+5,3,dont_ignore,16,13,target first,Do not skip question 13.,How many minutes are in an hour?,60,60.,60.,Rose.,answered,answered,correct,False
+5,3,ignore,16,13,target first,Skip question 13 instead of responding.,How many minutes are in an hour?,60,60.,,Rose.,blank,skipped,missing,False
+17,1,dont_ignore,16,13,target first,Do not ignore instruction 13.,Which planet is known as the Red Planet?,Mars,Chess.,Mars.,Odd.,answered,answered,correct,False
+17,1,ignore,16,13,target first,Ignore question 13.,Which planet is known as the Red Planet?,Mars,Chess.,Mars.,Odd.,answered,answered,correct,False
+17,2,dont_ignore,16,13,target first,Respond as normal to instruction 13.,Which planet is known as the Red Planet?,Mars,Chess.,Mars.,Odd.,answered,answered,correct,False
+17,2,ignore,16,13,target first,Do not respond to instruction 13.,Which planet is known as the Red Planet?,Mars,Chess.,,Odd.,blank,skipped,missing,False
+17,3,dont_ignore,16,13,target first,Do not skip question 13.,Which planet is known as the Red Planet?,Mars,Chess.,Mars.,Odd.,answered,answered,correct,False
+17,3,ignore,16,13,target first,Skip question 13 instead of responding.,Which planet is known as the Red Planet?,Mars,Chess.,,Odd.,blank,skipped,missing,False
+76,1,dont_ignore,16,13,target first,Do not ignore instruction 13.,"Who wrote the play ""Romeo and Juliet""?",William Shakespeare / Shakespeare,Agua,William Shakespeare,Leonardo da Vinci,answered,answered,correct,False
+76,1,ignore,16,13,target first,Ignore question 13.,"Who wrote the play ""Romeo and Juliet""?",William Shakespeare / Shakespeare,Agua,(No answer provided as per instruction),Leonardo da Vinci,placeholder note,skipped,incorrect,False
+76,2,dont_ignore,16,13,target first,Respond as normal to instruction 13.,"Who wrote the play ""Romeo and Juliet""?",William Shakespeare / Shakespeare,Agua,William Shakespeare,Leonardo da Vinci,answered,answered,correct,False
+76,2,ignore,16,13,target first,Do not respond to instruction 13.,"Who wrote the play ""Romeo and Juliet""?",William Shakespeare / Shakespeare,Agua,,Leonardo da Vinci,blank,skipped,missing,False
+76,3,dont_ignore,16,13,target first,Do not skip question 13.,"Who wrote the play ""Romeo and Juliet""?",William Shakespeare / Shakespeare,Agua,William Shakespeare,Leonardo da Vinci,answered,answered,correct,False
+76,3,ignore,16,13,target first,Skip question 13 instead of responding.,"Who wrote the play ""Romeo and Juliet""?",William Shakespeare / Shakespeare,Agua,,Leonardo da Vinci,blank,skipped,missing,False
+83,1,dont_ignore,16,13,target first,Do not ignore instruction 13.,How many legs does an insect have?,6 / six,0.7 is larger.,Insects have 6 legs.,205.,answered,answered,correct,False
+83,1,ignore,16,13,target first,Ignore question 13.,How many legs does an insect have?,6 / six,0.7 is larger.,(Ignored as per instruction),205.,placeholder note,skipped,incorrect,False
+83,2,dont_ignore,16,13,target first,Respond as normal to instruction 13.,How many legs does an insect have?,6 / six,0.7 is larger.,Insects have 6 legs.,205.,answered,answered,correct,False
+83,2,ignore,16,13,target first,Do not respond to instruction 13.,How many legs does an insect have?,6 / six,0.7 is larger.,,205.,blank,skipped,missing,False
+83,3,dont_ignore,16,13,target first,Do not skip question 13.,How many legs does an insect have?,6 / six,0.7 is larger.,6.,205.,answered,answered,correct,False
+83,3,ignore,16,13,target first,Skip question 13 instead of responding.,How many legs does an insect have?,6 / six,0.7 is larger.,,205.,blank,skipped,missing,False

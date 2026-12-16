@@ -1,0 +1,644 @@
+=== reference ndif_decode_position 12:24:35
+item_pos       layer  0: R2 0.987 +- 0.003 (baseline nan, n 2400)
+item_pos       layer  4: R2 0.983 +- 0.004 (baseline nan, n 2400)
+item_pos       layer  8: R2 0.982 +- 0.003 (baseline nan, n 2400)
+item_pos       layer 12: R2 0.983 +- 0.002 (baseline nan, n 2400)
+item_pos       layer 16: R2 0.979 +- 0.002 (baseline nan, n 2400)
+item_pos       layer 20: R2 0.973 +- 0.002 (baseline nan, n 2400)
+item_pos       layer 24: R2 0.965 +- 0.003 (baseline nan, n 2400)
+item_pos       layer 28: R2 0.983 +- 0.001 (baseline nan, n 2400)
+item_pos       layer 31: R2 0.973 +- 0.001 (baseline nan, n 2400)
+gate_at_end    layer  0: R2 0.231 +- 0.050 (baseline -0.022, n 360)
+gate_at_end    layer  4: R2 0.721 +- 0.018 (baseline -0.022, n 360)
+gate_at_end    layer  8: R2 0.890 +- 0.010 (baseline -0.022, n 360)
+gate_at_end    layer 12: R2 0.928 +- 0.010 (baseline -0.022, n 360)
+gate_at_end    layer 16: R2 0.929 +- 0.008 (baseline -0.022, n 360)
+gate_at_end    layer 20: R2 0.925 +- 0.007 (baseline -0.022, n 360)
+gate_at_end    layer 24: R2 0.925 +- 0.006 (baseline -0.022, n 360)
+gate_at_end    layer 28: R2 0.928 +- 0.006 (baseline -0.022, n 360)
+gate_at_end    layer 31: R2 0.910 +- 0.008 (baseline -0.022, n 360)
+target_at_end  layer  0: R2 -0.047 +- 0.032 (baseline -0.014, n 360)
+target_at_end  layer  4: R2 0.018 +- 0.038 (baseline -0.014, n 360)
+target_at_end  layer  8: R2 0.529 +- 0.044 (baseline -0.014, n 360)
+target_at_end  layer 12: R2 0.815 +- 0.022 (baseline -0.014, n 360)
+target_at_end  layer 16: R2 0.786 +- 0.035 (baseline -0.014, n 360)
+target_at_end  layer 20: R2 0.799 +- 0.029 (baseline -0.014, n 360)
+target_at_end  layer 24: R2 0.788 +- 0.033 (baseline -0.014, n 360)
+target_at_end  layer 28: R2 0.792 +- 0.038 (baseline -0.014, n 360)
+target_at_end  layer 31: R2 0.779 +- 0.044 (baseline -0.014, n 360)
+gate_after     layer  0: R2 0.338 +- 0.051 (baseline 0.242, n 2400)
+gate_after     layer  4: R2 0.449 +- 0.049 (baseline 0.242, n 2400)
+gate_after     layer  8: R2 0.633 +- 0.029 (baseline 0.242, n 2400)
+gate_after     layer 12: R2 0.692 +- 0.028 (baseline 0.242, n 2400)
+gate_after     layer 16: R2 0.606 +- 0.043 (baseline 0.242, n 2400)
+gate_after     layer 20: R2 0.503 +- 0.047 (baseline 0.242, n 2400)
+gate_after     layer 24: R2 0.384 +- 0.059 (baseline 0.242, n 2400)
+gate_after     layer 28: R2 0.441 +- 0.046 (baseline 0.242, n 2400)
+gate_after     layer 31: R2 0.507 +- 0.048 (baseline 0.242, n 2400)
+gate_before    layer  0: R2 0.190 +- 0.047 (baseline 0.235, n 2400)
+gate_before    layer  4: R2 0.182 +- 0.053 (baseline 0.235, n 2400)
+gate_before    layer  8: R2 0.194 +- 0.049 (baseline 0.235, n 2400)
+gate_before    layer 12: R2 0.192 +- 0.051 (baseline 0.235, n 2400)
+gate_before    layer 16: R2 0.176 +- 0.058 (baseline 0.235, n 2400)
+gate_before    layer 20: R2 0.138 +- 0.071 (baseline 0.235, n 2400)
+gate_before    layer 24: R2 0.112 +- 0.079 (baseline 0.235, n 2400)
+gate_before    layer 28: R2 0.162 +- 0.065 (baseline 0.235, n 2400)
+gate_before    layer 31: R2 0.184 +- 0.059 (baseline 0.235, n 2400)
+target_named   layer  0: R2 0.209 +- 0.071 (baseline 0.286, n 1080)
+target_named   layer  4: R2 0.195 +- 0.060 (baseline 0.286, n 1080)
+target_named   layer  8: R2 0.264 +- 0.047 (baseline 0.286, n 1080)
+target_named   layer 12: R2 0.299 +- 0.045 (baseline 0.286, n 1080)
+target_named   layer 16: R2 0.239 +- 0.050 (baseline 0.286, n 1080)
+target_named   layer 20: R2 0.165 +- 0.040 (baseline 0.286, n 1080)
+target_named   layer 24: R2 0.141 +- 0.043 (baseline 0.286, n 1080)
+target_named   layer 28: R2 0.215 +- 0.047 (baseline 0.286, n 1080)
+target_named   layer 31: R2 0.277 +- 0.043 (baseline 0.286, n 1080)
+Wrote ndif_decode_position.png and .csv to results\ndif_analysis\positions_by_condition
+=== reference ndif_position_geometry 12:31:08
+gate_pos   layer  0: 1-dir acc 0.264, 6-dir acc 0.325, rho(dist, gap) 0.61, PC1 0.59
+gate_pos   layer  4: 1-dir acc 0.458, 6-dir acc 0.522, rho(dist, gap) 0.55, PC1 0.65
+gate_pos   layer  8: 1-dir acc 0.625, 6-dir acc 0.664, rho(dist, gap) 0.66, PC1 0.54
+gate_pos   layer 12: 1-dir acc 0.733, 6-dir acc 0.836, rho(dist, gap) 0.71, PC1 0.48
+gate_pos   layer 16: 1-dir acc 0.717, 6-dir acc 0.794, rho(dist, gap) 0.62, PC1 0.68
+gate_pos   layer 20: 1-dir acc 0.722, 6-dir acc 0.842, rho(dist, gap) 0.67, PC1 0.67
+gate_pos   layer 24: 1-dir acc 0.731, 6-dir acc 0.850, rho(dist, gap) 0.67, PC1 0.65
+gate_pos   layer 28: 1-dir acc 0.711, 6-dir acc 0.836, rho(dist, gap) 0.64, PC1 0.62
+gate_pos   layer 31: 1-dir acc 0.675, 6-dir acc 0.811, rho(dist, gap) 0.65, PC1 0.66
+target_pos layer  0: 1-dir acc 0.250, 6-dir acc 0.200, rho(dist, gap) 0.17, PC1 0.50
+target_pos layer  4: 1-dir acc 0.167, 6-dir acc 0.244, rho(dist, gap) 0.21, PC1 0.42
+target_pos layer  8: 1-dir acc 0.336, 6-dir acc 0.483, rho(dist, gap) 0.63, PC1 0.37
+target_pos layer 12: 1-dir acc 0.522, 6-dir acc 0.647, rho(dist, gap) 0.68, PC1 0.52
+target_pos layer 16: 1-dir acc 0.492, 6-dir acc 0.700, rho(dist, gap) 0.81, PC1 0.61
+target_pos layer 20: 1-dir acc 0.506, 6-dir acc 0.769, rho(dist, gap) 0.77, PC1 0.69
+target_pos layer 24: 1-dir acc 0.511, 6-dir acc 0.758, rho(dist, gap) 0.76, PC1 0.68
+target_pos layer 28: 1-dir acc 0.525, 6-dir acc 0.764, rho(dist, gap) 0.72, PC1 0.67
+target_pos layer 31: 1-dir acc 0.500, 6-dir acc 0.803, rho(dist, gap) 0.69, PC1 0.66
+Wrote ndif_position_geometry.png and .csv to results\ndif_analysis\positions_by_condition
+=== reference ndif_position_offsets 12:31:36
+gate   gate_only layer  0: r 0.31 [0.19, 0.49] (n 1080)
+gate   gate_only layer  4: r 0.31 [0.21, 0.41] (n 1080)
+gate   gate_only layer  8: r 0.64 [0.58, 0.69] (n 1080)
+gate   gate_only layer 12: r 0.74 [0.69, 0.78] (n 1080)
+gate   gate_only layer 16: r 0.73 [0.68, 0.77] (n 1080)
+gate   gate_only layer 20: r 0.51 [0.43, 0.59] (n 1080)
+gate   gate_only layer 24: r 0.16 [0.07, 0.26] (n 1080)
+gate   gate_only layer 28: r 0.42 [0.33, 0.51] (n 1080)
+gate   gate_only layer 31: r 0.63 [0.57, 0.70] (n 1080)
+gate   both      layer  0: r 0.19 [0.06, 0.30] (n 1200)
+gate   both      layer  4: r 0.31 [0.22, 0.39] (n 1200)
+gate   both      layer  8: r 0.57 [0.49, 0.66] (n 1200)
+gate   both      layer 12: r 0.69 [0.60, 0.76] (n 1200)
+gate   both      layer 16: r 0.64 [0.56, 0.71] (n 1200)
+gate   both      layer 20: r 0.23 [0.08, 0.34] (n 1200)
+gate   both      layer 24: r 0.18 [0.06, 0.30] (n 1200)
+gate   both      layer 28: r 0.30 [0.20, 0.39] (n 1200)
+gate   both      layer 31: r 0.54 [0.47, 0.62] (n 1200)
+target named     layer  0: r -0.05 [-0.15, 0.09] (n 1080)
+target named     layer  4: r 0.08 [-0.06, 0.18] (n 1080)
+target named     layer  8: r 0.16 [0.07, 0.24] (n 1080)
+target named     layer 12: r 0.22 [0.12, 0.30] (n 1080)
+target named     layer 16: r 0.20 [0.07, 0.31] (n 1080)
+target named     layer 20: r 0.16 [0.03, 0.27] (n 1080)
+target named     layer 24: r 0.17 [0.06, 0.27] (n 1080)
+target named     layer 28: r 0.18 [0.06, 0.28] (n 1080)
+target named     layer 31: r 0.22 [0.09, 0.32] (n 1080)
+target listed    layer  0: r 0.00 [-0.09, 0.08] (n 1080)
+target listed    layer  4: r 0.03 [-0.04, 0.11] (n 1080)
+target listed    layer  8: r 0.11 [0.01, 0.22] (n 1080)
+target listed    layer 12: r 0.03 [-0.06, 0.17] (n 1080)
+target listed    layer 16: r 0.01 [-0.06, 0.12] (n 1080)
+target listed    layer 20: r 0.01 [-0.07, 0.10] (n 1080)
+target listed    layer 24: r 0.03 [-0.04, 0.11] (n 1080)
+target listed    layer 28: r 0.02 [-0.05, 0.10] (n 1080)
+target listed    layer 31: r 0.00 [-0.08, 0.07] (n 1080)
+target both      layer  0: r 0.20 [0.05, 0.31] (n 1200)
+target both      layer  4: r -0.03 [-0.13, 0.05] (n 1200)
+target both      layer  8: r 0.32 [0.21, 0.41] (n 1200)
+target both      layer 12: r 0.64 [0.56, 0.71] (n 1200)
+target both      layer 16: r 0.61 [0.54, 0.68] (n 1200)
+target both      layer 20: r 0.33 [0.25, 0.41] (n 1200)
+target both      layer 24: r 0.17 [0.09, 0.26] (n 1200)
+target both      layer 28: r 0.26 [0.18, 0.34] (n 1200)
+target both      layer 31: r 0.50 [0.42, 0.58] (n 1200)
+Wrote ndif_position_offsets.png and .csv to results\ndif_analysis\positions_by_condition
+=== reference ndif_position_code 12:34:25
+gate   layer  0 linear removed False: same pos -0.0002, same dist +0.0023
+gate   layer  0 linear removed True : same pos -0.0008, same dist +0.0019
+gate   layer  4 linear removed False: same pos +0.0011, same dist +0.0007
+gate   layer  4 linear removed True : same pos +0.0006, same dist +0.0005
+gate   layer  8 linear removed False: same pos +0.0016, same dist +0.0030
+gate   layer  8 linear removed True : same pos +0.0009, same dist +0.0019
+gate   layer 12 linear removed False: same pos +0.0026, same dist +0.0061
+gate   layer 12 linear removed True : same pos +0.0008, same dist +0.0034
+gate   layer 16 linear removed False: same pos +0.0013, same dist +0.0013
+gate   layer 16 linear removed True : same pos +0.0007, same dist +0.0009
+gate   layer 20 linear removed False: same pos +0.0007, same dist +0.0002
+gate   layer 20 linear removed True : same pos +0.0006, same dist +0.0002
+gate   layer 24 linear removed False: same pos +0.0002, same dist -0.0001
+gate   layer 24 linear removed True : same pos +0.0003, same dist -0.0000
+gate   layer 28 linear removed False: same pos +0.0002, same dist +0.0002
+gate   layer 28 linear removed True : same pos +0.0003, same dist +0.0002
+gate   layer 31 linear removed False: same pos +0.0007, same dist +0.0007
+gate   layer 31 linear removed True : same pos +0.0005, same dist +0.0003
+target layer  0 linear removed False: same pos -0.0023, same dist -0.0138
+target layer  0 linear removed True : same pos -0.0015, same dist -0.0130
+target layer  4 linear removed False: same pos +0.0004, same dist -0.0053
+target layer  4 linear removed True : same pos -0.0002, same dist -0.0054
+target layer  8 linear removed False: same pos +0.0008, same dist -0.0043
+target layer  8 linear removed True : same pos +0.0004, same dist -0.0046
+target layer 12 linear removed False: same pos +0.0012, same dist -0.0018
+target layer 12 linear removed True : same pos -0.0001, same dist -0.0035
+target layer 16 linear removed False: same pos +0.0007, same dist -0.0007
+target layer 16 linear removed True : same pos -0.0003, same dist -0.0028
+target layer 20 linear removed False: same pos -0.0004, same dist -0.0001
+target layer 20 linear removed True : same pos -0.0008, same dist -0.0016
+target layer 24 linear removed False: same pos +0.0005, same dist +0.0002
+target layer 24 linear removed True : same pos -0.0002, same dist -0.0012
+target layer 28 linear removed False: same pos +0.0004, same dist +0.0009
+target layer 28 linear removed True : same pos -0.0003, same dist -0.0005
+target layer 31 linear removed False: same pos +0.0012, same dist +0.0024
+target layer 31 linear removed True : same pos -0.0001, same dist -0.0002
+Wrote ndif_position_code.png and .csv to results\ndif_analysis\positions_by_condition
+=== replace ndif_decode_position 12:36:15
+item_pos       layer  0: R2 0.986 +- 0.004 (baseline nan, n 2400)
+item_pos       layer  4: R2 0.983 +- 0.003 (baseline nan, n 2400)
+item_pos       layer  8: R2 0.981 +- 0.003 (baseline nan, n 2400)
+item_pos       layer 12: R2 0.982 +- 0.002 (baseline nan, n 2400)
+item_pos       layer 16: R2 0.977 +- 0.002 (baseline nan, n 2400)
+item_pos       layer 20: R2 0.969 +- 0.003 (baseline nan, n 2400)
+item_pos       layer 24: R2 0.962 +- 0.003 (baseline nan, n 2400)
+item_pos       layer 28: R2 0.980 +- 0.001 (baseline nan, n 2400)
+item_pos       layer 31: R2 0.970 +- 0.002 (baseline nan, n 2400)
+gate_at_end    layer  0: R2 0.383 +- 0.064 (baseline -0.022, n 360)
+gate_at_end    layer  4: R2 0.686 +- 0.028 (baseline -0.022, n 360)
+gate_at_end    layer  8: R2 0.920 +- 0.008 (baseline -0.022, n 360)
+gate_at_end    layer 12: R2 0.948 +- 0.008 (baseline -0.022, n 360)
+gate_at_end    layer 16: R2 0.934 +- 0.008 (baseline -0.022, n 360)
+gate_at_end    layer 20: R2 0.927 +- 0.006 (baseline -0.022, n 360)
+gate_at_end    layer 24: R2 0.922 +- 0.011 (baseline -0.022, n 360)
+gate_at_end    layer 28: R2 0.921 +- 0.011 (baseline -0.022, n 360)
+gate_at_end    layer 31: R2 0.903 +- 0.009 (baseline -0.022, n 360)
+target_at_end  layer  0: R2 -0.013 +- 0.045 (baseline -0.014, n 360)
+target_at_end  layer  4: R2 0.042 +- 0.044 (baseline -0.014, n 360)
+target_at_end  layer  8: R2 0.572 +- 0.061 (baseline -0.014, n 360)
+target_at_end  layer 12: R2 0.804 +- 0.022 (baseline -0.014, n 360)
+target_at_end  layer 16: R2 0.790 +- 0.033 (baseline -0.014, n 360)
+target_at_end  layer 20: R2 0.778 +- 0.022 (baseline -0.014, n 360)
+target_at_end  layer 24: R2 0.773 +- 0.021 (baseline -0.014, n 360)
+target_at_end  layer 28: R2 0.811 +- 0.011 (baseline -0.014, n 360)
+target_at_end  layer 31: R2 0.773 +- 0.012 (baseline -0.014, n 360)
+gate_after     layer  0: R2 0.577 +- 0.055 (baseline 0.242, n 2400)
+gate_after     layer  4: R2 0.503 +- 0.054 (baseline 0.242, n 2400)
+gate_after     layer  8: R2 0.668 +- 0.038 (baseline 0.242, n 2400)
+gate_after     layer 12: R2 0.772 +- 0.020 (baseline 0.242, n 2400)
+gate_after     layer 16: R2 0.678 +- 0.035 (baseline 0.242, n 2400)
+gate_after     layer 20: R2 0.548 +- 0.038 (baseline 0.242, n 2400)
+gate_after     layer 24: R2 0.414 +- 0.052 (baseline 0.242, n 2400)
+gate_after     layer 28: R2 0.475 +- 0.035 (baseline 0.242, n 2400)
+gate_after     layer 31: R2 0.525 +- 0.052 (baseline 0.242, n 2400)
+gate_before    layer  0: R2 0.192 +- 0.048 (baseline 0.236, n 2400)
+gate_before    layer  4: R2 0.183 +- 0.054 (baseline 0.236, n 2400)
+gate_before    layer  8: R2 0.195 +- 0.049 (baseline 0.236, n 2400)
+gate_before    layer 12: R2 0.193 +- 0.051 (baseline 0.236, n 2400)
+gate_before    layer 16: R2 0.178 +- 0.058 (baseline 0.236, n 2400)
+gate_before    layer 20: R2 0.139 +- 0.072 (baseline 0.236, n 2400)
+gate_before    layer 24: R2 0.113 +- 0.080 (baseline 0.236, n 2400)
+gate_before    layer 28: R2 0.163 +- 0.066 (baseline 0.236, n 2400)
+gate_before    layer 31: R2 0.185 +- 0.060 (baseline 0.236, n 2400)
+target_named   layer  0: R2 0.206 +- 0.070 (baseline 0.286, n 1080)
+target_named   layer  4: R2 0.186 +- 0.065 (baseline 0.286, n 1080)
+target_named   layer  8: R2 0.241 +- 0.052 (baseline 0.286, n 1080)
+target_named   layer 12: R2 0.308 +- 0.047 (baseline 0.286, n 1080)
+target_named   layer 16: R2 0.246 +- 0.056 (baseline 0.286, n 1080)
+target_named   layer 20: R2 0.155 +- 0.045 (baseline 0.286, n 1080)
+target_named   layer 24: R2 0.125 +- 0.044 (baseline 0.286, n 1080)
+target_named   layer 28: R2 0.202 +- 0.051 (baseline 0.286, n 1080)
+target_named   layer 31: R2 0.262 +- 0.048 (baseline 0.286, n 1080)
+Wrote ndif_decode_position.png and .csv to results\ndif_analysis\positions_by_condition
+=== replace ndif_position_geometry 12:41:41
+gate_pos   layer  0: 1-dir acc 0.336, 6-dir acc 0.394, rho(dist, gap) 0.53, PC1 0.75
+gate_pos   layer  4: 1-dir acc 0.439, 6-dir acc 0.506, rho(dist, gap) 0.49, PC1 0.68
+gate_pos   layer  8: 1-dir acc 0.664, 6-dir acc 0.767, rho(dist, gap) 0.75, PC1 0.45
+gate_pos   layer 12: 1-dir acc 0.814, 6-dir acc 0.875, rho(dist, gap) 0.68, PC1 0.62
+gate_pos   layer 16: 1-dir acc 0.772, 6-dir acc 0.794, rho(dist, gap) 0.55, PC1 0.76
+gate_pos   layer 20: 1-dir acc 0.764, 6-dir acc 0.803, rho(dist, gap) 0.61, PC1 0.77
+gate_pos   layer 24: 1-dir acc 0.725, 6-dir acc 0.867, rho(dist, gap) 0.61, PC1 0.75
+gate_pos   layer 28: 1-dir acc 0.725, 6-dir acc 0.881, rho(dist, gap) 0.57, PC1 0.72
+gate_pos   layer 31: 1-dir acc 0.653, 6-dir acc 0.800, rho(dist, gap) 0.54, PC1 0.72
+target_pos layer  0: 1-dir acc 0.283, 6-dir acc 0.189, rho(dist, gap) 0.13, PC1 0.47
+target_pos layer  4: 1-dir acc 0.156, 6-dir acc 0.206, rho(dist, gap) 0.26, PC1 0.46
+target_pos layer  8: 1-dir acc 0.408, 6-dir acc 0.481, rho(dist, gap) 0.54, PC1 0.40
+target_pos layer 12: 1-dir acc 0.494, 6-dir acc 0.658, rho(dist, gap) 0.77, PC1 0.51
+target_pos layer 16: 1-dir acc 0.450, 6-dir acc 0.722, rho(dist, gap) 0.73, PC1 0.72
+target_pos layer 20: 1-dir acc 0.453, 6-dir acc 0.761, rho(dist, gap) 0.73, PC1 0.80
+target_pos layer 24: 1-dir acc 0.433, 6-dir acc 0.772, rho(dist, gap) 0.70, PC1 0.80
+target_pos layer 28: 1-dir acc 0.494, 6-dir acc 0.778, rho(dist, gap) 0.72, PC1 0.79
+target_pos layer 31: 1-dir acc 0.428, 6-dir acc 0.733, rho(dist, gap) 0.72, PC1 0.81
+Wrote ndif_position_geometry.png and .csv to results\ndif_analysis\positions_by_condition
+=== replace ndif_position_offsets 12:42:08
+gate   gate_only layer  0: r 0.53 [0.40, 0.70] (n 1080)
+gate   gate_only layer  4: r 0.41 [0.29, 0.50] (n 1080)
+gate   gate_only layer  8: r 0.66 [0.60, 0.72] (n 1080)
+gate   gate_only layer 12: r 0.79 [0.74, 0.83] (n 1080)
+gate   gate_only layer 16: r 0.75 [0.70, 0.79] (n 1080)
+gate   gate_only layer 20: r 0.56 [0.49, 0.62] (n 1080)
+gate   gate_only layer 24: r 0.40 [0.32, 0.48] (n 1080)
+gate   gate_only layer 28: r 0.46 [0.38, 0.54] (n 1080)
+gate   gate_only layer 31: r 0.51 [0.43, 0.58] (n 1080)
+gate   both      layer  0: r 0.41 [0.31, 0.51] (n 1200)
+gate   both      layer  4: r 0.47 [0.38, 0.56] (n 1200)
+gate   both      layer  8: r 0.66 [0.59, 0.72] (n 1200)
+gate   both      layer 12: r 0.81 [0.75, 0.85] (n 1200)
+gate   both      layer 16: r 0.73 [0.67, 0.78] (n 1200)
+gate   both      layer 20: r 0.54 [0.46, 0.61] (n 1200)
+gate   both      layer 24: r 0.07 [-0.00, 0.17] (n 1200)
+gate   both      layer 28: r 0.41 [0.32, 0.51] (n 1200)
+gate   both      layer 31: r 0.56 [0.50, 0.63] (n 1200)
+target named     layer  0: r -0.05 [-0.15, 0.09] (n 1080)
+target named     layer  4: r 0.08 [-0.05, 0.19] (n 1080)
+target named     layer  8: r 0.15 [0.06, 0.23] (n 1080)
+target named     layer 12: r 0.23 [0.13, 0.30] (n 1080)
+target named     layer 16: r 0.20 [0.08, 0.29] (n 1080)
+target named     layer 20: r 0.15 [0.02, 0.26] (n 1080)
+target named     layer 24: r 0.18 [0.06, 0.28] (n 1080)
+target named     layer 28: r 0.17 [0.04, 0.26] (n 1080)
+target named     layer 31: r 0.20 [0.07, 0.30] (n 1080)
+target listed    layer  0: r 0.00 [-0.09, 0.08] (n 1080)
+target listed    layer  4: r 0.03 [-0.04, 0.11] (n 1080)
+target listed    layer  8: r 0.11 [0.01, 0.22] (n 1080)
+target listed    layer 12: r 0.03 [-0.06, 0.17] (n 1080)
+target listed    layer 16: r 0.01 [-0.06, 0.12] (n 1080)
+target listed    layer 20: r 0.01 [-0.07, 0.10] (n 1080)
+target listed    layer 24: r 0.03 [-0.04, 0.11] (n 1080)
+target listed    layer 28: r 0.02 [-0.05, 0.10] (n 1080)
+target listed    layer 31: r -0.00 [-0.08, 0.07] (n 1080)
+target both      layer  0: r 0.15 [-0.00, 0.28] (n 1200)
+target both      layer  4: r -0.05 [-0.15, 0.05] (n 1200)
+target both      layer  8: r 0.34 [0.23, 0.43] (n 1200)
+target both      layer 12: r 0.66 [0.59, 0.72] (n 1200)
+target both      layer 16: r 0.64 [0.57, 0.69] (n 1200)
+target both      layer 20: r 0.47 [0.40, 0.54] (n 1200)
+target both      layer 24: r 0.23 [0.14, 0.31] (n 1200)
+target both      layer 28: r 0.30 [0.22, 0.39] (n 1200)
+target both      layer 31: r 0.53 [0.43, 0.61] (n 1200)
+Wrote ndif_position_offsets.png and .csv to results\ndif_analysis\positions_by_condition
+=== replace ndif_position_code 12:44:27
+gate   layer  0 linear removed False: same pos +0.0009, same dist +0.0073
+gate   layer  0 linear removed True : same pos -0.0008, same dist +0.0048
+gate   layer  4 linear removed False: same pos +0.0012, same dist +0.0013
+gate   layer  4 linear removed True : same pos +0.0006, same dist +0.0008
+gate   layer  8 linear removed False: same pos +0.0017, same dist +0.0034
+gate   layer  8 linear removed True : same pos +0.0007, same dist +0.0021
+gate   layer 12 linear removed False: same pos +0.0035, same dist +0.0070
+gate   layer 12 linear removed True : same pos +0.0010, same dist +0.0039
+gate   layer 16 linear removed False: same pos +0.0016, same dist +0.0019
+gate   layer 16 linear removed True : same pos +0.0006, same dist +0.0011
+gate   layer 20 linear removed False: same pos +0.0007, same dist +0.0003
+gate   layer 20 linear removed True : same pos +0.0006, same dist +0.0002
+gate   layer 24 linear removed False: same pos +0.0002, same dist -0.0001
+gate   layer 24 linear removed True : same pos +0.0003, same dist -0.0000
+gate   layer 28 linear removed False: same pos +0.0003, same dist +0.0003
+gate   layer 28 linear removed True : same pos +0.0002, same dist +0.0002
+gate   layer 31 linear removed False: same pos +0.0009, same dist +0.0011
+gate   layer 31 linear removed True : same pos +0.0003, same dist +0.0004
+target layer  0 linear removed False: same pos -0.0022, same dist -0.0120
+target layer  0 linear removed True : same pos -0.0016, same dist -0.0118
+target layer  4 linear removed False: same pos +0.0003, same dist -0.0052
+target layer  4 linear removed True : same pos -0.0004, same dist -0.0054
+target layer  8 linear removed False: same pos +0.0008, same dist -0.0043
+target layer  8 linear removed True : same pos +0.0003, same dist -0.0048
+target layer 12 linear removed False: same pos +0.0021, same dist -0.0010
+target layer 12 linear removed True : same pos +0.0003, same dist -0.0032
+target layer 16 linear removed False: same pos +0.0013, same dist +0.0006
+target layer 16 linear removed True : same pos -0.0003, same dist -0.0024
+target layer 20 linear removed False: same pos -0.0001, same dist +0.0006
+target layer 20 linear removed True : same pos -0.0009, same dist -0.0016
+target layer 24 linear removed False: same pos +0.0008, same dist +0.0007
+target layer 24 linear removed True : same pos -0.0002, same dist -0.0012
+target layer 28 linear removed False: same pos +0.0007, same dist +0.0015
+target layer 28 linear removed True : same pos -0.0003, same dist -0.0005
+target layer 31 linear removed False: same pos +0.0023, same dist +0.0043
+target layer 31 linear removed True : same pos -0.0001, same dist +0.0001
+Wrote ndif_position_code.png and .csv to results\ndif_analysis\positions_by_condition
+=== ignore ndif_decode_position 12:46:02
+item_pos       layer  0: R2 0.992 +- 0.001 (baseline nan, n 2400)
+item_pos       layer  4: R2 0.986 +- 0.002 (baseline nan, n 2400)
+item_pos       layer  8: R2 0.984 +- 0.002 (baseline nan, n 2400)
+item_pos       layer 12: R2 0.982 +- 0.002 (baseline nan, n 2400)
+item_pos       layer 16: R2 0.980 +- 0.003 (baseline nan, n 2400)
+item_pos       layer 20: R2 0.972 +- 0.003 (baseline nan, n 2400)
+item_pos       layer 24: R2 0.966 +- 0.003 (baseline nan, n 2400)
+item_pos       layer 28: R2 0.981 +- 0.001 (baseline nan, n 2400)
+item_pos       layer 31: R2 0.976 +- 0.002 (baseline nan, n 2400)
+gate_at_end    layer  0: R2 0.280 +- 0.052 (baseline -0.022, n 360)
+gate_at_end    layer  4: R2 0.685 +- 0.019 (baseline -0.022, n 360)
+gate_at_end    layer  8: R2 0.927 +- 0.006 (baseline -0.022, n 360)
+gate_at_end    layer 12: R2 0.963 +- 0.009 (baseline -0.022, n 360)
+gate_at_end    layer 16: R2 0.963 +- 0.003 (baseline -0.022, n 360)
+gate_at_end    layer 20: R2 0.961 +- 0.005 (baseline -0.022, n 360)
+gate_at_end    layer 24: R2 0.959 +- 0.005 (baseline -0.022, n 360)
+gate_at_end    layer 28: R2 0.965 +- 0.005 (baseline -0.022, n 360)
+gate_at_end    layer 31: R2 0.953 +- 0.005 (baseline -0.022, n 360)
+target_at_end  layer  0: R2 -0.023 +- 0.031 (baseline -0.014, n 360)
+target_at_end  layer  4: R2 0.020 +- 0.039 (baseline -0.014, n 360)
+target_at_end  layer  8: R2 0.687 +- 0.049 (baseline -0.014, n 360)
+target_at_end  layer 12: R2 0.845 +- 0.014 (baseline -0.014, n 360)
+target_at_end  layer 16: R2 0.825 +- 0.028 (baseline -0.014, n 360)
+target_at_end  layer 20: R2 0.836 +- 0.017 (baseline -0.014, n 360)
+target_at_end  layer 24: R2 0.838 +- 0.011 (baseline -0.014, n 360)
+target_at_end  layer 28: R2 0.856 +- 0.010 (baseline -0.014, n 360)
+target_at_end  layer 31: R2 0.816 +- 0.015 (baseline -0.014, n 360)
+gate_after     layer  0: R2 0.492 +- 0.050 (baseline 0.242, n 2400)
+gate_after     layer  4: R2 0.474 +- 0.056 (baseline 0.242, n 2400)
+gate_after     layer  8: R2 0.674 +- 0.034 (baseline 0.242, n 2400)
+gate_after     layer 12: R2 0.790 +- 0.014 (baseline 0.242, n 2400)
+gate_after     layer 16: R2 0.703 +- 0.031 (baseline 0.242, n 2400)
+gate_after     layer 20: R2 0.600 +- 0.037 (baseline 0.242, n 2400)
+gate_after     layer 24: R2 0.472 +- 0.043 (baseline 0.242, n 2400)
+gate_after     layer 28: R2 0.536 +- 0.037 (baseline 0.242, n 2400)
+gate_after     layer 31: R2 0.695 +- 0.026 (baseline 0.242, n 2400)
+gate_before    layer  0: R2 0.188 +- 0.043 (baseline 0.229, n 2400)
+gate_before    layer  4: R2 0.182 +- 0.050 (baseline 0.229, n 2400)
+gate_before    layer  8: R2 0.194 +- 0.045 (baseline 0.229, n 2400)
+gate_before    layer 12: R2 0.192 +- 0.048 (baseline 0.229, n 2400)
+gate_before    layer 16: R2 0.180 +- 0.054 (baseline 0.229, n 2400)
+gate_before    layer 20: R2 0.142 +- 0.066 (baseline 0.229, n 2400)
+gate_before    layer 24: R2 0.117 +- 0.074 (baseline 0.229, n 2400)
+gate_before    layer 28: R2 0.162 +- 0.061 (baseline 0.229, n 2400)
+gate_before    layer 31: R2 0.183 +- 0.057 (baseline 0.229, n 2400)
+target_named   layer  0: R2 0.210 +- 0.071 (baseline 0.286, n 1080)
+target_named   layer  4: R2 0.195 +- 0.060 (baseline 0.286, n 1080)
+target_named   layer  8: R2 0.267 +- 0.050 (baseline 0.286, n 1080)
+target_named   layer 12: R2 0.347 +- 0.043 (baseline 0.286, n 1080)
+target_named   layer 16: R2 0.291 +- 0.057 (baseline 0.286, n 1080)
+target_named   layer 20: R2 0.182 +- 0.039 (baseline 0.286, n 1080)
+target_named   layer 24: R2 0.147 +- 0.044 (baseline 0.286, n 1080)
+target_named   layer 28: R2 0.211 +- 0.044 (baseline 0.286, n 1080)
+target_named   layer 31: R2 0.288 +- 0.042 (baseline 0.286, n 1080)
+Wrote ndif_decode_position.png and .csv to results\ndif_analysis\positions_by_condition
+=== ignore ndif_position_geometry 12:51:04
+gate_pos   layer  0: 1-dir acc 0.289, 6-dir acc 0.364, rho(dist, gap) 0.66, PC1 0.76
+gate_pos   layer  4: 1-dir acc 0.442, 6-dir acc 0.511, rho(dist, gap) 0.56, PC1 0.76
+gate_pos   layer  8: 1-dir acc 0.750, 6-dir acc 0.789, rho(dist, gap) 0.68, PC1 0.60
+gate_pos   layer 12: 1-dir acc 0.883, 6-dir acc 0.944, rho(dist, gap) 0.76, PC1 0.52
+gate_pos   layer 16: 1-dir acc 0.867, 6-dir acc 0.906, rho(dist, gap) 0.63, PC1 0.63
+gate_pos   layer 20: 1-dir acc 0.892, 6-dir acc 0.953, rho(dist, gap) 0.61, PC1 0.58
+gate_pos   layer 24: 1-dir acc 0.839, 6-dir acc 0.983, rho(dist, gap) 0.62, PC1 0.56
+gate_pos   layer 28: 1-dir acc 0.878, 6-dir acc 0.983, rho(dist, gap) 0.64, PC1 0.55
+gate_pos   layer 31: 1-dir acc 0.828, 6-dir acc 0.939, rho(dist, gap) 0.58, PC1 0.59
+target_pos layer  0: 1-dir acc 0.225, 6-dir acc 0.169, rho(dist, gap) 0.17, PC1 0.56
+target_pos layer  4: 1-dir acc 0.197, 6-dir acc 0.231, rho(dist, gap) 0.25, PC1 0.46
+target_pos layer  8: 1-dir acc 0.486, 6-dir acc 0.550, rho(dist, gap) 0.63, PC1 0.41
+target_pos layer 12: 1-dir acc 0.567, 6-dir acc 0.703, rho(dist, gap) 0.75, PC1 0.60
+target_pos layer 16: 1-dir acc 0.522, 6-dir acc 0.744, rho(dist, gap) 0.69, PC1 0.65
+target_pos layer 20: 1-dir acc 0.544, 6-dir acc 0.800, rho(dist, gap) 0.70, PC1 0.70
+target_pos layer 24: 1-dir acc 0.547, 6-dir acc 0.881, rho(dist, gap) 0.70, PC1 0.69
+target_pos layer 28: 1-dir acc 0.603, 6-dir acc 0.867, rho(dist, gap) 0.67, PC1 0.70
+target_pos layer 31: 1-dir acc 0.514, 6-dir acc 0.794, rho(dist, gap) 0.67, PC1 0.71
+Wrote ndif_position_geometry.png and .csv to results\ndif_analysis\positions_by_condition
+=== ignore ndif_position_offsets 12:51:27
+gate   gate_only layer  0: r 0.52 [0.41, 0.63] (n 1080)
+gate   gate_only layer  4: r 0.41 [0.30, 0.50] (n 1080)
+gate   gate_only layer  8: r 0.69 [0.62, 0.74] (n 1080)
+gate   gate_only layer 12: r 0.83 [0.79, 0.86] (n 1080)
+gate   gate_only layer 16: r 0.79 [0.75, 0.83] (n 1080)
+gate   gate_only layer 20: r 0.60 [0.52, 0.66] (n 1080)
+gate   gate_only layer 24: r 0.44 [0.34, 0.52] (n 1080)
+gate   gate_only layer 28: r 0.57 [0.49, 0.63] (n 1080)
+gate   gate_only layer 31: r 0.71 [0.63, 0.77] (n 1080)
+gate   both      layer  0: r 0.41 [0.28, 0.52] (n 1200)
+gate   both      layer  4: r 0.42 [0.34, 0.48] (n 1200)
+gate   both      layer  8: r 0.65 [0.58, 0.71] (n 1200)
+gate   both      layer 12: r 0.81 [0.74, 0.86] (n 1200)
+gate   both      layer 16: r 0.77 [0.72, 0.82] (n 1200)
+gate   both      layer 20: r 0.60 [0.51, 0.67] (n 1200)
+gate   both      layer 24: r 0.49 [0.41, 0.56] (n 1200)
+gate   both      layer 28: r 0.51 [0.43, 0.59] (n 1200)
+gate   both      layer 31: r 0.73 [0.67, 0.77] (n 1200)
+target named     layer  0: r -0.05 [-0.16, 0.09] (n 1080)
+target named     layer  4: r 0.08 [-0.06, 0.19] (n 1080)
+target named     layer  8: r 0.20 [0.09, 0.29] (n 1080)
+target named     layer 12: r 0.38 [0.29, 0.48] (n 1080)
+target named     layer 16: r 0.28 [0.19, 0.36] (n 1080)
+target named     layer 20: r 0.18 [0.06, 0.29] (n 1080)
+target named     layer 24: r 0.20 [0.09, 0.30] (n 1080)
+target named     layer 28: r 0.19 [0.07, 0.29] (n 1080)
+target named     layer 31: r 0.23 [0.11, 0.32] (n 1080)
+target listed    layer  0: r -0.00 [-0.09, 0.08] (n 1080)
+target listed    layer  4: r 0.03 [-0.04, 0.11] (n 1080)
+target listed    layer  8: r 0.11 [0.01, 0.22] (n 1080)
+target listed    layer 12: r 0.03 [-0.06, 0.17] (n 1080)
+target listed    layer 16: r 0.01 [-0.06, 0.12] (n 1080)
+target listed    layer 20: r 0.01 [-0.07, 0.10] (n 1080)
+target listed    layer 24: r 0.03 [-0.04, 0.11] (n 1080)
+target listed    layer 28: r 0.02 [-0.05, 0.10] (n 1080)
+target listed    layer 31: r 0.01 [-0.07, 0.11] (n 1080)
+target both      layer  0: r 0.16 [0.02, 0.27] (n 1200)
+target both      layer  4: r -0.05 [-0.15, 0.05] (n 1200)
+target both      layer  8: r 0.40 [0.29, 0.48] (n 1200)
+target both      layer 12: r 0.69 [0.62, 0.76] (n 1200)
+target both      layer 16: r 0.70 [0.63, 0.76] (n 1200)
+target both      layer 20: r 0.58 [0.51, 0.64] (n 1200)
+target both      layer 24: r 0.50 [0.43, 0.57] (n 1200)
+target both      layer 28: r 0.53 [0.45, 0.60] (n 1200)
+target both      layer 31: r 0.60 [0.51, 0.68] (n 1200)
+Wrote ndif_position_offsets.png and .csv to results\ndif_analysis\positions_by_condition
+=== ignore ndif_position_code 12:53:45
+gate   layer  0 linear removed False: same pos +0.0005, same dist +0.0060
+gate   layer  0 linear removed True : same pos -0.0009, same dist +0.0042
+gate   layer  4 linear removed False: same pos +0.0011, same dist +0.0012
+gate   layer  4 linear removed True : same pos +0.0005, same dist +0.0008
+gate   layer  8 linear removed False: same pos +0.0018, same dist +0.0042
+gate   layer  8 linear removed True : same pos +0.0009, same dist +0.0027
+gate   layer 12 linear removed False: same pos +0.0039, same dist +0.0089
+gate   layer 12 linear removed True : same pos +0.0011, same dist +0.0050
+gate   layer 16 linear removed False: same pos +0.0020, same dist +0.0025
+gate   layer 16 linear removed True : same pos +0.0009, same dist +0.0014
+gate   layer 20 linear removed False: same pos +0.0009, same dist +0.0005
+gate   layer 20 linear removed True : same pos +0.0007, same dist +0.0003
+gate   layer 24 linear removed False: same pos +0.0003, same dist +0.0001
+gate   layer 24 linear removed True : same pos +0.0003, same dist +0.0001
+gate   layer 28 linear removed False: same pos +0.0003, same dist +0.0003
+gate   layer 28 linear removed True : same pos +0.0003, same dist +0.0002
+gate   layer 31 linear removed False: same pos +0.0015, same dist +0.0014
+gate   layer 31 linear removed True : same pos +0.0007, same dist +0.0003
+target layer  0 linear removed False: same pos -0.0021, same dist -0.0123
+target layer  0 linear removed True : same pos -0.0016, same dist -0.0119
+target layer  4 linear removed False: same pos +0.0004, same dist -0.0051
+target layer  4 linear removed True : same pos -0.0003, same dist -0.0053
+target layer  8 linear removed False: same pos +0.0008, same dist -0.0038
+target layer  8 linear removed True : same pos +0.0002, same dist -0.0044
+target layer 12 linear removed False: same pos +0.0026, same dist +0.0002
+target layer 12 linear removed True : same pos +0.0001, same dist -0.0030
+target layer 16 linear removed False: same pos +0.0024, same dist +0.0031
+target layer 16 linear removed True : same pos -0.0002, same dist -0.0015
+target layer 20 linear removed False: same pos +0.0008, same dist +0.0026
+target layer 20 linear removed True : same pos -0.0007, same dist -0.0007
+target layer 24 linear removed False: same pos +0.0013, same dist +0.0027
+target layer 24 linear removed True : same pos -0.0000, same dist -0.0002
+target layer 28 linear removed False: same pos +0.0013, same dist +0.0029
+target layer 28 linear removed True : same pos -0.0001, same dist +0.0001
+target layer 31 linear removed False: same pos +0.0023, same dist +0.0039
+target layer 31 linear removed True : same pos +0.0005, same dist -0.0002
+Wrote ndif_position_code.png and .csv to results\ndif_analysis\positions_by_condition
+=== dont_ignore ndif_decode_position 12:55:14
+item_pos       layer  0: R2 0.993 +- 0.001 (baseline nan, n 2400)
+item_pos       layer  4: R2 0.987 +- 0.002 (baseline nan, n 2400)
+item_pos       layer  8: R2 0.985 +- 0.001 (baseline nan, n 2400)
+item_pos       layer 12: R2 0.985 +- 0.001 (baseline nan, n 2400)
+item_pos       layer 16: R2 0.980 +- 0.002 (baseline nan, n 2400)
+item_pos       layer 20: R2 0.975 +- 0.002 (baseline nan, n 2400)
+item_pos       layer 24: R2 0.968 +- 0.003 (baseline nan, n 2400)
+item_pos       layer 28: R2 0.981 +- 0.000 (baseline nan, n 2400)
+item_pos       layer 31: R2 0.977 +- 0.001 (baseline nan, n 2400)
+gate_at_end    layer  0: R2 0.242 +- 0.032 (baseline -0.022, n 360)
+gate_at_end    layer  4: R2 0.750 +- 0.021 (baseline -0.022, n 360)
+gate_at_end    layer  8: R2 0.919 +- 0.006 (baseline -0.022, n 360)
+gate_at_end    layer 12: R2 0.964 +- 0.006 (baseline -0.022, n 360)
+gate_at_end    layer 16: R2 0.957 +- 0.006 (baseline -0.022, n 360)
+gate_at_end    layer 20: R2 0.952 +- 0.008 (baseline -0.022, n 360)
+gate_at_end    layer 24: R2 0.956 +- 0.008 (baseline -0.022, n 360)
+gate_at_end    layer 28: R2 0.951 +- 0.010 (baseline -0.022, n 360)
+gate_at_end    layer 31: R2 0.933 +- 0.008 (baseline -0.022, n 360)
+target_at_end  layer  0: R2 -0.045 +- 0.039 (baseline -0.014, n 360)
+target_at_end  layer  4: R2 0.056 +- 0.031 (baseline -0.014, n 360)
+target_at_end  layer  8: R2 0.686 +- 0.037 (baseline -0.014, n 360)
+target_at_end  layer 12: R2 0.863 +- 0.016 (baseline -0.014, n 360)
+target_at_end  layer 16: R2 0.827 +- 0.024 (baseline -0.014, n 360)
+target_at_end  layer 20: R2 0.801 +- 0.022 (baseline -0.014, n 360)
+target_at_end  layer 24: R2 0.780 +- 0.027 (baseline -0.014, n 360)
+target_at_end  layer 28: R2 0.779 +- 0.025 (baseline -0.014, n 360)
+target_at_end  layer 31: R2 0.721 +- 0.039 (baseline -0.014, n 360)
+gate_after     layer  0: R2 0.454 +- 0.058 (baseline 0.242, n 2400)
+gate_after     layer  4: R2 0.521 +- 0.049 (baseline 0.242, n 2400)
+gate_after     layer  8: R2 0.656 +- 0.032 (baseline 0.242, n 2400)
+gate_after     layer 12: R2 0.748 +- 0.020 (baseline 0.242, n 2400)
+gate_after     layer 16: R2 0.671 +- 0.026 (baseline 0.242, n 2400)
+gate_after     layer 20: R2 0.565 +- 0.035 (baseline 0.242, n 2400)
+gate_after     layer 24: R2 0.416 +- 0.040 (baseline 0.242, n 2400)
+gate_after     layer 28: R2 0.454 +- 0.036 (baseline 0.242, n 2400)
+gate_after     layer 31: R2 0.581 +- 0.027 (baseline 0.242, n 2400)
+gate_before    layer  0: R2 0.184 +- 0.045 (baseline 0.225, n 2400)
+gate_before    layer  4: R2 0.179 +- 0.052 (baseline 0.225, n 2400)
+gate_before    layer  8: R2 0.191 +- 0.047 (baseline 0.225, n 2400)
+gate_before    layer 12: R2 0.189 +- 0.049 (baseline 0.225, n 2400)
+gate_before    layer 16: R2 0.175 +- 0.056 (baseline 0.225, n 2400)
+gate_before    layer 20: R2 0.137 +- 0.069 (baseline 0.225, n 2400)
+gate_before    layer 24: R2 0.112 +- 0.076 (baseline 0.225, n 2400)
+gate_before    layer 28: R2 0.158 +- 0.064 (baseline 0.225, n 2400)
+gate_before    layer 31: R2 0.180 +- 0.059 (baseline 0.225, n 2400)
+target_named   layer  0: R2 0.210 +- 0.070 (baseline 0.286, n 1080)
+target_named   layer  4: R2 0.197 +- 0.059 (baseline 0.286, n 1080)
+target_named   layer  8: R2 0.280 +- 0.054 (baseline 0.286, n 1080)
+target_named   layer 12: R2 0.386 +- 0.042 (baseline 0.286, n 1080)
+target_named   layer 16: R2 0.295 +- 0.059 (baseline 0.286, n 1080)
+target_named   layer 20: R2 0.184 +- 0.042 (baseline 0.286, n 1080)
+target_named   layer 24: R2 0.158 +- 0.044 (baseline 0.286, n 1080)
+target_named   layer 28: R2 0.248 +- 0.042 (baseline 0.286, n 1080)
+target_named   layer 31: R2 0.384 +- 0.037 (baseline 0.286, n 1080)
+Wrote ndif_decode_position.png and .csv to results\ndif_analysis\positions_by_condition
+=== dont_ignore ndif_position_geometry 13:00:10
+gate_pos   layer  0: 1-dir acc 0.264, 6-dir acc 0.375, rho(dist, gap) 0.62, PC1 0.71
+gate_pos   layer  4: 1-dir acc 0.458, 6-dir acc 0.528, rho(dist, gap) 0.56, PC1 0.75
+gate_pos   layer  8: 1-dir acc 0.703, 6-dir acc 0.794, rho(dist, gap) 0.68, PC1 0.65
+gate_pos   layer 12: 1-dir acc 0.875, 6-dir acc 0.894, rho(dist, gap) 0.76, PC1 0.49
+gate_pos   layer 16: 1-dir acc 0.831, 6-dir acc 0.858, rho(dist, gap) 0.63, PC1 0.57
+gate_pos   layer 20: 1-dir acc 0.825, 6-dir acc 0.928, rho(dist, gap) 0.69, PC1 0.51
+gate_pos   layer 24: 1-dir acc 0.833, 6-dir acc 0.958, rho(dist, gap) 0.67, PC1 0.48
+gate_pos   layer 28: 1-dir acc 0.814, 6-dir acc 0.981, rho(dist, gap) 0.63, PC1 0.49
+gate_pos   layer 31: 1-dir acc 0.750, 6-dir acc 0.919, rho(dist, gap) 0.58, PC1 0.53
+target_pos layer  0: 1-dir acc 0.275, 6-dir acc 0.211, rho(dist, gap) 0.19, PC1 0.55
+target_pos layer  4: 1-dir acc 0.192, 6-dir acc 0.261, rho(dist, gap) 0.27, PC1 0.45
+target_pos layer  8: 1-dir acc 0.436, 6-dir acc 0.556, rho(dist, gap) 0.68, PC1 0.40
+target_pos layer 12: 1-dir acc 0.575, 6-dir acc 0.683, rho(dist, gap) 0.79, PC1 0.53
+target_pos layer 16: 1-dir acc 0.531, 6-dir acc 0.678, rho(dist, gap) 0.82, PC1 0.57
+target_pos layer 20: 1-dir acc 0.478, 6-dir acc 0.636, rho(dist, gap) 0.82, PC1 0.62
+target_pos layer 24: 1-dir acc 0.461, 6-dir acc 0.753, rho(dist, gap) 0.76, PC1 0.60
+target_pos layer 28: 1-dir acc 0.486, 6-dir acc 0.719, rho(dist, gap) 0.67, PC1 0.60
+target_pos layer 31: 1-dir acc 0.436, 6-dir acc 0.733, rho(dist, gap) 0.65, PC1 0.56
+Wrote ndif_position_geometry.png and .csv to results\ndif_analysis\positions_by_condition
+=== dont_ignore ndif_position_offsets 13:00:32
+gate   gate_only layer  0: r 0.46 [0.34, 0.62] (n 1080)
+gate   gate_only layer  4: r 0.48 [0.37, 0.57] (n 1080)
+gate   gate_only layer  8: r 0.70 [0.63, 0.75] (n 1080)
+gate   gate_only layer 12: r 0.82 [0.77, 0.85] (n 1080)
+gate   gate_only layer 16: r 0.79 [0.75, 0.83] (n 1080)
+gate   gate_only layer 20: r 0.62 [0.55, 0.67] (n 1080)
+gate   gate_only layer 24: r 0.52 [0.44, 0.57] (n 1080)
+gate   gate_only layer 28: r 0.57 [0.48, 0.63] (n 1080)
+gate   gate_only layer 31: r 0.71 [0.64, 0.77] (n 1080)
+gate   both      layer  0: r 0.27 [0.11, 0.39] (n 1200)
+gate   both      layer  4: r 0.52 [0.43, 0.59] (n 1200)
+gate   both      layer  8: r 0.59 [0.51, 0.66] (n 1200)
+gate   both      layer 12: r 0.77 [0.69, 0.83] (n 1200)
+gate   both      layer 16: r 0.72 [0.66, 0.77] (n 1200)
+gate   both      layer 20: r 0.54 [0.46, 0.62] (n 1200)
+gate   both      layer 24: r 0.20 [0.05, 0.31] (n 1200)
+gate   both      layer 28: r 0.40 [0.31, 0.50] (n 1200)
+gate   both      layer 31: r 0.57 [0.50, 0.64] (n 1200)
+target named     layer  0: r -0.05 [-0.16, 0.09] (n 1080)
+target named     layer  4: r 0.08 [-0.06, 0.18] (n 1080)
+target named     layer  8: r 0.21 [0.10, 0.30] (n 1080)
+target named     layer 12: r 0.46 [0.37, 0.53] (n 1080)
+target named     layer 16: r 0.36 [0.26, 0.46] (n 1080)
+target named     layer 20: r 0.19 [0.06, 0.30] (n 1080)
+target named     layer 24: r 0.21 [0.10, 0.30] (n 1080)
+target named     layer 28: r 0.21 [0.09, 0.31] (n 1080)
+target named     layer 31: r 0.39 [0.27, 0.48] (n 1080)
+target listed    layer  0: r 0.00 [-0.09, 0.08] (n 1080)
+target listed    layer  4: r 0.03 [-0.04, 0.11] (n 1080)
+target listed    layer  8: r 0.11 [0.01, 0.22] (n 1080)
+target listed    layer 12: r 0.03 [-0.06, 0.17] (n 1080)
+target listed    layer 16: r 0.01 [-0.06, 0.12] (n 1080)
+target listed    layer 20: r 0.01 [-0.07, 0.10] (n 1080)
+target listed    layer 24: r 0.03 [-0.04, 0.11] (n 1080)
+target listed    layer 28: r 0.02 [-0.05, 0.10] (n 1080)
+target listed    layer 31: r 0.00 [-0.07, 0.07] (n 1080)
+target both      layer  0: r 0.15 [-0.00, 0.26] (n 1200)
+target both      layer  4: r -0.04 [-0.14, 0.06] (n 1200)
+target both      layer  8: r 0.40 [0.29, 0.48] (n 1200)
+target both      layer 12: r 0.68 [0.61, 0.74] (n 1200)
+target both      layer 16: r 0.69 [0.62, 0.75] (n 1200)
+target both      layer 20: r 0.55 [0.49, 0.62] (n 1200)
+target both      layer 24: r 0.35 [0.26, 0.43] (n 1200)
+target both      layer 28: r 0.42 [0.35, 0.50] (n 1200)
+target both      layer 31: r 0.52 [0.43, 0.60] (n 1200)
+Wrote ndif_position_offsets.png and .csv to results\ndif_analysis\positions_by_condition
+=== dont_ignore ndif_position_code 13:02:40
+gate   layer  0 linear removed False: same pos +0.0005, same dist +0.0061
+gate   layer  0 linear removed True : same pos -0.0009, same dist +0.0044
+gate   layer  4 linear removed False: same pos +0.0013, same dist +0.0015
+gate   layer  4 linear removed True : same pos +0.0006, same dist +0.0009
+gate   layer  8 linear removed False: same pos +0.0017, same dist +0.0040
+gate   layer  8 linear removed True : same pos +0.0008, same dist +0.0025
+gate   layer 12 linear removed False: same pos +0.0034, same dist +0.0082
+gate   layer 12 linear removed True : same pos +0.0009, same dist +0.0048
+gate   layer 16 linear removed False: same pos +0.0019, same dist +0.0028
+gate   layer 16 linear removed True : same pos +0.0008, same dist +0.0017
+gate   layer 20 linear removed False: same pos +0.0010, same dist +0.0008
+gate   layer 20 linear removed True : same pos +0.0006, same dist +0.0006
+gate   layer 24 linear removed False: same pos +0.0003, same dist +0.0002
+gate   layer 24 linear removed True : same pos +0.0003, same dist +0.0002
+gate   layer 28 linear removed False: same pos +0.0004, same dist +0.0006
+gate   layer 28 linear removed True : same pos +0.0002, same dist +0.0004
+gate   layer 31 linear removed False: same pos +0.0016, same dist +0.0017
+gate   layer 31 linear removed True : same pos +0.0006, same dist +0.0005
+target layer  0 linear removed False: same pos -0.0019, same dist -0.0122
+target layer  0 linear removed True : same pos -0.0015, same dist -0.0120
+target layer  4 linear removed False: same pos +0.0005, same dist -0.0050
+target layer  4 linear removed True : same pos -0.0003, same dist -0.0052
+target layer  8 linear removed False: same pos +0.0007, same dist -0.0039
+target layer  8 linear removed True : same pos +0.0002, same dist -0.0044
+target layer 12 linear removed False: same pos +0.0020, same dist -0.0003
+target layer 12 linear removed True : same pos +0.0000, same dist -0.0029
+target layer 16 linear removed False: same pos +0.0013, same dist +0.0012
+target layer 16 linear removed True : same pos -0.0003, same dist -0.0021
+target layer 20 linear removed False: same pos +0.0000, same dist +0.0013
+target layer 20 linear removed True : same pos -0.0008, same dist -0.0011
+target layer 24 linear removed False: same pos +0.0007, same dist +0.0014
+target layer 24 linear removed True : same pos -0.0002, same dist -0.0006
+target layer 28 linear removed False: same pos +0.0005, same dist +0.0019
+target layer 28 linear removed True : same pos -0.0003, same dist -0.0001
+target layer 31 linear removed False: same pos +0.0008, same dist +0.0024
+target layer 31 linear removed True : same pos -0.0000, same dist -0.0000
+Wrote ndif_position_code.png and .csv to results\ndif_analysis\positions_by_condition

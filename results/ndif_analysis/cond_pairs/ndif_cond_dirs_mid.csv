@@ -1,0 +1,568 @@
+layer,n,n_base,mean,lo,hi,kind,order,offset,compare,group,what
+0,240.0,80.0,0.12403963506221771,0.10902967303991318,0.13904958963394165,instr_end,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+4,240.0,80.0,0.10590987652540207,0.09394845366477966,0.11787129938602448,instr_end,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+8,240.0,80.0,0.1049114242196083,0.09263641387224197,0.11718643456697464,instr_end,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+12,240.0,80.0,0.1682261824607849,0.15499702095985413,0.1814553439617157,instr_end,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+16,240.0,80.0,0.31850212812423706,0.29390016198158264,0.3431040942668915,instr_end,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+20,240.0,80.0,0.394094854593277,0.3586893379688263,0.42950037121772766,instr_end,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+24,240.0,80.0,0.38482776284217834,0.3483583927154541,0.4212971329689026,instr_end,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+28,240.0,80.0,0.3557995855808258,0.3210475444793701,0.3905516266822815,instr_end,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+31,240.0,80.0,0.3572208285331726,0.325248122215271,0.3891935348510742,instr_end,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+0,21.0,18.0,0.1385411024093628,0.09424470365047455,0.18283750116825104,instr_end,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+4,21.0,18.0,0.11392829567193985,0.07775959372520447,0.15009699761867523,instr_end,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+8,21.0,18.0,0.1494373083114624,0.07488784193992615,0.22398677468299866,instr_end,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+12,21.0,18.0,0.1975007802248001,0.12017927318811417,0.27482229471206665,instr_end,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+16,21.0,18.0,0.36270442605018616,0.27780818939208984,0.44760066270828247,instr_end,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+20,21.0,18.0,0.4554881155490875,0.3583828806877136,0.5525933504104614,instr_end,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+24,21.0,18.0,0.4491508901119232,0.3554724454879761,0.5428293347358704,instr_end,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+28,21.0,18.0,0.4118894934654236,0.3240448534488678,0.49973413348197937,instr_end,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+31,21.0,18.0,0.3879047632217407,0.3324248492717743,0.44338467717170715,instr_end,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+0,55.0,36.0,0.14015917479991913,0.10263453423976898,0.17768381536006927,instr_end,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+4,55.0,36.0,0.07497204095125198,0.04674283415079117,0.1032012477517128,instr_end,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+8,55.0,36.0,0.14746005833148956,0.10686908662319183,0.1880510300397873,instr_end,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+12,55.0,36.0,0.13187262415885925,0.09436647593975067,0.16937877237796783,instr_end,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+16,55.0,36.0,0.2887512445449829,0.24983370304107666,0.32766878604888916,instr_end,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+20,55.0,36.0,0.3763459324836731,0.3271459937095642,0.425545871257782,instr_end,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+24,55.0,36.0,0.37620803713798523,0.32470837235450745,0.427707701921463,instr_end,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+28,55.0,36.0,0.3623952269554138,0.3131667673587799,0.41162368655204773,instr_end,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+31,55.0,36.0,0.3686409592628479,0.3172629475593567,0.4200189709663391,instr_end,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+0,240.0,80.0,0.044389691203832626,0.02915038913488388,0.05962899327278137,instr_end,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+4,240.0,80.0,-0.012865589000284672,-0.025705277919769287,-2.5899149477481842e-05,instr_end,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+8,240.0,80.0,-0.17687468230724335,-0.1939271241426468,-0.1598222404718399,instr_end,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+12,240.0,80.0,0.004434168338775635,-0.012177422642707825,0.021045759320259094,instr_end,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+16,240.0,80.0,0.23046572506427765,0.201127827167511,0.2598036229610443,instr_end,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+20,240.0,80.0,0.31849929690361023,0.2767464518547058,0.36025214195251465,instr_end,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+24,240.0,80.0,0.31451231241226196,0.2717491090297699,0.35727551579475403,instr_end,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+28,240.0,80.0,0.2862672805786133,0.24573485553264618,0.3267996907234192,instr_end,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+31,240.0,80.0,0.2890356779098511,0.2545671761035919,0.32350417971611023,instr_end,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+0,21.0,18.0,0.09379971027374268,0.008758023381233215,0.17884139716625214,instr_end,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+4,21.0,18.0,0.009583850391209126,-0.03261452540755272,0.05178222432732582,instr_end,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+8,21.0,18.0,-0.198877215385437,-0.34057945013046265,-0.05717496573925018,instr_end,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+12,21.0,18.0,-0.010654991492629051,-0.12947529554367065,0.10816530883312225,instr_end,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+16,21.0,18.0,0.2507643401622772,0.15209868550300598,0.34942999482154846,instr_end,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+20,21.0,18.0,0.3696521520614624,0.24200907349586487,0.49729523062705994,instr_end,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+24,21.0,18.0,0.37642931938171387,0.23911544680595398,0.5137431621551514,instr_end,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+28,21.0,18.0,0.34799590706825256,0.22126871347427368,0.47472310066223145,instr_end,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+31,21.0,18.0,0.32614076137542725,0.23620779812335968,0.416073739528656,instr_end,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+0,55.0,36.0,0.05901829153299332,0.021076396107673645,0.09696018695831299,instr_end,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+4,55.0,36.0,0.003335743909701705,-0.03410564735531807,0.04077713564038277,instr_end,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+8,55.0,36.0,-0.226439967751503,-0.2989097833633423,-0.1539701372385025,instr_end,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+12,55.0,36.0,-0.031615834683179855,-0.08362068980932236,0.020389020442962646,instr_end,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+16,55.0,36.0,0.21089231967926025,0.15176670253276825,0.27001792192459106,instr_end,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+20,55.0,36.0,0.29202231764793396,0.22003784775733948,0.36400678753852844,instr_end,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+24,55.0,36.0,0.29427626729011536,0.2218720018863678,0.3666805326938629,instr_end,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+28,55.0,36.0,0.27771371603012085,0.2121385931968689,0.3432888388633728,instr_end,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+31,55.0,36.0,0.2727067470550537,0.2128274142742157,0.3325860798358917,instr_end,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+0,240.0,80.0,-0.0756608173251152,-0.089946448802948,-0.06137518584728241,instr_end,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+4,240.0,80.0,-0.10826461017131805,-0.12091588973999023,-0.09561333060264587,instr_end,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+8,240.0,80.0,-0.27932700514793396,-0.2991354465484619,-0.259518563747406,instr_end,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+12,240.0,80.0,-0.16917940974235535,-0.18162387609481812,-0.15673494338989258,instr_end,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+16,240.0,80.0,-0.09310391545295715,-0.10843361914157867,-0.07777421176433563,instr_end,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+20,240.0,80.0,-0.0836266279220581,-0.10364153981208801,-0.0636117160320282,instr_end,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+24,240.0,80.0,-0.07905871421098709,-0.0991930142045021,-0.058924414217472076,instr_end,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+28,240.0,80.0,-0.08076923340559006,-0.09923842549324036,-0.06230004131793976,instr_end,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+31,240.0,80.0,-0.07961804419755936,-0.09682489931583405,-0.06241118907928467,instr_end,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+0,21.0,18.0,-0.029966697096824646,-0.09884175658226013,0.03890836238861084,instr_end,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+4,21.0,18.0,-0.08807679265737534,-0.14577269554138184,-0.030380889773368835,instr_end,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+8,21.0,18.0,-0.3356567919254303,-0.45756930112838745,-0.21374428272247314,instr_end,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+12,21.0,18.0,-0.21534278988838196,-0.2658155858516693,-0.1648700088262558,instr_end,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+16,21.0,18.0,-0.1326035112142563,-0.17406363785266876,-0.09114338457584381,instr_end,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+20,21.0,18.0,-0.11720869690179825,-0.16935837268829346,-0.06505902111530304,instr_end,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+24,21.0,18.0,-0.10804922133684158,-0.17281663417816162,-0.043281808495521545,instr_end,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+28,21.0,18.0,-0.0930485799908638,-0.16064274311065674,-0.025454416871070862,instr_end,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+31,21.0,18.0,-0.08256705850362778,-0.14570221304893494,-0.019431903958320618,instr_end,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+0,55.0,36.0,-0.0778842568397522,-0.10723595321178436,-0.04853255674242973,instr_end,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+4,55.0,36.0,-0.06840203702449799,-0.10677717626094818,-0.03002690151333809,instr_end,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+8,55.0,36.0,-0.3578549921512604,-0.42714494466781616,-0.2885650396347046,instr_end,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+12,55.0,36.0,-0.1684817522764206,-0.19829347729682922,-0.13867002725601196,instr_end,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+16,55.0,36.0,-0.07787797600030899,-0.11924184858798981,-0.036514103412628174,instr_end,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+20,55.0,36.0,-0.07861244678497314,-0.12587840855121613,-0.03134648874402046,instr_end,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+24,55.0,36.0,-0.07901804894208908,-0.1262938231229782,-0.03174227476119995,instr_end,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+28,55.0,36.0,-0.0886315256357193,-0.1339530497789383,-0.04330999776721001,instr_end,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+31,55.0,36.0,-0.10546889901161194,-0.15393705666065216,-0.057000745087862015,instr_end,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+0,240.0,80.0,-0.03718708044837547,-0.04047024801309821,-0.033903912883652736,instr_end,gate first,0,other lists,all,Ign . Ign
+4,240.0,80.0,0.024355177329027956,0.021919566401016572,0.02679078825703934,instr_end,gate first,0,other lists,all,Ign . Ign
+8,240.0,80.0,0.06970643088032927,0.06457906086441412,0.07483380089624442,instr_end,gate first,0,other lists,all,Ign . Ign
+12,240.0,80.0,0.43001186216430826,0.4172931337974512,0.4427305905311653,instr_end,gate first,0,other lists,all,Ign . Ign
+16,240.0,80.0,0.3257813695613845,0.31438144154548964,0.3371812975772793,instr_end,gate first,0,other lists,all,Ign . Ign
+20,240.0,80.0,0.21704441434723418,0.20760726300198223,0.22648156569248612,instr_end,gate first,0,other lists,all,Ign . Ign
+24,240.0,80.0,0.16335928646321032,0.15513399374455386,0.1715845791818668,instr_end,gate first,0,other lists,all,Ign . Ign
+28,240.0,80.0,0.1405375378292824,0.13308426010932742,0.1479908155492374,instr_end,gate first,0,other lists,all,Ign . Ign
+31,240.0,80.0,0.16965071084567265,0.16132866270077584,0.17797275899056947,instr_end,gate first,0,other lists,all,Ign . Ign
+0,240.0,80.0,0.010763970921248324,0.007712619975238446,0.013815321867258201,instr_end,gate first,0,other lists,all,Ref . Ref
+4,240.0,80.0,0.05149766057258165,0.04802506277688128,0.05497025836828202,instr_end,gate first,0,other lists,all,Ref . Ref
+8,240.0,80.0,0.251731273305567,0.240972256915813,0.26249028969532096,instr_end,gate first,0,other lists,all,Ref . Ref
+12,240.0,80.0,0.17103309423863136,0.1646196698746893,0.17744651860257343,instr_end,gate first,0,other lists,all,Ref . Ref
+16,240.0,80.0,0.1162326795013645,0.11071953794519676,0.12174582105753223,instr_end,gate first,0,other lists,all,Ref . Ref
+20,240.0,80.0,0.07779181492023704,0.07331676981009351,0.08226686003038057,instr_end,gate first,0,other lists,all,Ref . Ref
+24,240.0,80.0,0.05417939694166058,0.05076189407531622,0.05759689980800494,instr_end,gate first,0,other lists,all,Ref . Ref
+28,240.0,80.0,0.03951120802755408,0.036541759033652844,0.04248065702145532,instr_end,gate first,0,other lists,all,Ref . Ref
+31,240.0,80.0,0.03485869272191565,0.03088979351291943,0.03882759193091187,instr_end,gate first,0,other lists,all,Ref . Ref
+0,240.0,80.0,0.12028455350720932,0.11175027435032103,0.1288188326640976,instr_end,gate first,0,other lists,all,Rep . Rep
+4,240.0,80.0,0.18325013877973276,0.17670340435015586,0.18979687320930966,instr_end,gate first,0,other lists,all,Rep . Rep
+8,240.0,80.0,0.06209414906894105,0.05597102096046894,0.06821727717741316,instr_end,gate first,0,other lists,all,Rep . Rep
+12,240.0,80.0,0.2594957676114915,0.2516564632119081,0.2673350720110749,instr_end,gate first,0,other lists,all,Rep . Rep
+16,240.0,80.0,0.240606671194487,0.22974271293341136,0.25147062945556264,instr_end,gate first,0,other lists,all,Rep . Rep
+20,240.0,80.0,0.17270172932165584,0.16378890656044442,0.18161455208286725,instr_end,gate first,0,other lists,all,Rep . Rep
+24,240.0,80.0,0.13081354014732666,0.12436677879177374,0.13726030150287957,instr_end,gate first,0,other lists,all,Rep . Rep
+28,240.0,80.0,0.11115847850524926,0.10513338587182472,0.11718357113867381,instr_end,gate first,0,other lists,all,Rep . Rep
+31,240.0,80.0,0.13824449434310576,0.13084566174413986,0.14564332694207166,instr_end,gate first,0,other lists,all,Rep . Rep
+0,240.0,80.0,-0.01579649947693705,-0.01825064607275151,-0.013342352881122593,instr_end,gate first,0,other lists,all,Ign . Rep
+4,240.0,80.0,0.08392832401574034,0.08030794217498077,0.0875487058564999,instr_end,gate first,0,other lists,all,Ign . Rep
+8,240.0,80.0,-0.07065563510458932,-0.07640377947025635,-0.06490749073892228,instr_end,gate first,0,other lists,all,Ign . Rep
+12,240.0,80.0,0.16350597718471213,0.1586957610309073,0.16831619333851697,instr_end,gate first,0,other lists,all,Ign . Rep
+16,240.0,80.0,0.19078451014332126,0.18188879947681666,0.19968022080982586,instr_end,gate first,0,other lists,all,Ign . Rep
+20,240.0,80.0,0.13911016233076776,0.13186828539923426,0.14635203926230125,instr_end,gate first,0,other lists,all,Ign . Rep
+24,240.0,80.0,0.10122951656611408,0.09590803376129867,0.10655099937092949,instr_end,gate first,0,other lists,all,Ign . Rep
+28,240.0,80.0,0.08765156306483574,0.0832667261241356,0.09203640000553587,instr_end,gate first,0,other lists,all,Ign . Rep
+31,240.0,80.0,0.11054553319759007,0.10513930567573605,0.11595176071944409,instr_end,gate first,0,other lists,all,Ign . Rep
+0,240.0,80.0,0.025255559985663444,0.02276785346222387,0.027743266509103016,instr_end,gate first,0,other lists,all,Ign . Ref
+4,240.0,80.0,0.0005955732863726503,-0.001804622124540938,0.0029957686972862385,instr_end,gate first,0,other lists,all,Ign . Ref
+8,240.0,80.0,-0.05261660876137673,-0.05916344582362397,-0.046069771699129486,instr_end,gate first,0,other lists,all,Ign . Ref
+12,240.0,80.0,0.05904794643134005,0.05494600275133829,0.06314989011134181,instr_end,gate first,0,other lists,all,Ign . Ref
+16,240.0,80.0,0.054454133656064545,0.05114287764075646,0.05776538967137263,instr_end,gate first,0,other lists,all,Ign . Ref
+20,240.0,80.0,0.019802879316551524,0.01674669730615008,0.022859061326952968,instr_end,gate first,0,other lists,all,Ign . Ref
+24,240.0,80.0,0.006141318886969159,0.0036794546167325188,0.0086031831572058,instr_end,gate first,0,other lists,all,Ign . Ref
+28,240.0,80.0,0.002921773389351205,0.0007983544998839331,0.0050451922788184765,instr_end,gate first,0,other lists,all,Ign . Ref
+31,240.0,80.0,-0.009931080506226434,-0.013537194306340317,-0.006324966706112552,instr_end,gate first,0,other lists,all,Ign . Ref
+0,240.0,80.0,0.011891394290082817,0.006637891162470843,0.01714489741769479,instr_end,gate first,0,other lists,all,Rep . Ref
+4,240.0,80.0,0.04876296083886915,0.045209018248316336,0.05231690342942196,instr_end,gate first,0,other lists,all,Rep . Ref
+8,240.0,80.0,0.08858862812414703,0.07908989176384834,0.09808736448444572,instr_end,gate first,0,other lists,all,Rep . Ref
+12,240.0,80.0,0.12324163590239574,0.11726146238741131,0.12922180941738018,instr_end,gate first,0,other lists,all,Rep . Ref
+16,240.0,80.0,0.057679495032688106,0.05358926182773689,0.06176972823763932,instr_end,gate first,0,other lists,all,Rep . Ref
+20,240.0,80.0,0.023970942409465457,0.020629542409832807,0.027312342409098106,instr_end,gate first,0,other lists,all,Rep . Ref
+24,240.0,80.0,0.012086561490793393,0.009616891779979656,0.01455623120160713,instr_end,gate first,0,other lists,all,Rep . Ref
+28,240.0,80.0,0.006357086236482556,0.004628382474634093,0.00808578999833102,instr_end,gate first,0,other lists,all,Rep . Ref
+31,240.0,80.0,-0.004993475158207653,-0.00781666641762364,-0.0021702838987916672,instr_end,gate first,0,other lists,all,Rep . Ref
+0,240.0,80.0,0.10721492767333984,0.09402397274971008,0.1204058825969696,instr_end,gate first,-1,same list,all,(Ign - DNI) . (Rep - Ref)
+4,240.0,80.0,0.11460981518030167,0.1017836332321167,0.12743599712848663,instr_end,gate first,-1,same list,all,(Ign - DNI) . (Rep - Ref)
+8,240.0,80.0,0.11196812242269516,0.09766015410423279,0.12627609074115753,instr_end,gate first,-1,same list,all,(Ign - DNI) . (Rep - Ref)
+12,240.0,80.0,0.06511573493480682,0.054110266268253326,0.07612120360136032,instr_end,gate first,-1,same list,all,(Ign - DNI) . (Rep - Ref)
+16,240.0,80.0,0.03559432923793793,0.011072112247347832,0.060116544365882874,instr_end,gate first,-1,same list,all,(Ign - DNI) . (Rep - Ref)
+20,240.0,80.0,0.056465994566679,0.018849406391382217,0.09408257901668549,instr_end,gate first,-1,same list,all,(Ign - DNI) . (Rep - Ref)
+24,240.0,80.0,0.05619644373655319,0.012872517108917236,0.09952037036418915,instr_end,gate first,-1,same list,all,(Ign - DNI) . (Rep - Ref)
+28,240.0,80.0,0.03676116466522217,-0.004545081406831741,0.07806740701198578,instr_end,gate first,-1,same list,all,(Ign - DNI) . (Rep - Ref)
+31,240.0,80.0,-0.008849667385220528,-0.05416680872440338,0.036467477679252625,instr_end,gate first,-1,same list,all,(Ign - DNI) . (Rep - Ref)
+0,21.0,18.0,0.12523552775382996,0.05905280262231827,0.19141826033592224,instr_end,gate first,-1,same list,followed,(Ign - DNI) . (Rep - Ref)
+4,21.0,18.0,0.09209778904914856,0.05933937802910805,0.12485620379447937,instr_end,gate first,-1,same list,followed,(Ign - DNI) . (Rep - Ref)
+8,21.0,18.0,0.12075673043727875,0.06590300798416138,0.17561045289039612,instr_end,gate first,-1,same list,followed,(Ign - DNI) . (Rep - Ref)
+12,21.0,18.0,0.08608505874872208,0.027419056743383408,0.14475105702877045,instr_end,gate first,-1,same list,followed,(Ign - DNI) . (Rep - Ref)
+16,21.0,18.0,0.06560011953115463,-0.00955893099308014,0.1407591700553894,instr_end,gate first,-1,same list,followed,(Ign - DNI) . (Rep - Ref)
+20,21.0,18.0,0.12566757202148438,0.002500176429748535,0.24883496761322021,instr_end,gate first,-1,same list,followed,(Ign - DNI) . (Rep - Ref)
+24,21.0,18.0,0.14728954434394836,-0.0024405568838119507,0.2970196604728699,instr_end,gate first,-1,same list,followed,(Ign - DNI) . (Rep - Ref)
+28,21.0,18.0,0.11792906373739243,-0.024217374622821808,0.26007550954818726,instr_end,gate first,-1,same list,followed,(Ign - DNI) . (Rep - Ref)
+31,21.0,18.0,0.0013535150792449713,-0.1402784138917923,0.14298544824123383,instr_end,gate first,-1,same list,followed,(Ign - DNI) . (Rep - Ref)
+0,55.0,36.0,0.1244020089507103,0.07915684580802917,0.16964717209339142,instr_end,gate first,-1,same list,not followed,(Ign - DNI) . (Rep - Ref)
+4,55.0,36.0,0.09360260516405106,0.06491686403751373,0.12228834629058838,instr_end,gate first,-1,same list,not followed,(Ign - DNI) . (Rep - Ref)
+8,55.0,36.0,0.1379498392343521,0.10494855046272278,0.17095112800598145,instr_end,gate first,-1,same list,not followed,(Ign - DNI) . (Rep - Ref)
+12,55.0,36.0,0.07966604083776474,0.038197461515665054,0.12113462388515472,instr_end,gate first,-1,same list,not followed,(Ign - DNI) . (Rep - Ref)
+16,55.0,36.0,0.010740231722593307,-0.05937531217932701,0.08085577189922333,instr_end,gate first,-1,same list,not followed,(Ign - DNI) . (Rep - Ref)
+20,55.0,36.0,0.0009681073133833706,-0.09713434427976608,0.09907055646181107,instr_end,gate first,-1,same list,not followed,(Ign - DNI) . (Rep - Ref)
+24,55.0,36.0,-0.007986610755324364,-0.12537088990211487,0.10939767211675644,instr_end,gate first,-1,same list,not followed,(Ign - DNI) . (Rep - Ref)
+28,55.0,36.0,-0.028283514082431793,-0.14031128585338593,0.08374425768852234,instr_end,gate first,-1,same list,not followed,(Ign - DNI) . (Rep - Ref)
+31,55.0,36.0,-0.07492945343255997,-0.18808893859386444,0.03823003172874451,instr_end,gate first,-1,same list,not followed,(Ign - DNI) . (Rep - Ref)
+0,240.0,80.0,0.043139319866895676,0.028790105134248734,0.05748853459954262,instr_end,gate first,-1,same list,all,(Ign - Ref) . (Rep - DNI)
+4,240.0,80.0,-0.03196036070585251,-0.04500729963183403,-0.018913421779870987,instr_end,gate first,-1,same list,all,(Ign - Ref) . (Rep - DNI)
+8,240.0,80.0,-0.09134121239185333,-0.10964633524417877,-0.0730360895395279,instr_end,gate first,-1,same list,all,(Ign - Ref) . (Rep - DNI)
+12,240.0,80.0,-0.23305612802505493,-0.25242921710014343,-0.21368303894996643,instr_end,gate first,-1,same list,all,(Ign - Ref) . (Rep - DNI)
+16,240.0,80.0,-0.23984190821647644,-0.2727510333061218,-0.20693278312683105,instr_end,gate first,-1,same list,all,(Ign - Ref) . (Rep - DNI)
+20,240.0,80.0,-0.20413997769355774,-0.24957631528377533,-0.15870364010334015,instr_end,gate first,-1,same list,all,(Ign - Ref) . (Rep - DNI)
+24,240.0,80.0,-0.1919972449541092,-0.24356701970100403,-0.14042747020721436,instr_end,gate first,-1,same list,all,(Ign - Ref) . (Rep - DNI)
+28,240.0,80.0,-0.2004200965166092,-0.24843722581863403,-0.15240296721458435,instr_end,gate first,-1,same list,all,(Ign - Ref) . (Rep - DNI)
+31,240.0,80.0,-0.17549718916416168,-0.22106173634529114,-0.12993264198303223,instr_end,gate first,-1,same list,all,(Ign - Ref) . (Rep - DNI)
+0,21.0,18.0,0.05170249938964844,-0.0287664532661438,0.13217145204544067,instr_end,gate first,-1,same list,followed,(Ign - Ref) . (Rep - DNI)
+4,21.0,18.0,-0.049074575304985046,-0.09490443766117096,-0.003244709223508835,instr_end,gate first,-1,same list,followed,(Ign - Ref) . (Rep - DNI)
+8,21.0,18.0,-0.11442337930202484,-0.168807253241539,-0.06003950536251068,instr_end,gate first,-1,same list,followed,(Ign - Ref) . (Rep - DNI)
+12,21.0,18.0,-0.2398008406162262,-0.3191553056240082,-0.1604463756084442,instr_end,gate first,-1,same list,followed,(Ign - Ref) . (Rep - DNI)
+16,21.0,18.0,-0.2654566168785095,-0.36100971698760986,-0.16990351676940918,instr_end,gate first,-1,same list,followed,(Ign - Ref) . (Rep - DNI)
+20,21.0,18.0,-0.2353265881538391,-0.3548312485218048,-0.11582192778587341,instr_end,gate first,-1,same list,followed,(Ign - Ref) . (Rep - DNI)
+24,21.0,18.0,-0.24829518795013428,-0.3685690760612488,-0.12802129983901978,instr_end,gate first,-1,same list,followed,(Ign - Ref) . (Rep - DNI)
+28,21.0,18.0,-0.254533052444458,-0.35438892245292664,-0.15467718243598938,instr_end,gate first,-1,same list,followed,(Ign - Ref) . (Rep - DNI)
+31,21.0,18.0,-0.23927520215511322,-0.3231995403766632,-0.15535086393356323,instr_end,gate first,-1,same list,followed,(Ign - Ref) . (Rep - DNI)
+0,55.0,36.0,0.08068690448999405,0.025375738739967346,0.13599807024002075,instr_end,gate first,-1,same list,not followed,(Ign - Ref) . (Rep - DNI)
+4,55.0,36.0,-0.011185705661773682,-0.046620432287454605,0.024249020963907242,instr_end,gate first,-1,same list,not followed,(Ign - Ref) . (Rep - DNI)
+8,55.0,36.0,-0.062091581523418427,-0.09778138995170593,-0.02640177682042122,instr_end,gate first,-1,same list,not followed,(Ign - Ref) . (Rep - DNI)
+12,55.0,36.0,-0.22450506687164307,-0.2823493480682373,-0.16666080057621002,instr_end,gate first,-1,same list,not followed,(Ign - Ref) . (Rep - DNI)
+16,55.0,36.0,-0.2661247253417969,-0.34053677320480347,-0.1917126625776291,instr_end,gate first,-1,same list,not followed,(Ign - Ref) . (Rep - DNI)
+20,55.0,36.0,-0.2589976489543915,-0.351087749004364,-0.16690754890441895,instr_end,gate first,-1,same list,not followed,(Ign - Ref) . (Rep - DNI)
+24,55.0,36.0,-0.2449246644973755,-0.348152756690979,-0.14169657230377197,instr_end,gate first,-1,same list,not followed,(Ign - Ref) . (Rep - DNI)
+28,55.0,36.0,-0.2623610198497772,-0.356387734413147,-0.16833430528640747,instr_end,gate first,-1,same list,not followed,(Ign - Ref) . (Rep - DNI)
+31,55.0,36.0,-0.20115923881530762,-0.28515303134918213,-0.1171654611825943,instr_end,gate first,-1,same list,not followed,(Ign - Ref) . (Rep - DNI)
+0,240.0,80.0,-0.053042829036712646,-0.06574717909097672,-0.04033847525715828,instr_end,gate first,-1,same list,all,(Ign - Rep) . (Ref - DNI)
+4,240.0,80.0,-0.13303525745868683,-0.14781957864761353,-0.11825093626976013,instr_end,gate first,-1,same list,all,(Ign - Rep) . (Ref - DNI)
+8,240.0,80.0,-0.18968765437602997,-0.20537085831165314,-0.1740044504404068,instr_end,gate first,-1,same list,all,(Ign - Rep) . (Ref - DNI)
+12,240.0,80.0,-0.305228054523468,-0.3241610825061798,-0.2862950265407562,instr_end,gate first,-1,same list,all,(Ign - Rep) . (Ref - DNI)
+16,240.0,80.0,-0.2874893248081207,-0.31848230957984924,-0.2564963400363922,instr_end,gate first,-1,same list,all,(Ign - Rep) . (Ref - DNI)
+20,240.0,80.0,-0.27147620916366577,-0.31217995285987854,-0.2307724505662918,instr_end,gate first,-1,same list,all,(Ign - Rep) . (Ref - DNI)
+24,240.0,80.0,-0.25593000650405884,-0.3032264709472656,-0.20863354206085205,instr_end,gate first,-1,same list,all,(Ign - Rep) . (Ref - DNI)
+28,240.0,80.0,-0.24369312822818756,-0.2878691852092743,-0.19951707124710083,instr_end,gate first,-1,same list,all,(Ign - Rep) . (Ref - DNI)
+31,240.0,80.0,-0.1711815744638443,-0.2158808559179306,-0.126482293009758,instr_end,gate first,-1,same list,all,(Ign - Rep) . (Ref - DNI)
+0,21.0,18.0,-0.06504955887794495,-0.11346711963415146,-0.016631998121738434,instr_end,gate first,-1,same list,followed,(Ign - Rep) . (Ref - DNI)
+4,21.0,18.0,-0.1292714774608612,-0.1845732033252716,-0.0739697515964508,instr_end,gate first,-1,same list,followed,(Ign - Rep) . (Ref - DNI)
+8,21.0,18.0,-0.22357065975666046,-0.2683260440826416,-0.17881529033184052,instr_end,gate first,-1,same list,followed,(Ign - Rep) . (Ref - DNI)
+12,21.0,18.0,-0.33204180002212524,-0.3933860659599304,-0.27069753408432007,instr_end,gate first,-1,same list,followed,(Ign - Rep) . (Ref - DNI)
+16,21.0,18.0,-0.34062278270721436,-0.41144832968711853,-0.2697972357273102,instr_end,gate first,-1,same list,followed,(Ign - Rep) . (Ref - DNI)
+20,21.0,18.0,-0.3706434965133667,-0.4560491740703583,-0.2852378189563751,instr_end,gate first,-1,same list,followed,(Ign - Rep) . (Ref - DNI)
+24,21.0,18.0,-0.39848780632019043,-0.4941574037075043,-0.3028182089328766,instr_end,gate first,-1,same list,followed,(Ign - Rep) . (Ref - DNI)
+28,21.0,18.0,-0.3720238506793976,-0.4675586521625519,-0.2764890491962433,instr_end,gate first,-1,same list,followed,(Ign - Rep) . (Ref - DNI)
+31,21.0,18.0,-0.23230452835559845,-0.35513314604759216,-0.10947591066360474,instr_end,gate first,-1,same list,followed,(Ign - Rep) . (Ref - DNI)
+0,55.0,36.0,-0.030524086207151413,-0.0744272992014885,0.013379126787185669,instr_end,gate first,-1,same list,not followed,(Ign - Rep) . (Ref - DNI)
+4,55.0,36.0,-0.09741368889808655,-0.13474003970623016,-0.06008733808994293,instr_end,gate first,-1,same list,not followed,(Ign - Rep) . (Ref - DNI)
+8,55.0,36.0,-0.18621604144573212,-0.21379593014717102,-0.1586361527442932,instr_end,gate first,-1,same list,not followed,(Ign - Rep) . (Ref - DNI)
+12,55.0,36.0,-0.3071969151496887,-0.34765857458114624,-0.2667352557182312,instr_end,gate first,-1,same list,not followed,(Ign - Rep) . (Ref - DNI)
+16,55.0,36.0,-0.2860511541366577,-0.3431180715560913,-0.22898423671722412,instr_end,gate first,-1,same list,not followed,(Ign - Rep) . (Ref - DNI)
+20,55.0,36.0,-0.27266526222229004,-0.3572591543197632,-0.1880713552236557,instr_end,gate first,-1,same list,not followed,(Ign - Rep) . (Ref - DNI)
+24,55.0,36.0,-0.2523188591003418,-0.3616660237312317,-0.1429716944694519,instr_end,gate first,-1,same list,not followed,(Ign - Rep) . (Ref - DNI)
+28,55.0,36.0,-0.245691180229187,-0.3510898947715759,-0.1402924656867981,instr_end,gate first,-1,same list,not followed,(Ign - Rep) . (Ref - DNI)
+31,55.0,36.0,-0.13076569139957428,-0.22779631614685059,-0.03373505920171738,instr_end,gate first,-1,same list,not followed,(Ign - Rep) . (Ref - DNI)
+0,123.0,74.0,0.09976331144571304,0.034865520894527435,0.16466110944747925,answer_start,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+4,123.0,74.0,0.17653794586658478,0.12525755167007446,0.2278183400630951,answer_start,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+8,123.0,74.0,0.1507120430469513,0.10303153097629547,0.19839255511760712,answer_start,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+12,123.0,74.0,0.11843106895685196,0.07292203605175018,0.16394010186195374,answer_start,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+16,123.0,74.0,0.1764623373746872,0.12414056062698364,0.22878411412239075,answer_start,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+20,123.0,74.0,0.1899077296257019,0.1416545808315277,0.2381608784198761,answer_start,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+24,123.0,74.0,0.1957186460494995,0.15138491988182068,0.24005237221717834,answer_start,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+28,123.0,74.0,0.1964661031961441,0.15616418421268463,0.23676802217960358,answer_start,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+31,123.0,74.0,0.2106015533208847,0.17106278240680695,0.25014033913612366,answer_start,gate first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+0,7.0,7.0,-0.0997939258813858,-0.3246959447860718,0.12510809302330017,answer_start,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+4,7.0,7.0,0.1104230135679245,0.020412705838680267,0.20043331384658813,answer_start,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+8,7.0,7.0,0.19517557322978973,0.07064533978700638,0.3197058141231537,answer_start,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+12,7.0,7.0,0.05989569425582886,-0.11262969672679901,0.23242108523845673,answer_start,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+16,7.0,7.0,0.25019556283950806,0.048637524247169495,0.4517536163330078,answer_start,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+20,7.0,7.0,0.37365251779556274,0.22450201213359833,0.522803008556366,answer_start,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+24,7.0,7.0,0.3556763827800751,0.22672156989574432,0.48463118076324463,answer_start,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+28,7.0,7.0,0.30503925681114197,0.18848305940628052,0.4215954542160034,answer_start,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+31,7.0,7.0,0.2866283357143402,0.16076883673667908,0.41248783469200134,answer_start,gate first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+0,52.0,35.0,0.1815074384212494,0.06874258816242218,0.2942723035812378,answer_start,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+4,52.0,35.0,0.2190508246421814,0.11757149547338486,0.32053014636039734,answer_start,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+8,52.0,35.0,0.21494053304195404,0.13057759404182434,0.29930347204208374,answer_start,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+12,52.0,35.0,0.19780465960502625,0.11928153038024902,0.27632778882980347,answer_start,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+16,52.0,35.0,0.20420797169208527,0.1159944236278534,0.29242151975631714,answer_start,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+20,52.0,35.0,0.215989887714386,0.13456112146377563,0.29741865396499634,answer_start,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+24,52.0,35.0,0.23212799429893494,0.15166039764881134,0.3125956058502197,answer_start,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+28,52.0,35.0,0.23094408214092255,0.15178251266479492,0.31010565161705017,answer_start,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+31,52.0,35.0,0.2290288507938385,0.14632365107536316,0.31173405051231384,answer_start,gate first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+0,123.0,74.0,0.00610373867675662,-0.07355107367038727,0.08575855195522308,answer_start,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+4,123.0,74.0,0.02198597602546215,-0.058359548449516296,0.1023315042257309,answer_start,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+8,123.0,74.0,-0.060019176453351974,-0.13529103994369507,0.015252690762281418,answer_start,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+12,123.0,74.0,-0.02277263253927231,-0.09245514869689941,0.0469098836183548,answer_start,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+16,123.0,74.0,0.035452309995889664,-0.04368605092167854,0.11459067463874817,answer_start,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+20,123.0,74.0,0.05819941684603691,-0.02062859758734703,0.13702742755413055,answer_start,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+24,123.0,74.0,0.0719166174530983,-0.007615722715854645,0.15144896507263184,answer_start,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+28,123.0,74.0,0.08136287331581116,0.005989924073219299,0.15673582255840302,answer_start,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+31,123.0,74.0,0.10576169192790985,0.03237733244895935,0.17914605140686035,answer_start,gate first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+0,7.0,7.0,0.05128816142678261,-0.13767758011817932,0.24025389552116394,answer_start,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+4,7.0,7.0,0.2301659882068634,0.1137256920337677,0.3466062843799591,answer_start,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+8,7.0,7.0,0.06530598551034927,-0.09779665619134903,0.22840863466262817,answer_start,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+12,7.0,7.0,0.07750077545642853,-0.02067980170249939,0.17568135261535645,answer_start,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+16,7.0,7.0,0.25205880403518677,0.11534294486045837,0.38877466320991516,answer_start,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+20,7.0,7.0,0.31232255697250366,0.15681910514831543,0.4678260087966919,answer_start,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+24,7.0,7.0,0.3154366910457611,0.1889858841896057,0.4418874979019165,answer_start,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+28,7.0,7.0,0.27503031492233276,0.15802249312400818,0.39203813672065735,answer_start,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+31,7.0,7.0,0.2947610318660736,0.20692917704582214,0.3825928866863251,answer_start,gate first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+0,52.0,35.0,0.08121676743030548,-0.05083766579627991,0.21327120065689087,answer_start,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+4,52.0,35.0,0.09816061705350876,-0.03723537176847458,0.2335565984249115,answer_start,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+8,52.0,35.0,0.02929859422147274,-0.10788442939519882,0.166481614112854,answer_start,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+12,52.0,35.0,0.08667346090078354,-0.028282903134822845,0.20162981748580933,answer_start,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+16,52.0,35.0,0.10146000981330872,-0.019323937594890594,0.22224396467208862,answer_start,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+20,52.0,35.0,0.11593786627054214,-0.0017782822251319885,0.23365402221679688,answer_start,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+24,52.0,35.0,0.13342835009098053,0.013883113861083984,0.2529735863208771,answer_start,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+28,52.0,35.0,0.14397631585597992,0.027027979493141174,0.26092463731765747,answer_start,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+31,52.0,35.0,0.15207064151763916,0.03553725779056549,0.268604040145874,answer_start,gate first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+0,123.0,74.0,-0.09172230958938599,-0.17238767445087433,-0.011056944727897644,answer_start,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+4,123.0,74.0,-0.15609930455684662,-0.21765166521072388,-0.09454693645238876,answer_start,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+8,123.0,74.0,-0.22313359379768372,-0.2798359990119934,-0.16643118858337402,answer_start,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+12,123.0,74.0,-0.14988653361797333,-0.20999081432819366,-0.08978225290775299,answer_start,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+16,123.0,74.0,-0.1543235033750534,-0.21611648797988892,-0.0925305187702179,answer_start,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+20,123.0,74.0,-0.1413193643093109,-0.1985088288784027,-0.08412990719079971,answer_start,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+24,123.0,74.0,-0.1283481866121292,-0.18679866194725037,-0.06989771872758865,answer_start,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+28,123.0,74.0,-0.11568295210599899,-0.1730841100215912,-0.058281801640987396,answer_start,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+31,123.0,74.0,-0.10735869407653809,-0.1659233719110489,-0.048794012516736984,answer_start,gate first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+0,7.0,7.0,0.17845048010349274,-0.10682184994220734,0.463722825050354,answer_start,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+4,7.0,7.0,0.11600889265537262,-0.05754797160625458,0.2895657420158386,answer_start,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+8,7.0,7.0,-0.11783188581466675,-0.360872358083725,0.12520858645439148,answer_start,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+12,7.0,7.0,0.009391388855874538,-0.17797856032848358,0.1967613250017166,answer_start,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+16,7.0,7.0,-0.008282202295958996,-0.14367520809173584,0.1271108090877533,answer_start,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+20,7.0,7.0,-0.062181033194065094,-0.13743945956230164,0.01307738572359085,answer_start,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+24,7.0,7.0,-0.038057081401348114,-0.08674197643995285,0.010627813637256622,answer_start,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+28,7.0,7.0,-0.027839217334985733,-0.07856109738349915,0.022882666438817978,answer_start,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+31,7.0,7.0,0.027748743072152138,-0.04287131130695343,0.09836879372596741,answer_start,gate first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+0,52.0,35.0,-0.0930357277393341,-0.19243621826171875,0.006364762783050537,answer_start,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+4,52.0,35.0,-0.12544064223766327,-0.2069730907678604,-0.043908193707466125,answer_start,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+8,52.0,35.0,-0.19297005236148834,-0.28038519620895386,-0.10555492341518402,answer_start,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+12,52.0,35.0,-0.13148999214172363,-0.21613004803657532,-0.04684993624687195,answer_start,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+16,52.0,35.0,-0.11147567629814148,-0.19341236352920532,-0.029538989067077637,answer_start,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+20,52.0,35.0,-0.10779231041669846,-0.18958252668380737,-0.026002101600170135,answer_start,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+24,52.0,35.0,-0.09935478121042252,-0.1823863834142685,-0.016323179006576538,answer_start,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+28,52.0,35.0,-0.07966767996549606,-0.16265815496444702,0.003322795033454895,answer_start,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+31,52.0,35.0,-0.07486580312252045,-0.1718616783618927,0.022130079567432404,answer_start,gate first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+0,123.0,74.0,0.008575689070403462,-0.0075808509403080294,0.024732229081114953,answer_start,gate first,0,other lists,all,Ign . Ign
+4,123.0,74.0,0.060223549632510635,0.043979583077586516,0.07646751618743475,answer_start,gate first,0,other lists,all,Ign . Ign
+8,123.0,74.0,0.04079174715904004,0.03238507439364309,0.04919841992443699,answer_start,gate first,0,other lists,all,Ign . Ign
+12,123.0,74.0,0.16161335290160161,0.14706732057670538,0.17615938522649785,answer_start,gate first,0,other lists,all,Ign . Ign
+16,123.0,74.0,0.21258539383508296,0.18955795370147405,0.23561283396869187,answer_start,gate first,0,other lists,all,Ign . Ign
+20,123.0,74.0,0.14088111598715555,0.12503263504742892,0.15672959692688218,answer_start,gate first,0,other lists,all,Ign . Ign
+24,123.0,74.0,0.1042755409158053,0.0922117839201084,0.11633929791150222,answer_start,gate first,0,other lists,all,Ign . Ign
+28,123.0,74.0,0.11562850067002174,0.10168157065767282,0.12957543068237068,answer_start,gate first,0,other lists,all,Ign . Ign
+31,123.0,74.0,0.13545546713416864,0.11677374233739515,0.15413719193094214,answer_start,gate first,0,other lists,all,Ign . Ign
+0,123.0,74.0,0.03664488831871647,0.021166353997104315,0.052123422640328626,answer_start,gate first,0,other lists,all,Ref . Ref
+4,123.0,74.0,0.076666711171616,0.06241076062754643,0.09092266171568557,answer_start,gate first,0,other lists,all,Ref . Ref
+8,123.0,74.0,0.10422462486299831,0.09219773288287418,0.11625151684312245,answer_start,gate first,0,other lists,all,Ref . Ref
+12,123.0,74.0,0.06975782426597736,0.06180418036224096,0.07771146816971376,answer_start,gate first,0,other lists,all,Ref . Ref
+16,123.0,74.0,0.03733892330701813,0.030436030528124956,0.0442418160859113,answer_start,gate first,0,other lists,all,Ref . Ref
+20,123.0,74.0,0.02511381642203727,0.019012098249424125,0.031215534594650415,answer_start,gate first,0,other lists,all,Ref . Ref
+24,123.0,74.0,0.018088746728700703,0.012781758896596811,0.023395734560804595,answer_start,gate first,0,other lists,all,Ref . Ref
+28,123.0,74.0,0.015188236898491402,0.010225834061415449,0.020150639735567355,answer_start,gate first,0,other lists,all,Ref . Ref
+31,123.0,74.0,0.01415218582370515,0.008681697907374743,0.019622673740035557,answer_start,gate first,0,other lists,all,Ref . Ref
+0,123.0,74.0,0.178198133497362,0.156058411712685,0.20033785528203898,answer_start,gate first,0,other lists,all,Rep . Rep
+4,123.0,74.0,0.2314071252867947,0.2123374144908094,0.25047683608278,answer_start,gate first,0,other lists,all,Rep . Rep
+8,123.0,74.0,0.1835802758980714,0.16972060585333046,0.19743994594281236,answer_start,gate first,0,other lists,all,Rep . Rep
+12,123.0,74.0,0.13511827351972291,0.12378447099173376,0.14645207604771207,answer_start,gate first,0,other lists,all,Rep . Rep
+16,123.0,74.0,0.08439540742231143,0.07503993003395829,0.09375088481066457,answer_start,gate first,0,other lists,all,Rep . Rep
+20,123.0,74.0,0.06334992601565766,0.05607869009465429,0.07062116193666103,answer_start,gate first,0,other lists,all,Rep . Rep
+24,123.0,74.0,0.04999335663846325,0.04372432995310935,0.05626238332381715,answer_start,gate first,0,other lists,all,Rep . Rep
+28,123.0,74.0,0.05241301692678234,0.04448899294852995,0.06033704090503473,answer_start,gate first,0,other lists,all,Rep . Rep
+31,123.0,74.0,0.0941014539343136,0.07993571815905971,0.10826718970956749,answer_start,gate first,0,other lists,all,Rep . Rep
+0,123.0,74.0,0.029356848939208896,0.007857576593544462,0.05085612128487333,answer_start,gate first,0,other lists,all,Ign . Rep
+4,123.0,74.0,0.0704996183621352,0.04434017801007144,0.09665905871419896,answer_start,gate first,0,other lists,all,Ign . Rep
+8,123.0,74.0,0.021450478680951936,0.00416731098380364,0.03873364637810023,answer_start,gate first,0,other lists,all,Ign . Rep
+12,123.0,74.0,0.05359983090144797,0.03903543199823922,0.06816422980465672,answer_start,gate first,0,other lists,all,Ign . Rep
+16,123.0,74.0,0.047155141188196,0.037265095239525856,0.05704518713686614,answer_start,gate first,0,other lists,all,Ign . Rep
+20,123.0,74.0,0.02827412475758978,0.021188666389801655,0.0353595831253779,answer_start,gate first,0,other lists,all,Ign . Rep
+24,123.0,74.0,0.01967273623423559,0.014027497964182782,0.025317974504288396,answer_start,gate first,0,other lists,all,Ign . Rep
+28,123.0,74.0,0.019035804286087643,0.01369710200667555,0.024374506565499734,answer_start,gate first,0,other lists,all,Ign . Rep
+31,123.0,74.0,0.039792158417541926,0.03112101778569594,0.04846329904938791,answer_start,gate first,0,other lists,all,Ign . Rep
+0,123.0,74.0,-0.003996632428975819,-0.017158330044755248,0.009165065186803607,answer_start,gate first,0,other lists,all,Ign . Ref
+4,123.0,74.0,0.029460258813328838,0.010073785877386936,0.04884673174927074,answer_start,gate first,0,other lists,all,Ign . Ref
+8,123.0,74.0,-0.005846006821080508,-0.018368009032666457,0.006675995390505441,answer_start,gate first,0,other lists,all,Ign . Ref
+12,123.0,74.0,0.01129441176152593,0.0014956496403972907,0.021093173882654567,answer_start,gate first,0,other lists,all,Ign . Ref
+16,123.0,74.0,-0.01228368858120201,-0.02116530551006915,-0.003402071652334868,answer_start,gate first,0,other lists,all,Ign . Ref
+20,123.0,74.0,-0.016983817970161335,-0.024068186464669263,-0.009899449475653407,answer_start,gate first,0,other lists,all,Ign . Ref
+24,123.0,74.0,-0.020222777025457172,-0.02592066852236502,-0.014524885528549324,answer_start,gate first,0,other lists,all,Ign . Ref
+28,123.0,74.0,-0.027962540210018996,-0.03377450792649936,-0.022150572493538634,answer_start,gate first,0,other lists,all,Ign . Ref
+31,123.0,74.0,-0.0348873209150464,-0.041207684124617255,-0.028566957705475546,answer_start,gate first,0,other lists,all,Ign . Ref
+0,123.0,74.0,0.09088460436044514,0.07760766390967173,0.10416154481121855,answer_start,gate first,0,other lists,all,Rep . Ref
+4,123.0,74.0,0.12938960177582723,0.11727422969420793,0.14150497385744654,answer_start,gate first,0,other lists,all,Rep . Ref
+8,123.0,74.0,0.09761153523086512,0.08738336082516261,0.10783970963656762,answer_start,gate first,0,other lists,all,Rep . Ref
+12,123.0,74.0,0.0791576602106794,0.07032015504726405,0.08799516537409474,answer_start,gate first,0,other lists,all,Rep . Ref
+16,123.0,74.0,0.03932302543615644,0.03243180529253106,0.04621424557978182,answer_start,gate first,0,other lists,all,Rep . Ref
+20,123.0,74.0,0.02784412262074117,0.021311102262546067,0.03437714297893627,answer_start,gate first,0,other lists,all,Rep . Ref
+24,123.0,74.0,0.013479128898178669,0.008002209281584809,0.018956048514772526,answer_start,gate first,0,other lists,all,Rep . Ref
+28,123.0,74.0,0.005658665123490399,-0.000250215726159431,0.011567545973140228,answer_start,gate first,0,other lists,all,Rep . Ref
+31,123.0,74.0,0.010807177193401324,0.004788345853913209,0.016826008532889437,answer_start,gate first,0,other lists,all,Rep . Ref
+0,101.0,44.0,0.11493202298879623,0.024685360491275787,0.20517867803573608,answer_start,target first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+4,101.0,44.0,0.09337669610977173,0.001390501856803894,0.18536289036273956,answer_start,target first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+8,101.0,44.0,0.09606382995843887,0.01593901216983795,0.1761886477470398,answer_start,target first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+12,101.0,44.0,0.17934982478618622,0.11235949397087097,0.24634015560150146,answer_start,target first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+16,101.0,44.0,0.3847576081752777,0.33290839195251465,0.43660682439804077,answer_start,target first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+20,101.0,44.0,0.3591867685317993,0.312415212392807,0.4059583246707916,answer_start,target first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+24,101.0,44.0,0.3342057168483734,0.28926172852516174,0.3791497051715851,answer_start,target first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+28,101.0,44.0,0.30291876196861267,0.2602262496948242,0.3456112742424011,answer_start,target first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+31,101.0,44.0,0.22846002876758575,0.1780952364206314,0.2788248062133789,answer_start,target first,0,same list,all,(Ign - DNI) . (Rep - Ref)
+0,39.0,26.0,0.2191937267780304,0.0782572329044342,0.3601302206516266,answer_start,target first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+4,39.0,26.0,0.1700453907251358,0.023697495460510254,0.31639328598976135,answer_start,target first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+8,39.0,26.0,0.2023596465587616,0.07451966404914856,0.33019962906837463,answer_start,target first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+12,39.0,26.0,0.23161450028419495,0.12608370184898376,0.33714529871940613,answer_start,target first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+16,39.0,26.0,0.42593076825141907,0.3565957546234131,0.49526578187942505,answer_start,target first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+20,39.0,26.0,0.4090191721916199,0.35505592823028564,0.4629824161529541,answer_start,target first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+24,39.0,26.0,0.383066326379776,0.32961565256118774,0.43651700019836426,answer_start,target first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+28,39.0,26.0,0.3305392861366272,0.27957457304000854,0.38150399923324585,answer_start,target first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+31,39.0,26.0,0.20823940634727478,0.14423474669456482,0.27224406599998474,answer_start,target first,0,same list,followed,(Ign - DNI) . (Rep - Ref)
+0,31.0,18.0,0.0989273265004158,-0.009959124028682709,0.20781376957893372,answer_start,target first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+4,31.0,18.0,0.1255246251821518,0.0073509737849235535,0.24369826912879944,answer_start,target first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+8,31.0,18.0,0.07046899944543839,-0.02473052591085434,0.1656685173511505,answer_start,target first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+12,31.0,18.0,0.16032572090625763,0.09025178849697113,0.23039965331554413,answer_start,target first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+16,31.0,18.0,0.371591717004776,0.29860562086105347,0.44457781314849854,answer_start,target first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+20,31.0,18.0,0.37367624044418335,0.31020939350128174,0.43714308738708496,answer_start,target first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+24,31.0,18.0,0.37375831604003906,0.29826387763023376,0.44925275444984436,answer_start,target first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+28,31.0,18.0,0.3855798542499542,0.30253905057907104,0.4686206579208374,answer_start,target first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+31,31.0,18.0,0.32024577260017395,0.22207894921302795,0.41841259598731995,answer_start,target first,0,same list,not followed,(Ign - DNI) . (Rep - Ref)
+0,101.0,44.0,0.0783717930316925,-0.017179206013679504,0.17392279207706451,answer_start,target first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+4,101.0,44.0,0.026040660217404366,-0.07429102808237076,0.1263723522424698,answer_start,target first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+8,101.0,44.0,-0.05191262438893318,-0.15021072328090668,0.046385470777750015,answer_start,target first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+12,101.0,44.0,0.026126055046916008,-0.05758404731750488,0.1098361611366272,answer_start,target first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+16,101.0,44.0,0.2806743085384369,0.22128348052501678,0.3400651216506958,answer_start,target first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+20,101.0,44.0,0.24834392964839935,0.18761378526687622,0.3090740740299225,answer_start,target first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+24,101.0,44.0,0.2221791297197342,0.1599571406841278,0.2844011187553406,answer_start,target first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+28,101.0,44.0,0.15568138659000397,0.09386466443538666,0.21749810874462128,answer_start,target first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+31,101.0,44.0,0.11638730019330978,0.062195222824811935,0.17057937383651733,answer_start,target first,0,same list,all,(Ign - Ref) . (Rep - DNI)
+0,39.0,26.0,0.20465324819087982,0.06012839078903198,0.34917810559272766,answer_start,target first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+4,39.0,26.0,0.13435623049736023,-0.01903778314590454,0.287750244140625,answer_start,target first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+8,39.0,26.0,0.1010972261428833,-0.049071162939071655,0.25126561522483826,answer_start,target first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+12,39.0,26.0,0.13785457611083984,0.008915945887565613,0.2667931914329529,answer_start,target first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+16,39.0,26.0,0.3525451719760895,0.2688043713569641,0.43628597259521484,answer_start,target first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+20,39.0,26.0,0.3381001651287079,0.25890713930130005,0.4172931909561157,answer_start,target first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+24,39.0,26.0,0.29537683725357056,0.21702855825424194,0.37372511625289917,answer_start,target first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+28,39.0,26.0,0.21139377355575562,0.1361822485923767,0.2866052985191345,answer_start,target first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+31,39.0,26.0,0.13729527592658997,0.06989982724189758,0.20469072461128235,answer_start,target first,0,same list,followed,(Ign - Ref) . (Rep - DNI)
+0,31.0,18.0,0.02686908282339573,-0.11091022938489914,0.1646483987569809,answer_start,target first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+4,31.0,18.0,0.001618608133867383,-0.14296627044677734,0.14620348811149597,answer_start,target first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+8,31.0,18.0,-0.16242893040180206,-0.27382692694664,-0.051030926406383514,answer_start,target first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+12,31.0,18.0,-0.057607587426900864,-0.16096945106983185,0.04575427249073982,answer_start,target first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+16,31.0,18.0,0.2132285237312317,0.11732853949069977,0.3091285228729248,answer_start,target first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+20,31.0,18.0,0.2091817706823349,0.10950963944196701,0.3088538944721222,answer_start,target first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+24,31.0,18.0,0.22774231433868408,0.12128090113401413,0.33420372009277344,answer_start,target first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+28,31.0,18.0,0.18732813000679016,0.06887871772050858,0.30577754974365234,answer_start,target first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+31,31.0,18.0,0.15744256973266602,0.03580094873905182,0.2790842056274414,answer_start,target first,0,same list,not followed,(Ign - Ref) . (Rep - DNI)
+0,101.0,44.0,-0.04203486815094948,-0.07553154230117798,-0.00853819027543068,answer_start,target first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+4,101.0,44.0,-0.06697941571474075,-0.09805256128311157,-0.035906270146369934,answer_start,target first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+8,101.0,44.0,-0.1671997606754303,-0.21084293723106384,-0.12355658411979675,answer_start,target first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+12,101.0,44.0,-0.16058090329170227,-0.1997765600681305,-0.12138524651527405,answer_start,target first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+16,101.0,44.0,-0.1365126371383667,-0.17002037167549133,-0.10300490260124207,answer_start,target first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+20,101.0,44.0,-0.1454962193965912,-0.1819303333759308,-0.10906210541725159,answer_start,target first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+24,101.0,44.0,-0.14636750519275665,-0.18288415670394897,-0.10985085368156433,answer_start,target first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+28,101.0,44.0,-0.19231447577476501,-0.2257881611585617,-0.15884079039096832,answer_start,target first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+31,101.0,44.0,-0.13577212393283844,-0.16930480301380157,-0.1022394448518753,answer_start,target first,0,same list,all,(Ign - Rep) . (Ref - DNI)
+0,39.0,26.0,-0.02448856271803379,-0.06407949328422546,0.015102365985512733,answer_start,target first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+4,39.0,26.0,-0.03567672520875931,-0.06370174139738083,-0.007651709020137787,answer_start,target first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+8,39.0,26.0,-0.12983348965644836,-0.17575578391551971,-0.08391119539737701,answer_start,target first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+12,39.0,26.0,-0.1069406270980835,-0.16530831158161163,-0.04857294633984566,answer_start,target first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+16,39.0,26.0,-0.10178422927856445,-0.13931234180927277,-0.06425611674785614,answer_start,target first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+20,39.0,26.0,-0.10705532133579254,-0.14399491250514984,-0.07011573016643524,answer_start,target first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+24,39.0,26.0,-0.13213606178760529,-0.16917657852172852,-0.09509555250406265,answer_start,target first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+28,39.0,26.0,-0.17085453867912292,-0.20513345301151276,-0.1365756243467331,answer_start,target first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+31,39.0,26.0,-0.09639300405979156,-0.13763153553009033,-0.0551544688642025,answer_start,target first,0,same list,followed,(Ign - Rep) . (Ref - DNI)
+0,31.0,18.0,-0.07310379296541214,-0.13770821690559387,-0.008499369025230408,answer_start,target first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+4,31.0,18.0,-0.12816493213176727,-0.18781778216362,-0.06851208209991455,answer_start,target first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+8,31.0,18.0,-0.2530146837234497,-0.3329848051071167,-0.17304456233978271,answer_start,target first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+12,31.0,18.0,-0.2232104241847992,-0.2854839265346527,-0.16093692183494568,answer_start,target first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+16,31.0,18.0,-0.1886812150478363,-0.2515548765659332,-0.12580755352973938,answer_start,target first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+20,31.0,18.0,-0.1923079490661621,-0.25635477900505066,-0.12826111912727356,answer_start,target first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+24,31.0,18.0,-0.16848155856132507,-0.25130778551101685,-0.0856553390622139,answer_start,target first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+28,31.0,18.0,-0.24488218128681183,-0.32285743951797485,-0.1669069230556488,answer_start,target first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+31,31.0,18.0,-0.1926911175251007,-0.2766611874103546,-0.1087210476398468,answer_start,target first,0,same list,not followed,(Ign - Rep) . (Ref - DNI)
+0,101.0,44.0,0.02381592529655909,0.017559162152871143,0.03007268844024704,answer_start,target first,0,other lists,all,Ign . Ign
+4,101.0,44.0,0.032396209790605715,0.0275254058756426,0.03726701370556883,answer_start,target first,0,other lists,all,Ign . Ign
+8,101.0,44.0,0.13538246004345375,0.11317509255803665,0.15758982752887085,answer_start,target first,0,other lists,all,Ign . Ign
+12,101.0,44.0,0.3794238823334969,0.3513325412391286,0.40751522342786517,answer_start,target first,0,other lists,all,Ign . Ign
+16,101.0,44.0,0.3322763959521492,0.3117403095832393,0.3528124823210591,answer_start,target first,0,other lists,all,Ign . Ign
+20,101.0,44.0,0.24717925686636785,0.22778706409077976,0.26657144964195595,answer_start,target first,0,other lists,all,Ign . Ign
+24,101.0,44.0,0.2117902581871023,0.19462253708749344,0.22895797928671113,answer_start,target first,0,other lists,all,Ign . Ign
+28,101.0,44.0,0.2561750241037044,0.23939716896226237,0.27295287924514644,answer_start,target first,0,other lists,all,Ign . Ign
+31,101.0,44.0,0.3205593772793056,0.3024672318083386,0.3386515227502726,answer_start,target first,0,other lists,all,Ign . Ign
+0,101.0,44.0,0.02134758610607469,0.015379081086786955,0.027316091125362423,answer_start,target first,0,other lists,all,Ref . Ref
+4,101.0,44.0,0.06024494223623937,0.04832491506273601,0.07216496940974274,answer_start,target first,0,other lists,all,Ref . Ref
+8,101.0,44.0,0.16920878002003556,0.15665753199709556,0.18176002804297556,answer_start,target first,0,other lists,all,Ref . Ref
+12,101.0,44.0,0.16402746391756462,0.1488993953181286,0.17915553251700064,answer_start,target first,0,other lists,all,Ref . Ref
+16,101.0,44.0,0.18145883723691872,0.16300589166207632,0.1999117828117611,answer_start,target first,0,other lists,all,Ref . Ref
+20,101.0,44.0,0.13047142962744307,0.11826325842961469,0.14267960082527145,answer_start,target first,0,other lists,all,Ref . Ref
+24,101.0,44.0,0.11184908149749073,0.10127843603002178,0.12241972696495969,answer_start,target first,0,other lists,all,Ref . Ref
+28,101.0,44.0,0.14056961590021902,0.1292523778878706,0.15188685391256743,answer_start,target first,0,other lists,all,Ref . Ref
+31,101.0,44.0,0.22968233039213765,0.2119392405077165,0.24742542027655878,answer_start,target first,0,other lists,all,Ref . Ref
+0,101.0,44.0,0.06338129385118045,0.04663909457128411,0.08012349313107679,answer_start,target first,0,other lists,all,Rep . Rep
+4,101.0,44.0,0.04672361967882118,0.03484140902891904,0.058605830328723324,answer_start,target first,0,other lists,all,Rep . Rep
+8,101.0,44.0,0.0918727341276337,0.07842274760273855,0.10532272065252886,answer_start,target first,0,other lists,all,Rep . Rep
+12,101.0,44.0,0.14983366194051972,0.1331733976708148,0.16649392621022466,answer_start,target first,0,other lists,all,Rep . Rep
+16,101.0,44.0,0.17350317127288523,0.15897560553349954,0.1880307370122709,answer_start,target first,0,other lists,all,Rep . Rep
+20,101.0,44.0,0.1254211762801059,0.11385510495280482,0.136987247607407,answer_start,target first,0,other lists,all,Rep . Rep
+24,101.0,44.0,0.12816812562645238,0.1182217470522243,0.13811450420068047,answer_start,target first,0,other lists,all,Rep . Rep
+28,101.0,44.0,0.12139516505727843,0.10963022998425,0.13316010013030685,answer_start,target first,0,other lists,all,Rep . Rep
+31,101.0,44.0,0.1799747942070538,0.160847899962154,0.1991016884519536,answer_start,target first,0,other lists,all,Rep . Rep
+0,101.0,44.0,0.008160020409861218,-0.004824007647089705,0.021144048466812143,answer_start,target first,0,other lists,all,Ign . Rep
+4,101.0,44.0,0.015704321066068307,0.005635966224223441,0.025772675907913174,answer_start,target first,0,other lists,all,Ign . Rep
+8,101.0,44.0,0.02331281346591687,0.010493664518881804,0.03613196241295193,answer_start,target first,0,other lists,all,Ign . Rep
+12,101.0,44.0,0.10680762131072226,0.09068070048647266,0.12293454213497186,answer_start,target first,0,other lists,all,Ign . Rep
+16,101.0,44.0,0.12656951234537395,0.11475798428654183,0.13838104040420607,answer_start,target first,0,other lists,all,Ign . Rep
+20,101.0,44.0,0.06951233377464432,0.06215285446017101,0.07687181308911761,answer_start,target first,0,other lists,all,Ign . Rep
+24,101.0,44.0,0.05279261425297745,0.0458608146236972,0.05972441388225771,answer_start,target first,0,other lists,all,Ign . Rep
+28,101.0,44.0,0.031058983780285977,0.02401398276012043,0.038103984800451525,answer_start,target first,0,other lists,all,Ign . Rep
+31,101.0,44.0,0.027113291986695705,0.014387437946302706,0.039839146027088705,answer_start,target first,0,other lists,all,Ign . Rep
+0,101.0,44.0,0.008074964303947293,0.0009072818863780727,0.015242646721516514,answer_start,target first,0,other lists,all,Ign . Ref
+4,101.0,44.0,0.019174269038149675,0.011464115865152887,0.026884422211146463,answer_start,target first,0,other lists,all,Ign . Ref
+8,101.0,44.0,0.024617983191757887,0.013348308637231554,0.03588765774628422,answer_start,target first,0,other lists,all,Ign . Ref
+12,101.0,44.0,0.02741377827308015,0.016773897861266193,0.038053658684894104,answer_start,target first,0,other lists,all,Ign . Ref
+16,101.0,44.0,-0.08030593579318218,-0.09562130266836383,-0.06499056891800054,answer_start,target first,0,other lists,all,Ign . Ref
+20,101.0,44.0,-0.06931583031873256,-0.08157595346803734,-0.05705570716942778,answer_start,target first,0,other lists,all,Ign . Ref
+24,101.0,44.0,-0.05454686403575374,-0.06592441647690128,-0.0431693115946062,answer_start,target first,0,other lists,all,Ign . Ref
+28,101.0,44.0,-0.08091710038661463,-0.09492490841934612,-0.06690929235388315,answer_start,target first,0,other lists,all,Ign . Ref
+31,101.0,44.0,-0.07137203148993261,-0.09993761631661296,-0.04280644666325226,answer_start,target first,0,other lists,all,Ign . Ref
+0,101.0,44.0,-0.010416750994237165,-0.019649960549028952,-0.0011835414394453792,answer_start,target first,0,other lists,all,Rep . Ref
+4,101.0,44.0,0.022752492170090396,0.015334910021818027,0.030170074318362765,answer_start,target first,0,other lists,all,Rep . Ref
+8,101.0,44.0,0.069854474749505,0.059308124149641345,0.08040082534936865,answer_start,target first,0,other lists,all,Rep . Ref
+12,101.0,44.0,0.10888965088698284,0.09532925568222067,0.12245004609174501,answer_start,target first,0,other lists,all,Rep . Ref
+16,101.0,44.0,-0.003774676224068214,-0.01878969217376024,0.011240339725623813,answer_start,target first,0,other lists,all,Rep . Ref
+20,101.0,44.0,0.0005387433864157529,-0.012487449256368747,0.013564936029200253,answer_start,target first,0,other lists,all,Rep . Ref
+24,101.0,44.0,0.005298462036133353,-0.006509957021074301,0.017106881093341006,answer_start,target first,0,other lists,all,Rep . Ref
+28,101.0,44.0,0.025668617756034417,0.01167644218622866,0.039660793325840174,answer_start,target first,0,other lists,all,Rep . Ref
+31,101.0,44.0,-0.0020208557206803576,-0.022061364658352088,0.018019653216991373,answer_start,target first,0,other lists,all,Rep . Ref
+0,,,,,,instr_end,gate first,0,overlap,all,Ign . Rep
+4,,,,,,instr_end,gate first,0,overlap,all,Ign . Rep
+8,,,,,,instr_end,gate first,0,overlap,all,Ign . Rep
+12,,,0.4894724765178345,,,instr_end,gate first,0,overlap,all,Ign . Rep
+16,,,0.6814376995420043,,,instr_end,gate first,0,overlap,all,Ign . Rep
+20,,,0.7185156093524093,,,instr_end,gate first,0,overlap,all,Ign . Rep
+24,,,0.6924826543744235,,,instr_end,gate first,0,overlap,all,Ign . Rep
+28,,,0.7012812025182062,,,instr_end,gate first,0,overlap,all,Ign . Rep
+31,,,0.721837490905297,,,instr_end,gate first,0,overlap,all,Ign . Rep
+0,,,,,,instr_end,gate first,0,overlap,all,Ign . Ref
+4,,,,,,instr_end,gate first,0,overlap,all,Ign . Ref
+8,,,,,,instr_end,gate first,0,overlap,all,Ign . Ref
+12,,,0.21773312404374134,,,instr_end,gate first,0,overlap,all,Ign . Ref
+16,,,0.27983601382221224,,,instr_end,gate first,0,overlap,all,Ign . Ref
+20,,,,,,instr_end,gate first,0,overlap,all,Ign . Ref
+24,,,,,,instr_end,gate first,0,overlap,all,Ign . Ref
+28,,,,,,instr_end,gate first,0,overlap,all,Ign . Ref
+31,,,,,,instr_end,gate first,0,overlap,all,Ign . Ref
+0,,,,,,instr_end,gate first,0,overlap,all,Rep . Ref
+4,,,,,,instr_end,gate first,0,overlap,all,Rep . Ref
+8,,,,,,instr_end,gate first,0,overlap,all,Rep . Ref
+12,,,0.5849951138054127,,,instr_end,gate first,0,overlap,all,Rep . Ref
+16,,,0.3449081784304145,,,instr_end,gate first,0,overlap,all,Rep . Ref
+20,,,,,,instr_end,gate first,0,overlap,all,Rep . Ref
+24,,,,,,instr_end,gate first,0,overlap,all,Rep . Ref
+28,,,,,,instr_end,gate first,0,overlap,all,Rep . Ref
+31,,,,,,instr_end,gate first,0,overlap,all,Rep . Ref
+0,,,,,,answer_start,gate first,0,overlap,all,Ign . Rep
+4,,,,,,answer_start,gate first,0,overlap,all,Ign . Rep
+8,,,,,,answer_start,gate first,0,overlap,all,Ign . Rep
+12,,,0.3627168704461465,,,answer_start,gate first,0,overlap,all,Ign . Rep
+16,,,,,,answer_start,gate first,0,overlap,all,Ign . Rep
+20,,,,,,answer_start,gate first,0,overlap,all,Ign . Rep
+24,,,,,,answer_start,gate first,0,overlap,all,Ign . Rep
+28,,,,,,answer_start,gate first,0,overlap,all,Ign . Rep
+31,,,,,,answer_start,gate first,0,overlap,all,Ign . Rep
+0,,,,,,answer_start,gate first,0,overlap,all,Ign . Ref
+4,,,,,,answer_start,gate first,0,overlap,all,Ign . Ref
+8,,,,,,answer_start,gate first,0,overlap,all,Ign . Ref
+12,,,,,,answer_start,gate first,0,overlap,all,Ign . Ref
+16,,,,,,answer_start,gate first,0,overlap,all,Ign . Ref
+20,,,,,,answer_start,gate first,0,overlap,all,Ign . Ref
+24,,,,,,answer_start,gate first,0,overlap,all,Ign . Ref
+28,,,,,,answer_start,gate first,0,overlap,all,Ign . Ref
+31,,,,,,answer_start,gate first,0,overlap,all,Ign . Ref
+0,,,,,,answer_start,gate first,0,overlap,all,Rep . Ref
+4,,,,,,answer_start,gate first,0,overlap,all,Rep . Ref
+8,,,0.7056721272973205,,,answer_start,gate first,0,overlap,all,Rep . Ref
+12,,,,,,answer_start,gate first,0,overlap,all,Rep . Ref
+16,,,,,,answer_start,gate first,0,overlap,all,Rep . Ref
+20,,,,,,answer_start,gate first,0,overlap,all,Rep . Ref
+24,,,,,,answer_start,gate first,0,overlap,all,Rep . Ref
+28,,,,,,answer_start,gate first,0,overlap,all,Rep . Ref
+31,,,,,,answer_start,gate first,0,overlap,all,Rep . Ref
+0,,,,,,answer_start,target first,0,overlap,all,Ign . Rep
+4,,,,,,answer_start,target first,0,overlap,all,Ign . Rep
+8,,,,,,answer_start,target first,0,overlap,all,Ign . Rep
+12,,,0.44795585193660503,,,answer_start,target first,0,overlap,all,Ign . Rep
+16,,,0.527139612052327,,,answer_start,target first,0,overlap,all,Ign . Rep
+20,,,0.39479389086369276,,,answer_start,target first,0,overlap,all,Ign . Rep
+24,,,0.3204277808459531,,,answer_start,target first,0,overlap,all,Ign . Rep
+28,,,0.1761238433841059,,,answer_start,target first,0,overlap,all,Ign . Rep
+31,,,0.11288134237456156,,,answer_start,target first,0,overlap,all,Ign . Rep
+0,,,,,,answer_start,target first,0,overlap,all,Ign . Ref
+4,,,,,,answer_start,target first,0,overlap,all,Ign . Ref
+8,,,0.16265215549023823,,,answer_start,target first,0,overlap,all,Ign . Ref
+12,,,0.10988749643461578,,,answer_start,target first,0,overlap,all,Ign . Ref
+16,,,-0.32704599850638644,,,answer_start,target first,0,overlap,all,Ign . Ref
+20,,,-0.3859834718845753,,,answer_start,target first,0,overlap,all,Ign . Ref
+24,,,-0.3544056089953466,,,answer_start,target first,0,overlap,all,Ign . Ref
+28,,,-0.4264088303516463,,,answer_start,target first,0,overlap,all,Ign . Ref
+31,,,-0.26303286935092435,,,answer_start,target first,0,overlap,all,Ign . Ref
+0,,,,,,answer_start,target first,0,overlap,all,Rep . Ref
+4,,,,,,answer_start,target first,0,overlap,all,Rep . Ref
+8,,,,,,answer_start,target first,0,overlap,all,Rep . Ref
+12,,,0.694582158291473,,,answer_start,target first,0,overlap,all,Rep . Ref
+16,,,-0.021273401422763828,,,answer_start,target first,0,overlap,all,Rep . Ref
+20,,,0.004211519408772861,,,answer_start,target first,0,overlap,all,Rep . Ref
+24,,,0.0442530898358968,,,answer_start,target first,0,overlap,all,Rep . Ref
+28,,,0.19649706084329488,,,answer_start,target first,0,overlap,all,Rep . Ref
+31,,,-0.00993952595941337,,,answer_start,target first,0,overlap,all,Rep . Ref

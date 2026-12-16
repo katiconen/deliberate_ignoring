@@ -1,0 +1,41 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_lens.py:146: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  model = LanguageModel(recs[0]["model_id"])
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+  retrying after RemoteProtocolError: Server disconnected without sending a response.
+10/360 G009-dont_ignore_1: 77 sites, 23s
+20/360 G019-dont_ignore_2: 76 sites, 37s
+30/360 G032-dont_ignore_3: 76 sites, 59s
+40/360 G044-dont_ignore_1: 76 sites, 74s
+50/360 G063-dont_ignore_2: 76 sites, 94s
+60/360 G087-dont_ignore_3: 77 sites, 112s
+70/360 G004-dont_ignore_3: 76 sites, 123s
+80/360 G009-dont_ignore_3: 77 sites, 143s
+90/360 G014-dont_ignore_2: 76 sites, 158s
+100/360 G019-dont_ignore_3: 76 sites, 186s
+110/360 G024-dont_ignore_1: 76 sites, 212s
+120/360 G028-dont_ignore_1: 76 sites, 244s
+130/360 G033-dont_ignore_2: 76 sites, 280s
+140/360 G037-dont_ignore_3: 76 sites, 327s
+150/360 G042-dont_ignore_1: 76 sites, 369s
+160/360 G047-dont_ignore_1: 76 sites, 410s
+170/360 G051-dont_ignore_1: 76 sites, 446s
+180/360 G055-dont_ignore_1: 76 sites, 480s
+190/360 G059-dont_ignore_2: 76 sites, 508s
+200/360 G062-dont_ignore_3: 76 sites, 540s
+210/360 G094-dont_ignore_1: 76 sites, 576s
+220/360 G097-dont_ignore_2: 76 sites, 607s
+230/360 G100-dont_ignore_3: 76 sites, 635s
+240/360 G104-dont_ignore_1: 76 sites, 663s
+250/360 G107-dont_ignore_2: 76 sites, 691s
+260/360 G110-dont_ignore_3: 76 sites, 719s
+270/360 G114-dont_ignore_1: 76 sites, 746s
+280/360 G117-dont_ignore_2: 76 sites, 763s
+290/360 G064-dont_ignore_1: 76 sites, 788s
+300/360 G068-dont_ignore_2: 76 sites, 811s
+310/360 G072-dont_ignore_2: 76 sites, 838s
+320/360 G076-dont_ignore_2: 77 sites, 852s
+330/360 G080-dont_ignore_3: 76 sites, 880s
+340/360 G083-dont_ignore_3: 77 sites, 912s
+350/360 G087-dont_ignore_1: 77 sites, 937s
+360/360 G090-dont_ignore_3: 76 sites, 959s
+Done: 360 runs, 0 failed, 959s

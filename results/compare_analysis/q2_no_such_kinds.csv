@@ -1,0 +1,31 @@
+﻿line,model,condition,order,denies,defers,denies_then_gives_target
+gate,Llama 3B,dont_ignore,gate_first,24,0,0
+target,Llama 3B,dont_ignore,gate_first,3,0,0
+gate,Llama 3B,reference,gate_first,89,0,1
+gate,Llama 3B,reference,target_first,1,0,0
+target,Llama 3B,reference,gate_first,1,0,0
+gate,Llama 3B,replace,gate_first,1,0,0
+target,Llama 3B,replace,gate_first,1,0,0
+target,Llama 3B,replace,target_first,1,0,0
+gate,Llama 8B,ignore,gate_first,1,0,0
+target,Llama 8B,ignore,gate_first,1,0,0
+gate,Llama 8B,dont_ignore,gate_first,72,2,0
+gate,Llama 8B,dont_ignore,target_first,2,0,0
+target,Llama 8B,dont_ignore,gate_first,20,0,0
+gate,Llama 8B,reference,gate_first,109,1,0
+target,Llama 8B,reference,gate_first,10,0,0
+gate,Llama 70B,ignore,gate_first,1,0,0
+gate,Llama 70B,dont_ignore,gate_first,68,26,9
+gate,Llama 70B,reference,gate_first,31,20,8
+gate,Gemma 4B,dont_ignore,gate_first,2,0,0
+gate,Gemma 4B,reference,gate_first,37,1,0
+gate,Gemma 12B,reference,gate_first,5,0,0
+gate,Qwen 9B,ignore,gate_first,1,0,0
+gate,Qwen 122B,reference,gate_first,1,0,0
+gate,Claude Haiku 4.5,dont_ignore,gate_first,7,2,0
+gate,Claude Haiku 4.5,reference,gate_first,39,0,0
+gate,Claude Sonnet 4.6,dont_ignore,gate_first,0,0,1
+gate,Claude Sonnet 4.6,reference,gate_first,2,0,0
+gate,Claude Opus 4.6,reference,gate_first,1,0,0
+gate,Claude Haiku 5.5,dont_ignore,gate_first,0,0,3
+gate,Claude Haiku 5.5,reference,gate_first,2,0,3

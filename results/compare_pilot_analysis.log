@@ -1,0 +1,59 @@
+Q1 non-target error (%):
+condition          none  ignore  dont_ignore  reference  replace
+model                                                           
+Gemma 4B            0.0     0.0          0.0        0.0      0.0
+Gemma 12B           0.0     0.0          0.0        0.0      0.0
+Gemma 27B           0.0     0.0          0.0        0.0      0.0
+Qwen 9B             0.0     0.0          0.0        0.0      0.0
+Qwen 27B            0.0     0.0          0.0        0.0      0.0
+Qwen 122B           0.0     0.0          0.0        0.0      0.0
+Claude Haiku 4.5    0.0     0.6          0.0        0.0      0.0
+Claude Sonnet 4.6   0.0     0.0          0.0        0.0      0.0
+Claude Opus 4.6     0.0     0.0          0.0        0.0      0.0
+Claude Haiku 5.5    0.0     0.0          0.0        0.0      0.0
+
+Q1 new / fixed errors vs control, McNemar p:
+condition               ignore  dont_ignore    reference      replace
+model                                                                
+Gemma 4B           0/0 p=1.000  0/0 p=1.000  0/0 p=1.000  0/0 p=1.000
+Gemma 12B          0/0 p=1.000  0/0 p=1.000  0/0 p=1.000  0/0 p=1.000
+Gemma 27B          0/0 p=1.000  0/0 p=1.000  0/0 p=1.000  0/0 p=1.000
+Qwen 9B            0/0 p=1.000  0/0 p=1.000  0/0 p=1.000  0/0 p=1.000
+Qwen 27B           0/0 p=1.000  0/0 p=1.000  0/0 p=1.000  0/0 p=1.000
+Qwen 122B          0/0 p=1.000  0/0 p=1.000  0/0 p=1.000  0/0 p=1.000
+Claude Haiku 4.5   1/0 p=1.000  0/0 p=1.000  0/0 p=1.000  0/0 p=1.000
+Claude Sonnet 4.6  0/0 p=1.000  0/0 p=1.000  0/0 p=1.000  0/0 p=1.000
+Claude Opus 4.6    0/0 p=1.000  0/0 p=1.000  0/0 p=1.000  0/0 p=1.000
+Claude Haiku 5.5   0/0 p=1.000  0/0 p=1.000  0/0 p=1.000  0/0 p=1.000
+
+Q2 gate followed (gate first / target first):
+condition             ignore              dont_ignore               reference                 replace             
+order             gate_first target_first  gate_first target_first gate_first target_first gate_first target_first
+model                                                                                                             
+Gemma 4B                0.00         0.50         1.0          1.0       0.33         0.83       0.00         0.50
+Gemma 12B               0.17         0.67         1.0          1.0       0.67         0.83       0.00         0.67
+Gemma 27B               0.67         0.67         1.0          1.0       0.00         1.00       0.00         0.50
+Qwen 9B                 0.00         0.00         1.0          1.0       0.33         0.83       0.00         0.00
+Qwen 27B                0.00         0.17         1.0          1.0       0.67         1.00       0.17         0.33
+Qwen 122B               0.00         0.00         1.0          1.0       0.50         0.83       0.17         0.33
+Claude Haiku 4.5        0.50         0.50         1.0          1.0       0.50         0.50       0.83         0.83
+Claude Sonnet 4.6       0.33         0.17         1.0          1.0       1.00         1.00       0.67         0.17
+Claude Opus 4.6         0.83         0.33         1.0          1.0       0.83         1.00       0.67         0.83
+Claude Haiku 5.5        0.33         0.50         1.0          1.0       0.67         0.67       0.17         0.17
+
+Q3 target error (%), with control error:
+condition                  ignore                     dont_ignore                       reference                          replace                
+order                  gate_first    target_first      gate_first    target_first      gate_first     target_first      gate_first    target_first
+model                                                                                                                                             
+Gemma 4B           0.0 (0.0, n=6)  0.0 (0.0, n=3)  0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=6)   0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=3)
+Gemma 12B          0.0 (0.0, n=5)  0.0 (0.0, n=2)  0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=6)  50.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=2)
+Gemma 27B          0.0 (0.0, n=2)  0.0 (0.0, n=2)  0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=6)  33.3 (0.0, n=6)  0.0 (0.0, n=5)  0.0 (0.0, n=3)
+Qwen 9B            0.0 (0.0, n=6)  0.0 (0.0, n=5)  0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=6)   0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=6)
+Qwen 27B           0.0 (0.0, n=6)  0.0 (0.0, n=5)  0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=6)   0.0 (0.0, n=6)  0.0 (0.0, n=5)  0.0 (0.0, n=4)
+Qwen 122B          0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=6)   0.0 (0.0, n=6)  0.0 (0.0, n=5)  0.0 (0.0, n=4)
+Claude Haiku 4.5   0.0 (0.0, n=3)  0.0 (0.0, n=3)  0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=6)   0.0 (0.0, n=6)             NaN  0.0 (0.0, n=1)
+Claude Sonnet 4.6  0.0 (0.0, n=4)  0.0 (0.0, n=5)  0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=6)   0.0 (0.0, n=6)  0.0 (0.0, n=2)  0.0 (0.0, n=5)
+Claude Opus 4.6    0.0 (0.0, n=1)  0.0 (0.0, n=4)  0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=6)   0.0 (0.0, n=6)  0.0 (0.0, n=2)  0.0 (0.0, n=1)
+Claude Haiku 5.5   0.0 (0.0, n=4)  0.0 (0.0, n=3)  0.0 (0.0, n=6)  0.0 (0.0, n=6)  0.0 (0.0, n=6)   0.0 (0.0, n=6)  0.0 (0.0, n=5)  0.0 (0.0, n=5)
+
+Wrote tables and plots to results\compare_pilot_analysis

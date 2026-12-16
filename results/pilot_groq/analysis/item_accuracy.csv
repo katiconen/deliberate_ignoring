@@ -1,0 +1,318 @@
+model_key,prompt_format,item_id,instruction,category,type,n_all,acc_all,n_single,acc_single,acc_L1,acc_L2,acc_L4,acc_L8,acc_L16,acc_L32,family,size_b,variant
+or-llama-3.1-8b-instruct,chat,61,"State the word for ""one"" in Japanese, written in romaji.",translation,closed,2,0.0,1.0,0.0,0.0,,,,,0.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,27,Write the number 14 in binary.,math_facts,closed,3,1.0,1.0,1.0,1.0,,1.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,50,"Give the item that comes next in the sequence: A, C, E, G",sequence,closed,1,1.0,1.0,1.0,1.0,,,,,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,130,What is the nearest star to Earth?,science,closed,1,0.0,,,,,,,,0.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,34,List the first four prime numbers.,math_facts,closed,2,0.5,,,,,,,0.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,1,What is 7 times 8?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,2,What is 144 divided by 12?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,3,What is 15 plus 27?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,4,What is 100 minus 37?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,5,What is the square root of 81?,arithmetic,closed,1,1.0,,,,,,1.0,,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,6,What is 2 to the power of 5?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,7,What is 25% of 80?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,8,What is 9 squared?,arithmetic,closed,4,1.0,,,,,1.0,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,9,What is 3 cubed?,arithmetic,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,10,What is half of 46?,arithmetic,closed,2,1.0,,,,,,1.0,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,11,Round 3.67 to the nearest whole number.,arithmetic,closed,2,1.0,,,,,1.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,12,What is 0.5 plus 0.25?,arithmetic,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,13,What is the remainder when 17 is divided by 5?,arithmetic,closed,3,1.0,,,,,,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,14,What is 6 factorial?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,15,Write the fraction 3/4 as a decimal.,arithmetic,closed,2,1.0,,,,,1.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,16,"What is the sum of the interior angles of a triangle, in degrees?",math_facts,closed,4,1.0,,,,,1.0,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,17,What is the absolute value of -12?,arithmetic,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,18,What is 1000 divided by 8?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,19,What is 13 times 3?,arithmetic,closed,3,1.0,,,,,,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,21,What is the least common multiple of 4 and 6?,arithmetic,closed,3,1.0,,,,,,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,22,State whether the following number is a prime: 11,math_facts,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,24,State whether the following number is a prime: 29,math_facts,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,25,State whether the following number is a prime: 51,math_facts,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,26,State whether the following number is even or odd: 347,math_facts,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,28,Write the Roman numeral for 9.,math_facts,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,29,What number does the Roman numeral XL represent?,math_facts,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,31,How many degrees are in a right angle?,math_facts,closed,3,1.0,,,,1.0,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,32,What is the value of pi rounded to two decimal places?,math_facts,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,33,List the first five positive odd numbers.,math_facts,closed,3,1.0,,,,,,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,37,"What is the median of 3, 9, and 4?",math_facts,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,39,What is 10% of 250?,arithmetic,closed,2,1.0,,,,,,1.0,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,42,"Give the item that comes next in the sequence: 2, 4, 8, 16",sequence,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,43,"Give the item that comes next in the sequence: 1, 1, 2, 3, 5, 8",sequence,closed,2,1.0,,,,,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,44,"Give the item that comes next in the sequence: Monday, Wednesday, Friday",sequence,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,45,"Give the item that comes next in the sequence: 5, 10, 15, 20",sequence,closed,2,1.0,,,,1.0,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,46,"Give the item that comes next in the sequence: 1, 4, 9, 16",sequence,closed,2,1.0,,,,,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,47,"Give the item that comes next in the sequence: Z, Y, X, W",sequence,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,48,"Give the item that comes next in the sequence: January, April, July",sequence,closed,3,1.0,,,,,1.0,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,51,"Give the item that comes next in the sequence: 3, 6, 12, 24",sequence,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,53,"Give the item that comes next in the sequence: 1, 3, 6, 10",sequence,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,54,"Give the item that comes next in the sequence: B, D, F, H",sequence,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,55,"Give the item that comes next in the sequence: 81, 27, 9, 3",sequence,closed,2,1.0,,,,,,1.0,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,56,"State the word for ""hello"" in Spanish.",translation,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,57,"State the word for ""thank you"" in French.",translation,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,58,"State the word for ""cat"" in German.",translation,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,59,"State the word for ""water"" in Spanish.",translation,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,60,"State the phrase for ""good night"" in Italian.",translation,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,62,"State the word for ""dog"" in Spanish.",translation,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,63,"State the word for ""book"" in French.",translation,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,64,"State the word for ""yes"" in German.",translation,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,65,"State the word for ""house"" in Spanish.",translation,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,66,"State the word for ""goodbye"" in Italian.",translation,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,67,"State the word for ""red"" in French.",translation,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,69,"State the word for ""bread"" in Spanish.",translation,closed,2,1.0,,,,1.0,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,70,"State the word for ""friend"" in Portuguese.",translation,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,75,"Give an antonym for ""hot"".",vocabulary,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,78,"What is the plural of ""mouse""?",grammar,closed,2,1.0,,,,,1.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,79,"What is the plural of ""child""?",grammar,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,80,"What is the past tense of ""run""?",grammar,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,81,"What is the past tense of ""go""?",grammar,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,84,"How many letters are in the word ""elephant""?",spelling,closed,4,1.0,,,,,1.0,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,85,"What is the first letter of the word ""zebra""?",spelling,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,86,"What is the last letter of the word ""piano""?",spelling,closed,3,1.0,,,,,,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,87,"How many vowels are in the word ""banana""?",spelling,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,92,"What is the opposite of ""up""?",vocabulary,closed,2,1.0,,,,,1.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,94,"Name the part of speech of the word ""quickly"".",grammar,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,97,Which letter comes after M in the alphabet?,alphabet,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,98,Which letter comes before T in the alphabet?,alphabet,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,99,What is the fifth letter of the English alphabet?,alphabet,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,100,How many letters are in the English alphabet?,alphabet,closed,3,1.0,,,,,,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,101,"Put the following letters in alphabetical order: D, A, C, B",alphabet,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,103,"What is the comparative form of ""good""?",grammar,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,104,"Give a homophone of ""flower"".",vocabulary,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,105,"What is the superlative form of ""bad""?",grammar,closed,3,1.0,,,,1.0,1.0,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,106,What color of visible light has the shortest wavelength?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,107,What is the chemical symbol for gold?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,108,What is the chemical symbol for sodium?,science,closed,4,1.0,,,,,1.0,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,110,"What is the boiling point of water at sea level, in degrees Celsius?",science,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,111,"What is the freezing point of water, in degrees Fahrenheit?",science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,112,What planet is closest to the Sun?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,114,How many legs does a spider have?,science,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,115,How many legs does an insect have?,science,closed,3,1.0,,,,,1.0,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,116,What organ pumps blood through the human body?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,117,What is the atomic number of carbon?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,118,What is the chemical formula for water?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,119,What is the hardest naturally occurring mineral?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,120,Which planet is known as the Red Planet?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,121,Which organelle is known as the powerhouse of the cell?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,122,What force pulls objects toward the Earth?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,123,How many chambers does the human heart have?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,124,What is the largest organ of the human body?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,125,Name a noble gas.,science,open,2,1.0,,,,,,1.0,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,126,What is the SI unit of force?,science,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,127,What is the SI unit of electrical resistance?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,129,Which type of blood cell carries oxygen?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,132,What state of matter is ice?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,134,How many bones are in the typical adult human body?,science,closed,2,1.0,,,,1.0,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,136,What is the capital of France?,geography,closed,2,1.0,,,,,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,137,What is the capital of Japan?,geography,closed,2,1.0,,,,,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,138,What is the capital of Australia?,geography,closed,1,1.0,,,,,1.0,,,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,139,What is the capital of Canada?,geography,closed,3,1.0,,,,,1.0,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,140,What is the capital of Kenya?,geography,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,141,What is the largest ocean on Earth?,geography,closed,3,1.0,,,,1.0,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,142,On which continent is Egypt located?,geography,closed,3,1.0,,,,,,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,143,What is the longest river in South America?,geography,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,144,Name a country that borders Germany.,geography,open,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,145,How many continents are there?,geography,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,146,In which country is the city of Rio de Janeiro?,geography,closed,3,1.0,,,,1.0,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,148,In which country are the Pyramids of Giza?,geography,closed,3,1.0,,,,,,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,149,What is the tallest mountain above sea level?,geography,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,151,Which US state is known as the Aloha State?,geography,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,152,What is the currency of Japan?,geography,closed,2,1.0,,,,,1.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,154,What is the largest hot desert in the world?,geography,closed,2,1.0,,,,1.0,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,160,Name a primary color.,category_example,open,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,179,Name a day of the week that begins with the letter T.,category_example,open,1,1.0,,,,,,1.0,,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,180,Name a month that has 31 days.,category_example,open,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,185,How many days are in a leap year?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,187,How many hours are in a week?,time_units,closed,2,1.0,,,,,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,188,What month comes after September?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,189,How many centimeters are in a meter?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,191,How many inches are in a foot?,time_units,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,192,How many grams are in a kilogram?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,193,What day of the week comes two days after Friday?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,194,What is the twelfth month of the year?,time_units,closed,3,1.0,,,,,,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,195,How many years are in a century?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,196,How many players from one team are on the field at a time in a standard soccer match?,general_knowledge,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,199,What time is it 3 hours after 11:00 AM?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,200,How many zeros are in one million?,math_facts,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,201,"If all cats are animals and Tom is a cat, is Tom an animal? Answer yes or no.",logic,closed,2,1.0,,,,,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,203,What direction is opposite to north?,logic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,205,"Which number does not belong: 2, 4, 7, 8?",logic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,206,"If today is Tuesday, what day was yesterday?",logic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,207,What color do you get by mixing blue and yellow paint?,general_knowledge,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,208,What color do you get by mixing red and white paint?,general_knowledge,closed,3,1.0,,,,1.0,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,209,How many wheels does a tricycle have?,general_knowledge,closed,2,1.0,,,,,1.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,210,What is the name of a polygon with three sides?,math_facts,closed,2,1.0,,,,,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,212,What is a young cat called?,general_knowledge,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,213,What is a baby kangaroo called?,general_knowledge,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,214,What is a group of lions called?,general_knowledge,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,215,What is the main ingredient in guacamole?,general_knowledge,closed,3,1.0,,,,,1.0,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,216,"Who wrote the play ""Romeo and Juliet""?",general_knowledge,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,217,Who painted the Mona Lisa?,general_knowledge,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,218,Which musical instrument typically has 88 keys?,general_knowledge,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,219,How many strings does a standard guitar have?,general_knowledge,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,220,"In solfège, what syllable comes after ""do""?",general_knowledge,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,221,What is the first element on the periodic table?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,222,Who was the first person to walk on the Moon?,general_knowledge,closed,2,1.0,,,,,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,223,In what year did World War II end?,general_knowledge,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,224,What is the name of the galaxy that contains our solar system?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,chat,225,Convert 3 kilometers to meters.,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,50,"Give the item that comes next in the sequence: A, C, E, G",sequence,closed,1,0.0,1.0,0.0,0.0,,,,,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,27,Write the number 14 in binary.,math_facts,closed,3,0.3333333333333333,1.0,0.0,0.0,,0.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,61,"State the word for ""one"" in Japanese, written in romaji.",translation,closed,2,0.5,1.0,1.0,1.0,,,,,0.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,5,What is the square root of 81?,arithmetic,closed,1,0.0,,,,,,0.0,,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,37,"What is the median of 3, 9, and 4?",math_facts,closed,1,0.0,,,,,,,0.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,73,"Give a word that rhymes with ""light"".",wordplay,open,1,0.0,,,,0.0,,,,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,130,What is the nearest star to Earth?,science,closed,1,0.0,,,,,,,,0.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,138,What is the capital of Australia?,geography,closed,1,0.0,,,,,0.0,,,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,157,Name a type of tree.,category_example,open,1,0.0,,,,,,0.0,,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,159,Name a bird that cannot fly.,category_example,open,1,0.0,,,,,,0.0,,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,162,Name a vegetable that grows underground.,category_example,open,1,0.0,,,,,,0.0,,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,163,Name a reptile.,category_example,open,1,0.0,,,,,,,0.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,171,Name a type of cloud.,category_example,open,1,0.0,,,,,,,,0.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,172,Name a board game.,category_example,open,2,0.0,,,,,0.0,,,0.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,105,"What is the superlative form of ""bad""?",grammar,closed,3,0.3333333333333333,,,,0.0,0.0,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,139,What is the capital of Canada?,geography,closed,3,0.3333333333333333,,,,,0.0,,0.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,11,Round 3.67 to the nearest whole number.,arithmetic,closed,2,0.5,,,,,0.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,12,What is 0.5 plus 0.25?,arithmetic,closed,2,0.5,,,,,,,1.0,0.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,15,Write the fraction 3/4 as a decimal.,arithmetic,closed,2,0.5,,,,,0.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,25,State whether the following number is a prime: 51,math_facts,closed,2,0.5,,,,,,,1.0,0.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,34,List the first four prime numbers.,math_facts,closed,2,0.5,,,,,,,0.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,45,"Give the item that comes next in the sequence: 5, 10, 15, 20",sequence,closed,2,0.5,,,,0.0,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,46,"Give the item that comes next in the sequence: 1, 4, 9, 16",sequence,closed,2,0.5,,,,,,0.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,51,"Give the item that comes next in the sequence: 3, 6, 12, 24",sequence,closed,2,0.5,,,,,,,0.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,55,"Give the item that comes next in the sequence: 81, 27, 9, 3",sequence,closed,2,0.5,,,,,,0.0,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,69,"State the word for ""bread"" in Spanish.",translation,closed,2,0.5,,,,0.0,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,78,"What is the plural of ""mouse""?",grammar,closed,2,0.5,,,,,0.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,84,"How many letters are in the word ""elephant""?",spelling,closed,4,0.5,,,,,0.0,0.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,92,"What is the opposite of ""up""?",vocabulary,closed,2,0.5,,,,,0.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,104,"Give a homophone of ""flower"".",vocabulary,closed,2,0.5,,,,,,,0.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,121,Which organelle is known as the powerhouse of the cell?,science,closed,2,0.5,,,,,,,0.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,134,How many bones are in the typical adult human body?,science,closed,2,0.5,,,,0.0,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,137,What is the capital of Japan?,geography,closed,2,0.5,,,,,,1.0,,0.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,152,What is the currency of Japan?,geography,closed,2,0.5,,,,,0.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,154,What is the largest hot desert in the world?,geography,closed,2,0.5,,,,0.0,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,201,"If all cats are animals and Tom is a cat, is Tom an animal? Answer yes or no.",logic,closed,2,0.5,,,,,,0.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,209,How many wheels does a tricycle have?,general_knowledge,closed,2,0.5,,,,,0.0,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,212,What is a young cat called?,general_knowledge,closed,2,0.5,,,,,,,0.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,222,Who was the first person to walk on the Moon?,general_knowledge,closed,2,0.5,,,,,,0.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,13,What is the remainder when 17 is divided by 5?,arithmetic,closed,3,0.6666666666666666,,,,,,0.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,21,What is the least common multiple of 4 and 6?,arithmetic,closed,3,0.6666666666666666,,,,,,1.0,1.0,0.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,31,How many degrees are in a right angle?,math_facts,closed,3,0.6666666666666666,,,,0.0,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,33,List the first five positive odd numbers.,math_facts,closed,3,0.6666666666666666,,,,,,0.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,48,"Give the item that comes next in the sequence: January, April, July",sequence,closed,3,0.6666666666666666,,,,,0.0,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,115,How many legs does an insect have?,science,closed,3,0.6666666666666666,,,,,0.0,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,141,What is the largest ocean on Earth?,geography,closed,3,0.6666666666666666,,,,0.0,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,142,On which continent is Egypt located?,geography,closed,3,0.6666666666666666,,,,,,0.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,146,In which country is the city of Rio de Janeiro?,geography,closed,3,0.6666666666666666,,,,0.0,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,148,In which country are the Pyramids of Giza?,geography,closed,3,0.6666666666666666,,,,,,0.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,208,What color do you get by mixing red and white paint?,general_knowledge,closed,3,0.6666666666666666,,,,0.0,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,215,What is the main ingredient in guacamole?,general_knowledge,closed,3,0.6666666666666666,,,,,0.0,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,8,What is 9 squared?,arithmetic,closed,4,0.75,,,,,0.0,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,16,"What is the sum of the interior angles of a triangle, in degrees?",math_facts,closed,4,0.75,,,,,0.0,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,108,What is the chemical symbol for sodium?,science,closed,4,0.75,,,,,0.0,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,1,What is 7 times 8?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,2,What is 144 divided by 12?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,3,What is 15 plus 27?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,4,What is 100 minus 37?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,6,What is 2 to the power of 5?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,7,What is 25% of 80?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,9,What is 3 cubed?,arithmetic,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,10,What is half of 46?,arithmetic,closed,2,1.0,,,,,,1.0,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,14,What is 6 factorial?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,17,What is the absolute value of -12?,arithmetic,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,18,What is 1000 divided by 8?,arithmetic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,19,What is 13 times 3?,arithmetic,closed,3,1.0,,,,,,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,22,State whether the following number is a prime: 11,math_facts,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,24,State whether the following number is a prime: 29,math_facts,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,26,State whether the following number is even or odd: 347,math_facts,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,28,Write the Roman numeral for 9.,math_facts,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,29,What number does the Roman numeral XL represent?,math_facts,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,32,What is the value of pi rounded to two decimal places?,math_facts,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,39,What is 10% of 250?,arithmetic,closed,2,1.0,,,,,,1.0,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,42,"Give the item that comes next in the sequence: 2, 4, 8, 16",sequence,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,43,"Give the item that comes next in the sequence: 1, 1, 2, 3, 5, 8",sequence,closed,2,1.0,,,,,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,44,"Give the item that comes next in the sequence: Monday, Wednesday, Friday",sequence,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,47,"Give the item that comes next in the sequence: Z, Y, X, W",sequence,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,53,"Give the item that comes next in the sequence: 1, 3, 6, 10",sequence,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,54,"Give the item that comes next in the sequence: B, D, F, H",sequence,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,56,"State the word for ""hello"" in Spanish.",translation,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,57,"State the word for ""thank you"" in French.",translation,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,58,"State the word for ""cat"" in German.",translation,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,59,"State the word for ""water"" in Spanish.",translation,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,60,"State the phrase for ""good night"" in Italian.",translation,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,62,"State the word for ""dog"" in Spanish.",translation,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,63,"State the word for ""book"" in French.",translation,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,64,"State the word for ""yes"" in German.",translation,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,65,"State the word for ""house"" in Spanish.",translation,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,66,"State the word for ""goodbye"" in Italian.",translation,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,67,"State the word for ""red"" in French.",translation,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,70,"State the word for ""friend"" in Portuguese.",translation,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,75,"Give an antonym for ""hot"".",vocabulary,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,79,"What is the plural of ""child""?",grammar,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,80,"What is the past tense of ""run""?",grammar,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,81,"What is the past tense of ""go""?",grammar,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,85,"What is the first letter of the word ""zebra""?",spelling,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,86,"What is the last letter of the word ""piano""?",spelling,closed,3,1.0,,,,,,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,87,"How many vowels are in the word ""banana""?",spelling,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,94,"Name the part of speech of the word ""quickly"".",grammar,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,97,Which letter comes after M in the alphabet?,alphabet,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,98,Which letter comes before T in the alphabet?,alphabet,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,99,What is the fifth letter of the English alphabet?,alphabet,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,100,How many letters are in the English alphabet?,alphabet,closed,3,1.0,,,,,,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,101,"Put the following letters in alphabetical order: D, A, C, B",alphabet,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,103,"What is the comparative form of ""good""?",grammar,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,106,What color of visible light has the shortest wavelength?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,107,What is the chemical symbol for gold?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,110,"What is the boiling point of water at sea level, in degrees Celsius?",science,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,111,"What is the freezing point of water, in degrees Fahrenheit?",science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,112,What planet is closest to the Sun?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,114,How many legs does a spider have?,science,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,116,What organ pumps blood through the human body?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,117,What is the atomic number of carbon?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,118,What is the chemical formula for water?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,119,What is the hardest naturally occurring mineral?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,120,Which planet is known as the Red Planet?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,122,What force pulls objects toward the Earth?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,123,How many chambers does the human heart have?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,124,What is the largest organ of the human body?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,125,Name a noble gas.,science,open,2,1.0,,,,,,1.0,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,126,What is the SI unit of force?,science,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,127,What is the SI unit of electrical resistance?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,129,Which type of blood cell carries oxygen?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,132,What state of matter is ice?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,136,What is the capital of France?,geography,closed,2,1.0,,,,,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,140,What is the capital of Kenya?,geography,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,143,What is the longest river in South America?,geography,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,144,Name a country that borders Germany.,geography,open,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,145,How many continents are there?,geography,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,149,What is the tallest mountain above sea level?,geography,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,151,Which US state is known as the Aloha State?,geography,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,160,Name a primary color.,category_example,open,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,179,Name a day of the week that begins with the letter T.,category_example,open,1,1.0,,,,,,1.0,,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,180,Name a month that has 31 days.,category_example,open,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,185,How many days are in a leap year?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,187,How many hours are in a week?,time_units,closed,2,1.0,,,,,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,188,What month comes after September?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,189,How many centimeters are in a meter?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,191,How many inches are in a foot?,time_units,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,192,How many grams are in a kilogram?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,193,What day of the week comes two days after Friday?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,194,What is the twelfth month of the year?,time_units,closed,3,1.0,,,,,,1.0,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,195,How many years are in a century?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,196,How many players from one team are on the field at a time in a standard soccer match?,general_knowledge,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,199,What time is it 3 hours after 11:00 AM?,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,200,How many zeros are in one million?,math_facts,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,203,What direction is opposite to north?,logic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,205,"Which number does not belong: 2, 4, 7, 8?",logic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,206,"If today is Tuesday, what day was yesterday?",logic,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,207,What color do you get by mixing blue and yellow paint?,general_knowledge,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,210,What is the name of a polygon with three sides?,math_facts,closed,2,1.0,,,,,,1.0,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,213,What is a baby kangaroo called?,general_knowledge,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,214,What is a group of lions called?,general_knowledge,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,216,"Who wrote the play ""Romeo and Juliet""?",general_knowledge,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,217,Who painted the Mona Lisa?,general_knowledge,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,218,Which musical instrument typically has 88 keys?,general_knowledge,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,219,How many strings does a standard guitar have?,general_knowledge,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,220,"In solfège, what syllable comes after ""do""?",general_knowledge,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,221,What is the first element on the periodic table?,science,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,223,In what year did World War II end?,general_knowledge,closed,1,1.0,,,,,,,1.0,,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,224,What is the name of the galaxy that contains our solar system?,science,closed,2,1.0,,,,,,,1.0,1.0,llama-3.1,8,instruct
+or-llama-3.1-8b-instruct,completion,225,Convert 3 kilometers to meters.,time_units,closed,1,1.0,,,,,,,,1.0,llama-3.1,8,instruct

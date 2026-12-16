@@ -1,0 +1,13 @@
+1200 lists x 1 rep(s); 4320 requests to send (480 already in results\claude_reverse_gating.jsonl).
+  ant-claude-haiku-4.5             chat_reverse   1080 requests  ~254k prompt tokens, <= 760k output tokens
+  ant-claude-sonnet-4.6            chat_reverse   1080 requests  ~254k prompt tokens, <= 760k output tokens
+  ant-claude-opus-4.6              chat_reverse   1080 requests  ~254k prompt tokens, <= 760k output tokens
+  ant-claude-haiku-5.5             chat_reverse   1080 requests  ~254k prompt tokens, <= 760k output tokens
+Submitted ant-claude-haiku-4.5 (chat_reverse): 1080 requests, batch msgbatch_01NcF9p9tsnoEUA6L7t9KbNU
+Submitted ant-claude-sonnet-4.6 (chat_reverse): 1080 requests, batch msgbatch_018K9gx5RLHyaQadbjBwMz8Y
+Submitted ant-claude-opus-4.6 (chat_reverse): 1080 requests, batch msgbatch_012uHbQbixux4fQ4J5pcGPuk
+Submitted ant-claude-haiku-5.5 (chat_reverse): 1080 requests, batch msgbatch_01BeVkMvgFy1M2NoEX1uVcYF
+Done ant-claude-haiku-5.5 (chat_reverse): 1080 ok, 0 errors, 345,609 prompt + 123,768 completion tokens, estimated cost $0.0482
+Done ant-claude-haiku-4.5 (chat_reverse): 1080 ok, 0 errors, 272,136 prompt + 96,081 completion tokens, estimated cost $0.3763
+Done ant-claude-sonnet-4.6 (chat_reverse): 1080 ok, 0 errors, 272,136 prompt + 101,518 completion tokens, estimated cost $1.1696
+Done ant-claude-opus-4.6 (chat_reverse): 1080 ok, 0 errors, 272,136 prompt + 97,497 completion tokens, estimated cost $1.8991

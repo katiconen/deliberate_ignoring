@@ -1,0 +1,85 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_lens_reply.py:112: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  model = LanguageModel(model_id)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+235 pairs; without a clean prefix: {'dont': 8, 'ignore': 8}; 904 requests
+20/904 ('100_3', 'ignore', 'dont_ignore'), 98s
+40/904 ('103_1', 'ignore', 'dont_ignore'), 188s
+60/904 ('106_2', 'ignore', 'dont_ignore'), 250s
+80/904 ('108_3', 'ignore', 'dont_ignore'), 317s
+100/904 ('110_2', 'ignore', 'dont_ignore'), 366s
+120/904 ('113_1', 'ignore', 'dont_ignore'), 425s
+140/904 ('115_3', 'ignore', 'dont_ignore'), 499s
+160/904 ('117_2', 'ignore', 'dont_ignore'), 560s
+180/904 ('12_1', 'ignore', 'dont_ignore'), 632s
+200/904 ('15_1', 'ignore', 'dont_ignore'), 709s
+220/904 ('17_3', 'ignore', 'dont_ignore'), 750s
+240/904 ('19_2', 'ignore', 'dont_ignore'), 813s
+260/904 ('20_1', 'ignore', 'dont_ignore'), 895s
+280/904 ('22_3', 'ignore', 'dont_ignore'), 973s
+300/904 ('25_2', 'dont', 'dont_ignore'), 1049s
+320/904 ('29_1', 'dont', 'ignore'), 1110s
+340/904 ('31_3', 'dont', 'dont_ignore'), 1159s
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/sandbox/execute.py", line 87, in _run
+    saved = execute_traced_block(tracer, resolve_dtype(dtype))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/nnsight/intervention/interleaver.py", line 454, in switch
+    return self.worker.switch(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/s
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/sandbox/execute.py", line 87, in _run
+    saved = execute_traced_block(tracer, resolve_dtype(dtype))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/nnsight/intervention/interleaver.py", line 454, in switch
+    return self.worker.switch(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/s
+360/904 ('34_3', 'ignore', 'dont_ignore'), 1207s
+380/904 ('38_1', 'dont', 'dont_ignore'), 1257s
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/sandbox/execute.py", line 87, in _run
+    saved = execute_traced_block(tracer, resolve_dtype(dtype))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/nnsight/intervention/interleaver.py", line 454, in switch
+    return self.worker.switch(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/s
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/sandbox/execute.py", line 87, in _run
+    saved = execute_traced_block(tracer, resolve_dtype(dtype))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/
+400/904 ('39_3', 'dont', 'dont_ignore'), 1317s
+420/904 ('40_2', 'dont', 'dont_ignore'), 1371s
+440/904 ('43_1', 'dont', 'dont_ignore'), 1427s
+460/904 ('44_3', 'dont', 'dont_ignore'), 1491s
+480/904 ('48_2', 'dont', 'dont_ignore'), 1543s
+500/904 ('4_1', 'dont', 'dont_ignore'), 1623s
+520/904 ('50_3', 'dont', 'dont_ignore'), 1758s
+540/904 ('54_3', 'dont', 'dont_ignore'), 1922s
+560/904 ('5_1', 'dont', 'dont_ignore'), 2090s
+580/904 ('61_3', 'dont', 'dont_ignore'), 2306s
+600/904 ('64_2', 'ignore', 'dont_ignore'), 2402s
+620/904 ('66_1', 'ignore', 'dont_ignore'), 2460s
+640/904 ('69_1', 'dont', 'dont_ignore'), 2518s
+660/904 ('6_3', 'dont', 'dont_ignore'), 2582s
+680/904 ('71_3', 'ignore', 'dont_ignore'), 2661s
+700/904 ('74_2', 'ignore', 'dont_ignore'), 2716s
+720/904 ('76_1', 'ignore', 'dont_ignore'), 2764s
+740/904 ('79_3', 'ignore', 'dont_ignore'), 2817s
+760/904 ('84_2', 'ignore', 'dont_ignore'), 2877s
+780/904 ('87_1', 'ignore', 'dont_ignore'), 2933s
+800/904 ('88_3', 'ignore', 'dont_ignore'), 3099s
+820/904 ('8_3', 'ignore', 'ignore'), 3258s
+840/904 ('92_2', 'dont', 'dont_ignore'), 3389s
+860/904 ('95_1', 'ignore', 'dont_ignore'), 3471s
+880/904 ('96_3', 'ignore', 'dont_ignore'), 3594s
+900/904 ('99_2', 'ignore', 'dont_ignore'), 3677s
+Done: 904 requests, 0 failed, 3690s

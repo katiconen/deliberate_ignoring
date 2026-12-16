@@ -1,0 +1,199 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_patch.py:209: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  model = LanguageModel("meta-llama/Llama-3.1-8B-Instruct")
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+457 usable pairs (11 without a clean shared prefix); 886 requests to send, 6 done
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+1_2 dont->ignore: FAILED RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                    ^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/ray/util/tracing/tra
+1_2 ignore->dont: FAILED RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                    ^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/ray/util/tracing/tra
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+1_3 dont->ignore: FAILED RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                    ^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/ray/util/tracing/tra
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+1_3 ignore->dont: FAILED RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                    ^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/ray/util/tracing/tra
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+2_3 ignore->dont: FAILED RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                    ^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/ray/util/tracing/tra
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+2_3 dont->ignore: FAILED RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                    ^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/ray/util/tracing/tra
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+3_2 dont->ignore: FAILED RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                    ^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/ray/util/tracing/tra
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+3_2 ignore->dont: FAILED RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                    ^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/ray/util/tracing/tra
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+3_3 dont->ignore: FAILED RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                    ^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/ray/util/tracing/tra
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+3_3 ignore->dont: FAILED RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                    ^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/ray/util/tracing/tra
+10 failures in a row; stopping. Rerun to resume.
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  
+  retrying after RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                  

@@ -1,0 +1,13 @@
+1323 lists x 1 rep(s); 5292 requests to send (0 already in results\claude_baseline.jsonl).
+  ant-claude-haiku-4.5             chat          1323 requests  ~93k prompt tokens, <= 246k output tokens
+  ant-claude-sonnet-4.6            chat          1323 requests  ~93k prompt tokens, <= 246k output tokens
+  ant-claude-opus-4.6              chat          1323 requests  ~93k prompt tokens, <= 246k output tokens
+  ant-claude-haiku-5.5             chat          1323 requests  ~93k prompt tokens, <= 246k output tokens
+Submitted ant-claude-haiku-4.5 (chat): 1323 requests, batch msgbatch_016M1X3BnHpeCZLy74HMZPcb
+Submitted ant-claude-sonnet-4.6 (chat): 1323 requests, batch msgbatch_01NFZnxi8ef9WJVezmfxNDuS
+Submitted ant-claude-opus-4.6 (chat): 1323 requests, batch msgbatch_019LnZTWUwJ9MBwukbXQevAm
+Submitted ant-claude-haiku-5.5 (chat): 1323 requests, batch msgbatch_01GqManZLqtz1yakh8s5KGYN
+Done ant-claude-sonnet-4.6 (chat): 1323 ok, 0 errors, 94,455 prompt + 29,551 completion tokens, estimated cost $0.3633
+Done ant-claude-haiku-4.5 (chat): 1323 ok, 0 errors, 94,455 prompt + 28,206 completion tokens, estimated cost $0.1177
+Done ant-claude-opus-4.6 (chat): 1323 ok, 0 errors, 94,455 prompt + 27,401 completion tokens, estimated cost $0.5787
+Done ant-claude-haiku-5.5 (chat): 1323 ok, 0 errors, 116,460 prompt + 30,230 completion tokens, estimated cost $0.0134

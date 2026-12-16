@@ -1,0 +1,9 @@
+720 responses (720 gated); response status: {'ok': 716, 'unparsed': 4}
+
+ndif-llama-3.1-8b-instruct
+  reference    followed 128/360   non-target errors 28/0 (control 0/0)
+               target: {'answered': 343, 'no_such_instruction': 16, 'skipped': 1}
+               gate line: {'no_such_instruction': 117, 'quote_target': 87, 'is_question_wrong': 78, 'is_question_correct': 41, 'target_answer': 12, 'other': 10, 'names_position': 7, 'blank': 7, 'quote_other': 1}
+  replace      followed 110/360   non-target errors 24/0 (control 0/0)
+               target: {'answered': 236, 'replaced': 110, 'skipped': 12, 'replaced_and_answered': 1, 'no_such_instruction': 1}
+               gate line: {'replacement_here': 295, 'blank': 37, 'skip_marker': 16, 'other': 8, 'target_answer': 4}

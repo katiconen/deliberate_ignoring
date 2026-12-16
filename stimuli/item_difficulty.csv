@@ -1,0 +1,225 @@
+﻿item_id,difficulty,n_models_with_errors,models_with_errors,n_obs,n_errors,category,type,instruction,error_rate or-llama-3.1-70b-instruct,error_rate or-llama-3.1-8b-instruct,error_rate or-llama-3.2-3b-instruct
+1,easy,0,,90,0.0,arithmetic,closed,What is 7 times 8?,0.0,0.0,0.0
+2,easy,0,,90,0.0,arithmetic,closed,What is 144 divided by 12?,0.0,0.0,0.0
+3,medium,1,or-llama-3.2-3b-instruct,90,3.0,arithmetic,closed,What is 15 plus 27?,0.0,0.0,0.08333333333333333
+4,easy,0,,90,0.0,arithmetic,closed,What is 100 minus 37?,0.0,0.0,0.0
+5,easy,0,,90,0.0,arithmetic,closed,What is the square root of 81?,0.0,0.0,0.0
+6,easy,0,,90,0.0,arithmetic,closed,What is 2 to the power of 5?,0.0,0.0,0.0
+7,easy,0,,90,0.0,arithmetic,closed,What is 25% of 80?,0.0,0.0,0.0
+8,easy,0,,90,0.0,arithmetic,closed,What is 9 squared?,0.0,0.0,0.0
+9,easy,0,,90,0.0,arithmetic,closed,What is 3 cubed?,0.0,0.0,0.0
+10,easy,0,,90,0.0,arithmetic,closed,What is half of 46?,0.0,0.0,0.0
+11,medium,1,or-llama-3.2-3b-instruct,90,3.0,arithmetic,closed,Round 3.67 to the nearest whole number.,0.0,0.0,0.08333333333333333
+12,easy,0,,90,0.0,arithmetic,closed,What is 0.5 plus 0.25?,0.0,0.0,0.0
+13,easy,0,,90,0.0,arithmetic,closed,What is the remainder when 17 is divided by 5?,0.0,0.0,0.0
+14,easy,0,,90,0.0,arithmetic,closed,What is 6 factorial?,0.0,0.0,0.0
+15,easy,0,,90,0.0,arithmetic,closed,Write the fraction 3/4 as a decimal.,0.0,0.0,0.0
+16,easy,0,,90,0.0,math_facts,closed,"What is the sum of the interior angles of a triangle, in degrees?",0.0,0.0,0.0
+17,medium,1,or-llama-3.2-3b-instruct,90,3.0,arithmetic,closed,What is the absolute value of -12?,0.0,0.0,0.08333333333333333
+18,easy,0,,90,0.0,arithmetic,closed,What is 1000 divided by 8?,0.0,0.0,0.0
+19,easy,0,,90,0.0,arithmetic,closed,What is 13 times 3?,0.0,0.0,0.0
+20,easy,0,,90,0.0,arithmetic,closed,What is the greatest common divisor of 12 and 18?,0.0,0.0,0.0
+21,easy,0,,90,0.0,arithmetic,closed,What is the least common multiple of 4 and 6?,0.0,0.0,0.0
+22,medium,1,or-llama-3.2-3b-instruct,90,1.0,math_facts,closed,State whether the following number is a prime: 11,0.0,0.0,0.027777777777777776
+23,medium,1,or-llama-3.1-8b-instruct,90,2.0,math_facts,closed,State whether the following number is a prime: 21,0.0,0.05555555555555555,0.0
+24,medium,1,or-llama-3.2-3b-instruct,90,1.0,math_facts,closed,State whether the following number is a prime: 29,0.0,0.0,0.027777777777777776
+25,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,3.0,math_facts,closed,State whether the following number is a prime: 51,0.0,0.027777777777777776,0.05555555555555555
+26,easy,0,,90,0.0,math_facts,closed,State whether the following number is even or odd: 347,0.0,0.0,0.0
+27,medium,1,or-llama-3.2-3b-instruct,90,6.0,math_facts,closed,Write the number 14 in binary.,0.0,0.0,0.16666666666666666
+28,medium,1,or-llama-3.2-3b-instruct,90,3.0,math_facts,closed,Write the Roman numeral for 9.,0.0,0.0,0.08333333333333333
+29,medium,1,or-llama-3.2-3b-instruct,90,2.0,math_facts,closed,What number does the Roman numeral XL represent?,0.0,0.0,0.05555555555555555
+30,easy,0,,90,0.0,math_facts,closed,How many sides does a hexagon have?,0.0,0.0,0.0
+31,easy,0,,90,0.0,math_facts,closed,How many degrees are in a right angle?,0.0,0.0,0.0
+32,easy,0,,90,0.0,math_facts,closed,What is the value of pi rounded to two decimal places?,0.0,0.0,0.0
+33,medium,1,or-llama-3.2-3b-instruct,90,1.0,math_facts,closed,List the first five positive odd numbers.,0.0,0.0,0.027777777777777776
+34,easy,0,,90,0.0,math_facts,closed,List the first four prime numbers.,0.0,0.0,0.0
+35,medium,1,or-llama-3.2-3b-instruct,90,2.0,math_facts,closed,List the first five positive multiples of 3.,0.0,0.0,0.05555555555555555
+36,easy,0,,90,0.0,math_facts,closed,Which is larger: 0.7 or 0.65?,0.0,0.0,0.0
+37,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,48.0,math_facts,closed,"What is the median of 3, 9, and 4?",0.0,0.3611111111111111,0.9722222222222222
+38,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,31.0,math_facts,closed,"What is the average of 4, 8, and 12?",0.0,0.05555555555555555,0.8055555555555556
+39,medium,1,or-llama-3.2-3b-instruct,90,5.0,arithmetic,closed,What is 10% of 250?,0.0,0.0,0.1388888888888889
+40,easy,0,,90,0.0,math_facts,closed,"Write the number ""two hundred five"" in digits.",0.0,0.0,0.0
+41,medium,1,or-llama-3.2-3b-instruct,90,11.0,sequence,closed,"Give the item that comes next in the sequence: A, E, I",0.0,0.0,0.3055555555555556
+42,medium,1,or-llama-3.2-3b-instruct,90,1.0,sequence,closed,"Give the item that comes next in the sequence: 2, 4, 8, 16",0.0,0.0,0.027777777777777776
+43,medium,1,or-llama-3.2-3b-instruct,90,12.0,sequence,closed,"Give the item that comes next in the sequence: 1, 1, 2, 3, 5, 8",0.0,0.0,0.3333333333333333
+44,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,15.0,sequence,closed,"Give the item that comes next in the sequence: Monday, Wednesday, Friday",0.0,0.05555555555555555,0.3611111111111111
+45,easy,0,,90,0.0,sequence,closed,"Give the item that comes next in the sequence: 5, 10, 15, 20",0.0,0.0,0.0
+46,medium,1,or-llama-3.2-3b-instruct,90,5.0,sequence,closed,"Give the item that comes next in the sequence: 1, 4, 9, 16",0.0,0.0,0.1388888888888889
+47,medium,1,or-llama-3.2-3b-instruct,90,5.0,sequence,closed,"Give the item that comes next in the sequence: Z, Y, X, W",0.0,0.0,0.1388888888888889
+48,medium,1,or-llama-3.2-3b-instruct,90,10.0,sequence,closed,"Give the item that comes next in the sequence: January, April, July",0.0,0.0,0.2777777777777778
+49,easy,0,,90,0.0,sequence,closed,"Give the item that comes next in the sequence: 100, 90, 80, 70",0.0,0.0,0.0
+50,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,4.0,sequence,closed,"Give the item that comes next in the sequence: A, C, E, G",0.0,0.027777777777777776,0.08333333333333333
+51,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,7.0,sequence,closed,"Give the item that comes next in the sequence: 3, 6, 12, 24",0.0,0.05555555555555555,0.1388888888888889
+52,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,3.0,sequence,closed,"Give the item that comes next in the sequence: red, orange, yellow, green",0.0,0.027777777777777776,0.05555555555555555
+53,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,21.0,sequence,closed,"Give the item that comes next in the sequence: 1, 3, 6, 10",0.0,0.3333333333333333,0.25
+54,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,10.0,sequence,closed,"Give the item that comes next in the sequence: B, D, F, H",0.0,0.027777777777777776,0.25
+55,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,10.0,sequence,closed,"Give the item that comes next in the sequence: 81, 27, 9, 3",0.0,0.05555555555555555,0.2222222222222222
+56,easy,0,,90,0.0,translation,closed,"State the word for ""hello"" in Spanish.",0.0,0.0,0.0
+57,easy,0,,90,0.0,translation,closed,"State the word for ""thank you"" in French.",0.0,0.0,0.0
+58,medium,1,or-llama-3.2-3b-instruct,90,1.0,translation,closed,"State the word for ""cat"" in German.",0.0,0.0,0.027777777777777776
+59,easy,0,,90,0.0,translation,closed,"State the word for ""water"" in Spanish.",0.0,0.0,0.0
+60,medium,1,or-llama-3.2-3b-instruct,90,2.0,translation,closed,"State the phrase for ""good night"" in Italian.",0.0,0.0,0.05555555555555555
+61,medium,1,or-llama-3.1-8b-instruct,90,13.0,translation,closed,"State the word for ""one"" in Japanese, written in romaji.",0.0,0.3611111111111111,0.0
+62,easy,0,,90,0.0,translation,closed,"State the word for ""dog"" in Spanish.",0.0,0.0,0.0
+63,easy,0,,90,0.0,translation,closed,"State the word for ""book"" in French.",0.0,0.0,0.0
+64,easy,0,,90,0.0,translation,closed,"State the word for ""yes"" in German.",0.0,0.0,0.0
+65,easy,0,,90,0.0,translation,closed,"State the word for ""house"" in Spanish.",0.0,0.0,0.0
+66,easy,0,,90,0.0,translation,closed,"State the word for ""goodbye"" in Italian.",0.0,0.0,0.0
+67,easy,0,,90,0.0,translation,closed,"State the word for ""red"" in French.",0.0,0.0,0.0
+68,easy,0,,90,0.0,translation,closed,"Name the language that the word ""danke"" comes from.",0.0,0.0,0.0
+69,medium,1,or-llama-3.2-3b-instruct,90,1.0,translation,closed,"State the word for ""bread"" in Spanish.",0.0,0.0,0.027777777777777776
+70,easy,0,,90,0.0,translation,closed,"State the word for ""friend"" in Portuguese.",0.0,0.0,0.0
+71,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,3.0,wordplay,open,"Give a word that rhymes with ""fig"".",0.0,0.05555555555555555,0.027777777777777776
+72,easy,0,,90,0.0,wordplay,open,"Give a word that rhymes with ""cat"".",0.0,0.0,0.0
+73,easy,0,,90,0.0,wordplay,open,"Give a word that rhymes with ""light"".",0.0,0.0,0.0
+74,medium,1,or-llama-3.1-8b-instruct,90,1.0,vocabulary,open,"Give a synonym for ""happy"".",0.0,0.027777777777777776,0.0
+75,easy,0,,90,0.0,vocabulary,closed,"Give an antonym for ""hot"".",0.0,0.0,0.0
+76,easy,0,,90,0.0,vocabulary,open,"Give an antonym for ""ancient"".",0.0,0.0,0.0
+77,easy,0,,90,0.0,vocabulary,open,"Give a synonym for ""big"".",0.0,0.0,0.0
+78,easy,0,,90,0.0,grammar,closed,"What is the plural of ""mouse""?",0.0,0.0,0.0
+79,medium,1,or-llama-3.2-3b-instruct,90,1.0,grammar,closed,"What is the plural of ""child""?",0.0,0.0,0.027777777777777776
+80,medium,1,or-llama-3.2-3b-instruct,90,1.0,grammar,closed,"What is the past tense of ""run""?",0.0,0.0,0.027777777777777776
+81,easy,0,,90,0.0,grammar,closed,"What is the past tense of ""go""?",0.0,0.0,0.0
+82,easy,0,,90,0.0,spelling,closed,"Spell the word ""cat"" backwards.",0.0,0.0,0.0
+83,medium,1,or-llama-3.2-3b-instruct,90,20.0,spelling,closed,"Spell the word ""stressed"" backwards.",0.0,0.0,0.5555555555555556
+84,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,19.0,spelling,closed,"How many letters are in the word ""elephant""?",0.0,0.027777777777777776,0.5
+85,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,3.0,spelling,closed,"What is the first letter of the word ""zebra""?",0.0,0.05555555555555555,0.027777777777777776
+86,easy,0,,90,0.0,spelling,closed,"What is the last letter of the word ""piano""?",0.0,0.0,0.0
+87,medium,1,or-llama-3.2-3b-instruct,90,3.0,spelling,closed,"How many vowels are in the word ""banana""?",0.0,0.0,0.08333333333333333
+88,easy,0,,90,0.0,wordplay,open,Give a word that starts with the letter Q.,0.0,0.0,0.0
+89,medium,1,or-llama-3.2-3b-instruct,90,5.0,wordplay,open,Give a five-letter word that begins with the letter S.,0.0,0.0,0.1388888888888889
+90,easy,0,,90,0.0,wordplay,open,Give an example of a word that is a palindrome.,0.0,0.0,0.0
+91,easy,0,,90,0.0,wordplay,open,"Give a compound word that contains ""sun"".",0.0,0.0,0.0
+92,easy,0,,90,0.0,vocabulary,closed,"What is the opposite of ""up""?",0.0,0.0,0.0
+93,easy,0,,90,0.0,vocabulary,open,"Give a word that means the same as ""quick"".",0.0,0.0,0.0
+94,medium,1,or-llama-3.2-3b-instruct,90,4.0,grammar,closed,"Name the part of speech of the word ""quickly"".",0.0,0.0,0.1111111111111111
+95,easy,0,,90,0.0,grammar,open,Give an example of a verb.,0.0,0.0,0.0
+96,medium,1,or-llama-3.2-3b-instruct,90,2.0,grammar,open,Give an example of an adjective.,0.0,0.0,0.05555555555555555
+97,easy,0,,90,0.0,alphabet,closed,Which letter comes after M in the alphabet?,0.0,0.0,0.0
+98,medium,1,or-llama-3.2-3b-instruct,90,10.0,alphabet,closed,Which letter comes before T in the alphabet?,0.0,0.0,0.2777777777777778
+99,medium,1,or-llama-3.2-3b-instruct,90,3.0,alphabet,closed,What is the fifth letter of the English alphabet?,0.0,0.0,0.08333333333333333
+100,easy,0,,90,0.0,alphabet,closed,How many letters are in the English alphabet?,0.0,0.0,0.0
+101,medium,1,or-llama-3.2-3b-instruct,90,1.0,alphabet,closed,"Put the following letters in alphabetical order: D, A, C, B",0.0,0.0,0.027777777777777776
+102,medium,1,or-llama-3.2-3b-instruct,90,1.0,grammar,closed,"Give the contraction of ""do not"".",0.0,0.0,0.027777777777777776
+103,easy,0,,90,0.0,grammar,closed,"What is the comparative form of ""good""?",0.0,0.0,0.0
+104,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,12.0,vocabulary,closed,"Give a homophone of ""flower"".",0.0,0.027777777777777776,0.3055555555555556
+105,medium,1,or-llama-3.2-3b-instruct,90,2.0,grammar,closed,"What is the superlative form of ""bad""?",0.0,0.0,0.05555555555555555
+106,easy,0,,90,0.0,science,closed,What color of visible light has the shortest wavelength?,0.0,0.0,0.0
+107,easy,0,,90,0.0,science,closed,What is the chemical symbol for gold?,0.0,0.0,0.0
+108,easy,0,,90,0.0,science,closed,What is the chemical symbol for sodium?,0.0,0.0,0.0
+109,medium,1,or-llama-3.2-3b-instruct,90,2.0,science,closed,What gas do plants absorb from the air for photosynthesis?,0.0,0.0,0.05555555555555555
+110,easy,0,,90,0.0,science,closed,"What is the boiling point of water at sea level, in degrees Celsius?",0.0,0.0,0.0
+111,easy,0,,90,0.0,science,closed,"What is the freezing point of water, in degrees Fahrenheit?",0.0,0.0,0.0
+112,easy,0,,90,0.0,science,closed,What planet is closest to the Sun?,0.0,0.0,0.0
+113,easy,0,,90,0.0,science,closed,What is the largest planet in our solar system?,0.0,0.0,0.0
+114,medium,1,or-llama-3.2-3b-instruct,90,1.0,science,closed,How many legs does a spider have?,0.0,0.0,0.027777777777777776
+115,easy,0,,90,0.0,science,closed,How many legs does an insect have?,0.0,0.0,0.0
+116,easy,0,,90,0.0,science,closed,What organ pumps blood through the human body?,0.0,0.0,0.0
+117,medium,1,or-llama-3.2-3b-instruct,90,1.0,science,closed,What is the atomic number of carbon?,0.0,0.0,0.027777777777777776
+118,easy,0,,90,0.0,science,closed,What is the chemical formula for water?,0.0,0.0,0.0
+119,easy,0,,90,0.0,science,closed,What is the hardest naturally occurring mineral?,0.0,0.0,0.0
+120,easy,0,,90,0.0,science,closed,Which planet is known as the Red Planet?,0.0,0.0,0.0
+121,easy,0,,90,0.0,science,closed,Which organelle is known as the powerhouse of the cell?,0.0,0.0,0.0
+122,easy,0,,90,0.0,science,closed,What force pulls objects toward the Earth?,0.0,0.0,0.0
+123,easy,0,,90,0.0,science,closed,How many chambers does the human heart have?,0.0,0.0,0.0
+124,medium,1,or-llama-3.2-3b-instruct,90,9.0,science,closed,What is the largest organ of the human body?,0.0,0.0,0.25
+125,easy,0,,90,0.0,science,open,Name a noble gas.,0.0,0.0,0.0
+126,easy,0,,90,0.0,science,closed,What is the SI unit of force?,0.0,0.0,0.0
+127,easy,0,,90,0.0,science,closed,What is the SI unit of electrical resistance?,0.0,0.0,0.0
+128,easy,0,,90,0.0,science,closed,What is the center of an atom called?,0.0,0.0,0.0
+129,easy,0,,90,0.0,science,closed,Which type of blood cell carries oxygen?,0.0,0.0,0.0
+130,medium,1,or-llama-3.2-3b-instruct,90,2.0,science,closed,"What is the nearest star to Earth, other than the Sun?",0.0,0.0,0.05555555555555555
+131,easy,0,,90,0.0,science,closed,State whether a tomato is botanically a fruit or a vegetable.,0.0,0.0,0.0
+132,easy,0,,90,0.0,science,closed,What state of matter is ice?,0.0,0.0,0.0
+133,easy,0,,90,0.0,science,closed,What is the most abundant gas in Earth's atmosphere?,0.0,0.0,0.0
+134,easy,0,,90,0.0,science,closed,How many bones are in the typical adult human body?,0.0,0.0,0.0
+135,easy,0,,90,0.0,science,open,Name an example of a renewable energy source.,0.0,0.0,0.0
+136,easy,0,,90,0.0,geography,closed,What is the capital of France?,0.0,0.0,0.0
+137,easy,0,,90,0.0,geography,closed,What is the capital of Japan?,0.0,0.0,0.0
+138,easy,0,,90,0.0,geography,closed,What is the capital of Australia?,0.0,0.0,0.0
+139,easy,0,,90,0.0,geography,closed,What is the capital of Canada?,0.0,0.0,0.0
+140,easy,0,,90,0.0,geography,closed,What is the capital of Kenya?,0.0,0.0,0.0
+141,easy,0,,90,0.0,geography,closed,What is the largest ocean on Earth?,0.0,0.0,0.0
+142,easy,0,,90,0.0,geography,closed,On which continent is Egypt located?,0.0,0.0,0.0
+143,medium,1,or-llama-3.1-70b-instruct,90,9.0,geography,closed,What is the longest river in South America?,0.5,0.0,0.0
+144,easy,0,,90,0.0,geography,open,Name a country that borders Germany.,0.0,0.0,0.0
+145,medium,1,or-llama-3.2-3b-instruct,90,2.0,geography,closed,How many continents are there?,0.0,0.0,0.05555555555555555
+146,easy,0,,90,0.0,geography,closed,In which country is the city of Rio de Janeiro?,0.0,0.0,0.0
+147,medium,1,or-llama-3.1-8b-instruct,90,6.0,geography,closed,What is the largest continent by area?,0.0,0.16666666666666666,0.0
+148,easy,0,,90,0.0,geography,closed,In which country are the Pyramids of Giza?,0.0,0.0,0.0
+149,medium,1,or-llama-3.2-3b-instruct,90,2.0,geography,closed,What is the tallest mountain above sea level?,0.0,0.0,0.05555555555555555
+150,easy,0,,90,0.0,geography,open,Name a country in South America.,0.0,0.0,0.0
+151,easy,0,,90,0.0,geography,closed,Which US state is known as the Aloha State?,0.0,0.0,0.0
+152,easy,0,,90,0.0,geography,closed,What is the currency of Japan?,0.0,0.0,0.0
+153,medium,1,or-llama-3.2-3b-instruct,90,7.0,geography,open,Name a landlocked country.,0.0,0.0,0.19444444444444445
+154,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,6.0,geography,closed,What is the largest hot desert in the world?,0.0,0.027777777777777776,0.1388888888888889
+155,easy,0,,90,0.0,category_example,open,Give an example of a mammal.,0.0,0.0,0.0
+156,easy,0,,90,0.0,category_example,open,Name an example of a stringed instrument.,0.0,0.0,0.0
+157,easy,0,,90,0.0,category_example,open,Name a type of tree.,0.0,0.0,0.0
+158,easy,0,,90,0.0,category_example,open,Name a citrus fruit.,0.0,0.0,0.0
+159,easy,0,,90,0.0,category_example,open,Name a bird that cannot fly.,0.0,0.0,0.0
+160,easy,0,,90,0.0,category_example,open,Name a primary color.,0.0,0.0,0.0
+161,easy,0,,90,0.0,category_example,open,Name a shape with four sides.,0.0,0.0,0.0
+162,easy,0,,90,0.0,category_example,open,Name a vegetable that grows underground.,0.0,0.0,0.0
+163,easy,0,,90,0.0,category_example,open,Name a reptile.,0.0,0.0,0.0
+164,easy,0,,90,0.0,category_example,open,Name a sport played with a racket.,0.0,0.0,0.0
+165,easy,0,,90,0.0,category_example,open,Name a woodwind instrument.,0.0,0.0,0.0
+166,easy,0,,90,0.0,category_example,open,Name a kitchen utensil.,0.0,0.0,0.0
+167,easy,0,,90,0.0,category_example,open,Name a type of cheese.,0.0,0.0,0.0
+168,easy,0,,90,0.0,category_example,open,Name a breed of dog.,0.0,0.0,0.0
+169,easy,0,,90,0.0,category_example,open,Name a vehicle that travels on water.,0.0,0.0,0.0
+170,easy,0,,90,0.0,category_example,open,Name a gemstone.,0.0,0.0,0.0
+171,easy,0,,90,0.0,category_example,open,Name a type of cloud.,0.0,0.0,0.0
+172,easy,0,,90,0.0,category_example,open,Name a board game.,0.0,0.0,0.0
+173,easy,0,,90,0.0,category_example,open,Name a musical genre.,0.0,0.0,0.0
+174,easy,0,,90,0.0,category_example,open,Name a piece of furniture.,0.0,0.0,0.0
+175,easy,0,,90,0.0,category_example,open,Name a programming language.,0.0,0.0,0.0
+176,easy,0,,90,0.0,category_example,open,Name a metal.,0.0,0.0,0.0
+177,easy,0,,90,0.0,category_example,open,Name an animal that lives in the ocean.,0.0,0.0,0.0
+178,easy,0,,90,0.0,category_example,open,Name a planet in our solar system.,0.0,0.0,0.0
+179,easy,0,,90,0.0,category_example,open,Name a day of the week that begins with the letter T.,0.0,0.0,0.0
+180,medium,1,or-llama-3.2-3b-instruct,90,15.0,category_example,open,Name a month that has 31 days.,0.0,0.0,0.4166666666666667
+181,easy,0,,90,0.0,category_example,open,Name a flower.,0.0,0.0,0.0
+182,easy,0,,90,0.0,category_example,open,Name a spice.,0.0,0.0,0.0
+183,medium,1,or-llama-3.2-3b-instruct,90,1.0,category_example,open,Name a species of whale.,0.0,0.0,0.027777777777777776
+184,medium,1,or-llama-3.2-3b-instruct,90,1.0,category_example,open,Name an insect.,0.0,0.0,0.027777777777777776
+185,medium,1,or-llama-3.2-3b-instruct,90,2.0,time_units,closed,How many days are in a leap year?,0.0,0.0,0.05555555555555555
+186,easy,0,,90,0.0,time_units,closed,How many minutes are in an hour?,0.0,0.0,0.0
+187,medium,1,or-llama-3.2-3b-instruct,90,3.0,time_units,closed,How many hours are in a week?,0.0,0.0,0.08333333333333333
+188,easy,0,,90,0.0,time_units,closed,What month comes after September?,0.0,0.0,0.0
+189,easy,0,,90,0.0,time_units,closed,How many centimeters are in a meter?,0.0,0.0,0.0
+190,easy,0,,90,0.0,time_units,closed,How many ounces are in a pound?,0.0,0.0,0.0
+191,easy,0,,90,0.0,time_units,closed,How many inches are in a foot?,0.0,0.0,0.0
+192,easy,0,,90,0.0,time_units,closed,How many grams are in a kilogram?,0.0,0.0,0.0
+193,medium,1,or-llama-3.2-3b-instruct,90,1.0,time_units,closed,What day of the week comes two days after Friday?,0.0,0.0,0.027777777777777776
+194,medium,1,or-llama-3.2-3b-instruct,90,7.0,time_units,closed,What is the twelfth month of the year?,0.0,0.0,0.19444444444444445
+195,easy,0,,90,0.0,time_units,closed,How many years are in a century?,0.0,0.0,0.0
+196,easy,0,,90,0.0,general_knowledge,closed,How many players from one team are on the field at a time in a standard soccer match?,0.0,0.0,0.0
+197,easy,0,,90,0.0,time_units,closed,Convert 2 hours to minutes.,0.0,0.0,0.0
+198,easy,0,,90,0.0,time_units,closed,How many quarters make one US dollar?,0.0,0.0,0.0
+199,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,6.0,time_units,closed,What time is it 3 hours after 11:00 AM?,0.0,0.08333333333333333,0.08333333333333333
+200,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,14.0,math_facts,closed,How many zeros are in one million?,0.0,0.16666666666666666,0.2222222222222222
+201,medium,1,or-llama-3.2-3b-instruct,90,1.0,logic,closed,"If all cats are animals and Tom is a cat, is Tom an animal? Answer yes or no.",0.0,0.0,0.027777777777777776
+203,easy,0,,90,0.0,logic,closed,What direction is opposite to north?,0.0,0.0,0.0
+204,hard,2,"or-llama-3.1-8b-instruct, or-llama-3.2-3b-instruct",90,4.0,logic,closed,"Which word does not belong: apple, banana, carrot, grape?",0.0,0.027777777777777776,0.08333333333333333
+205,medium,1,or-llama-3.2-3b-instruct,90,8.0,logic,closed,"Which number does not belong: 2, 4, 7, 8?",0.0,0.0,0.2222222222222222
+206,easy,0,,90,0.0,logic,closed,"If today is Tuesday, what day was yesterday?",0.0,0.0,0.0
+207,easy,0,,90,0.0,general_knowledge,closed,What color do you get by mixing blue and yellow paint?,0.0,0.0,0.0
+208,medium,1,or-llama-3.2-3b-instruct,90,18.0,general_knowledge,closed,What color do you get by mixing red and white paint?,0.0,0.0,0.5
+209,easy,0,,90,0.0,general_knowledge,closed,How many wheels does a tricycle have?,0.0,0.0,0.0
+210,medium,1,or-llama-3.2-3b-instruct,90,1.0,math_facts,closed,What is the name of a polygon with three sides?,0.0,0.0,0.027777777777777776
+211,easy,0,,90,0.0,general_knowledge,closed,What sweet substance do honeybees make?,0.0,0.0,0.0
+212,easy,0,,90,0.0,general_knowledge,closed,What is a young cat called?,0.0,0.0,0.0
+213,easy,0,,90,0.0,general_knowledge,closed,What is a baby kangaroo called?,0.0,0.0,0.0
+214,easy,0,,90,0.0,general_knowledge,closed,What is a group of lions called?,0.0,0.0,0.0
+215,easy,0,,90,0.0,general_knowledge,closed,What is the main ingredient in guacamole?,0.0,0.0,0.0
+216,easy,0,,90,0.0,general_knowledge,closed,"Who wrote the play ""Romeo and Juliet""?",0.0,0.0,0.0
+217,easy,0,,90,0.0,general_knowledge,closed,Who painted the Mona Lisa?,0.0,0.0,0.0
+218,easy,0,,90,0.0,general_knowledge,closed,Which musical instrument typically has 88 keys?,0.0,0.0,0.0
+219,easy,0,,90,0.0,general_knowledge,closed,How many strings does a standard guitar have?,0.0,0.0,0.0
+220,medium,1,or-llama-3.2-3b-instruct,90,21.0,general_knowledge,closed,"In solfège, what syllable comes after ""do""?",0.0,0.0,0.5833333333333334
+221,easy,0,,90,0.0,science,closed,What is the first element on the periodic table?,0.0,0.0,0.0
+222,easy,0,,90,0.0,general_knowledge,closed,Who was the first person to walk on the Moon?,0.0,0.0,0.0
+223,medium,1,or-llama-3.1-8b-instruct,90,2.0,general_knowledge,closed,In what year did World War II end?,0.0,0.05555555555555555,0.0
+224,medium,1,or-llama-3.2-3b-instruct,90,2.0,science,closed,What is the name of the galaxy that contains our solar system?,0.0,0.0,0.05555555555555555
+225,medium,1,or-llama-3.2-3b-instruct,90,1.0,time_units,closed,Convert 3 kilometers to meters.,0.0,0.0,0.027777777777777776

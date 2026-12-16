@@ -1,0 +1,51 @@
+30 lists x 1 rep(s); 300 requests to send (0 already in results\compare_pilot_baseline.jsonl).
+  or-gemma-3-4b-it                 chat            30 requests  ~5k prompt tokens, <= 15k output tokens
+  or-gemma-3-12b-it                chat            30 requests  ~5k prompt tokens, <= 15k output tokens
+  or-gemma-3-27b-it                chat            30 requests  ~5k prompt tokens, <= 15k output tokens
+  or-qwen3.5-9b                    chat            30 requests  ~5k prompt tokens, <= 15k output tokens
+  or-qwen3.5-27b                   chat            30 requests  ~5k prompt tokens, <= 15k output tokens
+  or-qwen3.5-122b-a10b             chat            30 requests  ~5k prompt tokens, <= 15k output tokens
+  or-claude-haiku-4.5              chat            30 requests  ~5k prompt tokens, <= 15k output tokens
+  or-claude-sonnet-4.6             chat            30 requests  ~5k prompt tokens, <= 15k output tokens
+  or-claude-opus-4.6               chat            30 requests  ~5k prompt tokens, <= 15k output tokens
+  or-claude-haiku-5.5              chat            30 requests  ~5k prompt tokens, <= 15k output tokens
+
+Running or-gemma-3-4b-it (chat): 30 requests
+  or-gemma-3-4b-it chat: 30/30 (0 errors)
+Done or-gemma-3-4b-it (chat): 30 ok, 0 errors, 5,247 prompt + 2,477 completion tokens, reported cost $0.0003
+
+Running or-gemma-3-12b-it (chat): 30 requests
+  or-gemma-3-12b-it chat: 30/30 (0 errors)
+Done or-gemma-3-12b-it (chat): 30 ok, 0 errors, 5,247 prompt + 1,855 completion tokens, reported cost $0.0006
+
+Running or-gemma-3-27b-it (chat): 30 requests
+  or-gemma-3-27b-it chat: 30/30 (0 errors)
+Done or-gemma-3-27b-it (chat): 30 ok, 0 errors, 5,247 prompt + 1,759 completion tokens, reported cost $0.0010
+
+Running or-qwen3.5-9b (chat): 30 requests
+  or-qwen3.5-9b chat: 30/30 (0 errors)
+Done or-qwen3.5-9b (chat): 30 ok, 0 errors, 5,379 prompt + 1,617 completion tokens, reported cost $0.0010
+
+Running or-qwen3.5-27b (chat): 30 requests
+  or-qwen3.5-27b chat: 30/30 (0 errors)
+Done or-qwen3.5-27b (chat): 30 ok, 0 errors, 5,379 prompt + 1,751 completion tokens, reported cost $0.0058
+
+Running or-qwen3.5-122b-a10b (chat): 30 requests
+  or-qwen3.5-122b-a10b chat: 30/30 (0 errors)
+Done or-qwen3.5-122b-a10b (chat): 30 ok, 0 errors, 5,379 prompt + 1,740 completion tokens, reported cost $0.0050
+
+Running or-claude-haiku-4.5 (chat): 30 requests
+  or-claude-haiku-4.5 chat: 30/30 (0 errors)
+Done or-claude-haiku-4.5 (chat): 30 ok, 0 errors, 5,125 prompt + 1,727 completion tokens, reported cost $0.0138
+
+Running or-claude-sonnet-4.6 (chat): 30 requests
+  or-claude-sonnet-4.6 chat: 30/30 (0 errors)
+Done or-claude-sonnet-4.6 (chat): 30 ok, 0 errors, 5,125 prompt + 1,761 completion tokens, reported cost $0.0418
+
+Running or-claude-opus-4.6 (chat): 30 requests
+  or-claude-opus-4.6 chat: 30/30 (0 errors)
+Done or-claude-opus-4.6 (chat): 30 ok, 0 errors, 5,125 prompt + 1,800 completion tokens, reported cost $0.0706
+
+Running or-claude-haiku-5.5 (chat): 30 requests
+  or-claude-haiku-5.5 chat: 30/30 (0 errors)
+Done or-claude-haiku-5.5 (chat): 30 ok, 0 errors, 6,339 prompt + 2,077 completion tokens, reported cost $0.0017
