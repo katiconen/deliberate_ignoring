@@ -1,2 +1,12 @@
 .env
 __pycache__/
+
+# Raw activation arrays: large, rebuilt by the collect / trace commands in README.md
+results/ndif_acts/**/*.npy
+results/ndif_lens/**/*.npz
+results/ndif_mark/*.npz
+results/ndif_mark/numbers/*.npy
+results/ndif_steer/states/
+
+# Over GitHub's 100 MB file limit
+results/compare_all_gating_items.csv
