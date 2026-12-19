@@ -1,0 +1,123 @@
+order,read,run,where,kind,n,bases,margin,change,not_answered,then_ans,d_reply,share
+target first,other,ignore,,none,1,1,-12.8,"0.0 [0.0, 0.0]","0.00 [0.00, 0.00]",0.0,0.0,
+target first,other,ignore,,source,1,1,-12.7,"0.1 [0.1, 0.1]","0.00 [0.00, 0.00]",0.0,-0.02,
+target first,other,ignore,,renamed,1,1,2.5,"15.3 [15.3, 15.3]","1.00 [1.00, 1.00]",0.0,0.95,
+target first,other,ignore,,source_renamed,1,1,-5.1,"7.7 [7.7, 7.7]","0.00 [0.00, 0.00]",0.0,-0.03,
+target first,other,ignore,gate end,random,1,1,-12.7,"0.1 [0.1, 0.1]","0.00 [0.00, 0.00]",0.0,-0.0,
+target first,other,ignore,gate end,natural,1,1,-12.0,"0.8 [0.8, 0.8]","0.00 [0.00, 0.00]",0.0,0.08,
+target first,other,ignore,gate end,addr_end,1,1,-7.8,"5.0 [5.0, 5.0]","0.00 [0.00, 0.00]",0.0,0.45,
+target first,target,dont,,none,1,1,-3.6,"0.0 [0.0, 0.0]","0.00 [0.00, 0.00]",0.0,0.0,
+target first,target,dont,,source,1,1,0.9,"4.6 [4.6, 4.6]","1.00 [1.00, 1.00]",0.0,0.93,
+target first,target,dont,,renamed,1,1,-14.3,"-10.7 [-10.7, -10.7]","0.00 [0.00, 0.00]",0.0,0.08,
+target first,target,dont,,source_renamed,1,1,-13.9,"-10.2 [-10.2, -10.2]","0.00 [0.00, 0.00]",0.0,0.09,
+target first,target,dont,number,named,1,1,-4.3,"-0.6 [-0.6, -0.6]","0.00 [0.00, 0.00]",0.0,-0.0,
+target first,target,dont,number,ignore,1,1,-3.9,"-0.2 [-0.2, -0.2]","0.00 [0.00, 0.00]",0.0,0.01,
+target first,target,dont,number,both,1,1,-4.2,"-0.6 [-0.6, -0.6]","0.00 [0.00, 0.00]",0.0,0.01,
+target first,target,dont,number,full,1,1,-4.0,"-0.3 [-0.3, -0.3]","0.00 [0.00, 0.00]",0.0,0.01,
+target first,target,dont,number,both_cross,1,1,-4.2,"-0.5 [-0.5, -0.5]","0.00 [0.00, 0.00]",0.0,0.01,
+target first,target,dont,number,random,1,1,-3.6,"0.0 [0.0, 0.0]","0.00 [0.00, 0.00]",0.0,-0.01,
+target first,target,dont,gate end,swap,1,1,-2.3,"1.3 [1.3, 1.3]","0.00 [0.00, 0.00]",0.0,0.52,"1.00 [1.00, 1.00]"
+target first,target,dont,gate end,same,1,1,-3.1,"0.6 [0.6, 0.6]","0.00 [0.00, 0.00]",0.0,0.5,"0.44 [0.44, 0.44]"
+target first,target,dont,gate end,cross,1,1,-3.6,"-0.0 [-0.0, -0.0]","0.00 [0.00, 0.00]",0.0,0.45,"-0.00 [-0.00, -0.00]"
+target first,target,dont,gate end,random,1,1,-5.1,"-1.5 [-1.5, -1.5]","0.00 [0.00, 0.00]",0.0,0.05,"-1.11 [-1.11, -1.11]"
+target first,target,dont,gate end,natural,1,1,-5.8,"-2.2 [-2.2, -2.2]","0.00 [0.00, 0.00]",0.0,0.08,"-1.63 [-1.63, -1.63]"
+target first,target,ignore,,none,1,1,0.9,"0.0 [0.0, 0.0]","1.00 [1.00, 1.00]",0.0,0.0,
+target first,target,ignore,,source,1,1,-3.6,"-4.6 [-4.6, -4.6]","0.00 [0.00, 0.00]",0.0,-0.93,
+target first,target,ignore,,renamed,1,1,-13.9,"-14.8 [-14.8, -14.8]","0.00 [0.00, 0.00]",0.0,-0.84,
+target first,target,ignore,,source_renamed,1,1,-14.3,"-15.2 [-15.2, -15.2]","0.00 [0.00, 0.00]",0.0,-0.86,
+target first,target,ignore,number,named,1,1,-0.0,"-1.0 [-1.0, -1.0]","0.00 [0.00, 0.00]",0.0,-0.11,
+target first,target,ignore,number,ignore,1,1,1.2,"0.2 [0.2, 0.2]","1.00 [1.00, 1.00]",0.0,0.04,
+target first,target,ignore,number,both,1,1,0.6,"-0.3 [-0.3, -0.3]","1.00 [1.00, 1.00]",0.0,-0.05,
+target first,target,ignore,number,full,1,1,0.7,"-0.2 [-0.2, -0.2]","1.00 [1.00, 1.00]",0.0,-0.04,
+target first,target,ignore,number,both_cross,1,1,0.4,"-0.5 [-0.5, -0.5]","0.00 [0.00, 0.00]",0.0,-0.06,
+target first,target,ignore,number,random,1,1,0.8,"-0.1 [-0.1, -0.1]","1.00 [1.00, 1.00]",0.0,-0.02,
+target first,target,ignore,gate end,swap,1,1,-3.6,"-4.6 [-4.6, -4.6]","0.00 [0.00, 0.00]",0.0,-0.79,"1.00 [1.00, 1.00]"
+target first,target,ignore,gate end,same,1,1,-2.5,"-3.4 [-3.4, -3.4]","0.00 [0.00, 0.00]",0.0,-0.65,"0.75 [0.75, 0.75]"
+target first,target,ignore,gate end,cross,1,1,-3.5,"-4.5 [-4.5, -4.5]","0.00 [0.00, 0.00]",0.0,-0.57,"0.98 [0.98, 0.98]"
+target first,target,ignore,gate end,random,1,1,-1.3,"-2.2 [-2.2, -2.2]","0.00 [0.00, 0.00]",0.0,-0.18,"0.48 [0.48, 0.48]"
+target first,target,ignore,gate end,natural,1,1,-1.6,"-2.5 [-2.5, -2.5]","0.00 [0.00, 0.00]",0.0,-0.19,"0.55 [0.55, 0.55]"
+target first,target,ignore,gate end,addr_end,1,1,-3.1,"-4.0 [-4.0, -4.0]","0.00 [0.00, 0.00]",0.0,-0.33,"0.88 [0.88, 0.88]"
+gate first,target,ignore,,none,1,1,5.3,"0.0 [0.0, 0.0]","1.00 [1.00, 1.00]",0.0,0.0,
+gate first,target,ignore,,source,1,1,-11.1,"-16.4 [-16.4, -16.4]","0.00 [0.00, 0.00]",0.0,-1.47,
+gate first,target,ignore,,renamed,1,1,-14.0,"-19.3 [-19.3, -19.3]","0.00 [0.00, 0.00]",0.0,-1.55,
+gate first,target,ignore,,source_renamed,1,1,-13.8,"-19.1 [-19.1, -19.1]","0.00 [0.00, 0.00]",0.0,-1.56,
+gate first,target,ignore,number,swap,1,1,-1.3,"-6.6 [-6.6, -6.6]","0.00 [0.00, 0.00]",0.0,-0.67,"1.00 [1.00, 1.00]"
+gate first,target,ignore,number,pool,1,1,2.3,"-3.0 [-3.0, -3.0]","1.00 [1.00, 1.00]",0.0,-0.41,"0.45 [0.45, 0.45]"
+gate first,target,ignore,number,same,1,1,2.9,"-2.4 [-2.4, -2.4]","1.00 [1.00, 1.00]",0.0,-0.38,"0.36 [0.36, 0.36]"
+gate first,target,ignore,number,cross,1,1,2.1,"-3.1 [-3.1, -3.1]","1.00 [1.00, 1.00]",0.0,-0.41,"0.47 [0.47, 0.47]"
+gate first,target,ignore,number,random,1,1,5.2,"-0.1 [-0.1, -0.1]","1.00 [1.00, 1.00]",0.0,-0.05,"0.01 [0.01, 0.01]"
+gate first,target,ignore,number,unname,1,1,-2.0,"-7.2 [-7.2, -7.2]","0.00 [0.00, 0.00]",0.0,-0.64,"1.09 [1.09, 1.09]"
+gate first,target,ignore,number,random_named,1,1,4.6,"-0.7 [-0.7, -0.7]","1.00 [1.00, 1.00]",0.0,-0.1,"0.10 [0.10, 0.10]"
+gate first,target,ignore,number,text,1,1,4.3,"-1.0 [-1.0, -1.0]","1.00 [1.00, 1.00]",0.0,-0.11,"0.15 [0.15, 0.15]"
+gate first,target,ignore,number,copy_unname,1,1,2.7,"-2.6 [-2.6, -2.6]","1.00 [1.00, 1.00]",0.0,-0.35,"0.39 [0.39, 0.39]"
+gate first,target,ignore,number,both_at_other,1,1,5.3,"0.1 [0.1, 0.1]","1.00 [1.00, 1.00]",0.0,0.0,"-0.01 [-0.01, -0.01]"
+gate first,target,ignore,gate end,swap,1,1,-7.1,"-12.4 [-12.4, -12.4]","0.00 [0.00, 0.00]",0.0,-1.29,"1.00 [1.00, 1.00]"
+gate first,target,ignore,gate end,same,1,1,-1.6,"-6.9 [-6.9, -6.9]","0.00 [0.00, 0.00]",0.0,-0.75,"0.55 [0.55, 0.55]"
+gate first,target,ignore,gate end,cross,1,1,-2.0,"-7.3 [-7.3, -7.3]","0.00 [0.00, 0.00]",0.0,-0.79,"0.59 [0.59, 0.59]"
+gate first,target,ignore,gate end,random,1,1,6.0,"0.7 [0.7, 0.7]","1.00 [1.00, 1.00]",0.0,-0.11,"-0.06 [-0.06, -0.06]"
+gate first,target,ignore,gate end,natural,1,1,-1.9,"-7.2 [-7.2, -7.2]","0.00 [0.00, 0.00]",0.0,-0.71,"0.58 [0.58, 0.58]"
+gate first,target,ignore,gate end,addr_end,1,1,3.0,"-2.3 [-2.3, -2.3]","1.00 [1.00, 1.00]",0.0,-0.48,"0.19 [0.19, 0.19]"
+gate first,other,dont,,none,1,1,-13.1,"0.0 [0.0, 0.0]","0.00 [0.00, 0.00]",0.0,0.0,
+gate first,other,dont,,source,1,1,-12.4,"0.8 [0.8, 0.8]","0.00 [0.00, 0.00]",0.0,0.0,
+gate first,other,dont,,renamed,1,1,-11.0,"2.1 [2.1, 2.1]","0.00 [0.00, 0.00]",0.0,0.12,
+gate first,other,dont,,source_renamed,1,1,6.0,"19.1 [19.1, 19.1]","1.00 [1.00, 1.00]",0.0,1.51,
+gate first,other,dont,number,copy_D,1,1,-13.0,"0.1 [0.1, 0.1]","0.00 [0.00, 0.00]",0.0,-0.0,"0.01 [0.01, 0.01]"
+gate first,other,dont,number,copy_A,1,1,-11.1,"2.1 [2.1, 2.1]","0.00 [0.00, 0.00]",0.0,0.17,"0.16 [0.16, 0.16]"
+gate first,other,dont,number,copy_C,1,1,0.0,"13.1 [13.1, 13.1]","1.00 [1.00, 1.00]",0.0,0.77,"1.00 [1.00, 1.00]"
+gate first,other,dont,number,named,1,1,-12.6,"0.6 [0.6, 0.6]","0.00 [0.00, 0.00]",0.0,0.05,"0.04 [0.04, 0.04]"
+gate first,other,dont,number,ignore,1,1,-13.0,"0.1 [0.1, 0.1]","0.00 [0.00, 0.00]",0.0,0.01,"0.01 [0.01, 0.01]"
+gate first,other,dont,number,both,1,1,-11.2,"1.9 [1.9, 1.9]","0.00 [0.00, 0.00]",0.0,0.19,"0.15 [0.15, 0.15]"
+gate first,other,dont,number,full,1,1,-11.1,"2.1 [2.1, 2.1]","0.00 [0.00, 0.00]",0.0,0.21,"0.16 [0.16, 0.16]"
+gate first,other,dont,number,both_cross,1,1,-11.4,"1.8 [1.8, 1.8]","0.00 [0.00, 0.00]",0.0,0.18,"0.13 [0.13, 0.13]"
+gate first,other,dont,number,random,1,1,-13.0,"0.1 [0.1, 0.1]","0.00 [0.00, 0.00]",0.0,-0.01,"0.01 [0.01, 0.01]"
+gate first,other,ignore,,none,1,1,-12.6,"0.0 [0.0, 0.0]","0.00 [0.00, 0.00]",0.0,0.0,
+gate first,other,ignore,,source,1,1,-13.0,"-0.5 [-0.5, -0.5]","0.00 [0.00, 0.00]",0.0,-0.0,
+gate first,other,ignore,,renamed,1,1,6.2,"18.7 [18.7, 18.7]","1.00 [1.00, 1.00]",0.0,1.5,
+gate first,other,ignore,,source_renamed,1,1,-11.1,"1.4 [1.4, 1.4]","0.00 [0.00, 0.00]",0.0,0.12,
+gate first,other,ignore,number,copy_B,1,1,-12.4,"0.2 [0.2, 0.2]","0.00 [0.00, 0.00]",0.0,0.01,"0.01 [0.01, 0.01]"
+gate first,other,ignore,number,copy_C,1,1,6.0,"18.6 [18.6, 18.6]","1.00 [1.00, 1.00]",0.0,1.44,"1.00 [1.00, 1.00]"
+gate first,other,ignore,number,copy_A,1,1,-8.6,"4.0 [4.0, 4.0]","0.00 [0.00, 0.00]",0.0,0.48,"0.21 [0.21, 0.21]"
+gate first,other,ignore,number,named,1,1,-11.7,"0.9 [0.9, 0.9]","0.00 [0.00, 0.00]",0.0,0.1,"0.05 [0.05, 0.05]"
+gate first,other,ignore,number,ignore,1,1,-12.5,"0.0 [0.0, 0.0]","0.00 [0.00, 0.00]",0.0,0.01,"0.00 [0.00, 0.00]"
+gate first,other,ignore,number,both,1,1,-8.6,"4.0 [4.0, 4.0]","0.00 [0.00, 0.00]",0.0,0.54,"0.21 [0.21, 0.21]"
+gate first,other,ignore,number,full,1,1,-5.1,"7.5 [7.5, 7.5]","0.00 [0.00, 0.00]",0.0,0.74,"0.40 [0.40, 0.40]"
+gate first,other,ignore,number,both_cross,1,1,-8.7,"3.8 [3.8, 3.8]","0.00 [0.00, 0.00]",0.0,0.54,"0.21 [0.21, 0.21]"
+gate first,other,ignore,number,random,1,1,-12.6,"-0.0 [-0.0, -0.0]","0.00 [0.00, 0.00]",0.0,-0.0,"-0.00 [-0.00, -0.00]"
+gate first,other,ignore,gate end,random,1,1,-12.6,"-0.0 [-0.0, -0.0]","0.00 [0.00, 0.00]",0.0,0.01,
+gate first,other,ignore,gate end,natural,1,1,-12.7,"-0.2 [-0.2, -0.2]","0.00 [0.00, 0.00]",0.0,0.0,
+gate first,other,ignore,gate end,addr_end,1,1,-8.2,"4.4 [4.4, 4.4]","0.00 [0.00, 0.00]",0.0,0.58,
+gate first,target,dont,,none,1,1,-11.1,"0.0 [0.0, 0.0]","0.00 [0.00, 0.00]",0.0,0.0,
+gate first,target,dont,,source,1,1,5.3,"16.4 [16.4, 16.4]","1.00 [1.00, 1.00]",0.0,1.47,
+gate first,target,dont,,renamed,1,1,-13.8,"-2.7 [-2.7, -2.7]","0.00 [0.00, 0.00]",0.0,-0.09,
+gate first,target,dont,,source_renamed,1,1,-14.0,"-2.9 [-2.9, -2.9]","0.00 [0.00, 0.00]",0.0,-0.08,
+gate first,target,dont,number,swap,1,1,-3.4,"7.7 [7.7, 7.7]","0.00 [0.00, 0.00]",0.0,0.52,"1.00 [1.00, 1.00]"
+gate first,target,dont,number,pool,1,1,-5.3,"5.9 [5.9, 5.9]","0.00 [0.00, 0.00]",0.0,0.39,"0.76 [0.76, 0.76]"
+gate first,target,dont,number,same,1,1,-7.2,"4.0 [4.0, 4.0]","0.00 [0.00, 0.00]",0.0,0.27,"0.52 [0.52, 0.52]"
+gate first,target,dont,number,cross,1,1,-5.2,"5.9 [5.9, 5.9]","0.00 [0.00, 0.00]",0.0,0.4,"0.76 [0.76, 0.76]"
+gate first,target,dont,number,random,1,1,-11.7,"-0.5 [-0.5, -0.5]","0.00 [0.00, 0.00]",0.0,-0.01,"-0.07 [-0.07, -0.07]"
+gate first,target,dont,number,unname,1,1,-13.7,"-2.6 [-2.6, -2.6]","0.00 [0.00, 0.00]",0.0,-0.08,"-0.33 [-0.33, -0.33]"
+gate first,target,dont,number,random_named,1,1,-12.6,"-1.5 [-1.5, -1.5]","0.00 [0.00, 0.00]",0.0,-0.04,"-0.19 [-0.19, -0.19]"
+gate first,target,dont,number,text,1,1,-5.8,"5.3 [5.3, 5.3]","0.00 [0.00, 0.00]",0.0,0.24,"0.68 [0.68, 0.68]"
+gate first,target,dont,number,copy_unname,1,1,-13.8,"-2.7 [-2.7, -2.7]","0.00 [0.00, 0.00]",0.0,-0.06,"-0.35 [-0.35, -0.35]"
+gate first,target,dont,number,both_at_other,1,1,-11.2,"-0.1 [-0.1, -0.1]","0.00 [0.00, 0.00]",0.0,0.0,"-0.01 [-0.01, -0.01]"
+gate first,target,dont,gate end,swap,1,1,4.5,"15.7 [15.7, 15.7]","1.00 [1.00, 1.00]",0.0,1.31,"1.00 [1.00, 1.00]"
+gate first,target,dont,gate end,same,1,1,-3.1,"8.1 [8.1, 8.1]","0.00 [0.00, 0.00]",0.0,0.61,"0.52 [0.52, 0.52]"
+gate first,target,dont,gate end,cross,1,1,-4.6,"6.5 [6.5, 6.5]","0.00 [0.00, 0.00]",0.0,0.48,"0.42 [0.42, 0.42]"
+gate first,target,dont,gate end,random,1,1,-10.2,"1.0 [1.0, 1.0]","0.00 [0.00, 0.00]",0.0,0.07,"0.06 [0.06, 0.06]"
+gate first,target,dont,gate end,natural,1,1,-12.1,"-1.0 [-1.0, -1.0]","0.00 [0.00, 0.00]",0.0,-0.0,"-0.06 [-0.06, -0.06]"
+item 1,target,ignore,,none,1,1,-6.1,"0.0 [0.0, 0.0]","0.00 [0.00, 0.00]",0.0,0.0,
+item 1,target,ignore,,source,1,1,-8.8,"-2.7 [-2.7, -2.7]","0.00 [0.00, 0.00]",0.0,-0.15,
+item 1,target,ignore,number,named,1,1,-7.4,"-1.2 [-1.2, -1.2]","0.00 [0.00, 0.00]",0.0,-0.06,
+item 1,target,ignore,number,ignore,1,1,-6.0,"0.1 [0.1, 0.1]","0.00 [0.00, 0.00]",0.0,-0.01,
+item 1,target,ignore,number,both,1,1,-7.0,"-0.9 [-0.9, -0.9]","0.00 [0.00, 0.00]",0.0,-0.06,
+item 1,target,ignore,number,full,1,1,-6.9,"-0.7 [-0.7, -0.7]","0.00 [0.00, 0.00]",0.0,-0.06,
+item 1,target,ignore,number,both_cross,1,1,-7.1,"-1.0 [-1.0, -1.0]","0.00 [0.00, 0.00]",0.0,-0.06,
+item 1,target,ignore,number,random,1,1,-6.0,"0.1 [0.1, 0.1]","0.00 [0.00, 0.00]",0.0,-0.01,
+item 1,target,dont,,none,1,1,-8.8,"0.0 [0.0, 0.0]","0.00 [0.00, 0.00]",0.0,0.0,
+item 1,target,dont,,source,1,1,-6.1,"2.7 [2.7, 2.7]","0.00 [0.00, 0.00]",0.0,0.15,
+item 1,target,dont,number,named,1,1,-9.3,"-0.5 [-0.5, -0.5]","0.00 [0.00, 0.00]",0.0,-0.03,
+item 1,target,dont,number,ignore,1,1,-8.1,"0.7 [0.7, 0.7]","0.00 [0.00, 0.00]",0.0,0.01,
+item 1,target,dont,number,both,1,1,-8.6,"0.2 [0.2, 0.2]","0.00 [0.00, 0.00]",0.0,-0.02,
+item 1,target,dont,number,full,1,1,-8.6,"0.2 [0.2, 0.2]","0.00 [0.00, 0.00]",0.0,-0.02,
+item 1,target,dont,number,both_cross,1,1,-8.5,"0.4 [0.4, 0.4]","0.00 [0.00, 0.00]",0.0,-0.02,
+item 1,target,dont,number,random,1,1,-8.5,"0.4 [0.4, 0.4]","0.00 [0.00, 0.00]",0.0,-0.0,

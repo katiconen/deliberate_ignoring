@@ -1,0 +1,15 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_mark_main.py:133: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  model = LanguageModel(S.MODEL)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+   pairs  bases
+w              
+1     70     70
+2     80     80
+3    112    112
+20/131, 144s
+40/131, 192s
+60/131, 239s
+80/131, 270s
+100/131, 353s
+120/131, 438s
+Done: 131 jobs, 0 failed, 448s

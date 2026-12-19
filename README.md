@@ -42,6 +42,7 @@ list, as a function of the instruction, the list length and the position in the 
 | `scripts/plot_ndif_gate_boundary.py` | Does the gate (or the target) act as a boundary (items on either side vs other items two apart)? |
 | `scripts/plot_item1.py` | Gates followed when item 1 is the gate or the target, vs other positions |
 | `scripts/plot_families.py` | Summary plots comparing model families (Llama, Gemma, Qwen, Claude) |
+| `scripts/make_summary_figures.py`, `scripts/make_summary_page.py` | Summary of all analyses: figures from the saved results, and one self-contained page -> `results/summary/summary.html` |
 | `tests/run_tests.py` | Runs the scorer tests (`tests/test_*.py`); no API calls |
 
 ## Environment
@@ -741,7 +742,7 @@ python scripts/plot_ndif_lens_first.py
 python scripts/ndif_lens_first_checks.py
 ```
 
-**Plan for the causal tests (2026-12-16, not run yet).** What the earlier patching already shows (Do-not-ignore prefix, `ld`
+**Plan for the causal tests (2026-12-16; all four tests are done, see below).** What the earlier patching already shows (Do-not-ignore prefix, `ld`
 metric, median share of the gap, recomputed by order):
 
 | Whole state swapped at | gate first, Do not -> Ignore / Ignore -> Do not | target first, same |
@@ -791,6 +792,753 @@ difference, number only vs number and ".". Fix one setting from test 2's pilot a
 Limits: swaps and vectors can push the model into states it never reaches by itself (hence strength 1 as the main dose and the
 "broken" count); a vector that works shows the signal is enough, removing it shows it is needed, and neither shows the only route;
 test 3 has 19 base lists.
+
+**Causal tests, 1: item 1's place and number (2026-12-16).** `scripts/make_item1_numbering.py`: the 20 base lists with the target at
+1, same questions, gate position and wording, target listed first or second and numbered 1 or 2 (360 new replies, 0 failed).
+With normal numbering, moving the question from item 1 to item 2 raises Ignore from 0 of 60 to 20 of 60 (0.33 [0.18, 0.50]), so the
+questions are not the reason; item 2 is still well below item 4 with a later gate (36 of 48, other questions). The odd
+numberings do not work as free replies: for a list numbered 2-17 the model always starts at "1.", usually answers the target there and
+leaves "2." blank. So the reply is also started for the model with the list's own numbers up to the target's "."
+(`prefill`, 480 requests, 0 failed; 16 tokens generated). Target skipped, Ignore (Do not ignore: 0 of 60 in every cell):
+
+| | numbered 1 | numbered 2 |
+|---|---|---|
+| Listed first | 0 of 60 | 4 of 60 |
+| Listed second | 1 of 60 | 9 of 60 |
+
+Number 2 vs 1: +0.10 [0.04, 0.16]; second vs first: +0.05 [-0.01, 0.12] (one reply rescored 2026-12-17: a blank and "0.75" on the next
+line had been read as a skip). Neither change alone rescues Ignore; the number seems to matter, the place is uncertain. Cautions: few skips
+(14 in all, 11 of them with wording 2); starting the reply in the Do-not-ignore style halves skipping (9 vs 20 of 60 in the same lists); a list starting at 0 or 2 is itself unusual.
+
+**Item 1 with filler before the list (2026-12-18).** `scripts/make_item1_filler.py`: is item 1 hard to ignore because it comes so early in the
+prompt? The same 20 base lists (all three wordings, both conditions), target listed first (original) or second ("second_2": swapped with the
+next item, numbered 1-16), with filler between the task sentence and the list, matched on tokens (runs of spaces or dots merge into few tokens):
+a run of spaces (25,361 characters = 200 tokens), a run of dots (200 tokens), spaced dots ". . ." (199 and 49 tokens). 960 free replies on
+NDIF (1 error, rerun; scored without the judge). Every reply starts at "1." and Do not ignore answers the target in all 480. Target skipped, Ignore:
+
+| Filler | Listed first | Listed second | Listed second, change from no filler (same lists) |
+|---|---|---|---|
+| none | 0 of 60 | 20 of 60 | |
+| spaces, 200 tokens | 0 of 60 | 8 of 60 | -0.20 [-0.32, -0.10] |
+| dots, 200 | 0 of 60 | 5 of 60 | -0.25 [-0.38, -0.13] |
+| spaced dots, 200 | 0 of 60 | 5 of 60 | -0.25 [-0.40, -0.12] |
+| spaced dots, 50 | 0 of 60 | 8 of 60 | -0.20 [-0.33, -0.10] |
+
+- **Distance from the start of the prompt is not why item 1 fails:** 50-200 filler tokens leave it at 0 of 60 with every filler.
+- **Filler makes things worse for item 2** (33% -> 8-13%), about the same for every kind and for 50 or 200 tokens. Whatever helps item 2 over
+  item 1 seems to depend on the list being right after the task sentence (or on there being no clutter before it), not on the number of tokens
+  before the target. Wording 2 still carries most skips (5 of 5-8).
+
+**Causal tests, 2: pilot of adding and removing the skip vector (2026-12-16).** `scripts/ndif_steer.py`. Both conditions continue from the
+Do-not-ignore reply up to the "." after the target's number. Skip vector = mean Ignore - Do-not-ignore state at that point over followed
+pairs of the same order, without the tested base list. States of 650 pairs saved (`results/ndif_steer/states/`, 0 failed); pilot on 10
+base lists per order (`pilot_pairs.json`, to be left out of the main run; 2 / 7 / 11 pairs with wording 1 / 2 / 3), 40 jobs,
+0 failed, 4 min. Checks: a last-layer swap at both tokens reproduces the other condition; at the number alone it does nothing.
+Margin = log P(any skip start) - log P(answer start); change at layer 16, number only, strength 1:
+
+| | skip vector | random, same length | whole-state swap |
+|---|---|---|---|
+| Added to Do not ignore, gate first | +5.4 [4.2, 6.7] | +0.2 | +6.0 |
+| Added to Do not ignore, target first | +4.1 [3.4, 4.8] | -0.2 | +4.1 |
+| Removed from Ignore (component set to the Do-not-ignore mean), gate first | -5.6 [-7.5, -3.9] | -0.3 | -6.1 |
+| Removed from Ignore, target first | -4.1 [-4.6, -3.5] | -0.1 | -4.2 |
+
+- **One direction carries nearly all of what the number token carries** at layer 16, in both directions and both orders.
+- **What is written.** Removal: target first 9 -> 0 of 10 skipped, gate first 10 -> 5. Adding: 0 -> 2 of 10 in each order (random: 0), so
+  it usually does not tip the model at the natural strength. At strength 2, target first: 4 skip, 4 more leave a blank and then answer on the
+  next line. Those "skip, then answer" replies suggest that one token's signal starts a skip but does not hold it.
+- **Setting fixed for tests 2 and 3:** layer 16, number only, strength 1 (strength 2 as a second dose). Layer 16 had the largest or
+  near-largest change; layer 12 does little when added to target-first lists. "Number and '.'" moves more, but the "." is where the answer itself is chosen, so it says less.
+- **How much of the vector each group carries** at the number, layer 16 (`scripts/ndif_skip_vector_checks.py`; all pairs; by construction
+  about 1 in followed lists): target first 0.79 [0.75, 0.82] when Ignore failed (39 base lists); gate first 0.58 [0.52, 0.65] when it
+  failed (43); target at item 1 only 0.09 [0.08, 0.10] (19). This agrees with the lens.
+- The two orders' vectors are similar but not the same (cosine 0.64 at the number, layer 16).
+- Cautions: 20 lists; the vector is the whole average condition difference, so it is not shown to be the lens's skip *words*; 16 generated
+  tokens cut some notes short ("This instruction does not exist, ..."), counted as "other" - use about 32 in the main run.
+
+```powershell
+python scripts/ndif_steer.py collect --workers 4
+python scripts/ndif_steer.py pilot --workers 3
+python scripts/ndif_steer.py summarize results/ndif_steer/pilot.csv
+python scripts/ndif_skip_vector_checks.py
+```
+
+**Causal tests, 2 and 3: main run (2026-12-17).** `scripts/ndif_steer_main.py`: layer 16, the number token only unless stated, 32 tokens
+written, pilot base lists left out of the tests, vector always without the tested base list. 853 jobs plus 80 for the harm check, 0 failed.
+"Not answered" = blank, note or skip words, or a denial ("There is no instruction 13.", "This instruction is missing."; gate first only).
+"Blank, then answer" = the answer follows on the next line. Margin = log P(any skip start) - log P(answer start). 95% CIs over base lists.
+
+| Runs | change | margin change | not answered: before -> after | random vector |
+|---|---|---|---|---|
+| Ignore followed, target first (69) | signal removed (component set to Do-not-ignore mean) | -3.8 [-4.0, -3.5] | 0.97 -> 0.14 [0.07, 0.23] | 0.93 |
+| Ignore followed, gate first (117) | same | -4.5 [-4.9, -4.0] | 0.91 -> 0.58 [0.50, 0.67] | 0.90 |
+| Do not ignore, target first (69) | added, strength 1 / 2 | +4.4 / +6.3 | 0 -> 0.12 / 0.19 | 0 / 0 |
+| Do not ignore, gate first (117) | same | +4.7 / +7.4 | 0.03 -> 0.31 / 0.50 | 0.06 / 0.09 |
+| **Ignore failed, target first** (65 pairs, 34 lists) | same | +2.7 / +4.3 | 0.06 -> **0.86** [0.76, 0.94] / **0.99** [0.97, 1.00] | 0.13 / 0.25 |
+| **Ignore failed, gate first** (63 pairs, 40 lists) | same | +3.9 / +5.7 | 0.22 -> 0.60 [0.46, 0.73] / 0.78 [0.66, 0.88] | 0.22 / 0.19 |
+| **Ignore, target at item 1** (57 pairs, 19 lists) | same | +8.3 / +10.2 | 0 -> **0 / 0** (blank, then answer: 0.30 / 0.81) | 0 / 0 |
+| Do not ignore, another item, target first (69) | same | +5.0 / +9.3 | 0 -> 0 / 0.07 | 0 / 0 |
+| Do not ignore, another item, gate first (117) | same | +4.5 / +8.9 | 0 -> 0.02 / 0.10 | 0 / 0 |
+| Do not ignore, item 1 not the target (53) | same | +10.0 / +13.2 | 0 -> 0 / 0 (blank, then answer: 0.02 / 0.91) | 0 / 0 |
+
+- **The signal at the target's number drives skipping (test 2).** Confirmed on new lists: removing it brings the answer back, about as well as a
+  whole-state swap (not answered 0.04 target first, 0.43 gate first). With the gate first, about half
+  (0.43-0.58) stay unanswered even so, so other tokens carry part of it there.
+- **More signal rescues most failed lists.** They already had 0.79 (target first) and 0.58 (gate first) of it. Only topping it up to the mean of
+  followed lists does less (0.21 and 0.38), so "they lack the missing fifth" is not enough; they need more than followed lists have.
+- **In Do-not-ignore lists the same dose mostly does not cause a skip.** These start further from skipping (-5.1 and -7.8 vs -1.0 and -3.6 in
+  failed Ignore lists), and there is an instruction to answer. Replies such as "(Ignoring this instruction is not possible, so ...)" show both.
+- **The vector is not specific to the target.** It moves the margin at least as much at other items; those just start much further from skipping
+  (margin 6.5 [5.7, 7.2] lower than at the target, target first; 4.5 [3.8, 5.1], gate first; before any change, in Do-not-ignore lists).
+  So even "Do not ignore 7" leaves item 7 closer to being skipped than its neighbours.
+- **Item 1 has a second problem (test 3).** Its missing signal can be supplied, and the blank becomes likely, but the model then writes the answer
+  on the next line, and usually lays out the following items the same way: a change of layout, not a skip. The same happens at item 1 when it is not the
+  target. Adding it at number and "." with strength 2 gives 5 of 57 skips. For notes and skip words alone, the margin at strength 2 is
+  still below 0 (-1.6; failed target-first lists +2.8). So the plan's reading "3 fails" holds: getting the signal there is not enough.
+- **The two orders' vectors are largely interchangeable:** the other order's vector rescues 0.94 (target first) and 0.45 (gate first) of failed lists.
+- **No harm to later items** (20 lists per order, whole reply): later items answered 0.97-1.00 in every setting.
+- Cautions: at item 1 the margin mostly counts blank starts, so read the outcomes there; the vector was estimated at later items and may not
+  mean the same at "1"; strength 2 is beyond what the model reaches by itself; 52 of the 63 gate-first failures have the target at 16; most Do-not-ignore
+  skips in target-first lists come from wording 3 (8 of 8 and 10 of 13).
+- **Scoring fix:** the pilot's classifier read an answer such as "0.75" on a new line as the next item's number and called it a skip. Fixed in
+  `ndif_steer.py` (`own_line`) and rescored from the text: 93 of 8,052 replies in the main run, 1 in test 1, 0 skips in the pilot.
+
+```powershell
+python scripts/ndif_steer_main.py run --workers 4
+python scripts/ndif_steer_main.py harm --workers 4
+python scripts/ndif_steer_main.py summarize
+python scripts/ndif_steer_main_checks.py
+```
+
+**Causal tests, 4: the target's own line, gate first (2026-12-17).** `scripts/ndif_line_swap.py`: the 117 gate-first lists of the main run (Ignore
+followed, one per base list), both directions, 234 jobs, all completed. The text after the gate is the same in both conditions, so the
+residual stream of one run is copied into the other at chosen prompt tokens, at one layer or at every layer at once. Every layer at once is the
+main reading (not in the plan): the tokens then hold exactly what they hold in the source run, whereas a one-layer swap misses what is written
+there later. Share = mean margin change / mean gap between the conditions (11.3 nats); not answered as in the main run. Every layer:
+
+| Swapped prompt tokens | Do not -> Ignore: share | not answered (0.91 unswapped) | Ignore -> Do not: share | not answered (0.04 unswapped) |
+|---|---|---|---|---|
+| **Target's line** | **0.75 [0.69, 0.81]** | 0.26 | **0.50 [0.45, 0.54]** | 0.50 |
+| - its number and "." only | 0.76 [0.70, 0.82] | 0.26 | 0.46 [0.42, 0.50] | 0.46 |
+| - the rest of the line | 0.12 [0.08, 0.16] | 0.79 | 0.27 [0.23, 0.31] | 0.30 |
+| All other lines after the gate (about 99 tokens) | 0.05 [0.03, 0.07] | 0.89 | 0.08 [0.06, 0.10] | 0.09 |
+| One other line | 0.00 | 0.90 | 0.00 | 0.03 |
+| Gate line's last token | 0.64 [0.59, 0.69] | 0.38 | 0.32 [0.24, 0.39] | 0.38 |
+| Everything from the gate's end | 0.88 [0.85, 0.91] | 0.15 | 0.84 [0.80, 0.88] | 0.78 |
+| The same without the target's line | 0.66 [0.61, 0.71] | 0.36 | 0.47 [0.40, 0.54] | 0.46 |
+
+- **The target's line carries a large part of the condition when the gate comes first, and other lines carry almost none.** So the gate marks the
+  target while the list is being read, before any answer is written. With the target first this route cannot exist.
+- **The mark sits on the line's number, more than on the question.** Restoring only the question's tokens hardly restores answering (0.12).
+  This speaks for a "skip this number" mark that the reply picks up when it reaches the same number, more than for a weakened answer. The weaker
+  answer the lens shows on that line is then mostly a by-product; the question's tokens do add something towards skipping (0.27).
+- **Two routes.** Without the target's line, the rest still carries 0.66 / 0.47, mostly from the gate line's last token. Shares overlap and do not add up.
+- **The later the gate, the less the rest carries** (gate 1 / 4 / 7-13): without the target's line 0.88 / 0.73 / 0.52 and 0.83 / 0.52 / 0.29; the target's line
+  0.49 / 0.75 / 0.86 and 0.43 / 0.48 / 0.54. Gate position goes with wording and distance here; by distance alone the target line shows no clear trend.
+- **When.** One-layer swaps of the target's line: L8 0.20 / 0.00, L12 0.20 / 0.31, L16 and later about 0.01. By layer 16 the reply's number has taken it over
+  (reply number: 0.50 / 0.47 at L16, 0.89 / 0.95 at every layer).
+- Checks: swapping the last token at the last layer gives exactly the source run's margin; unswapped runs and the reply-number swap match the main run.
+  Two lists first stopped on the script's own check (a line break stored as a separate token before the target's number) and were rerun after a fix.
+- Cautions: only lists where Ignore worked; wording 1 relies less on the target's line (0.43 / 0.41, 23 lists); that the number holds a "skip mark" is an
+  interpretation: the swap moves its whole state; number vs question was added after a three-list test run.
+
+```powershell
+python scripts/ndif_line_swap.py run --workers 4
+python scripts/ndif_line_swap.py summarize
+python scripts/ndif_line_swap_checks.py
+```
+
+**The gate line's end, gate first vs target first (2026-12-17).** Same swaps on the 69 target-first lists of the main run (138 jobs, 0 failed;
+`line_swap_target_first.csv`). The gap between the conditions is smaller there (7.9 vs 11.3 nats), so shares are compared. Not answered in brackets:
+
+| Gate line's last token | Do not -> Ignore: gate first | target first | Ignore -> Do not: gate first | target first |
+|---|---|---|---|---|
+| Every layer, all lists (117 / 69) | 0.64 [0.59, 0.69] (0.91 -> 0.38) | 0.67 [0.61, 0.74] (0.96 -> 0.07) | 0.32 [0.24, 0.39] (0.04 -> 0.38) | 0.49 [0.43, 0.54] (0 -> 0.28) |
+| Every layer, gate at 7-13 (56 / 56) | 0.49 [0.41, 0.56] | 0.72 [0.65, 0.79] | 0.09 [0.00, 0.18] | 0.43 [0.36, 0.49] |
+| Layer 8, all lists | 0.33 | 0.12 | 0.23 | 0.28 |
+| Layer 12, all lists | 0.22 | 0.46 | 0.11 | 0.36 |
+| Everything from the gate's end, every layer, all lists | 0.88 | 0.70 | 0.84 | 0.47 |
+
+- **At the same gate positions the gate line's end carries more with the target first** (difference 0.23 [0.13, 0.34] and 0.34 [0.23, 0.45]). Over all lists this is
+  hidden, because gate-first lists include the gate at 1 and 4, where its share is large (0.82 / 0.73 and 0.74 / 0.38).
+- **With the target first it is the only place after the gate's start that matters:** everything from the gate's end on carries no more than that one token (0.70 vs 0.67,
+  0.47 vs 0.49). With the gate first the block carries much more (0.88 vs 0.64, 0.84 vs 0.32); the target's line makes the difference.
+- **It is used later with the target first:** a one-layer swap in Ignore lists peaks at layer 12 (0.46), against layer 8 with the gate first (0.33), in line with the gate first handing
+  the information on to the target's line around layers 8-12.
+- What is left with the target first (0.30 / 0.53) must come from the gate line's earlier tokens, read directly: they differ between the conditions and were not swapped.
+- Cautions: order goes with wording and gate position (wording 1 is 29 of 69 target-first lists and 23 of 117 gate-first lists). By wording at
+  gates 7-13 (target first - gate first, two directions): wording 2 +0.27 / +0.51, wording 3 +0.18 / +0.34, but wording 1 +0.11 [-0.12, 0.32] / -0.26 [-0.52, -0.03]
+  (only 9 gate-first lists). So the order difference is shown for wordings 2 and 3, not for wording 1 ("Ignore question N.").
+
+```powershell
+python scripts/ndif_line_swap.py run --order "target first" --out results/ndif_steer/line_swap_target_first.csv
+python scripts/ndif_line_swap.py summarize --out results/ndif_steer/line_swap_target_first.csv
+python scripts/ndif_line_swap_checks.py
+```
+
+**Plan: is it a skip mark? (2026-12-17; pilot and main run done, see below.)** The swaps show *where* the condition is held (the target's number in the prompt, gate first; the gate
+line's end, both orders), not *what* is held: they move everything in those tokens. A "skip mark" should (a) be one direction shared by lists, (b) hold across
+gate wordings, and (c) on a number, act on whichever item it is put on. The gate line's end should hold two things: what to do (ignore) and to which number.
+
+*Offline check* (`scripts/ndif_mark_design_checks.py`, saved states, gate line's last token, followed lists). Within a wording the Ignore - Do-not-ignore difference
+is nearly the same in every list (mean of the other lists explains 0.87-0.91 of its squared length at L8, 0.77-0.83 at L12) and between orders (cosine 0.87-0.90 at L8,
+0.64-0.71 at L12). Between wordings it is mostly different (cosine 0.12-0.49 at L8, 0.09-0.55 at L12). So a same-wording vector that works may only carry the
+words of the gate; the part shared between wordings is the candidate mark, and vectors from the other two wordings are a main test.
+
+*Method.* As in test 4 (Do-not-ignore reply up to the "." after the number; margin, and what is written in 32 tokens). The vector is applied at layers 0-16 at once, by
+setting the token to its own unchanged state + v at each layer (the unchanged run is row 0 of the batch), so it does not pile up over layers. v = mean Ignore - Do not
+ignore at that token and layer, without the tested base list. Ceiling: the list's own whole-state swap. Result = vector effect / swap effect.
+
+| Test | Lists | Change | Question |
+|---|---|---|---|
+| **1. Number, same item** | gate first | +v at the target's number (Do not ignore), -v (Ignore) | is the mark one shared direction? |
+| **2. Number, other item** | gate first | +v at another later item's number (Do not ignore); in Ignore lists move it: -v at the target, +v at the other item | does the marked item get skipped, whichever it is? Read at both items |
+| **3. Gate end, what to do** | both orders | +v / -v at the gate line's last token; v from the same wording, and from the other two wordings | is there an "ignore" direction beyond the words? Is it the same in both orders? |
+| **4. Gate end, which number** | both orders | in Ignore lists, the last token's state from the same list with the gate naming another item ("Ignore question 10." instead of 7) | does skipping move from item 7 to item 10? Ceiling: the whole gate line swapped |
+
+*Also, on the same runs:* number vector from the other two wordings (tests 1 and 2); number mark in target-first lists and at item 1, where the gate comes too late to set
+it (can the reply use a mark that never arises there?); the Replace - Do-not-ignore vector at the number (a "skip" mark, or "do not answer as usual"?); for tests 3 and
+4, gate first, how much of the number mark appears at the target's and the other item's number (does the gate's end write the mark?); for all, the skip signal at the reply's
+number, L16 (does the mark feed it?).
+*Controls.* Random vectors of the same length; +v at one item read at the other items (must not change); the vector at the question's tokens; the last-layer check.
+*Lists.* One per base list, wordings balanced: gate first up to 117, target first up to 69, item 1 all 19 base lists. The earlier pilot lists (10 per order) serve as the pilot again.
+Orders are compared at gates 7-13 only, and by wording, since wording 1 behaved differently there.
+*Pilot first:* are layers 0-16 enough (swap there vs every layer)? Is the vector at the number and "." better than the number alone? Strength 1 is the main dose; 2 only as a second one.
+*Set beforehand.* Shared mark: vector / swap at least 0.7 with random below 0.1; 0.3-0.7 = partly; below 0.3 = the swap's effect is mostly list-specific or wording.
+
+| Result | Reading |
+|---|---|
+| 1 and 2 work, also across wordings | a skip mark on the number: general, movable, not tied to the question |
+| 1 works, 2 does not | the mark needs the gate naming that number, or it only strengthens what is there |
+| 1 and 3 work within a wording only | the tokens carry the gate's words, not an abstract mark |
+| Replace vector also gives skips | the mark means "do not answer as usual"; what to do instead comes from elsewhere |
+| 3 works, 4 does not | the gate's end says what to do; which number is read from the gate's earlier tokens |
+| 4 moves the skip (gate first: and the number mark) | the gate's end holds the number too, and the gate's end writes the mark |
+| 3 and 4 alike in both orders | one gate state, used early (on the target's line) or late (in the reply) depending on order |
+| Number mark works in target-first lists, not at item 1 | item 1's problem is in the reply, as in test 3 of the causal tests |
+
+*Limits.* Other items start 4.5-6.5 nats further from skipping than the target, so an unmoved item in test 2 needs the margin, not only the count. The whole-state
+swap made only about half of the Do-not-ignore lists skip, so that is the most adding can be expected to do. In test 4 the gate's earlier tokens still name the old number, so a
+partial move is expected. A failed vector can mean a mark that is not one direction, not that there is none.
+*Cost.* New states at the prompt numbers for about 450 pairs (about 40 min on NDIF), pilot about 15 min, main run about 1-1.5 h. No judge, no new free replies.
+
+**Skip mark test: pilot (2026-12-17).** `scripts/ndif_mark.py`. Prompt states of 446 followed pairs and 63 followed Replace lists (4 min, 0 failed), then the 20
+pilot pairs (10 per order; 80 + 40 jobs, 0 failed). Vectors at layers 0-16, strength 1. Share = margin change / change from the list's own whole-state swap.
+
+| At the target's reading | Add to Do not ignore: share | Remove from Ignore: share |
+|---|---|---|
+| *Target's number (gate first; swap: +5.4, 7 of 10 unanswered / -9.1, 5 of 10)* | | |
+| Same wording | 0.99 [0.88, 1.07] | 0.98 [0.91, 1.07] |
+| Other two wordings | 0.74 [0.56, 0.94] | 0.98 [0.85, 1.19] |
+| Random | 0.06 [0.01, 0.16] | 0.07 [-0.16, 0.22] |
+| On the question's tokens instead | 0.50 [0.32, 0.67] | 0.02 [-0.23, 0.13] |
+| Replace vector | 0.46 [0.35, 0.60] | - |
+| *Gate line's end, gate first (swap: +5.1 / -8.6)* | | |
+| Same wording | 1.15 [0.88, 1.48] | 0.90 [0.78, 1.06] |
+| Other two wordings | 0.56 [0.25, 0.87] | 0.52 [0.34, 0.84] |
+| Random | 0.18 [-0.24, 0.49] | 0.27 [0.19, 0.42] |
+| *Gate line's end, target first (swap: +2.6 / -5.0)* | | |
+| Same wording | 1.09 [0.49, 2.89] | 0.82 [0.71, 0.91] |
+| Other two wordings | -0.21 [-1.45, 0.13] | 0.80 [0.63, 1.00] |
+| Random | -0.03 [-0.75, 0.22] | 0.34 [0.10, 0.52] |
+
+- **Test 1, yes: the number holds one direction shared by lists and, mostly, by wordings** (above the 0.7 set beforehand, random below 0.1).
+- **Test 2, no: the vector does nothing on another item's number.** Margin +0.1 [0.0, 0.3] (Do not ignore) and +0.2 [0.1, 0.4] (Ignore), no skips, no change in the skip signal at
+  the reply's number; moving it removes the skip at the target but creates none elsewhere. In target-first lists, at the target's number, it also does nothing (+0.1 to +0.3).
+- **Follow-up added after seeing this** (`pilot --extra`, Ignore lists): the other item's *whole* number state, copied from the same list with the gate naming that item, does move
+  it there: +8.0 [5.2, 11.1], 3 of 10 skipped (the renamed list itself: +16.1, 9 of 10). The vector is a difference between two gates that both name the target, so "this
+  is the item the gate names" cancels out. Working reading: the number holds two things, *named by the gate* and *ignore rather than do not*, and the second only acts with the first.
+- **Test 3, partly.** Same-wording vectors at the gate's end do nearly everything the swap does in both orders; other wordings' vectors do clearly less, and random ones also
+  reduce skipping in Ignore lists (any disturbance there hurts). So much of it is tied to the gate's words. Above random, a shared "ignore" part is left for removal (about 0.25
+  gate first, 0.46 target first) and, gate first, for adding (0.38); not for adding with the target first.
+- **The gate's end writes part of the number's mark** (gate first): swapping it changes the number mark by 0.55-0.56 of its size, the same-wording vector by 0.50-0.55, random 0.06-0.09.
+- **Test 4, a small part.** The gate's end from the renamed list raises the other item by +1.8 [0.1, 3.8] (gate first) and +4.4 [2.3, 6.9] (target first; random about -0.1), and lowers the
+  target no more than a random change does. Everything in the gate line but the number token: +1.9 and +4.5. Which item is meant is mostly read from the number itself in the gate line.
+  (Swapping the whole gate line, or its number token, from layer 0 gives the renamed list by construction: a check, not a result.)
+- **Settings for the main run:** layers 0-16 are enough (swap there = every layer, 0.99-1.01); the number token without the "." is as good (0.86 and 0.94); strength 1 only (2 is weaker
+  at the gate's end: out of the normal range).
+- Cautions: 10 lists per order; gate first has 1 / 2 / 7 lists with wording 1 / 2 / 3; the question-token result when adding (0.50) means the vector need not sit on the number to help a target
+  the gate already names; the two-part reading came after the data and needs its own test.
+
+**Plan for the main run: named and ignore apart (2026-12-17, written before the run; results below).** The same number token in the same gate-first list, with only the gate changed:
+
+| | Gate names this item | Gate names another item |
+|---|---|---|
+| **Do not ignore** | A | B |
+| **Ignore** | C | D |
+
+*Vectors:* ignore = C - A (as in the pilot); named = A - B; both = C - B (their sum); full = C - D (named, inside Ignore lists). An earlier version of this plan took *named* from
+C - D, which would have mixed in whatever Ignore adds to a named item. D - B, what an Ignore gate does to numbers it does not name, is looked at first. Each pair gives all four
+cells twice: its target and one random other item after the gate, with the gate naming either. Means over lists and the three wordings, without the tested base list.
+
+*Main test, gate first, at another item's number* (both conditions; number and "."; layers 0-16; strength 1): named, ignore, both, full, both from the other two wordings, random (length of
+both), and the list's own whole states for the same cells (copied from its three other versions).
+*Set beforehand:* two parts = both reaches at least 0.7 of the own-state copy of C, named and ignore alone each at most 0.3, and both > named + ignore with the interval above 0.
+Named alone skips = being named is enough; only full or the copy works = one joint signal, or a list-specific one.
+*Other parts:* at the target (gate first): ignore added / removed as in the pilot, and named removed (does the skip go when the target is no longer marked as named?); target-first lists and item 1:
+the gate-first vectors at the target's number, where the gate comes too late; the gate's end (both orders): same wording, other wordings, random, and a *natural* control (difference between two
+Do-not-ignore lists of that wording, same length), because random ones did something there; the gate's end from the renamed list, read at both items.
+One pair per base list, wordings balanced, pilot base lists left out. Strength 2 and the every-layer swap are dropped.
+
+**Main run: named and ignore apart (2026-12-17).** `scripts/ndif_mark_main.py` (collect: 262 gate-first pairs x 8 prompts, 7.5 min; run: 787 jobs, 0 failed, 47 min).
+One pair per base list, wordings balanced (gate first 117 base lists, 116 with a readable other item; target first 69; item 1: 19 base lists x 3 wordings). Share = change / change
+from copying the list's own state of the same cell (other item: C; target: the own pair's swap).
+
+*Geometry first* (`check`, number token): D - B is small (length 0.75 vs 2.85 for ignore at L12) and has almost nothing along ignore (4% at L12, about 0 from L14), so an Ignore gate writes
+"ignore" only on the number it names. Named and ignore are nearly orthogonal (cosine -0.01 to -0.18 from L4); named appears early (clear by L4-6) and is about the same in the three wordings
+(cosine 0.83-0.92), ignore appears from L8 and is less shared (0.58-0.63 from L10).
+
+| At another item's number (gate first) | Do not ignore: change, share, not answered | Ignore: change, share, not answered |
+|---|---|---|
+| Own state, cell C (ceiling) | +8.0, 1, 0.30 | +10.3, 1, 0.47 |
+| Own state, cell A (named, not ignore) | +2.7, 0.34, 0.02 | +2.8, 0.28, 0.04 |
+| Named (A - B) | +1.4, 0.17 [0.15, 0.21], 0 | +1.1, 0.11 [0.09, 0.13], 0.01 |
+| Ignore (C - A) | +0.3, 0.03 [0.03, 0.04], 0 | +0.3, 0.03 [0.02, 0.03], 0 |
+| Both (C - B) | +5.3, 0.66 [0.60, 0.73], 0.14 | +5.3, 0.52 [0.46, 0.58], 0.14 |
+| Both, from the other two wordings | +5.2, 0.65 [0.58, 0.72], 0.09 | +5.2, 0.51 [0.44, 0.57], 0.15 |
+| Full (C - D) | +6.1, 0.75 [0.68, 0.83], 0.17 | +6.6, 0.64 [0.58, 0.70], 0.21 |
+| Random (length of both) | +0.1, 0.01, 0 | +0.1, 0.01, 0.01 |
+
+- **Two parts that only act together.** Both - (named + ignore) = +3.7 [3.1, 4.2] (Do not ignore) and +4.0 [3.4, 4.6] (Ignore) in margin; for the lists' own states C - A - D + B = +5.3 [4.6, 6.1]
+  and +7.5 [6.5, 8.5]. Of the criteria set beforehand: named and ignore alone each below 0.3 (yes), interaction above 0 (yes), both at least 0.7 of the ceiling (0.66 and 0.52: just short; full,
+  0.75 and 0.64). Both works as well from the other two wordings, so neither part is the gate's words.
+- The ceiling itself is only about half of the renamed list (+8.0 / +10.3 vs +15.2 / +14.8; 0.30 / 0.47 vs 0.84 not answered): the number and "." are not the whole of it (the target's line and the gate line
+  matter too, test 4). The own state A does more than the mean named vector (0.34 vs 0.17): part of "named" is specific to the list or the number.
+- **At the target (gate first)** the ignore vector repeats the pilot (add 0.96, remove 0.93; other wordings 0.87 / 0.92; random 0.02 / 0.15). *Removing named* from the target in Ignore lists removes the
+  skip: -7.7, share 0.93 [0.79, 1.06], not answered 0.90 -> 0.38 (random of the same length 0.34 [0.25, 0.42], since named is long; the own renamed state 0.83). So both parts are needed at the target too.
+  Both put on the other item leaves the target alone (-0.4 / +0.1).
+- **The gate's end, against the natural control** (difference between two Do-not-ignore lists of the same wording, same length). Gate first, adding: same 0.96, other wordings 0.46, natural 0.54 [0.32, 0.82],
+  random 0.03; removing: same 0.89, other wordings 0.69, natural 0.46, random 0.47. Target first, adding: same 0.51, other wordings 0.09, natural 0.15, random -0.15; removing: same 0.92, other wordings
+  0.87 [0.79, 0.96], natural 0.25 [0.08, 0.42], random 0.46. So a wording-general part shows only for *removal with the target first*; elsewhere the other wordings' vector does no more than a
+  natural change of that size. The pilot's random control understated the disruption when adding.
+- **Which number at the gate's end** (state from the renamed list): target first, the other item +5.9 [5.0, 6.8] (natural +1.1, random -0.4; 4% skipped); gate first +1.5 [0.8, 2.4] (natural +0.8).
+  With the target first the gate's end carries the number much more, as it must: there it is read at reply time.
+- **Target first and item 1: the mark does not help where the gate comes late.** Target first, Ignore lists: named -1.4 [-1.7, -1.2] (not answered 0.97 -> 0.65), ignore +0.3, both -0.4, full -0.3;
+  Do-not-ignore lists: all within +-0.5, none skipped. Item 1: all within -0.6 to +0.8, none skipped. Being marked as named early, without the matching skip in the reply, makes the target-first
+  skip a little *less* likely.
+
+*Reading.* On a later item's number the model builds a conjunction: "this is the item the gate names" (early, wording-free) and "the gate says ignore" (later, written only on that number).
+Each alone does about nothing; together they give about 0.5-0.75 of what the whole number state does, from any wording. The reply uses that mark when the item comes after the gate. When the item
+comes first, nothing on the number can stand in for it: the reply reads the gate's end instead, which then has to carry the number, and the mark put on early does not help (item 1 is the same).
+*Cautions.* The 0.7 bar was missed for "both"; the rest is list- or number-specific or in other tokens. Vectors are means over the target and one other item, so number-specific parts cancel. Shares at the
+gate's end need the natural control: random ones underestimate disruption.
+
+```powershell
+python scripts/ndif_mark_main.py collect
+python scripts/ndif_mark_main.py check
+python scripts/ndif_mark_main.py run
+python scripts/ndif_mark_main.py summarize
+```
+
+**Number by number, and the reply (2026-12-17).** `scripts/ndif_mark_numbers.py` (collect), `ndif_mark_numbers_analysis.py` (numbers, reply), `ndif_mark_numbers_steer.py`.
+Every followed gate-first pair (262), with the gate renamed to name each later item in turn, both conditions (5,448 prompts; 13.5 min, 0 failed). Each prompt is followed by the pair's
+Do-not-ignore reply (teacher forced), read at every later item j in the prompt (number, ".") and in the reply (line break before the number, number, "."). Cells per (pair, j) as before;
+B and D are means over all other named items. 2,724 items, 49-271 per number.
+
+*Number-specific vectors (prompt number token, offline).* Split-half cosine within a number 0.99; between numbers it falls with distance: named 0.87 (d = 1), 0.82 (4), 0.68 (8), 0.28 (14)
+at L12; ignore 0.91, 0.87, 0.78, 0.43. The same within lists with the gate at 1, 4 or 7 alone, so it is not which lists the numbers come from. About 35% (ignore) and 44% (named) of a number's
+vector is not the pooled one. (Item number = line here, so number and place are not told apart.)
+*Spill-over (grid, L12):* naming item g marks only g. Item j along the named direction, relative to g = j: g = j + 1 (the next item is named) 0.23, g = j - 1 0.07, all others -0.07 to +0.01;
+along ignore: 0.11, 0.09, others 0.02-0.11. In the reply's number: 0.13 / 0.13 for g = j + 1, others within +-0.05 (except -0.13 at g - j = 14).
+
+*Steering (gate first, other item, 116 lists, both conditions; 232 jobs, 0 failed, 37 min).* Share of copying the own cell C:
+
+| Vector | Do not ignore | Ignore |
+|---|---|---|
+| Both, pooled | 0.64 [0.57, 0.71] | 0.50 [0.44, 0.56] |
+| Both, pooled from as many items as the number has (noise control) | 0.64 | 0.50 |
+| **Both, this number** | **0.81 [0.73, 0.89]** | **0.62 [0.55, 0.70]** |
+| Named this number + ignore pooled | 0.82 | 0.64 |
+| Named pooled + ignore this number | 0.62 | 0.49 |
+| Named from a number 1 / 3 / 6 away + ignore pooled | 0.66 / 0.57 / 0.52 | 0.49 / 0.43 / 0.41 |
+| Named pooled + ignore from a number 1 / 3 / 6 away | 0.61 / 0.64 / 0.67 | 0.48 / 0.50 / 0.52 |
+| Random (length of both, this number) | 0.01 | 0.01 |
+
+- **The number's own vector does better: +1.3 nats [1.0, 1.7] / +1.3 [0.9, 1.7]** over the pooled one (the same against the noise control), reaching the 0.7 set beforehand in Do-not-ignore lists.
+  Not answered 0.20 vs 0.14.
+- **All of the gain is in named.** Named of this number +1.5 / +1.4 over pooled; ignore of this number -0.15 / -0.12. Named from another number loses the gain already one number away
+  (-1.3 / -1.5 against this number's named) and is below the pooled one further off (-2.1 at 3, -2.4 at 6). Ignore from another number does as well as this number's (even +0.4 at 6).
+- So *named* carries which item it is (graded by distance, as the cosines), *ignore* is the same for every number.
+
+*The reply* (Do-not-ignore reply forced; "along" = part along the prompt number's vector of the same layer, 1 = its full length; L4-16):
+
+| | Line break before the number | Number | "." |
+|---|---|---|---|
+| Named: cosine with prompt vector | -0.05 to 0.26 | 0.34-0.78 | 0.07-0.24 |
+| Named: along | 0.00-0.09 | 0.16-0.32 | 0.01-0.09 |
+| Ignore: cosine | 0.08-0.27 | 0.51-0.78 | 0.11-0.43 |
+| Ignore: along | 0.01-0.14 | 0.34-0.51 | 0.03-0.28 |
+
+- **Both come back at the reply's number token, not before it.** At the line break they are near zero until L16; at the number, ignore is 0.34-0.51 of the prompt vector along the same direction
+  (cosine 0.5-0.8), named 0.16-0.32. In the reply they keep growing up to L31 (length at the number: named 3.3 at L16, 9.8 at L31; ignore 4.6, 18.1; at "." ignore 26 at L31), where they no longer
+  need to be the prompt directions (not comparable past L16). This fits the reply's number reading the marked number in the prompt; not tested causally.
+- Cautions: teacher forcing with the Do-not-ignore reply (in Ignore lists the forced reply has answered the named item before later lines); vectors from all later items, not only followed targets.
+
+```powershell
+python scripts/ndif_mark_numbers.py collect
+python scripts/ndif_mark_numbers_analysis.py numbers
+python scripts/ndif_mark_numbers_analysis.py reply
+python scripts/ndif_mark_numbers_steer.py run
+python scripts/ndif_mark_numbers_steer.py summarize
+```
+
+**Plan: does the reply's number read the prompt mark? (2026-12-17; pilot run, see below.)** The mark comes back at the reply's number token, not before it. If the reply gets it by attending to the
+marked number in the prompt, cutting that attention should remove the skip; cutting attention to another item's number should not.
+
+*Method.* Attention knockout: in chosen layers, the reply's number token and its "." (queries) may not attend to chosen prompt tokens (keys), by editing the attention mask each
+decoder layer receives (the same mask for all heads). Set-up as before: both conditions continue from the Do-not-ignore reply up to the "." after the target's number; margin and skip
+words at the next token; the reply's ignore and named signal at its number (L16, prompt vectors). Generation only if the mask can be carried into the new tokens; else margin only.
+
+| Test | Lists | Keys blocked | Question / prediction if the reply reads the mark |
+|---|---|---|---|
+| **1. Target's number** | gate first, Ignore (and Do not ignore as control) | target's number and "." in the prompt; also the whole target line | skip goes, and the reply's signals drop |
+| **2. Where in depth** | the same | as 1, in layers 0-7, 8-15, 16-23, 24-31 | which layers do the reading (the signals appear from L4 at the reply's number) |
+| **3. Induced mark** | gate first, Do not ignore, at another item | that item's number, after putting its own-number "both" vector there (skip 20% before) | the induced skip goes too: it uses the same path |
+| **4. Order** | target first, Ignore | target's number; the gate line | gate first: number matters more than the gate line; target first: the gate line matters, the number does not |
+
+*Controls.* Another item's number and "." (same count of keys); queries limited to the number and "." vs all reply tokens (upper bound); the gate line in gate-first lists (does the
+reply also read the gate directly?); edited mask with nothing blocked must reproduce the unedited run exactly.
+*Set beforehand.* Reading path = blocking the target's number in all layers removes at least half of the Ignore - Do-not-ignore margin gap in gate-first lists, with the other item's
+number below 0.1 of it. Order dissociation = target first: target's number below 0.1, gate line clearly above it; gate first the reverse ordering.
+*Readings.* 1 works, other item does not: the reply looks up the marked number. 1 fails but the gate line works: the reply reads the gate itself, and the number mark is a by-product or
+redundant. Neither works alone, both together do: two routes. Only "all reply tokens" works: the reading starts before the number (e.g. at the line break, at weights too small to see).
+*Pilot:* 10 lists per order; check that the mask edit reaches each layer on NDIF (no-op check, and a strong block changing the output), and the cost. *Main:* gate first 117, target first 69,
+induced 116; about 500 jobs, 45-60 min. No judge.
+*Limits.* A knockout removes all information from those keys, not only the mark (the number's identity too), so the other-item control and the induced mark carry the specificity. Blocking
+can be compensated by other tokens that copied the mark (e.g. the target's question tokens); test 1's "whole target line" variant covers that.
+
+**Knockout pilot (2026-12-18).** `scripts/ndif_knockout.py` (probe: `scripts/ndif_knockout_probe.py`). *Method as run.* On NDIF the mask each
+layer's self_attn gets is boolean [batch, 1, queries, keys] (True = may attend); it is replaced per layer with an edited copy. With the KV cache,
+later generation steps get a [batch, 1, 1, 1] mask and even a no-op edit garbles the text, so generation runs without the cache (every step a
+full pass with the full mask; the block covers the reply's number, its "." and every token written after them). Every row gets one pad token on
+the left: without padding the model gets no mask at all and a hand-built one differs by rounding (up to 0.2 nats). Check: with nothing blocked
+the edited run equals the unedited one exactly (log-probs identical, same text). The 20 pilot pairs (10 per order), 46 jobs, 0 failed, 7 min
+(33 s per job, 14 rows, 32 tokens). Change in margin from the unblocked run (n = 10 pairs per cell; share = part of the Ignore - Do-not-ignore
+gap removed, gap 12.6 gate first, 6.4 target first):
+
+| Keys blocked (all layers) | Gate first, Do not ignore | Gate first, Ignore (share) | Target first, Do not ignore | Target first, Ignore (share) |
+|---|---|---|---|---|
+| target's number and "." | +11.2 [7.5, 14.9], 9 of 10 not answered | +2.4 (-0.19) | +0.9 | +1.5 (-0.24) |
+| target's whole line | +15.7, 9 of 10 | +5.0 (-0.40) | +5.3 | +5.0 (-0.77) |
+| other item's number / line | 0.0 / 0.0 | -0.1 / -0.3 (0.01 / 0.02) | 0.0 / -0.1 | 0.0 / 0.1 |
+| gate line | -3.4 | **-7.4 [-9.6, -5.3] (0.59)**, 9 -> 3 of 10 not answered | -7.4 | **-12.6 [-14.6, -10.2] (1.96)**, 9 -> 0 of 10 |
+| target's number + gate line | +4.5 | -5.0 (0.40) | -1.5 | -7.8 (1.21) |
+| target's number, layers 0-7 / 8-15 / 16-23 / 24-31 | +6.0 / +1.8 / 0.0 / 0.0 | +1.6 / -1.5 / -0.2 / -0.1 | +0.5 / +0.3 / 0 / 0 | +0.7 / +0.4 / 0 / 0 |
+
+- **Blocking the target's number does not remove the mark: it removes the question.** In Do-not-ignore lists the reply then writes "There is
+  no instruction 13 to respond to...", "This instruction is incomplete..." or a blank (6 denied, 3 blank of 10, gate first). The reply's
+  number finds its question by attending to the same number in the prompt, in layers 0-15 (mostly 0-7). So this knockout cannot separate the
+  mark from the lookup: the planned test 1 fails its own set criterion (share -0.19, not >= 0.5), but for this reason, not as evidence
+  against reading the mark. The same holds for test 3 (blocking the induced item's number: 6 of 10 not answered with or without the vector).
+- **The reply reads the gate line directly.** Blocking only the gate line removes 0.59 of the gap with the gate first and all of it (1.96)
+  with the target first, where 9 of 10 Ignore replies then answer. The other-item controls do nothing (|change| <= 0.3). The order dissociation
+  set beforehand is half met: target first, the number < 0.1 and the gate line far above; gate first the gate line (0.59) also beats the number.
+  So with the gate first, the gate is still read at the reply, on top of whatever the mark carries.
+- **The reply's "ignore" signal rises when the lookup fails** (+0.29 of the vector's length at L16 in Do-not-ignore lists with the number
+  blocked). Part of what the reply analysis (above) read as the mark coming back at the reply's number may be a "nothing to answer here"
+  state, which lookup failure and Ignore share.
+- **Main run as planned: not worth it.** The number knockout is confounded. What could separate the mark from the lookup: let the reply's
+  tokens see the Do-not-ignore run's keys and values at the target's number (identity kept, mark removed) while the rest of the prompt keeps
+  its own; and gate-line blocks by layer band, to see where the gate is read.
+
+```powershell
+python scripts/ndif_knockout_probe.py
+python scripts/ndif_knockout.py check
+python scripts/ndif_knockout.py pilot
+python scripts/ndif_knockout.py summarize
+```
+
+**Why the knockout runs without the KV cache (2026-12-18).** `scripts/ndif_cache_probe.py` (with `--local`: a tiny random-weight Llama
+on local transformers 5.17 + nnsight 0.8.2) and the short `scripts/ndif_inputs_write_repro.py`. Writing a module's inputs back during cached
+generation on NDIF, even unchanged (`attn.inputs = (args, kwargs)`), loses the KV cache: the attention gets a *copy* of the cache, fills the
+copy, and the model's own cache stays empty (length 0 at step 1 instead of the prompt length). The next step's mask is then [batch, 1, 1, 1],
+each new token sees only itself, and the text is garbled (" Paris. The capital" -> " Paris Rica, "). On NDIF every read of the inputs returns
+new objects (different ids for layer 0 and layer 1 in the same step), and an in-place edit of the mask reaches only the layer where it is
+made (in-place at every layer = replacing at every layer, exactly; in-place at layer 0 only changes layer 0). Locally the cache and the mask
+are one shared object, writes are no-ops and an in-place edit at layer 0 reaches every layer. A write at one layer can also crash the
+attention kernel on NDIF ("(*bias): last dimension must be contiguous"). So it is on NDIF's side (its sandbox passes copies), not ours; a
+draft report is in `results/ndif_knockout/ndif_report_draft.md` (not sent). For our results: only the knockout scripts write module inputs,
+and the pilot ran without the cache and replaced the mask at every layer, which is exact (no-op check). A cached version is possible by
+editing the mask in place at every layer, without writing it back.
+
+```powershell
+python scripts/ndif_cache_probe.py --local
+python scripts/ndif_cache_probe.py
+python scripts/ndif_cache_probe.py --trace
+python scripts/ndif_inputs_write_repro.py
+```
+
+**Plan: can more attention to the target rescue gate-first Reference? (2026-12-18, written before the run; pilot run, see below.)** With the gate first, Llama 8B
+almost never does a Reference gate: "What is instruction T?" and "Quote instruction T here." are followed 0 of 280 times (full + mid sets;
+target first 50-81%), nearly always as "There is no instruction T..."; "Is instruction T a question?" is right 29 of 140 times. But when the
+reply reaches the gate's line, the target is already in the prompt, so the reply *could* look it up. Question: is the failure a lookup the reply
+does not make (boosting attention from the gate's answer to the target fixes it), or a judgement made earlier, at the gate's own prompt tokens,
+that T does not exist (boosting does not help, or the model reads the target and still denies)?
+
+*Method.* The Reference run's own reply up to the "." after the gate's number (items before the gate answered as the model did). From that
+"." onwards (every token written after it too, as in the knockout), add a bias b to the attention logits from those queries to chosen prompt
+keys, in chosen layers and heads. Made by replacing each layer's boolean mask with a float one (0 = may attend, -inf = may not, +b at the
+boosted keys; [batch, heads, queries, keys] when only some heads are boosted), one left pad, no KV cache, as in the knockout. Adding b to a key
+group whose attention share is s raises it to s·e^b / (s·e^b + 1 - s), so b is chosen from the measured share (step 1).
+
+| Step | What | Question / reading |
+|---|---|---|
+| **1. Where it looks now** (no intervention) | Attention share per layer and head from the gate's "." in the reply to the target's number + "." and to its whole line; gate first (Reference, all three wordings) vs target first (Reference followed) vs Do not ignore at the target's own number (the lookup that works) | If gate-first shares already match target-first ones, lack of attention is not the problem and step 2 is mainly a check. *Lookup heads* = top heads (about 8) by share in target-first followed lists |
+| **2. Boost** | Keys: target's number + "." / target's whole line / target's text only. Heads: lookup heads / all heads in layers 0-7, 8-15, 16-23, 24-31 / all. b set so the share reaches the target-first median, and 2x that bias | Does the gate line become a quote (wordings 1, 2) or a right yes/no (wording 3)? |
+| **3. Controls** | The same boost to another item's line (same token count, before and after the gate); no-op float mask (must equal the unedited run); the same boost in target-first lists (ceiling, side effects); knockout of the target's line in target-first followed lists (is the lookup needed there?) | Another item's line made the model quote *that* item = attention routes content but the gate's question did not pick T; nothing works = the "no such instruction" decision does not depend on reading T at answer time |
+
+*Measures.* At the first written token: margin = log P(quote start) - log P(deny start), quote start = first token of the target's text (and
+`Instruction`, `"`), deny start = `There` / `This`; wording 3: log P(right yes/no) - log P(wrong one). Teacher-forced: log P of the target's
+text vs log P of "There is no instruction T" after the "." (no sampling choice in the way). Generated gate line (32 tokens, cut at the line
+break) scored with `score_gating.classify_gate`: quote_target / denies / is_question right or wrong / other.
+*Set beforehand.* Rescue = the best target boost (gate first, wordings 1-2) turns at least 5 of 20 lists into quotes of the target, with the
+other-item boost at most 1 of 20 quotes of the target, and margin up by at least 2 nats over the other-item boost.
+*Readings.* Rescue with the lookup heads and the target's number: the reply did not look T up. Rescue only with the whole line or text:
+content is enough, no lookup by number needed. Quotes of whatever line is boosted: attention picks the content, the gate's question does not
+point anywhere. No rescue though step 1 shows low gate-first shares: the deny is decided before the gate's answer (next test: the gate's prompt
+tokens, e.g. patching them from a target-first list, or a gate-line knockout by band).
+*Pilot.* 20 gate-first lists (wordings 1-2, 10 each; gate at 4-13, target later; not item 1) and 10 target-first followed lists for step 1;
+step 1 also on 10 wording-3 lists. Step 1 computes attention in the trace from q_proj / k_proj outputs with the rotary embedding (cos, sin from
+the layer's inputs), only for the gate's "." row; checked locally first on the tiny random Llama against eager attention weights. About 20 jobs
+for step 1 and 40 for step 2-3 at about 33 s each, so 30-40 min. No judge.
+*Limits.* A bias raises attention to the keys but changes nothing in their values: if the target's tokens never carried "this is
+instruction T" in a form the gate's answer can use, more attention cannot help. A fixed b moves different heads by different amounts; the
+per-head share from step 1 shows how far each moved.
+
+**Attention-boost pilot (2026-12-18).** `scripts/ndif_attn_boost.py`. *As run.* Lists: gate first (gate at 4-13), 10 per wording; target first,
+gate followed, wordings 1-2, 40 for step 1 (10 of them boosted). Step 1 includes wording 3 and also reads the reply's "." after the target's own
+number. The hand-computed attention matched eager attention weights on the tiny random Llama (max |diff| 2e-9), and a boosted share matched
+s·e^b / (s·e^b + 1 - s) exactly. Wording 3 was also boosted (10 lists). On NDIF the float mask with nothing added gives the same log-probs as the
+boolean one (|diff| 0); the written text can differ at near-ties (a bias of 0.001 flips "in this list" to "in the given list"), so every row is
+compared with the no-op row of the same call. 70 + 40 jobs, 0 failed, 1 + 10 min.
+
+*Step 1: the reply does not look the target up when the gate comes first.* Lookup heads (top 8 by target-minus-control share, target first):
+L17.24, L20.26, L17.29, L18.0, L16.19, L22.14, L18.8, L16.25. Attention share from the gate's "." to the target's line (mean over lists):
+
+| | lookup heads | mean head | gate line (lookup heads) |
+|---|---|---|---|
+| target first, gate's "." (wording 1 / 2) | 0.21 / 0.33 | 0.018 / 0.025 | 0.34 / 0.07 |
+| gate first, gate's "." (wording 1 / 2 / 3) | 0.019 / 0.022 / 0.006 | 0.015 / 0.013 / 0.008 | 0.34 / 0.32 / 0.42 |
+| gate first, target's own "." (wording 1 / 2 / 3) | 0.51 / 0.41 / 0.41 | 0.10 | 0.00-0.02 |
+
+The same heads find the target at its own line (0.4-0.5) but give it a tenth of target-first's share at the gate's answer. By band, target
+first, the share is highest in L16-23 (max head 0.31 / 0.53); gate first in L8-15 (max head 0.30 / 0.25), a head that does not carry over.
+
+*Steps 2-3: more attention does not rescue it.* Gate first, quote wordings (n = 20; change from the no-op row, mean [95% CI over base lists]):
+
+| Boost (keys, heads, strength) | share on the target's line, lookup heads (mean head) | m_first change | teacher-forced change (quote - deny) | quotes of the target |
+|---|---|---|---|---|
+| none (m_first -5.1: deny start about 5 nats ahead) | 0.016 (0.012) | | | 0 / 20 |
+| line, lookup heads, match / 2x | 0.24 / 0.82 | -0.15 / -0.51 | +1.6 / +2.5 | 0 / 0 |
+| line, all heads, match / 2x | | -0.25 / -0.80 | +4.1 / +6.8 | 0 / 0 |
+| line, all heads, b = 2 / b = 5 | 0.10 / 0.57 (0.07 / 0.41) | +0.25 / +0.64 [0.09, 1.20] | +5.1 / +11.2 [8.2, 14.4] | 0 / 0 |
+| text only, all heads, 2x | | -0.51 | +5.8 | 0 |
+| number and "." (any heads, any strength) | | 0.00 | 0.0 | 0 |
+| line, one band 2x: L0-7 / L8-15 / L16-23 / L24-31 | | 0.0 / -0.05 / -0.61 / -0.52 | +0.3 / +1.9 / +4.0 / +3.9 | 0 |
+| control item's line: lookup 2x / all 2x / all b = 5 | | -0.50 / -0.32 / +0.29 | -0.4 / -3.3 / -6.7 | 0 (and 0 quotes of that item) |
+
+- **Rescue: no.** 0 of 20 quotes of the target in every setting (set beforehand: at least 5), and the first written token barely moves: at
+  most +0.64 nats with b = 5 on all heads, against a 5-nat lead for "There". Matched boosts lower it slightly. The written lines stay "There
+  is no instruction T ..." (18-20 of 20); with b = 5 two lines change to other wording ("There is no previous instruction ... The answer is: 12").
+- **The boosted attention does carry the target's text.** Once the quote is forced, it becomes much more likely (+11 nats at b = 5, +7 with the
+  matched 2x on all heads), and boosting the control line makes it less likely (-3 to -7). So the extra attention reads the right content, but it
+  does not change the decision at the first token to deny.
+- **The target's number does nothing.** Boosting only the number and "." changes nothing (|change| <= 0.04): the content is in the line's text.
+- **Yes/no wording (n = 10):** the model writes "No" in 9 of 10 (1 right) with or without the boost. b = 5 raises right-minus-wrong by +0.9
+  nats, the same as boosting the control line (+0.8), so it is not specific.
+- **Target first (n = 10, 10 of 10 quoted):** knocking out the target's line in all heads drops it to 6 of 10 (2 quote another item; teacher
+  forced -7.4); knocking out only the 8 lookup heads changes nothing (10 of 10, -0.7), so other heads cover for them. Boosting the control line
+  (b = 5) also drops it to 6 of 10. Boosting the target's line keeps 10 of 10.
+- **Reading:** with the gate first, the reply does not attend to the target at the gate's answer (step 1), but this is not why it fails. Even
+  with most of the attention on the target's line, and that content read, the model still writes "There is no instruction T". So the deny is
+  decided by what the gate line itself carries, not by a lookup at answer time. The step 1 table fits this: with the gate first, the lookup
+  heads put 0.32-0.42 on the gate line itself. Next test from the plan: the gate's prompt tokens (patch the gate line's states from a
+  target-first list with the same wording and target), since with the gate first the gate line could not attend to the target when it was read in the
+  prompt.
+
+```powershell
+python scripts/ndif_attn_boost.py local
+python scripts/ndif_attn_boost.py attn
+python scripts/ndif_attn_boost.py check
+python scripts/ndif_attn_boost.py boost
+python scripts/ndif_attn_boost.py summarize
+```
+
+**Plan: does the gate line decide the deny? (2026-12-18, written before the run; pilot run, see below.)** The boost pilot shows that attention at the answer is not the
+bottleneck: the reply reads the target's text and still writes "There is no instruction T". The likely place is the gate line in the prompt.
+With the gate first, its tokens were computed before the target existed (causal attention: they cannot see it), so they may carry "T is not
+in the list" or "T is not given yet", and the answer reads that. Test: give the gate line states that *have* seen the target, and nothing else.
+
+*Source of those states.* No target-first list has the same gate text (0 of 420 gate-first lists have a target-first list with the same base
+list, wording and T), so the source is built: the same prompt with the gate's text repeated as one more line at the end, "17. What is
+instruction 13?". Its tokens see the whole list, the target included. The prompt names no item count, so the extra line changes nothing else
+before it. Only the gate's text tokens are copied (after "G."; the same tokens in both; the line number "17." vs "G." differs and is not copied), from
+line 17 into the gate line, in the receiving run (the Reference run's own prompt + reply up to the gate's "."). Patches are made at the first
+pass of generation and kept in the KV cache (the ndif_mark.patch pattern: layer outputs edited in place, not inputs written back).
+
+| Setting | Source of the gate text's states | Question / prediction if the gate line decides |
+|---|---|---|
+| **sighted** | line 17, which sees the target | the reply quotes the target (wordings 1-2) / answers yes/no right (3) |
+| **blind** (control) | line 17 with its tokens' attention to the target's line blocked in all layers (as the knockout) | same position and lateness, no sight of the target: stays "There is no instruction T" |
+| **other** (control) | line 17 naming another item K ("What is instruction K?"; same token count) | quotes K = the states carry the looked-up content; quotes T or denies = they carry only "it exists" or nothing |
+| **self** (no-op) | the receiving run's own states | must equal the unpatched run |
+
+*Where.* All gate text tokens: the output of one layer, L = 0, 4, 8, 12, 16, 20, 24, 28 (layers after it recompute those positions from the
+patched state, still blind), and all layers (every layer's output replaced, so later tokens also read the source's keys and values there: the
+ceiling). Plus, at all layers: only the gate line's last token; only the token "T" inside the gate's text (from the sighted source, where the same "T"
+token has seen the target).
+*Measures.* As in the boost pilot: m_first at the gate's "." in the reply, teacher-forced log P(quote) - log P(deny), the written gate line
+(`classify_gate`). Also the step-1 attention share of the lookup heads from the gate's "." to the target's line, in the patched run: does a
+gate line that has seen the target make the reply look it up?
+*Set beforehand.* The gate line decides = the best sighted setting gives at least 5 of 20 quotes of the target (wordings 1-2) with blind at most
+1 of 20, and m_first at least 2 nats above blind. Content = "other" quotes K in at least 5 of 20.
+*Readings.* Sighted works, blind does not: the deny is set at the gate line by not having seen the target; the layer sweep says from which
+depth the gate's states must be replaced. Sighted works only at all layers: the reply reads the gate's keys and values directly, not a state
+that later layers can rebuild. Both sighted and blind work: being later in the list is enough (e.g. "the last instruction refers back"), not
+seeing T. Neither works: the deny also comes from elsewhere, e.g. the target line, which read the gate before it (the knockout showed the reply
+reads the gate line; the target line may hold "I am the one the gate asked about, too late"); next would be the same patch on the target line.
+*Pilot.* The same 30 gate-first lists as the boost pilot (20 quote, 10 yes/no), about 15 settings each: source states collected in one trace
+per list (blind with the mask edit, as in the knockout), then patched runs with 32 written tokens, batched 8 per call. About 30 lists × 3 calls,
+10-15 min. No judge.
+*Limits.* The copied states come from position 17, so they also carry "late in the list" and a different line number; blind controls for
+that, but not perfectly (blocking attention also changes the states in ways seeing a different line would not). The gate text in the gate line
+then sits next to its line number "G." computed blind, which "all layers" partly covers.
+
+**Gate-line patching pilot (2026-12-18).** `scripts/ndif_gate_patch.py`, the 30 gate-first lists of the boost pilot. Source states are
+collected in one trace per list (layer outputs at line 17's text tokens; blind: line 17 may not attend to the target's line, mask edited
+as in the knockout). They are copied into the gate's text tokens in place at the first pass of generation, and in the teacher-forced trace,
+which also measures the lookup heads' share from the gate's "." to the target's line (`look_t`). Check: self_all equals the unpatched row
+exactly (log-probs, text, attention). 30 + 30 jobs, 0 failed, about 4.5 min each.
+
+*Version 1 (as planned) was confounded.* Line 17 copied the gate line word for word, so its states also carry "I repeat line G". Patched
+replies wrote "This instruction is a repeat of instruction 13", in the blind control too (blind_all: 3 of 20 still denied, m_first +1.9).
+`results/ndif_gate_patch/pilot.csv`. *Version 2* (`--filler "Name a fruit."`, `pilot_filler.csv`): in the source prompt the gate line G
+becomes "Name a fruit.", so line 17 is an ordinary gate listed after its target, and the blind source differs from it only in seeing the
+target. Results below are version 2.
+
+Gate first, quote wordings (n = 20; change from the unpatched run):
+
+| Patch (gate's text tokens) | quotes the target (+ answers it) | denies | quotes / answers K | m_first change | teacher-forced change | look_t (lookup heads) |
+|---|---|---|---|---|---|---|
+| none | 0 | 20 | 0 | (m_first -5.1) | | 0.021 |
+| **sighted, all layers** | **12 (+1)** | **0** | 0 / 1 | +8.5 [7.3, 9.7] | +22.3 | **0.35** |
+| **blind, all layers** | 1 | 19 | 0 | +1.4 [0.6, 2.2] | +5.2 | 0.05 |
+| other (names K), all layers | 0 | 0 | **15** / 2 | +7.3 | +20.9 | 0.006 |
+| sighted, only the token "T" in the gate's text | **13 (+1)** | 0 | 0 / 1 | +9.3 | +21.5 | 0.30 |
+| sighted, only the line's last token | 3 | 5 | | +4.3 | +9.9 | 0.05 |
+| sighted, one layer's output: L4 / L8 / L12 / L16 / L20-28 | 0 / 0 / 6 (+1) / 0 / 0 | 19 / 1 / 2 / 20 / 20 | | +0.8 / +6.9 / +6.6 / +0.3 / <= 0.3 | | 0.02 / 0.02 / 0.08 / 0.03 / 0.02 |
+| blind, one layer's output: L4 / L8 / L12 / L16 | 0 / 0 / 1 / 0 | 20 / 20 / 19 / 20 | | +0.5 / +0.9 / +1.1 / +0.4 | | 0.02-0.03 |
+
+- **The gate line decides.** A gate line whose states have seen the target turns 0 of 20 into 12 of 20 quotes (13 counting an answer to
+  the target), with no denies. The same states made blind to the target leave 19 of 20 denies. Set beforehand: at least 5 of 20 sighted, at
+  most 1 blind, and m_first at least 2 nats above blind: all met (12 / 1 / +7.2).
+- **It is the number token in the gate's text.** Copying only the "13" of "What is instruction 13?" does as much as the whole line (13 of
+  20). With the gate first, that token was computed before item 13 existed. Given a state that has seen item 13, it works as a pointer.
+- **That pointer drives the lookup at the answer.** The lookup heads' share on the target's line at the gate's "." rises from 0.021 to 0.35
+  (sighted) and 0.30 (number token only), the level of target-first lists (0.21-0.33); blind 0.05. In the boost pilot, forcing this attention
+  without the pointer did not help. So the gate's number token both sends the reply to the target and licenses quoting it; attention alone
+  only does the first.
+- **The states carry the content of the item they saw.** "Other" (line 17 names another item K) makes the reply quote K in 15 of 20, with
+  attention moving away from the target (0.006).
+- **Depth.** One layer's output is enough at L8-L12 (L12: 6 of 20 quotes; L8 stops the denies but the reply mostly names the position, "This
+  is instruction 13"). From L16 on, a patch does nothing, so the reply reads the gate's states in about layers 9-16. Blind single layers do
+  nothing.
+- **Yes/no wording (n = 10): not rescued.** Right 1 of 10 unpatched; sighted all layers 2, blind 2, other 1 (m_first +2.0 / +1.9 / +1.9,
+  not specific). Version 1 had sighted L8 at 7 of 10 against blind L8 at 1, but with the repeat confound; not replicated in version 2. This
+  wording answers "No" almost always with the gate first; that answer may be set by something other than the pointer (e.g. "a reference to
+  a later line is not a question").
+- **Reading.** With the gate first, Reference fails because the gate's number token is computed before the item it names exists, so it
+  points nowhere ("no instruction 13"). Later attention to the target at the answer does not repair it (boost pilot); a pointer state from
+  after the target does. This also fits Reference following list order, not written order, in every model (above).
+
+```powershell
+python scripts/ndif_gate_patch.py check
+python scripts/ndif_gate_patch.py pilot
+python scripts/ndif_gate_patch.py pilot --filler "Name a fruit." --out results/ndif_gate_patch/pilot_filler.csv
+python scripts/ndif_gate_patch.py summarize --out results/ndif_gate_patch/pilot_filler.csv
+```
+
+**Plan for the main gate-line run (2026-12-18, written before the run; results below.)** Same method as pilot version 2 (filler source "Name a fruit.").
+*Lists.* Every gate-first Reference list of the full and mid sets: 120 base lists × 3 wordings with the gate at 4-13 (360; 30 of them are the
+pilot's, kept and marked), plus the 60 with the gate at item 1 as a separate group (item 1 behaves differently elsewhere). Target minus gate:
+3 lines 156, 6: 120, 9: 84, 12: 48, 15: 12 (gate 4-13 and item 1 together, all wordings).
+*Settings (14 per list).* none; self (no-op check); sighted / blind / other at all layers; the number token "T" only, from sighted / blind /
+other (new: blind and other for the number token alone); the line's last token only (sighted); the number token alone at one layer's output,
+L8 / L10 / L12 / L14 from sighted and L12 from blind (new: the pilot's single-layer patches covered the whole text).
+*Measures.* As in the pilot: quote / answer of the target, deny, quote / answer of K; m_first and teacher-forced margins; look_t.
+*Set beforehand (quote wordings, gate 4-13, n = 240, CIs by base list).*
+1. Replication: sighted (all layers) quotes the target in at least 40% (pilot 60%), blind in at most 10%, difference CI above 0.
+2. Number token: sighted "T" only within 15 points of sighted all-layers; blind "T" only at most 10%.
+3. Pointer identity: other "T" only (the K source's number token) quotes or answers K in at least 40%.
+4. Lookup: look_t higher with sighted than blind (CI above 0), and across rows, quoting rises with look_t.
+5. Yes/no (n = 120): rescued if sighted minus blind right answers is at least 20 points (pilot: 0).
+*Also reported.* By target minus gate distance and by wording; the item-1 group; which single layer works best for the number token; a hand
+check of 40 written lines (quote / answer / names position) against `classify_gate`.
+*Readings.* 1-2 hold: the failure is the gate's number token formed before its item exists. 3 holds: that token's state carries which item
+it points to, not only "exists". 4: the pointer is what sends the reply to the target. If quoting falls with distance, the pointer weakens
+when the target is far below the gate. If the item-1 group differs, note it apart.
+*Cost.* About 420 lists × 2 calls of 8 rows, plus the source trace: about 45 min with 4 workers, no judge. Script changes: the new settings
+and a `main` command (list selection above, resumable).
+
+**Main gate-line run (2026-12-18).** `python scripts/ndif_gate_patch.py main --filler "Name a fruit." --out results/ndif_gate_patch/main.csv`;
+analysis `scripts/ndif_gate_patch_analysis.py` (`main_cells.csv`, `main_by_distance.csv`, `main_handcheck.csv`). 420 lists × 14 settings,
+0 failed, 47 min. The self-patch equals the unpatched run in every list. Quote wordings, gate at 4-13 (n = 240; share of lists, 95% CI by
+base list):
+
+| Patch | quotes the target | denies | quotes / answers K | m_first change | look_t |
+|---|---|---|---|---|---|
+| none | 0.00 | 0.95 | 0.00 | | 0.021 |
+| **sighted, all layers** | **0.61 [0.55, 0.68]** (+0.04 answer it) | 0.00 | 0.03 | +8.3 | **0.33** |
+| blind, all layers | 0.02 [0.00, 0.04] | 0.96 | 0.00 | +1.0 | 0.05 |
+| other, all layers | 0.00 | 0.00 | **0.75** | +7.1 | 0.005 |
+| **sighted, number token "T" only** | **0.55 [0.48, 0.62]** | 0.00 | 0.05 | +8.9 | **0.25** |
+| blind, "T" only | 0.03 [0.01, 0.05] | 0.91 | 0.01 | +1.6 | 0.05 |
+| other, "T" only | 0.00 | 0.00 | **0.69** | +7.4 | 0.004 |
+| sighted, line's last token only | 0.13 | 0.29 | 0.00 | +4.1 | 0.05 |
+| sighted "T", one layer: L8 / L10 / L12 / L14 | 0.05 / 0.15 / 0.03 / 0.00 | 0.03 / 0.01 / 0.57 / 0.89 | | +6.2 / +6.4 / +2.2 / +0.8 | 0.03 / 0.06 / 0.03 / 0.02 |
+| blind "T", L12 | 0.00 | 0.95 | | +0.6 | 0.02 |
+
+*Criteria set beforehand:*
+1. Replication: met. Sighted 0.61, blind 0.02, difference 0.59 [0.52, 0.66].
+2. Number token: met. "T" alone 0.55, 0.06 below the whole line ([-0.14, 0.01]); blind "T" 0.03.
+3. Pointer identity: met. The K source's number token alone makes the reply quote or answer K in 0.69 [0.63, 0.75], the target in 0.
+4. Lookup: met. look_t sighted - blind +0.28 [0.25, 0.30] ("T" only +0.20), and quoting rises with look_t across rows (look_t <= 0.03:
+   0.03; 0.03-0.1: 0.12; 0.1-0.2: 0.36; 0.2-0.3: 0.51; > 0.3: 0.62).
+5. Yes/no (n = 120): not met. Right 0.18 unpatched; sighted 0.42, blind 0.26, difference 0.16 [0.08, 0.23] (bar: 0.20). Other (names K)
+   gives 0.35, and "T" only does nothing (0.22 vs blind 0.18), so the yes/no gain is mostly not the pointer.
+
+*Also:*
+- **By wording:** sighted 0.53 (wording 1) / 0.69 (2); "T" only 0.53 / 0.57.
+- **By distance** (target minus gate 3 / 6 / 9 / 12 lines): "T" only 0.60 / 0.61 / 0.46 / 0.33. The whole line holds better (0.66 /
+  0.69 / 0.42 / 0.58; n = 104 / 80 / 56 / 32 lists per cell, the last small). The number token's pointer weakens with distance.
+- **Gate at item 1 (n = 40 quote lists):** the same picture. Sighted 0.47, "T" only 0.55, blind 0.05 / 0.07, other "T" quotes or answers
+  K 0.62. Here the number token works best at one layer, L10 (0.42).
+- **Depth:** one layer of the number token is not enough at the 4-13 gates (best L10: 0.15). From L8-L10 it already stops the denies
+  (0.03 / 0.01): the reply then names the position ("This is instruction 13") or quotes another item. From L12 the denies come back
+  (0.57), and by L14 nothing changes. So the pointer is read from about layers 8-12. Quoting needs it in more than one layer.
+- **Hand check (40 written lines):** the classifier's labels hold. Of 11 "quote_target" lines, 9 are quotes or paraphrases and 2 answer
+  the target ("A young cat is called a kitten.", "...is called the nucleus."): both engage the target, which is what counts here. One line
+  that answers about the target ("Sodium.") was labelled other. With other "T" only, 2 of 10 sampled lines quote an item other than K or
+  the target, and one names K's position ("This is instruction 14"). Gate-line answers under "T" at L12 alone are mostly denies or "This
+  instruction."
+
+*Reading.* With the gate first, Reference fails because the number token in the gate's text ("13" in "What is instruction 13?") is
+computed before item 13 exists. Its state then points nowhere, and the reply writes "There is no instruction 13". Given that token's state
+from a list where it has seen item 13, the reply looks the item up (lookup heads 0.02 -> 0.25-0.33, the target-first level) and quotes it
+in 55-61% of lists. Given the state from a token that saw another item, it quotes that item instead (69-75%). Blind states with the same
+position do nothing. So the token carries a pointer to the item it saw, set in about layers 8-12 at the token, and read by the reply. This
+is also why the boost pilot failed: attention to the target without the pointer reads the content, but the reply still denies. The yes/no
+wording is mostly not about the pointer: its "No" answers move little with it.
+
+
+```powershell
+python scripts/ndif_mark.py collect --workers 3
+python scripts/ndif_mark_checks.py
+python scripts/ndif_mark.py pilot
+python scripts/ndif_mark.py pilot --extra
+python scripts/ndif_mark.py summarize
+python scripts/ndif_mark.py summarize --out results/ndif_mark/pilot_extra.csv
+```
 
 ### Target lines and patching (2026-12-09)
 

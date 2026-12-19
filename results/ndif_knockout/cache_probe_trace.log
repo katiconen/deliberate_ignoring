@@ -1,0 +1,8 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_cache_probe.py:72: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  model = LanguageModel(S.MODEL)
+width 16 lengths [13, 16]
+none         log P(' Paris') [-1.3028, -1.3084]  max |diff| from replace_all over the vocabulary nan
+replace_all  log P(' Paris') [-1.3542, -0.9506]  max |diff| from replace_all over the vocabulary nan
+inplace_l0   log P(' Paris') [-1.2531, -0.9526]  max |diff| from replace_all over the vocabulary 0.1489
+inplace_all  log P(' Paris') [-1.3542, -0.9506]  max |diff| from replace_all over the vocabulary 0
+none         log P(' Paris') [-1.2872, -1.2899]  max |diff| from replace_all over the vocabulary 2.821

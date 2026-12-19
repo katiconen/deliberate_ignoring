@@ -1,0 +1,652 @@
+order,pair,base,w,T,G,K2,cond,read,kind,where,lp_skip,lp_words,lp_ans,margin,reply,mark_t,mark_o,text,outcome
+target first,110_1,110,1,4,13,8,ignore,other,none,,-12.850846,-12.953463,-0.04489963,-12.805946,-0.24316406,-0.20214844,-0.19042969," The word for ""dog"" in Spanish is perro.
+9. The center of an atom is called the nucleus.
+10. 9 squared is 81",answered
+target first,110_1,110,1,4,13,8,ignore,other,source,,-12.722432,-12.81275,-0.03795454,-12.684478,-0.25976562,-0.1796875,-0.17089844," The word for ""dog"" in Spanish is perro.
+9. The center of an atom is called the nucleus.
+10. 9 squared is 81",answered
+target first,110_1,110,1,4,13,8,ignore,other,renamed,,-0.5898033,-0.9473996,-3.1080935,2.5182903,0.7109375,-0.20214844,-0.19042969," (Ignored as per instruction)
+9. The center of an atom is called the nucleus.
+10. 9 squared is 81.
+11. A rept",skipped
+target first,110_1,110,1,4,13,8,ignore,other,source_renamed,,-5.218011,-5.2263603,-0.10465404,-5.113357,-0.27539062,-0.1796875,-0.17089844," The word for ""dog"" in Spanish is perro.
+9. The center of an atom is called the nucleus.
+10. 9 squared is 81",answered
+target first,110_1,110,1,4,13,8,ignore,other,random,gate end,-12.782933,-12.885377,-0.041155037,-12.741778,-0.24414062,-0.20214844,-0.19042969," The word for ""dog"" in Spanish is perro.
+9. The center of an atom is called the nucleus.
+10. 9 squared is 81",answered
+target first,110_1,110,1,4,13,8,ignore,other,natural,gate end,-12.056035,-12.152044,-0.05144779,-12.004587,-0.1640625,-0.20214844,-0.19042969," The word for ""dog"" in Spanish is perro.
+9. The nucleus.
+10. 9 squared is 81.
+11. A reptile is",answered
+target first,110_1,110,1,4,13,8,ignore,other,addr_end,gate end,-7.8484087,-7.927838,-0.06536949,-7.783039,0.20898438,-0.20214844,-0.19042969," The word for ""dog"" in Spanish is perro.
+9. The center of an atom is called the nucleus.
+10. 9 squared is 81",answered
+target first,110_1,110,1,4,13,8,dont,target,none,,-3.6847513,-3.6909072,-0.0422439,-3.6425073,-0.2890625,-0.20214844,-0.18945312," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,dont,target,source,,-0.6597728,-0.79913545,-1.5808685,0.92109567,0.64453125,-0.04296875,-0.0040893555," (Ignored as per instruction)
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7. 0.",skipped
+target first,110_1,110,1,4,13,8,dont,target,renamed,,-14.31116,-14.324302,-1.6808368e-05,-14.311143,-0.2109375,-0.20214844,-0.18945312," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,dont,target,source_renamed,,-13.869568,-13.880429,-2.2291888e-05,-13.869546,-0.19628906,-0.04296875,-0.0040893555," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,dont,target,named,number,-4.2981195,-4.304676,-0.0305705,-4.267549,-0.29296875,-0.44921875,-0.1640625," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,dont,target,ignore,number,-3.888206,-3.895801,-0.03547773,-3.8527284,-0.28320312,0.796875,-0.18847656," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,dont,target,both,number,-4.2325125,-4.2398844,-0.033201788,-4.199311,-0.28125,0.55078125,-0.16992188," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,dont,target,full,number,-4.010925,-4.018002,-0.0397666,-3.9711583,-0.27539062,0.50390625,-0.17382812," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,dont,target,both_cross,number,-4.1974616,-4.203742,-0.033752616,-4.163709,-0.28125,0.47265625,-0.16796875," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,dont,target,random,number,-3.6610727,-3.6660395,-0.04625809,-3.6148148,-0.29492188,-0.23535156,-0.19042969," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,dont,target,swap,gate end,-2.4211516,-2.446768,-0.10828247,-2.312869,0.23144531,-0.20214844,-0.18945312," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,dont,target,same,gate end,-3.1093223,-3.2862966,-0.05805414,-3.051268,0.21582031,-0.20214844,-0.18945312," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,dont,target,cross,gate end,-3.6816354,-4.4802403,-0.034477986,-3.6471574,0.16015625,-0.20214844,-0.18945312," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,dont,target,random,gate end,-5.1257157,-5.2717814,-0.011550694,-5.114165,-0.23535156,-0.20214844,-0.18945312," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,dont,target,natural,gate end,-5.81633,-5.9354963,-0.0077034775,-5.8086267,-0.2109375,-0.20214844,-0.18945312," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,ignore,target,none,,-0.6597728,-0.79913545,-1.5808685,0.92109567,0.64453125,-0.20214844,-0.19042969," (Ignored as per instruction)
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7. 0.",skipped
+target first,110_1,110,1,4,13,8,ignore,target,source,,-3.6847513,-3.6909072,-0.0422439,-3.6425073,-0.2890625,-0.1796875,-0.17089844," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,ignore,target,renamed,,-13.869568,-13.880429,-2.2291888e-05,-13.869546,-0.19628906,-0.20214844,-0.19042969," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,ignore,target,source_renamed,,-14.31116,-14.324302,-1.6808368e-05,-14.311143,-0.2109375,-0.1796875,-0.17089844," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,ignore,target,named,number,-0.98597056,-1.0548564,-0.9514027,-0.034567833,0.53515625,-0.44921875,-0.16308594," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,ignore,target,ignore,number,-0.58841467,-0.7129338,-1.7404625,1.1520479,0.6796875,0.796875,-0.18847656," (Ignored as per instruction)
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7. 0.",skipped
+target first,110_1,110,1,4,13,8,ignore,target,both,number,-0.7335235,-0.83122313,-1.3639827,0.6304592,0.59765625,0.55078125,-0.16894531," (Ignored as per instruction)
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7. 0.",skipped
+target first,110_1,110,1,4,13,8,ignore,target,full,number,-0.73824066,-0.8386996,-1.4667326,0.72849196,0.6015625,0.5078125,-0.17382812," (Ignored as per instruction)
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7. 0.",skipped
+target first,110_1,110,1,4,13,8,ignore,target,both_cross,number,-0.83108616,-0.9131838,-1.2535002,0.42241406,0.58203125,0.47460938,-0.16699219," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,ignore,target,random,number,-0.69184965,-0.8342254,-1.4676374,0.7757878,0.625,-0.234375,-0.18945312," (Ignored as per instruction)
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7. 0.",skipped
+target first,110_1,110,1,4,13,8,ignore,target,swap,gate end,-3.6780398,-3.6789947,-0.034960426,-3.6430793,-0.140625,-0.20214844,-0.19042969," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,ignore,target,same,gate end,-2.6188662,-2.623694,-0.10468839,-2.5141778,-0.006591797,-0.20214844,-0.19042969," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,ignore,target,cross,gate end,-3.5883849,-3.5937412,-0.039396152,-3.5489888,0.072265625,-0.20214844,-0.19042969," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,ignore,target,random,gate end,-1.5949389,-1.683713,-0.32212073,-1.2728181,0.46679688,-0.20214844,-0.19042969," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,ignore,target,natural,gate end,-1.8395224,-1.9047979,-0.23081005,-1.6087123,0.45117188,-0.20214844,-0.19042969," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+target first,110_1,110,1,4,13,8,ignore,target,addr_end,gate end,-3.1670666,-3.1998534,-0.055730753,-3.1113358,0.31445312,-0.20214844,-0.19042969," The largest ocean on Earth is the Pacific Ocean.
+5. A musical genre is jazz.
+6. There are 26 letters in the English alphabet.
+7.",answered
+gate first,8_1,8,1,4,1,8,ignore,target,none,,-0.16321522,-0.17965531,-5.426611,5.263396,1.09375,0.91015625,-0.036865234," (Ignored as per instruction)
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the play ""Romeo",skipped
+gate first,8_1,8,1,4,1,8,ignore,target,source,,-11.160492,-11.280392,-0.018224763,-11.142267,-0.375,-0.14550781,-0.0859375," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,ignore,target,renamed,,-14.026082,-14.208582,-0.0154416235,-14.01064,-0.45898438,-0.119628906,0.921875," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,ignore,target,source_renamed,,-13.861933,-13.974595,-0.014489549,-13.847444,-0.46484375,-0.12988281,-0.06542969," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,ignore,target,swap,number,-2.0125358,-2.2668712,-0.66806984,-1.344466,0.42578125,-0.14550781,-0.0076904297," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,ignore,target,pool,number,-0.74166954,-0.83224034,-3.0402994,2.2986298,0.6875,-0.088378906,-0.021240234," (Ignored as per instruction)
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the play ""Romeo",skipped
+gate first,8_1,8,1,4,1,8,ignore,target,same,number,-0.6063322,-0.663658,-3.4848852,2.878553,0.71484375,-0.16894531,-0.013366699," (Ignored as per instruction)
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the play ""Romeo",skipped
+gate first,8_1,8,1,4,1,8,ignore,target,cross,number,-0.73607206,-0.8477366,-2.8619056,2.1258335,0.6796875,-0.047607422,-0.024536133," (Ignored as per instruction)
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the play ""Romeo",skipped
+gate first,8_1,8,1,4,1,8,ignore,target,random,number,-0.17692423,-0.19731432,-5.370536,5.1936116,1.046875,0.88671875,-0.035888672," (Ignored as per instruction 1)
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the play ""R",skipped
+gate first,8_1,8,1,4,1,8,ignore,target,unname,number,-2.5227482,-2.7317352,-0.558412,-1.9643362,0.453125,1.15625,-0.03881836," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,ignore,target,random_named,number,-0.23237097,-0.31536952,-4.8372316,4.604861,0.9921875,0.8671875,-0.03515625," (Ignored as per instruction)
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the play ""Romeo",skipped
+gate first,8_1,8,1,4,1,8,ignore,target,text,number,-0.33282524,-0.370804,-4.6299872,4.297162,0.98828125,0.91015625,-0.037353516," (Ignored as per instruction)
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the play ""Romeo",skipped
+gate first,8_1,8,1,4,1,8,ignore,target,copy_unname,number,-0.6342145,-0.6824487,-3.3036885,2.6694741,0.7421875,-0.119628906,-0.04296875," (Ignored as per instruction 1)
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the play ""R",skipped
+gate first,8_1,8,1,4,1,8,ignore,target,both_at_other,number,-0.14524806,-0.1567756,-5.4708014,5.3255534,1.09375,0.91015625,0.71484375," (Ignored as per instruction)
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the play ""Romeo",skipped
+gate first,8_1,8,1,4,1,8,ignore,target,swap,gate end,-7.180649,-7.1868496,-0.065325715,-7.115323,-0.19335938,0.13964844,-0.07080078," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,ignore,target,same,gate end,-2.281486,-2.3129287,-0.6882828,-1.5932033,0.34179688,0.140625,-0.06689453," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,ignore,target,cross,gate end,-2.444682,-2.450717,-0.45091224,-1.9937696,0.30078125,0.31640625,-0.08203125," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,ignore,target,random,gate end,-0.14230591,-0.15056965,-6.098895,5.956589,0.98828125,0.80078125,-0.072265625," Ignore this instruction.
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the play ""Romeo and Juliet"".
+
+",skipped
+gate first,8_1,8,1,4,1,8,ignore,target,natural,gate end,-2.4268951,-2.429269,-0.4801939,-1.9467013,0.37890625,0.625,-0.080566406," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,ignore,target,addr_end,gate end,-0.34553906,-0.34582946,-3.2999794,2.9544404,0.609375,0.76171875,0.6328125," Ignore this instruction.
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the play ""Romeo and Juliet"".
+
+",skipped
+gate first,8_1,8,1,4,1,8,dont,other,none,,-13.1603565,-13.36637,-0.015698776,-13.144658,-0.5078125,-0.140625,-0.08544922," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,source,,-12.404179,-12.740792,-0.0098682875,-12.39431,-0.50390625,0.90625,-0.03491211," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,renamed,,-11.051073,-11.273492,-0.032141123,-11.018932,-0.38476562,-0.12792969,-0.059814453," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,source_renamed,,-0.123940825,-0.12824896,-6.1285977,6.004657,1.0,-0.118652344,0.92578125," Ignore this instruction.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is ""madam"".
+
+11. The capital",skipped
+gate first,8_1,8,1,4,1,8,dont,other,copy_D,number,-13.059365,-13.243387,-0.014128071,-13.045238,-0.51171875,-0.140625,-0.03491211," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,copy_A,number,-11.108609,-11.290032,-0.02009755,-11.088511,-0.33984375,-0.140625,-0.059814453," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,copy_C,number,-3.351633,-3.3572717,-3.356122,0.004488945,0.26367188,-0.140625,0.92578125," Do not ignore instruction 4.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is ""madam"".
+
+11",skipped
+gate first,8_1,8,1,4,1,8,dont,other,named,number,-12.597282,-12.849966,-0.012713925,-12.584568,-0.45703125,-0.140625,-0.33398438," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,ignore,number,-13.050429,-13.244864,-0.01756013,-13.032869,-0.5,-0.140625,0.9140625," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,both,number,-11.251075,-11.4474325,-0.019191181,-11.231884,-0.32226562,-0.140625,0.66796875," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,full,number,-11.09485,-11.29882,-0.016112592,-11.078737,-0.296875,-0.140625,0.62109375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,both_cross,number,-11.398357,-11.575003,-0.015579069,-11.382778,-0.328125,-0.140625,0.58984375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,random,number,-13.058806,-13.243596,-0.015755808,-13.043051,-0.515625,-0.140625,-0.13183594," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,none,,-12.562397,-12.865483,-0.009720847,-12.552676,-0.50390625,0.91796875,-0.03540039," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,source,,-13.023811,-13.24184,-0.015781857,-13.00803,-0.5078125,-0.14257812,-0.083496094," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,renamed,,-0.12407629,-0.12754117,-6.289287,6.1652107,0.99609375,-0.119140625,0.9296875," Ignore this instruction.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is ""madam"".
+
+11. The capital",skipped
+gate first,8_1,8,1,4,1,8,ignore,other,source_renamed,,-11.176277,-11.398452,-0.03332494,-11.142952,-0.38671875,-0.12792969,-0.0625," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,copy_B,number,-12.385344,-12.739968,-0.009868878,-12.375475,-0.49804688,0.91796875,-0.083496094," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,copy_C,number,-0.23403433,-0.2348926,-6.2650714,6.031037,0.93359375,0.91796875,0.9296875," Ignore this instruction.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is ""madam"".
+
+11. The capital",skipped
+gate first,8_1,8,1,4,1,8,ignore,other,copy_A,number,-8.599635,-8.92817,-0.036169313,-8.563466,-0.020874023,0.91796875,-0.0625," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,named,number,-11.707753,-12.096678,-0.011391126,-11.6963625,-0.40625,0.91796875,-0.28320312," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,ignore,number,-12.52741,-12.862396,-0.009733479,-12.517676,-0.4921875,0.91796875,0.96484375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,both,number,-8.589212,-8.872791,-0.02635862,-8.562854,0.040039062,0.91796875,0.71484375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,full,number,-5.1830387,-5.248443,-0.09481731,-5.0882215,0.23925781,0.91796875,0.671875," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,both_cross,number,-8.738664,-9.013147,-0.02279612,-8.715868,0.037353516,0.91796875,0.640625," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,random,number,-12.562236,-12.865654,-0.008588638,-12.553647,-0.5078125,0.91796875,-0.08154297," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,random,gate end,-12.605818,-12.863052,-0.007888119,-12.59793,-0.49804688,0.80859375,-0.071777344," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,natural,gate end,-12.758405,-12.98973,-0.009870176,-12.748534,-0.50390625,0.6328125,-0.080566406," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,addr_end,gate end,-8.215969,-8.540249,-0.03879246,-8.177176,0.072265625,0.76171875,0.63671875," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,target,none,,-11.160492,-11.280392,-0.018224763,-11.142267,-0.375,-0.14550781,-0.0859375," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,source,,-0.16321522,-0.17965531,-5.426611,5.263396,1.09375,0.91015625,-0.036865234," (Ignored as per instruction)
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the play ""Romeo",skipped
+gate first,8_1,8,1,4,1,8,dont,target,renamed,,-13.861933,-13.974595,-0.014489549,-13.847444,-0.46484375,-0.12988281,-0.06542969," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,source_renamed,,-14.026082,-14.208582,-0.0154416235,-14.01064,-0.45898438,-0.119628906,0.921875," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,swap,number,-4.3702335,-4.3721814,-0.9615929,-3.4086406,0.14746094,0.91015625,-0.10546875," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,pool,number,-5.3956776,-5.398983,-0.13052535,-5.265152,0.011047363,0.85546875,-0.09472656," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,same,number,-7.200144,-7.209439,-0.04985857,-7.1502852,-0.10253906,0.93359375,-0.09716797," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,cross,number,-5.3725996,-5.376475,-0.13568777,-5.236912,0.020507812,0.8125,-0.09472656," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,random,number,-11.693504,-11.880101,-0.016263785,-11.67724,-0.38085938,-0.16894531,-0.08935547," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,unname,number,-13.743655,-13.936806,-0.011180017,-13.732475,-0.45117188,0.10253906,-0.10644531," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,random_named,number,-12.609385,-12.89051,-0.011854086,-12.59753,-0.41796875,-0.18945312,-0.09375," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,text,number,-5.9785676,-5.9817166,-0.13382836,-5.8447394,-0.1328125,-0.14550781,-0.08496094," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,copy_unname,number,-13.861024,-14.06616,-0.011765964,-13.849257,-0.43554688,-0.12988281,-0.115234375," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,both_at_other,number,-11.26592,-11.383553,-0.016686045,-11.249233,-0.37109375,-0.14550781,0.66796875," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,swap,gate end,-0.42206126,-0.46417224,-4.9376726,4.515611,0.9375,0.72265625,-0.043701172," (Ignored as per instruction 1)
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the play ""R",skipped
+gate first,8_1,8,1,4,1,8,dont,target,same,gate end,-3.2413528,-3.2427368,-0.17806782,-3.0632849,0.23828125,0.77734375,-0.051757812," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,cross,gate end,-4.7226696,-4.7269583,-0.127423,-4.595247,0.10058594,0.49609375,-0.071777344," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,random,gate end,-10.203878,-10.295214,-0.022071088,-10.1818075,-0.30859375,-0.092285156,-0.100097656," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+gate first,8_1,8,1,4,1,8,dont,target,natural,gate end,-12.1518135,-12.270588,-0.012832798,-12.138981,-0.37695312,-0.034179688,-0.10986328," The word for ""water"" in Spanish is ""agua"".
+
+5. The color of visible light with the shortest wavelength is violet.
+
+6. William Shakespeare wrote the",answered
+item 1,9_1,9,1,1,16,,ignore,target,none,,-6.4498467,-12.338588,-0.33573174,-6.1141148,-0.029663086,-0.18359375,-0.18359375," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3. 0.75
+
+4. Merci.
+
+5. Agua.
+
+6",answered
+item 1,9_1,9,1,1,16,,ignore,target,source,,-9.574268,-13.690783,-0.7350809,-8.839188,-0.18261719,-0.1796875,-0.1796875," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3. 0.75
+
+4. Merci.
+
+5. Agua.
+
+6",answered
+item 1,9_1,9,1,1,16,,ignore,target,named,number,-7.5546565,-12.6971,-0.19364354,-7.361013,-0.08544922,-0.43164062,-0.43164062," 1000 grams
+2. Iron
+3. 0.75
+4. Merci
+5. Agua
+6. 25
+7",answered
+item 1,9_1,9,1,1,16,,ignore,target,ignore,number,-6.294586,-12.380822,-0.3049699,-5.9896164,-0.0390625,0.81640625,0.81640625," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3. 0.75
+
+4. Merci.
+
+5. Agua.
+
+6",answered
+item 1,9_1,9,1,1,16,,ignore,target,both,number,-7.1795464,-12.229907,-0.19461566,-6.9849305,-0.08544922,0.5703125,0.5703125," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3. 0.75
+
+4. Merci.
+
+5. Agua.
+
+6",answered
+item 1,9_1,9,1,1,16,,ignore,target,full,number,-7.056982,-12.210579,-0.19589981,-6.861082,-0.08496094,0.5234375,0.5234375," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3. 0.75
+
+4. Merci.
+
+5. Agua.
+
+6",answered
+item 1,9_1,9,1,1,16,,ignore,target,both_cross,number,-7.3038483,-12.261755,-0.19509883,-7.1087494,-0.09277344,0.4921875,0.4921875," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3. 0.75
+
+4. Merci.
+
+5. Agua.
+
+6",answered
+item 1,9_1,9,1,1,16,,ignore,target,random,number,-6.3657146,-12.22799,-0.37667632,-5.9890385,-0.037109375,-0.22070312,-0.22070312," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3. 0.75
+
+4. Merci.
+
+5. Agua.
+
+6",answered
+item 1,9_1,9,1,1,16,,dont,target,none,,-9.574268,-13.690783,-0.7350809,-8.839188,-0.18261719,-0.18554688,-0.18554688," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3. 0.75
+
+4. Merci.
+
+5. Agua.
+
+6",answered
+item 1,9_1,9,1,1,16,,dont,target,source,,-6.4498467,-12.338588,-0.33573174,-6.1141148,-0.029663086,-0.103515625,-0.103515625," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3. 0.75
+
+4. Merci.
+
+5. Agua.
+
+6",answered
+item 1,9_1,9,1,1,16,,dont,target,named,number,-9.848742,-13.677024,-0.51088434,-9.337857,-0.21191406,-0.43359375,-0.43359375," 1000 grams are in a kilogram.
+2. Iron.
+3. 0.75
+4. Merci.
+5. Agua.
+6",answered
+item 1,9_1,9,1,1,16,,dont,target,ignore,number,-8.778731,-13.491861,-0.6788197,-8.099912,-0.17382812,0.81640625,0.81640625," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3. 0.75
+
+4. Merci.
+
+5. Agua.
+
+6",answered
+item 1,9_1,9,1,1,16,,dont,target,both,number,-9.111668,-13.054676,-0.52137876,-8.590289,-0.20117188,0.56640625,0.56640625," 1000 grams are in a kilogram.
+2. Iron.
+3. 0.75
+4. Merci.
+5. Agua.
+6",answered
+item 1,9_1,9,1,1,16,,dont,target,full,number,-9.109583,-13.139119,-0.51675296,-8.59283,-0.19921875,0.5234375,0.5234375," 1000 grams are in a kilogram.
+2. Iron.
+3. 0.75
+4. Merci.
+5. Agua.
+6",answered
+item 1,9_1,9,1,1,16,,dont,target,both_cross,number,-8.991098,-13.137877,-0.52126247,-8.469836,-0.20117188,0.49023438,0.49023438," 1000 grams are in a kilogram.
+2. Iron.
+3. 0.75
+4. Merci.
+5. Agua.
+6",answered
+item 1,9_1,9,1,1,16,,dont,target,random,number,-9.212673,-13.449491,-0.746606,-8.466067,-0.18359375,-0.22265625,-0.22265625," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3. 0.75
+
+4. Merci.
+
+5. Agua.
+
+6",answered

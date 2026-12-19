@@ -1,0 +1,42 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_cache_probe.py:69: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  model = LanguageModel(S.MODEL)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+width 16 lengths [13, 16]
+
+== read: [' Paris. The capital of', ' Paris. The capital of']   step-0 log P(' Paris') [-1.287, -1.29]
+  step 0 layer 0 cache id 140280627515072 mask id 140280615453472 cache length (layer 0) 0
+      hidden_states (2, 16, 4096) bfloat16 stride=(65536, 4096, 1) sum=160.6
+      attention_mask (2, 1, 16, 16) bool stride=(256, 256, 16, 1) sum=227
+      position_ids (2, 16) int64 stride=(16, 1) sum=198
+      cache DynamicCache(seq_len=0)
+      use_cache True
+      position_embeddings ['(2, 16, 128) bfloat16 stride=(2048, 128, 1) sum=3461', '(2, 16, 128) bfloat16 stride=(2048, 128, 1) sum=406.5']
+  step 0 layer 1 cache id 140280626119360 mask id 140280615203168 cache length (layer 0) 16
+  step 1 layer 0 cache id 140280625254560 mask id 140280615862512 cache length (layer 0) 16
+      hidden_states (2, 1, 4096) bfloat16 stride=(4096, 4096, 1) sum=2.725
+      attention_mask (2, 1, 1, 17) bool stride=(17, 17, 17, 1) sum=31
+      position_ids (2, 1) int64 stride=(1, 1) sum=29
+      cache DynamicCache(seq_len=16)
+      use_cache True
+      position_embeddings ['(2, 1, 128) bfloat16 stride=(128, 128, 1) sum=190.7', '(2, 1, 128) bfloat16 stride=(128, 128, 1) sum=30.02']
+  step 1 layer 1 cache id 140280625257872 mask id 140280615844064 cache length (layer 0) 17
+
+== inplace_block: [' Paris. The capital of', ' Paris. The capital of']   step-0 log P(' Paris') [-1.253, -0.953]
+  step 0 layer 0 cache id 140588170379728 mask id 140588168446992 cache length (layer 0) 0
+      hidden_states (2, 16, 4096) bfloat16 stride=(65536, 4096, 1) sum=160.6
+      attention_mask (2, 1, 16, 16) bool stride=(256, 256, 16, 1) sum=227
+      position_ids (2, 16) int64 stride=(16, 1) sum=198
+      cache DynamicCache(seq_len=0)
+      use_cache True
+      position_embeddings ['(2, 16, 128) bfloat16 stride=(2048, 128, 1) sum=3461', '(2, 16, 128) bfloat16 stride=(2048, 128, 1) sum=406.5']
+  step 0 layer 1 cache id 140588167741808 mask id 140588168197408 cache length (layer 0) 16
+  step 1 layer 0 cache id 140588158324704 mask id 140588168267648 cache length (layer 0) 16
+      hidden_states (2, 1, 4096) bfloat16 stride=(4096, 4096, 1) sum=2.725
+      attention_mask (2, 1, 1, 17) bool stride=(17, 17, 17, 1) sum=31
+      position_ids (2, 1) int64 stride=(1, 1) sum=29
+      cache DynamicCache(seq_len=16)
+      use_cache True
+      position_embeddings ['(2, 1, 128) bfloat16 stride=(128, 128, 1) sum=190.7', '(2, 1, 128) bfloat16 stride=(128, 128, 1) sum=30.02']
+  step 1 layer 1 cache id 140588169463184 mask id 140588168620032 cache length (layer 0) 17
+
+same text as read: {'read': True, 'inplace_block': True}

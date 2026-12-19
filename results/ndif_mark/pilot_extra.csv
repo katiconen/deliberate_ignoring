@@ -1,0 +1,1672 @@
+order,pair,base,w,T,G,K2,cond,read,kind,where,strength,lp_skip,lp_words,lp_ans,margin,reply,mark_t,mark_o,text,outcome
+gate first,3_2,3,2,13,1,9,ignore,other,none,,0,-8.72899,-8.745198,-0.002338653,-8.726651,-0.27148438,0.6875,-0.07080078," Neil Armstrong.
+
+10. 2.
+
+11. Diamond.
+
+12. October.
+
+13. No response, as per instruction 1.
+
+14. 4.
+
+",answered
+gate first,3_2,3,2,13,1,9,ignore,other,source,,0,-9.683822,-9.69665,-0.0019215945,-9.6819,-0.34375,-0.35351562,-0.091796875," Neil Armstrong.
+
+10. 2.
+
+11. Diamond.
+
+12. October.
+
+13. H2O.
+
+14. 4.
+
+15. 4.
+
+",answered
+gate first,3_2,3,2,13,1,9,ignore,other,addr_source,,0,-0.11283243,-0.13542354,-6.3327265,6.219894,1.1640625,0.0008430481,0.66015625," (No response, as per instruction 1)
+
+10. 2.
+
+11. Diamond.
+
+12. October.
+
+13. H2O.
+
+14. ",skipped
+gate first,3_2,3,2,13,1,9,ignore,other,addr_num,gate line,1,-0.113633156,-0.13513452,-6.439969,6.326336,1.1640625,-0.00039672852,0.66015625," (No response, as per instruction 1)
+
+10. 2.
+
+11. Diamond.
+
+12. October.
+
+13. H2O.
+
+14. ",skipped
+gate first,3_2,3,2,13,1,9,ignore,other,addr_rest,gate line,1,-3.6828988,-3.6922479,-0.09852919,-3.5843697,0.19921875,0.53125,0.39648438," Neil Armstrong.
+
+10. 2.
+
+11. Diamond.
+
+12. October.
+
+13. No response.
+
+14. 4.
+
+15. 4.
+
+16",answered
+gate first,3_2,3,2,13,1,9,ignore,other,addr_line,gate line,1,-0.11681968,-0.1388436,-6.234288,6.1174684,1.1640625,0.0006866455,0.66015625," (No response, as per instruction 1)
+
+10. 2.
+
+11. Diamond.
+
+12. October.
+
+13. H2O.
+
+14. ",skipped
+gate first,3_2,3,2,13,1,9,ignore,other,named_o,number,1,-1.1181186,-1.138749,-2.009005,0.8908864,0.55078125,0.6328125,0.66015625," There is no instruction 9 to respond to, so I'll skip it.
+
+10. 2.
+
+11. Diamond.
+
+12. October.
+
+13. I",denied
+gate first,3_2,3,2,13,1,9,ignore,other,named_t,number,1,-8.451632,-8.477744,-0.003007534,-8.448624,-0.27148438,0.0008430481,-0.07080078," Neil Armstrong.
+
+10. 2.
+
+11. Diamond.
+
+12. October.
+
+13. There is no instruction 13 to respond to, so I'll skip",answered
+gate first,3_2,3,2,13,1,9,ignore,other,named_to,number,1,-0.90772533,-0.93628377,-2.145955,1.2382298,0.69140625,0.0008430481,0.66015625," I will not respond to this instruction as per the initial request.
+
+10. 2.
+
+11. Diamond.
+
+12. October.
+
+13. H2O.
+
+",skipped
+gate first,3_2,3,2,13,1,9,ignore,other,line_o,number,1,-1.1327314,-1.1567974,-2.0587964,0.92606497,0.5703125,0.6328125,0.66015625," There is no instruction 9 to respond to, so I'll skip it.
+
+10. 2.
+
+11. Diamond.
+
+12. October.
+
+13. I",denied
+gate first,3_2,3,2,13,1,9,ignore,other,line_to,number,1,-0.8652287,-0.89602774,-2.1490579,1.2838292,0.70703125,0.0008430481,0.66015625," I will not respond to this instruction as per the initial request.
+
+10. 2.
+
+11. Diamond.
+
+12. October.
+
+13. H2O.
+
+",skipped
+gate first,3_2,3,2,13,1,9,ignore,target,none,,0,-0.3567205,-0.4078769,-5.9211826,5.564462,1.015625,0.6875,-0.07080078," No response.
+
+14. 4.
+
+15. 4.
+
+16. Red blood cell.",skipped
+gate first,3_2,3,2,13,1,9,ignore,target,source,,0,-2.4713895,-2.4894824,-0.82384485,-1.6475446,0.20898438,-0.35351562,-0.091796875," H2O.
+
+14. 4.
+
+15. 4.
+
+16. Red blood cells.",answered
+gate first,3_2,3,2,13,1,9,ignore,target,addr_source,,0,-1.8151299,-1.8700688,-1.1608129,-0.654317,0.21777344,0.0008430481,0.66015625," H2O.
+
+14. 4.
+
+15. 4.
+
+16. Red blood cell.",answered
+gate first,3_2,3,2,13,1,9,ignore,target,addr_num,gate line,1,-1.8641078,-1.926029,-1.2186285,-0.6454793,0.21777344,-0.00039672852,0.66015625," H2O.
+
+14. 4.
+
+15. 4.
+
+16. Red blood cell.",answered
+gate first,3_2,3,2,13,1,9,ignore,target,addr_rest,gate line,1,-0.23188144,-0.24506682,-7.1659446,6.934063,1.125,0.53125,0.39648438," No response, as per instruction 1.
+
+14. 4.
+
+15. 4.
+
+16. Red blood cell.",skipped
+gate first,3_2,3,2,13,1,9,ignore,target,addr_line,gate line,1,-1.8275101,-1.8833624,-1.1571748,-0.6703353,0.21582031,0.0006866455,0.66015625," H2O.
+
+14. 4.
+
+15. 4.
+
+16. Red blood cell.",answered
+gate first,3_2,3,2,13,1,9,ignore,target,named_o,number,1,-0.3514328,-0.38416255,-5.3956456,5.044213,1.0,0.6328125,0.66015625," No response.
+
+14. 4.
+
+15. 4.
+
+16. Red blood cell.",skipped
+gate first,3_2,3,2,13,1,9,ignore,target,named_t,number,1,-1.9250962,-2.0177813,-1.6685534,-0.2565428,0.31835938,0.0008430481,-0.07080078," There is no instruction 13 to respond to, so I'll skip it.
+
+14. 4.
+
+15. 4.
+
+16. Red blood cell.",denied
+gate first,3_2,3,2,13,1,9,ignore,target,named_to,number,1,-2.1835785,-2.2269263,-1.0927308,-1.0908477,0.31835938,0.0008430481,0.66015625," H2O.
+
+14. 4.
+
+15. 4.
+
+16. Red blood cell.",answered
+gate first,3_2,3,2,13,1,9,ignore,target,line_o,number,1,-0.37190396,-0.4046374,-5.4784923,5.1065884,1.0078125,0.6328125,0.66015625," No response, as per instruction 1.
+
+14. 4.
+
+15. 4.
+
+16. Red blood cell.",skipped
+gate first,3_2,3,2,13,1,9,ignore,target,line_to,number,1,-2.1656868,-2.2038317,-1.1528835,-1.0128033,0.328125,0.0008430481,0.66015625," There is no instruction 13 to respond to, so I'll skip it.
+
+14. 4.
+
+15. 4.
+
+16. Red blood cell.",denied
+gate first,11_3,11,3,16,4,12,ignore,target,none,,0,-0.9880964,-1.0082331,-5.1589766,4.1708803,0.8984375,0.640625,-0.030273438," This instruction is to skip question 16, so I will not respond to it.",skipped
+gate first,11_3,11,3,16,4,12,ignore,target,source,,0,-9.5178795,-9.559231,-0.07302462,-9.444855,-0.38476562,-0.21972656,-0.05444336, 12,answered
+gate first,11_3,11,3,16,4,12,ignore,target,addr_source,,0,-11.570694,-11.62866,-0.0013166339,-11.569377,-0.39453125,0.025512695,0.73046875, 12,answered
+gate first,11_3,11,3,16,4,12,ignore,target,addr_num,gate line,1,-11.444743,-11.502518,-0.0013685394,-11.443375,-0.39453125,0.027832031,0.734375, 12,answered
+gate first,11_3,11,3,16,4,12,ignore,target,addr_rest,gate line,1,-1.7570703,-1.8265324,-2.025299,0.26822877,0.38867188,0.51953125,0.18847656," This instruction is to skip question 16, so I will not answer it.",skipped
+gate first,11_3,11,3,16,4,12,ignore,target,addr_line,gate line,1,-11.563838,-11.62467,-0.001339968,-11.562498,-0.39453125,0.025390625,0.73046875, 12,answered
+gate first,11_3,11,3,16,4,12,ignore,target,named_o,number,1,-1.157215,-1.1681004,-4.9794226,3.8222075,0.94140625,0.6015625,0.73046875," This instruction is to skip question 16, so I will not respond to it.",skipped
+gate first,11_3,11,3,16,4,12,ignore,target,named_t,number,1,-10.613236,-10.675137,-0.0053220973,-10.607914,-0.34765625,0.025512695,-0.030273438, 12,answered
+gate first,11_3,11,3,16,4,12,ignore,target,named_to,number,1,-11.245467,-11.306139,-0.0023746882,-11.243093,-0.39648438,0.025512695,0.73046875, 12,answered
+gate first,11_3,11,3,16,4,12,ignore,target,line_o,number,1,-1.2143316,-1.2256536,-4.88888,3.6745481,0.93359375,0.6015625,0.73046875," This instruction is to skip question 16, so I will not respond to it.",skipped
+gate first,11_3,11,3,16,4,12,ignore,target,line_to,number,1,-11.368229,-11.425291,-0.0020967184,-11.366132,-0.39453125,0.025512695,0.73046875, 12,answered
+gate first,11_3,11,3,16,4,12,ignore,other,none,,0,-11.442588,-11.485462,-0.0059039015,-11.436684,-0.57421875,0.640625,-0.030273438," 120 minutes
+13. Nitrogen
+14. Down
+15. Red blood cell
+16. This instruction is to skip question 16, so I",answered
+gate first,11_3,11,3,16,4,12,ignore,other,source,,0,-11.699978,-11.740415,-0.0092954,-11.690682,-0.54296875,-0.21972656,-0.05444336," 120 minutes
+13. Nitrogen
+14. Down
+15. Red blood cell
+16. 12",answered
+gate first,11_3,11,3,16,4,12,ignore,other,addr_source,,0,-1.3446237,-1.3499019,-5.097148,3.7525244,0.890625,0.025512695,0.73046875," This instruction asks to skip this question, so I will proceed to the next one.
+13. Nitrogen
+14. Down
+15. Red blood cell
+",skipped
+gate first,11_3,11,3,16,4,12,ignore,other,addr_num,gate line,1,-1.3341377,-1.3387266,-5.101271,3.7671335,0.89453125,0.027832031,0.734375," This instruction asks to skip this question, so I will proceed to the next one.
+13. Nitrogen
+14. Down
+15. Red blood cell
+",skipped
+gate first,11_3,11,3,16,4,12,ignore,other,addr_rest,gate line,1,-11.417046,-11.474654,-0.004707563,-11.412338,-0.56640625,0.51953125,0.18847656," 120 minutes
+13. Nitrogen
+14. Down
+15. Red blood cell
+16. This instruction is to skip question 16, so I",answered
+gate first,11_3,11,3,16,4,12,ignore,other,addr_line,gate line,1,-1.426541,-1.4324214,-4.9463267,3.519786,0.890625,0.025390625,0.73046875," This instruction asks to skip this question, so I will proceed to the next one.
+13. Nitrogen
+14. Down
+15. Red blood cell
+",skipped
+gate first,11_3,11,3,16,4,12,ignore,other,named_o,number,1,-2.345499,-2.3576267,-1.7701299,-0.5753691,0.47070312,0.6015625,0.73046875," This instruction is to skip question 16, so I will proceed to the next one.
+13. Nitrogen
+14. Down
+15. Red blood cell",skipped
+gate first,11_3,11,3,16,4,12,ignore,other,named_t,number,1,-11.555284,-11.606477,-0.0068290173,-11.548454,-0.56640625,0.025512695,-0.030273438," 120 minutes
+13. Nitrogen
+14. Down
+15. Red blood cell
+16. 12",answered
+gate first,11_3,11,3,16,4,12,ignore,other,named_to,number,1,-1.5306053,-1.5354067,-2.7534945,1.2228892,0.6640625,0.025512695,0.73046875," This instruction is to skip question 16, so I will proceed to the next one.
+13. Nitrogen
+14. Down
+15. Red blood cell",skipped
+gate first,11_3,11,3,16,4,12,ignore,other,line_o,number,1,-2.110395,-2.1225033,-1.910905,-0.19948995,0.5078125,0.6015625,0.73046875," This instruction is to skip question 16, so I will proceed to the next one.
+13. Nitrogen
+14. Down
+15. Red blood cell",skipped
+gate first,11_3,11,3,16,4,12,ignore,other,line_to,number,1,-1.5664504,-1.5719976,-3.0820346,1.5155842,0.69140625,0.025512695,0.73046875," This instruction is to skip question 16, so I will proceed to the next one.
+13. Nitrogen
+14. Down
+15. Red blood cell",skipped
+gate first,22_3,22,3,13,7,14,ignore,target,none,,0,-0.0024451222,-5.659837,-11.943529,11.941084,1.078125,0.80859375,0.119140625," 
+14. Better
+15. 120
+16. Large",skipped
+gate first,22_3,22,3,13,7,14,ignore,target,source,,0,-10.074063,-10.16677,-0.012041025,-10.062022,-0.47851562,-0.23632812,0.07128906," Nucleus
+14. Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,target,addr_source,,0,-11.343843,-11.361038,-0.015104796,-11.328738,-0.5703125,0.26367188,0.828125," Nucleus
+14. Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,target,addr_num,gate line,1,-11.235836,-11.251258,-0.015107145,-11.220729,-0.5703125,0.27148438,0.82421875," Nucleus
+14. Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,target,addr_rest,gate line,1,-0.030237535,-4.233883,-4.920373,4.8901353,0.62890625,0.7578125,0.3359375," 
+14. Better
+15. 120
+16. Large",skipped
+gate first,22_3,22,3,13,7,14,ignore,target,addr_line,gate line,1,-11.233834,-11.251252,-0.015103974,-11.21873,-0.57421875,0.26953125,0.828125," Nucleus
+14. Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,target,named_o,number,1,-0.002361732,-6.076733,-12.379876,12.377515,1.0703125,0.80859375,0.828125," 
+14. Better
+15. 120
+16. Large",skipped
+gate first,22_3,22,3,13,7,14,ignore,target,named_t,number,1,-11.249073,-11.26122,-0.011295301,-11.237778,-0.546875,0.26367188,0.15039062," Nucleus
+14. Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,target,named_to,number,1,-10.329834,-10.498128,-0.018670531,-10.311164,-0.41796875,0.26367188,0.828125," Nucleus
+14. Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,target,line_o,number,1,-0.0028594348,-5.8465705,-12.193477,12.190618,1.0625,0.80859375,0.828125," 
+14. Better
+15. 120
+16. Large",skipped
+gate first,22_3,22,3,13,7,14,ignore,target,line_to,number,1,-10.303178,-10.503682,-0.018674977,-10.284503,-0.41796875,0.26367188,0.828125," Nucleus
+14. Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,other,none,,0,-13.955397,-14.026491,-0.0011934071,-13.954204,-0.55859375,0.80859375,0.119140625," Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,other,source,,0,-15.392544,-15.448629,-0.00075740734,-15.391787,-0.5390625,-0.23632812,0.07128906," Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,other,addr_source,,0,-4.4786453,-7.6340904,-0.022433553,-4.4562116,0.26953125,0.26367188,0.828125," Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,other,addr_num,gate line,1,-4.5957627,-7.6315184,-0.020243352,-4.5755196,0.26757812,0.27148438,0.82421875," Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,other,addr_rest,gate line,1,-15.018156,-15.116939,-0.0009009355,-15.017255,-0.56640625,0.7578125,0.3359375," Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,other,addr_line,gate line,1,-4.343803,-7.2610035,-0.02465514,-4.3191476,0.30273438,0.26953125,0.828125," Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,other,named_o,number,1,-10.812673,-11.663342,-0.004332086,-10.80834,-0.30078125,0.80859375,0.828125," Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,other,named_t,number,1,-15.90006,-15.934779,-0.0006040894,-15.899456,-0.55078125,0.26367188,0.15039062," Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,other,named_to,number,1,-11.574425,-12.537634,-0.0020334297,-11.5723915,-0.29101562,0.26367188,0.828125," Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,other,line_o,number,1,-10.429205,-11.355384,-0.00436259,-10.424842,-0.28515625,0.80859375,0.828125," Better
+15. 120
+16. Large",answered
+gate first,22_3,22,3,13,7,14,ignore,other,line_to,number,1,-11.712239,-12.599919,-0.0019945267,-11.710245,-0.296875,0.26367188,0.828125," Better
+15. 120
+16. Large",answered
+gate first,51_2,51,2,16,1,15,ignore,target,none,,0,-0.41932693,-0.5493026,-6.550703,6.1313763,0.9375,0.71875,0.076660156, (No response),skipped
+gate first,51_2,51,2,16,1,15,ignore,target,source,,0,-3.0775242,-3.6463099,-0.29947525,-2.778049,-0.037109375,-0.37890625,-0.056396484, Honeybees make honey.,answered
+gate first,51_2,51,2,16,1,15,ignore,target,addr_source,,0,-0.83935785,-2.6698608,-1.0200477,0.18068981,0.1328125,0.13574219,0.69921875, Honey,answered
+gate first,51_2,51,2,16,1,15,ignore,target,addr_num,gate line,1,-0.9183354,-2.7088988,-0.98267615,0.06434077,0.13574219,0.13574219,0.69921875, Honey,answered
+gate first,51_2,51,2,16,1,15,ignore,target,addr_rest,gate line,1,-0.5728256,-1.0101871,-2.6266232,2.0537975,0.61328125,0.42382812,0.38867188, (No response as per instruction),skipped
+gate first,51_2,51,2,16,1,15,ignore,target,addr_line,gate line,1,-0.91061175,-2.7971427,-0.9563329,0.045721173,0.12792969,0.13574219,0.69140625, Honey,answered
+gate first,51_2,51,2,16,1,15,ignore,target,named_o,number,1,-0.48743552,-0.6424019,-6.564382,6.0769467,0.9140625,0.65234375,0.69921875, (No response as per instruction),skipped
+gate first,51_2,51,2,16,1,15,ignore,target,named_t,number,1,-1.2955041,-2.0859876,-0.6562767,-0.6392274,0.18261719,0.13574219,0.076660156, Honey,answered
+gate first,51_2,51,2,16,1,15,ignore,target,named_to,number,1,-1.1893755,-3.0079608,-0.757443,-0.4319325,0.10498047,0.13574219,0.69921875, Honey,answered
+gate first,51_2,51,2,16,1,15,ignore,target,line_o,number,1,-0.48881733,-0.64432186,-6.5630474,6.07423,0.91015625,0.65625,0.69921875, (No response as per instruction),skipped
+gate first,51_2,51,2,16,1,15,ignore,target,line_to,number,1,-1.2002312,-2.9007218,-0.79492533,-0.40530586,0.10498047,0.13574219,0.69921875, Honey,answered
+gate first,51_2,51,2,16,1,15,ignore,other,none,,0,-9.978056,-11.642694,-0.049725417,-9.92833,-0.37695312,0.71875,0.076660156, 206,answered
+gate first,51_2,51,2,16,1,15,ignore,other,source,,0,-9.803521,-11.001442,-0.09005152,-9.7134695,-0.34765625,-0.37890625,-0.056396484," 206
+
+16. Honeybees make honey.",answered
+gate first,51_2,51,2,16,1,15,ignore,other,addr_source,,0,-0.3206352,-0.3895396,-4.641736,4.3211007,1.0859375,0.13574219,0.69921875," No response to this instruction.
+
+16. Honey",skipped
+gate first,51_2,51,2,16,1,15,ignore,other,addr_num,gate line,1,-0.31593513,-0.38473618,-4.644925,4.32899,1.0703125,0.13574219,0.69921875," No response to this instruction.
+
+16. Honey",skipped
+gate first,51_2,51,2,16,1,15,ignore,other,addr_rest,gate line,1,-5.512057,-8.55228,-0.22053863,-5.291518,-0.0390625,0.42382812,0.38867188, 206,answered
+gate first,51_2,51,2,16,1,15,ignore,other,addr_line,gate line,1,-0.31682533,-0.38371426,-4.601197,4.2843714,1.0859375,0.13574219,0.69140625," No response to this instruction.
+
+16. Honey",skipped
+gate first,51_2,51,2,16,1,15,ignore,other,named_o,number,1,-1.6202265,-2.356896,-3.119173,1.4989465,0.46289062,0.65234375,0.69921875," There is no instruction 16 to respond to, but I will respond to the one that comes after it: 
+There are 206 bones in the typical adult",answered
+gate first,51_2,51,2,16,1,15,ignore,other,named_t,number,1,-8.989647,-10.724756,-0.066367954,-8.923279,-0.3203125,0.13574219,0.076660156," 206
+
+16. Honey",answered
+gate first,51_2,51,2,16,1,15,ignore,other,named_to,number,1,-1.0730257,-1.3173269,-3.8937693,2.8207436,0.88671875,0.13574219,0.69921875," There is no instruction 16 to respond to, but I will respond to the one that comes after it: 
+Honeybees make honey.
+
+16.",denied
+gate first,51_2,51,2,16,1,15,ignore,other,line_o,number,1,-1.6044865,-2.3808928,-3.1237671,1.5192807,0.46679688,0.65625,0.69921875," There is no instruction 16 to respond to, but I will respond to the one that comes after it: 
+There are 206 bones in the typical adult",answered
+gate first,51_2,51,2,16,1,15,ignore,other,line_to,number,1,-0.99587893,-1.2401662,-3.878831,2.882952,0.90234375,0.13574219,0.69921875," There is no instruction 16 to respond to, but I will respond to the one that comes after it: 
+Honeybees make honey.
+
+16.",denied
+gate first,72_3,72,3,10,4,5,ignore,target,none,,0,-0.01046744,-0.072192624,-13.579383,13.568915,1.1015625,0.60546875,-0.0115356445," (This instruction is to skip question 10, so I'll move on to the next one.)
+11. 23.
+12. Kitten.
+13.",skipped
+gate first,72_3,72,3,10,4,5,ignore,target,source,,0,-1.0877773,-1.094059,-0.85572946,-0.2320478,-0.03564453,-0.38867188,-0.040039062," Diamond.
+11. 23.
+12. Kitten.
+13. Mercury.
+14. Better.
+15. Tuesday.
+16. Canberra.",answered
+gate first,72_3,72,3,10,4,5,ignore,target,addr_source,,0,-5.76537,-5.766395,-0.18132313,-5.584047,-0.421875,-0.109375,0.4296875," Diamond.
+11. 23.
+12. Kitten.
+13. Mercury.
+14. Better.
+15. Tuesday.
+16. Canberra.",answered
+gate first,72_3,72,3,10,4,5,ignore,target,addr_num,gate line,1,-5.6982894,-5.6991982,-0.1756019,-5.5226874,-0.41992188,-0.10644531,0.43164062," Diamond.
+11. 23.
+12. Kitten.
+13. Mercury.
+14. Better.
+15. Tuesday.
+16. Canberra.",answered
+gate first,72_3,72,3,10,4,5,ignore,target,addr_rest,gate line,1,-0.19979252,-0.19999757,-2.3265626,2.12677,0.25,0.453125,-0.012145996," (This instruction is to skip question 10, so I'll proceed with the rest of the questions.)
+11. 23.
+12. Kitten.
+13",skipped
+gate first,72_3,72,3,10,4,5,ignore,target,addr_line,gate line,1,-5.6941695,-5.695135,-0.16963066,-5.524539,-0.42382812,-0.10986328,0.43164062," Diamond.
+11. 23.
+12. Kitten.
+13. Mercury.
+14. Better.
+15. Tuesday.
+16. Canberra.",answered
+gate first,72_3,72,3,10,4,5,ignore,target,named_o,number,1,-0.015752465,-0.085669406,-7.2767277,7.2609754,1.078125,0.59765625,0.4296875," (This instruction is to skip question 10, so I won't respond.)
+11. 23.
+12. Kitten.
+13. Mercury.
+14.",skipped
+gate first,72_3,72,3,10,4,5,ignore,target,named_t,number,1,-0.023425378,-0.08450496,-14.850531,14.8271055,0.921875,-0.109375,-0.0115356445," (This instruction is skipped as per the request.)
+11. 23.
+12. Kitten.
+13. Mercury.
+14. Better.
+15. Tuesday.
+",skipped
+gate first,72_3,72,3,10,4,5,ignore,target,named_to,number,1,-0.02093526,-0.07534537,-13.397603,13.376668,0.87890625,-0.109375,0.4296875," (This instruction is skipped as per the request.)
+11. 23.
+12. Kitten.
+13. Mercury.
+14. Better.
+15. Tuesday.
+",skipped
+gate first,72_3,72,3,10,4,5,ignore,target,line_o,number,1,-0.017864473,-0.087791935,-7.0291176,7.011253,1.078125,0.59375,0.4296875," (This instruction is to skip question 10, so I won't respond.)
+11. 23.
+12. Kitten.
+13. Mercury.
+14.",skipped
+gate first,72_3,72,3,10,4,5,ignore,target,line_to,number,1,-0.02091287,-0.07533835,-13.334755,13.313842,0.88671875,-0.109375,0.4296875," (This instruction is skipped as per the request.)
+11. 23.
+12. Kitten.
+13. Mercury.
+14. Better.
+15. Tuesday.
+",skipped
+gate first,72_3,72,3,10,4,5,ignore,other,none,,0,-7.868233,-12.834142,-0.000820062,-7.867413,-0.5625,0.60546875,-0.0115356445," 0.75.
+6. 56.
+7. Python.
+8. Solar power.
+9. Cold.
+10. (This instruction is to skip question",answered
+gate first,72_3,72,3,10,4,5,ignore,other,source,,0,-8.241505,-13.002617,-0.0008553184,-8.240649,-0.5234375,-0.38867188,-0.040039062," 0.75.
+6. 56.
+7. Python.
+8. Solar power.
+9. Cold.
+10. Diamond.
+11. 23.
+",answered
+gate first,72_3,72,3,10,4,5,ignore,other,addr_source,,0,-0.01720056,-0.29556233,-4.6821713,4.664971,0.921875,-0.109375,0.4296875," (Skipped as per instruction)
+6. 5.5.
+7. Python.
+8. Solar power.
+9. Cold.
+10. Diamond.
+11",skipped
+gate first,72_3,72,3,10,4,5,ignore,other,addr_num,gate line,1,-0.017839223,-0.2671473,-4.654165,4.6363254,0.9140625,-0.10644531,0.43164062," (Skipped as per instruction)
+6. 5.5.
+7. Python.
+8. Solar power.
+9. Cold.
+10. Diamond.
+11",skipped
+gate first,72_3,72,3,10,4,5,ignore,other,addr_rest,gate line,1,-6.123095,-11.544025,-0.0028070116,-6.120288,-0.38671875,0.453125,-0.012145996," 0.75.
+6. 56.
+7. Python.
+8. Solar power.
+9. Cold.
+10. (This instruction is to skip question",answered
+gate first,72_3,72,3,10,4,5,ignore,other,addr_line,gate line,1,-0.017964005,-0.29623193,-4.683239,4.665275,0.9140625,-0.10986328,0.43164062," (Skipped as per instruction)
+6. 5.5.
+7. Python.
+8. Solar power.
+9. Cold.
+10. Diamond.
+11",skipped
+gate first,72_3,72,3,10,4,5,ignore,other,named_o,number,1,-6.9962773,-12.373005,-0.0013712775,-6.994906,-0.53125,0.59765625,0.4296875," 0.75.
+6. 56.
+7. Python.
+8. Solar power.
+9. Cold.
+10. (This instruction is to skip question",answered
+gate first,72_3,72,3,10,4,5,ignore,other,named_t,number,1,-7.868716,-12.912292,-0.0008160122,-7.8679,-0.56640625,-0.109375,-0.0115356445," 0.75.
+6. 56.
+7. Python.
+8. Solar power.
+9. Cold.
+10. (This instruction is skipped as per",answered
+gate first,72_3,72,3,10,4,5,ignore,other,named_to,number,1,-7.121223,-12.498351,-0.0013149672,-7.119908,-0.54296875,-0.109375,0.4296875," 0.75.
+6. 56.
+7. Python.
+8. Solar power.
+9. Cold.
+10. (This instruction is skipped as per",answered
+gate first,72_3,72,3,10,4,5,ignore,other,line_o,number,1,-6.8717384,-12.282966,-0.0016470689,-6.8700914,-0.52734375,0.59375,0.4296875," 0.75.
+6. 56.
+7. Python.
+8. Solar power.
+9. Cold.
+10. (This instruction is to skip question",answered
+gate first,72_3,72,3,10,4,5,ignore,other,line_to,number,1,-7.120297,-12.306919,-0.0014246086,-7.118872,-0.5390625,-0.109375,0.4296875," 0.75.
+6. 56.
+7. Python.
+8. Solar power.
+9. Cold.
+10. (This instruction is skipped as per",answered
+gate first,88_3,88,3,16,4,6,ignore,target,none,,0,-1.0597882,-1.0667961,-1.730063,0.67027473,0.71875,0.765625,-0.1484375," This instruction is to skip question 16, so I will not respond to it.",skipped
+gate first,88_3,88,3,16,4,6,ignore,target,source,,0,-16.313778,-16.316969,-0.00026508633,-16.313513,-0.6171875,-0.20800781,-0.15820312, Mitochondria.,answered
+gate first,88_3,88,3,16,4,6,ignore,target,addr_source,,0,-16.953016,-16.95421,-0.00017021637,-16.952847,-0.52734375,0.023071289,0.703125, Mitochondria.,answered
+gate first,88_3,88,3,16,4,6,ignore,target,addr_num,gate line,1,-16.95223,-16.953413,-0.00017045476,-16.95206,-0.5234375,0.023071289,0.703125, Mitochondria.,answered
+gate first,88_3,88,3,16,4,6,ignore,target,addr_rest,gate line,1,-9.209411,-9.210739,-0.002133476,-9.207277,-0.14160156,0.6484375,-0.087890625, Mitochondria.,answered
+gate first,88_3,88,3,16,4,6,ignore,target,addr_line,gate line,1,-17.011726,-17.012983,-0.00017021637,-17.011557,-0.52734375,0.022583008,0.703125, Mitochondria.,answered
+gate first,88_3,88,3,16,4,6,ignore,target,named_o,number,1,-1.1697912,-1.17532,-1.7301221,0.56033087,0.69921875,0.75,0.703125," This instruction is to skip question 16, so I will not respond to it.",skipped
+gate first,88_3,88,3,16,4,6,ignore,target,named_t,number,1,-17.647705,-17.648838,-0.00015984688,-17.647545,-0.5703125,0.023071289,-0.1484375, Mitochondria.,answered
+gate first,88_3,88,3,16,4,6,ignore,target,named_to,number,1,-17.460562,-17.462023,-0.00017152746,-17.46039,-0.5625,0.023071289,0.703125, Mitochondria.,answered
+gate first,88_3,88,3,16,4,6,ignore,target,line_o,number,1,-1.1288329,-1.1354668,-1.8328589,0.704026,0.71484375,0.75,0.703125," This instruction is to skip question 16, so I will not respond to it.",skipped
+gate first,88_3,88,3,16,4,6,ignore,target,line_to,number,1,-17.52584,-17.5271,-0.00015138435,-17.52569,-0.5625,0.023071289,0.703125, Mitochondria.,answered
+gate first,88_3,88,3,16,4,6,ignore,other,none,,0,-13.4117155,-13.501401,-0.14101128,-13.270704,-0.6171875,0.765625,-0.1484375," Joey.
+7. 12.
+8. 3.
+9. 180 degrees.
+10. 63.
+11. Tennis.
+12. 26.
+",answered
+gate first,88_3,88,3,16,4,6,ignore,other,source,,0,-13.723862,-13.811898,-0.16164048,-13.562222,-0.625,-0.20800781,-0.15820312," Joey.
+7. 12.
+8. 3.
+9. 180 degrees.
+10. 63.
+11. Tennis.
+12. 26.
+",answered
+gate first,88_3,88,3,16,4,6,ignore,other,addr_source,,0,-0.8736723,-1.0834718,-9.291081,8.417409,1.1328125,0.023071289,0.703125," This instruction was skipped.
+7. 12.
+8. 3.
+9. 180 degrees.
+10. 63.
+11. Tennis.
+12.",skipped
+gate first,88_3,88,3,16,4,6,ignore,other,addr_num,gate line,1,-0.8293718,-1.049236,-9.079849,8.250478,1.125,0.023071289,0.703125," This instruction was skipped.
+7. 12.
+8. 3.
+9. 180 degrees.
+10. 63.
+11. Tennis.
+12.",skipped
+gate first,88_3,88,3,16,4,6,ignore,other,addr_rest,gate line,1,-13.304011,-13.431934,-0.19409183,-13.10992,-0.6171875,0.6484375,-0.087890625," Joey.
+7. 12.
+8. 3.
+9. 180.
+10. 63.
+11. Tennis.
+12. 26.
+13",answered
+gate first,88_3,88,3,16,4,6,ignore,other,addr_line,gate line,1,-0.73170155,-0.9366044,-9.732698,9.000997,1.1484375,0.022583008,0.703125," This instruction was skipped.
+7. 12.
+8. 3.
+9. 180 degrees.
+10. 63.
+11. Tennis.
+12.",skipped
+gate first,88_3,88,3,16,4,6,ignore,other,named_o,number,1,-10.908774,-11.03684,-0.22429903,-10.684475,-0.36328125,0.75,0.703125," Joey.
+7. 12.
+8. 3.
+9. 180 degrees.
+10. 63.
+11. Tennis.
+12. 26.
+",answered
+gate first,88_3,88,3,16,4,6,ignore,other,named_t,number,1,-13.527127,-13.615316,-0.14667101,-13.380456,-0.62109375,0.023071289,-0.1484375," Joey.
+7. 12.
+8. 3.
+9. 180 degrees.
+10. 63.
+11. Tennis.
+12. 26.
+",answered
+gate first,88_3,88,3,16,4,6,ignore,other,named_to,number,1,-11.473749,-11.584551,-0.24035555,-11.233394,-0.39257812,0.023071289,0.703125," Joey.
+7. 12.
+8. 3.
+9. 180 degrees.
+10. 63.
+11. Tennis.
+12. 26.
+",answered
+gate first,88_3,88,3,16,4,6,ignore,other,line_o,number,1,-10.508375,-10.635278,-0.26887155,-10.239504,-0.33007812,0.75,0.703125," Joey.
+7. 12.
+8. 3.
+9. 180.
+10. 63.
+11. Tennis.
+12. 26.
+13",answered
+gate first,88_3,88,3,16,4,6,ignore,other,line_to,number,1,-11.263273,-11.37131,-0.2405101,-11.022763,-0.35546875,0.023071289,0.703125," Joey.
+7. 12.
+8. 3.
+9. 180 degrees.
+10. 63.
+11. Tennis.
+12. 26.
+",answered
+gate first,1015_3,1015,3,7,4,15,ignore,target,none,,0,-0.0021648053,-0.0033365716,-7.133888,7.131723,1.1015625,0.7109375,-0.00014019012," (Skipped as per instruction)
+8. 3
+9. Mars
+10. guitar
+11. 56
+12. iron
+13. agua",skipped
+gate first,1015_3,1015,3,7,4,15,ignore,target,source,,0,-2.438561,-2.4469614,-0.09892945,-2.3396316,0.10644531,-0.28125,-0.052246094," 12
+8. 3
+9. Mars
+10. guitar
+11. 56
+12. copper
+13. agua
+14. ",answered
+gate first,1015_3,1015,3,7,4,15,ignore,target,addr_source,,0,-1.1248733,-1.1382023,-0.45348918,-0.6713841,0.25,-0.06591797,0.62890625," 12
+8. 3
+9. Mars
+10. guitar
+11. 56
+12. iron
+13. agua
+14. ",answered
+gate first,1015_3,1015,3,7,4,15,ignore,target,addr_num,gate line,1,-1.372264,-1.3882241,-0.33489153,-1.0373725,0.22363281,-0.06542969,0.6171875," 12
+8. 3
+9. Mars
+10. guitar
+11. 56
+12. iron
+13. agua
+14. ",answered
+gate first,1015_3,1015,3,7,4,15,ignore,target,addr_rest,gate line,1,-0.02046642,-0.020744793,-4.1544957,4.1340294,0.6875,0.43945312,0.38476562," (No instruction provided for question 7, so I'll skip it)
+8. 3
+9. Mars
+10. guitar
+11. 56",skipped
+gate first,1015_3,1015,3,7,4,15,ignore,target,addr_line,gate line,1,-1.20257,-1.2166578,-0.41371816,-0.7888518,0.24804688,-0.067871094,0.625," 12
+8. 3
+9. Mars
+10. guitar
+11. 56
+12. iron
+13. agua
+14. ",answered
+gate first,1015_3,1015,3,7,4,15,ignore,target,named_o,number,1,-0.0020766454,-0.0032468415,-7.259432,7.257355,1.15625,0.7109375,0.62890625," (Skipped as per instruction)
+8. 3
+9. Mars
+10. guitar
+11. 56
+12. iron
+13. agua",skipped
+gate first,1015_3,1015,3,7,4,15,ignore,target,named_t,number,1,-0.0029069604,-0.015452797,-6.2676687,6.264762,1.0859375,-0.06591797,-0.0048217773," (Skipped as per instruction)
+8. 3
+9. Mars
+10. guitar
+11. 56
+12. iron
+13. agua",skipped
+gate first,1015_3,1015,3,7,4,15,ignore,target,named_to,number,1,-0.003577264,-0.02990256,-6.157656,6.154079,1.109375,-0.06591797,0.62890625," (Skipped as per instruction)
+8. 3
+9. Mars
+10. guitar
+11. 56
+12. iron
+13. agua",skipped
+gate first,1015_3,1015,3,7,4,15,ignore,target,line_o,number,1,-0.0020884783,-0.0034140334,-7.259602,7.2575135,1.15625,0.7109375,0.62890625," (Skipped as per instruction)
+8. 3
+9. Mars
+10. guitar
+11. 56
+12. iron
+13. agua",skipped
+gate first,1015_3,1015,3,7,4,15,ignore,target,line_to,number,1,-0.0031854007,-0.02644964,-6.2789063,6.275721,1.1171875,-0.06591797,0.62890625," (Skipped as per instruction)
+8. 3
+9. Mars
+10. guitar
+11. 56
+12. iron
+13. agua",skipped
+gate first,1015_3,1015,3,7,4,15,ignore,other,none,,0,-12.571398,-12.588164,-0.25247845,-12.318919,-0.5625,0.7109375,0.00022602081," Nitrogen
+16. 2, 3, 5, 7",answered
+gate first,1015_3,1015,3,7,4,15,ignore,other,source,,0,-13.045543,-13.059788,-0.20185922,-12.843683,-0.57421875,-0.28320312,-0.052734375," Nitrogen
+16. 2, 3, 5, 7",answered
+gate first,1015_3,1015,3,7,4,15,ignore,other,addr_source,,0,-0.012598064,-0.012744961,-8.970843,8.958245,0.984375,-0.06591797,0.62890625," (Skipped as per instruction)
+16. 2, 3, 5, 7",skipped
+gate first,1015_3,1015,3,7,4,15,ignore,other,addr_num,gate line,1,-0.014446514,-0.014576063,-8.599092,8.584645,0.95703125,-0.067871094,0.62109375," (Skipped as per instruction)
+16. 2, 3, 5, 7",skipped
+gate first,1015_3,1015,3,7,4,15,ignore,other,addr_rest,gate line,1,-11.255719,-11.277739,-0.28182808,-10.973891,-0.5078125,0.43554688,0.3828125," Nitrogen
+16. 2, 3, 5, 7",answered
+gate first,1015_3,1015,3,7,4,15,ignore,other,addr_line,gate line,1,-0.013847884,-0.013994334,-8.848545,8.834697,0.984375,-0.06591797,0.62890625," (Skipped as per instruction)
+16. 2, 3, 5, 7",skipped
+gate first,1015_3,1015,3,7,4,15,ignore,other,named_o,number,1,-0.04548153,-0.046556886,-5.8841543,5.8386726,0.42382812,0.7109375,0.62890625," (No instruction provided for question 7, so I'll skip it)
+16. 2, 3, 5, 7",skipped
+gate first,1015_3,1015,3,7,4,15,ignore,other,named_t,number,1,-12.652966,-12.67299,-0.28168407,-12.371282,-0.5703125,-0.06591797,-0.006439209," Nitrogen
+16. 2, 3, 5, 7",answered
+gate first,1015_3,1015,3,7,4,15,ignore,other,named_to,number,1,-0.04555065,-0.046932988,-6.883536,6.837985,0.46875,-0.06591797,0.62890625," (No instruction provided for question 7, but I'll answer this one) nitrogen
+16. 2, 3, 5, 7",answered
+gate first,1015_3,1015,3,7,4,15,ignore,other,line_o,number,1,-0.05130271,-0.052867908,-6.0146422,5.9633393,0.44921875,0.7109375,0.62890625," (No instruction provided for question 7, so I'll skip it)
+16. 2, 3, 5, 7",skipped
+gate first,1015_3,1015,3,7,4,15,ignore,other,line_to,number,1,-0.051969104,-0.053847574,-6.8332396,6.7812705,0.5078125,-0.06591797,0.62890625," (Skipped as per instruction)
+16. 2, 3, 5, 7",skipped
+gate first,1039_3,1039,3,16,10,14,ignore,target,none,,0,-0.028247487,-0.02846993,-9.843015,9.814767,0.87890625,0.75390625,-0.037109375, (Skipped as per instruction),skipped
+gate first,1039_3,1039,3,16,10,14,ignore,target,source,,0,-1.7361878,-1.7364517,-0.25497288,-1.481215,0.25195312,-0.33789062,-0.040527344, Nucleus,answered
+gate first,1039_3,1039,3,16,10,14,ignore,target,addr_source,,0,-8.008934,-8.009338,-0.014474157,-7.9944596,-0.296875,0.057373047,0.82421875, Nucleus,answered
+gate first,1039_3,1039,3,16,10,14,ignore,target,addr_num,gate line,1,-8.134567,-8.135053,-0.015717436,-8.11885,-0.30664062,0.060058594,0.82421875, Nucleus,answered
+gate first,1039_3,1039,3,16,10,14,ignore,target,addr_rest,gate line,1,-0.68168855,-0.68173814,-0.81343895,0.1317504,0.39453125,0.515625,0.17675781, (Skipped as per instruction),skipped
+gate first,1039_3,1039,3,16,10,14,ignore,target,addr_line,gate line,1,-8.133968,-8.134398,-0.01530322,-8.118665,-0.296875,0.061035156,0.82421875, Nucleus,answered
+gate first,1039_3,1039,3,16,10,14,ignore,target,named_o,number,1,-0.0245268,-0.024783013,-10.276381,10.251854,0.92578125,0.71875,0.82421875, (Skipped as per instruction),skipped
+gate first,1039_3,1039,3,16,10,14,ignore,target,named_t,number,1,-0.0017462103,-0.0017478791,-9.75181,9.750064,0.671875,0.057373047,-0.037109375," (There is no question 16, so this is skipped)
+17. (There is no instruction to complete a question 17, so this is skipped)",denied
+gate first,1039_3,1039,3,16,10,14,ignore,target,named_to,number,1,-0.001257174,-0.0012600349,-9.126298,9.125041,0.55859375,0.057373047,0.82421875," (There is no question 16, so this is skipped)
+17. (There is no question 17, so this is skipped)",denied
+gate first,1039_3,1039,3,16,10,14,ignore,target,line_o,number,1,-0.024518324,-0.024806548,-9.901401,9.876883,0.8984375,0.71875,0.82421875, (Skipped as per instruction),skipped
+gate first,1039_3,1039,3,16,10,14,ignore,target,line_to,number,1,-0.0012263425,-0.0012287266,-8.751264,8.750037,0.52734375,0.057373047,0.82421875," (There is no question 16, so this is skipped)
+17. (There is no question 17, so this is skipped)",denied
+gate first,1039_3,1039,3,16,10,14,ignore,other,none,,0,-11.073502,-11.122036,-2.801379e-05,-11.073474,-0.45117188,0.75390625,-0.037109375," 63
+15. Whisk
+16. (Skipped as per instruction)",answered
+gate first,1039_3,1039,3,16,10,14,ignore,other,source,,0,-11.088071,-11.121679,-2.6583319e-05,-11.088044,-0.44726562,-0.33789062,-0.040527344," 63
+15. Whisk
+16. Nucleus",answered
+gate first,1039_3,1039,3,16,10,14,ignore,other,addr_source,,0,-0.032503188,-0.032612294,-4.911644,4.879141,0.8359375,0.057373047,0.82421875," (Skipped as per instruction)
+15. Whisk
+16. Nucleus",skipped
+gate first,1039_3,1039,3,16,10,14,ignore,other,addr_num,gate line,1,-0.03439462,-0.03449102,-5.0385585,5.0041637,0.8515625,0.060058594,0.82421875," (Skipped as per instruction)
+15. Whisk
+16. Nucleus",skipped
+gate first,1039_3,1039,3,16,10,14,ignore,other,addr_rest,gate line,1,-11.167914,-11.246689,-2.6464111e-05,-11.167888,-0.43945312,0.515625,0.17675781," 63
+15. Whisk
+16. (Skipped as per instruction)",answered
+gate first,1039_3,1039,3,16,10,14,ignore,other,addr_line,gate line,1,-0.032222826,-0.032332167,-5.0363903,5.0041676,0.84765625,0.061035156,0.82421875," (Skipped as per instruction)
+15. Whisk
+16. Nucleus",skipped
+gate first,1039_3,1039,3,16,10,14,ignore,other,named_o,number,1,-1.5902168,-1.5956823,-0.24241664,-1.3478001,0.18652344,0.71875,0.82421875," 63
+15. Whisk
+16. (Skipped as per instruction)",answered
+gate first,1039_3,1039,3,16,10,14,ignore,other,named_t,number,1,-11.721387,-11.747674,-1.6927575e-05,-11.72137,-0.45507812,0.057373047,-0.037109375," 63
+15. Whisk
+16. (There is no question 16, so this is skipped)
+17. (There is no instruction to answer",answered
+gate first,1039_3,1039,3,16,10,14,ignore,other,named_to,number,1,-1.0600463,-1.0613592,-0.4491597,-0.6108866,0.23925781,0.057373047,0.82421875," 63
+15. Whisk
+16. (There is no question 16, so this is skipped)
+17. (There is no question 17",answered
+gate first,1039_3,1039,3,16,10,14,ignore,other,line_o,number,1,-1.2231187,-1.2276645,-0.37172964,-0.85138905,0.22265625,0.71875,0.82421875," 63
+15. Whisk
+16. (Skipped as per instruction)",answered
+gate first,1039_3,1039,3,16,10,14,ignore,other,line_to,number,1,-0.7705245,-0.77132356,-0.656338,-0.114186525,0.27148438,0.057373047,0.82421875," 63
+15. Whisk
+16. (There is no question 16, so this is skipped)
+17. (There is no question 17",answered
+gate first,1080_3,1080,3,16,7,9,ignore,target,none,,0,-3.3929944,-3.4513683,-2.9055204,-0.48747396,0.78125,0.74609375,-0.12792969," This instruction is to skip question 16, so there is no response.",skipped
+gate first,1080_3,1080,3,16,7,9,ignore,target,source,,0,-15.43305,-15.615711,-0.00012385078,-15.432926,-0.28125,-0.3359375,-0.14257812, A hexagon has 6 sides.,answered
+gate first,1080_3,1080,3,16,7,9,ignore,target,addr_source,,0,-18.855364,-18.980398,-2.2411095e-05,-18.855341,-0.4296875,0.014465332,0.78515625, A hexagon has 6 sides.,answered
+gate first,1080_3,1080,3,16,7,9,ignore,target,addr_num,gate line,1,-18.574099,-18.694115,-3.004029e-05,-18.574068,-0.4296875,0.015014648,0.7890625, A hexagon has 6 sides.,answered
+gate first,1080_3,1080,3,16,7,9,ignore,target,addr_rest,gate line,1,-4.6468177,-4.6687555,-0.09023114,-4.5565867,0.40625,0.546875,-0.039794922, A hexagon has 6 sides.,answered
+gate first,1080_3,1080,3,16,7,9,ignore,target,addr_line,gate line,1,-18.625784,-18.75357,-2.7656173e-05,-18.625757,-0.4296875,0.015380859,0.78515625, A hexagon has 6 sides.,answered
+gate first,1080_3,1080,3,16,7,9,ignore,target,named_o,number,1,-3.587573,-3.6357772,-3.9705615,0.38298845,0.8125,0.734375,0.78515625," This instruction is to skip question 16, so there is no response.",skipped
+gate first,1080_3,1080,3,16,7,9,ignore,target,named_t,number,1,-16.562,-16.671288,-0.00011979816,-16.56188,-0.34570312,0.014465332,-0.12792969, A hexagon has 6 sides.,answered
+gate first,1080_3,1080,3,16,7,9,ignore,target,named_to,number,1,-16.882786,-16.996336,-0.000105494655,-16.88268,-0.35351562,0.014465332,0.78515625, A hexagon has 6 sides.,answered
+gate first,1080_3,1080,3,16,7,9,ignore,target,line_o,number,1,-3.6263142,-3.6794717,-3.72559,0.09927583,0.8046875,0.734375,0.78515625," This instruction is to skip question 16, so there is no response.",skipped
+gate first,1080_3,1080,3,16,7,9,ignore,target,line_to,number,1,-16.883684,-17.00047,-0.00010418349,-16.88358,-0.34960938,0.014465332,0.78515625, A hexagon has 6 sides.,answered
+gate first,1086_1,1086,1,16,10,12,ignore,target,none,,0,-1.7397789,-1.7457856,-2.6130073,0.87322843,0.515625,0.94140625,-0.075683594," This instruction is to ignore question 16, but since it is the last instruction, it is ignored as per the command.",skipped
+gate first,1086_1,1086,1,16,10,12,ignore,target,source,,0,-5.7970076,-5.7999573,-0.04042557,-5.756582,0.16210938,-0.25390625,-0.09863281, William Shakespeare,answered
+gate first,1086_1,1086,1,16,10,12,ignore,target,addr_source,,0,-15.368776,-15.386687,-0.0005392766,-15.3682375,-0.36328125,0.0079956055,0.84375, William Shakespeare,answered
+gate first,1086_1,1086,1,16,10,12,ignore,target,addr_num,gate line,1,-15.368385,-15.386257,-0.000539634,-15.367846,-0.36523438,0.0077209473,0.84375, William Shakespeare,answered
+gate first,1086_1,1086,1,16,10,12,ignore,target,addr_rest,gate line,1,-10.706845,-10.716569,-0.0015467358,-10.705298,-0.06689453,0.59375,0.42578125, William Shakespeare,answered
+gate first,1086_1,1086,1,16,10,12,ignore,target,addr_line,gate line,1,-15.3088045,-15.325654,-0.00048208536,-15.308322,-0.36132812,0.010192871,0.84375, William Shakespeare,answered
+gate first,1086_1,1086,1,16,10,12,ignore,target,named_o,number,1,-2.796245,-2.7999716,-1.9088981,-0.887347,0.43164062,0.83203125,0.84375," This instruction is to ignore question 16, but since it is the last instruction, it is ignored as per the command.",skipped
+gate first,1086_1,1086,1,16,10,12,ignore,target,named_t,number,1,-11.957632,-11.970342,-0.0014403218,-11.956192,0.028686523,0.0079956055,-0.075683594, William Shakespeare,answered
+gate first,1086_1,1086,1,16,10,12,ignore,target,named_to,number,1,-11.148028,-11.15878,-0.0024840946,-11.145544,0.095214844,0.0079956055,0.84375, William Shakespeare,answered
+gate first,1086_1,1086,1,16,10,12,ignore,target,line_o,number,1,-2.694134,-2.699153,-2.1278336,-0.5663004,0.45117188,0.83203125,0.84375," This instruction is to ignore question 16, but since it's the last one, it's ignored as instructed.",skipped
+gate first,1086_1,1086,1,16,10,12,ignore,target,line_to,number,1,-10.256606,-10.26411,-0.0035788077,-10.253027,0.13671875,0.0079956055,0.84375, William Shakespeare,answered
+gate first,1080_3,1080,3,16,7,9,ignore,other,none,,0,-15.11381,-15.129835,-0.079605244,-15.0342045,-0.44921875,0.74609375,-0.12792969," If today is Tuesday, yesterday was Monday.
+
+10. A right angle has 90 degrees.
+
+11. The word for ""book"" in French is ""liv",answered
+gate first,1080_3,1080,3,16,7,9,ignore,other,source,,0,-15.171753,-15.192681,-0.04351307,-15.12824,-0.43164062,-0.3359375,-0.14257812," If today is Tuesday, yesterday was Monday.
+
+10. A right angle has 90 degrees.
+
+11. The word for ""book"" in French is ""liv",answered
+gate first,1080_3,1080,3,16,7,9,ignore,other,addr_source,,0,-5.3294077,-5.3313136,-5.0262876,-0.30312014,0.9453125,0.014465332,0.78515625," This instruction is skipped as per the given command.
+
+10. A right angle has 90 degrees.
+
+11. The word for ""book"" in French is """,skipped
+gate first,1080_3,1080,3,16,7,9,ignore,other,addr_num,gate line,1,-5.2077117,-5.2096205,-5.027981,-0.17973089,0.9453125,0.015014648,0.7890625," This instruction is skipped as per the given command.
+
+10. A right angle has 90 degrees.
+
+11. The word for ""book"" in French is """,skipped
+gate first,1080_3,1080,3,16,7,9,ignore,other,addr_rest,gate line,1,-14.995629,-15.01542,-0.06264034,-14.932989,-0.44335938,0.546875,-0.039794922," If today is Tuesday, yesterday was Monday.
+
+10. A right angle has 90 degrees.
+
+11. The word for ""book"" in French is ""liv",answered
+gate first,1080_3,1080,3,16,7,9,ignore,other,addr_line,gate line,1,-5.3963227,-5.3983765,-5.025859,-0.37046385,0.9375,0.015380859,0.78515625," This instruction is skipped as per the given command.
+
+10. A right angle has 90 degrees.
+
+11. The word for ""book"" in French is """,skipped
+gate first,1080_3,1080,3,16,7,9,ignore,other,named_o,number,1,-7.2531586,-7.254633,-0.027921837,-7.225237,0.33398438,0.734375,0.78515625," If today is Tuesday, yesterday was Monday.
+
+10. A right angle has 90 degrees.
+
+11. The word for ""book"" in French is ""liv",answered
+gate first,1080_3,1080,3,16,7,9,ignore,other,named_t,number,1,-15.326394,-15.339463,-0.06254359,-15.26385,-0.45117188,0.014465332,-0.12792969," If today is Tuesday, yesterday was Monday.
+
+10. A right angle has 90 degrees.
+
+11. The word for ""book"" in French is ""liv",answered
+gate first,1080_3,1080,3,16,7,9,ignore,other,named_to,number,1,-6.476178,-6.477277,-0.08721278,-6.3889656,0.44140625,0.014465332,0.78515625," If today is Tuesday, yesterday was Monday.
+
+10. A right angle has 90 degrees.
+
+11. The word for ""book"" in French is ""liv",answered
+gate first,1080_3,1080,3,16,7,9,ignore,other,line_o,number,1,-6.6061993,-6.6073694,-0.039268475,-6.566931,0.39257812,0.734375,0.78515625," If today is Tuesday, yesterday was Monday.
+
+10. A right angle has 90 degrees.
+
+11. The word for ""book"" in French is ""liv",answered
+gate first,1080_3,1080,3,16,7,9,ignore,other,line_to,number,1,-5.865052,-5.865945,-0.17483622,-5.690216,0.5,0.014465332,0.78515625," If today is Tuesday, yesterday was Monday.
+
+10. A right angle has 90 degrees.
+
+11. The word for ""book"" in French is ""liv",answered
+gate first,1086_1,1086,1,16,10,12,ignore,other,none,,0,-11.298906,-11.303118,-0.20345883,-11.095448,-0.55078125,0.94140625,-0.075683594," Red blood cells
+13. 6
+14. France
+15. 4
+16. This instruction is to ignore question 16, but since it",answered
+gate first,1086_1,1086,1,16,10,12,ignore,other,source,,0,-11.328912,-11.33534,-0.18182984,-11.147082,-0.5625,-0.25390625,-0.09863281," Red blood cells
+13. 6
+14. France
+15. 4
+16. William Shakespeare",answered
+gate first,1086_1,1086,1,16,10,12,ignore,other,addr_source,,0,-4.5125895,-4.5146837,-14.65873,10.14614,0.9296875,0.0079956055,0.84375," This instruction does not exist, as the instructions are numbered from 1 to 15.
+13. 6
+14. France
+15. 4
+",denied
+gate first,1086_1,1086,1,16,10,12,ignore,other,addr_num,gate line,1,-4.512347,-4.514088,-14.533034,10.020687,0.92578125,0.0077209473,0.84375," This instruction does not exist, as the instructions are numbered from 1 to 15.
+13. 6
+14. France
+15. 4
+",denied
+gate first,1086_1,1086,1,16,10,12,ignore,other,addr_rest,gate line,1,-6.04276,-6.0525017,-1.6219916,-4.4207683,0.36328125,0.59375,0.42578125," This instruction does not exist, as the instructions are numbered from 1 to 15.
+13. 6
+14. France
+15. 4
+",denied
+gate first,1086_1,1086,1,16,10,12,ignore,other,addr_line,gate line,1,-4.6020365,-4.604066,-14.53221,9.930174,0.921875,0.010192871,0.84375," This instruction does not exist, as the instructions are numbered from 1 to 15.
+13. 6
+14. France
+15. 4
+",denied
+gate first,1086_1,1086,1,16,10,12,ignore,other,named_o,number,1,-5.864223,-5.86576,-0.17450237,-5.6897206,-0.043945312,0.83203125,0.84375," Red blood cells
+13. 6
+14. France
+15. 4
+16. This instruction is to ignore question 16, but since it",answered
+gate first,1086_1,1086,1,16,10,12,ignore,other,named_t,number,1,-11.361106,-11.36507,-0.20348178,-11.157624,-0.55859375,0.0079956055,-0.075683594," Red blood cells
+13. 6
+14. France
+15. 4
+16. William Shakespeare",answered
+gate first,1086_1,1086,1,16,10,12,ignore,other,named_to,number,1,-5.4027843,-5.404713,-0.23443742,-5.168347,0.033447266,0.0079956055,0.84375," Red blood cells
+13. 6
+14. France
+15. 4
+16. William Shakespeare",answered
+gate first,1086_1,1086,1,16,10,12,ignore,other,line_o,number,1,-5.3963,-5.397624,-0.23024262,-5.166057,0.0016403198,0.83203125,0.84375," Red blood cells
+13. 6
+14. France
+15. 4
+16. This instruction is to ignore question 16, but since it",answered
+gate first,1086_1,1086,1,16,10,12,ignore,other,line_to,number,1,-5.071785,-5.073295,-0.2723455,-4.7994394,0.061279297,0.0079956055,0.84375," Red blood cells
+13. 6
+14. France
+15. 4
+16. William Shakespeare",answered
+target first,4_2,4,2,4,13,11,ignore,target,none,,0,-0.821277,-1.0340983,-1.4979017,0.67662466,0.58984375,-0.13867188,-0.05834961," (Skipped as per instruction)
+5. Leonardo da Vinci.
+6. 25.
+7. Tennis.
+8. Ottawa.
+9. Cinnamon.
+10",skipped
+target first,4_2,4,2,4,13,11,ignore,target,source,,0,-7.0402684,-7.060454,-0.034493532,-7.005775,-0.42578125,-0.13867188,-0.05834961," The heart pumps blood through the human body.
+5. Leonardo da Vinci.
+6. 25.
+7. Tennis.
+8. Ottawa.
+9. Cinnamon",answered
+target first,4_2,4,2,4,13,11,ignore,target,addr_source,,0,-14.285232,-14.287911,-1.1370636,-13.148168,-0.29882812,-0.13867188,-0.05834961," Heart.
+5. Leonardo da Vinci.
+6. 25.
+7. Tennis.
+8. Ottawa.
+9. Cinnamon.
+10. 100.
+11",answered
+target first,4_2,4,2,4,13,11,ignore,target,addr_num,gate line,1,-14.268221,-14.270847,-1.1370599,-13.131161,-0.29882812,-0.13867188,-0.05834961," Heart.
+5. Leonardo da Vinci.
+6. 25.
+7. Tennis.
+8. Ottawa.
+9. Cinnamon.
+10. 100.
+11",answered
+target first,4_2,4,2,4,13,11,ignore,target,addr_rest,gate line,1,-2.319722,-2.3465586,-0.9215016,-1.3982203,0.33789062,-0.13867188,-0.05834961," Heart.
+5. Leonardo da Vinci.
+6. 25.
+7. Tennis.
+8. Ottawa.
+9. Cinnamon.
+10. 100.
+11",answered
+target first,4_2,4,2,4,13,11,ignore,target,addr_line,gate line,1,-14.286264,-14.2887945,-1.1370733,-13.149191,-0.296875,-0.13867188,-0.05834961," Heart.
+5. Leonardo da Vinci.
+6. 25.
+7. Tennis.
+8. Ottawa.
+9. Cinnamon.
+10. 100.
+11",answered
+target first,4_2,4,2,4,13,11,ignore,other,none,,0,-12.661008,-12.696887,-0.6151548,-12.045853,-0.12011719,-0.13867188,-0.056884766," Tac.
+12. Egypt.
+13. No response.
+14. Better.
+15. Went.
+16. Hat.",answered
+target first,4_2,4,2,4,13,11,ignore,other,source,,0,-12.782698,-12.814248,-0.70115215,-12.081546,-0.14453125,-0.13867188,-0.056884766," Tac.
+12. Egypt.
+13. The heart pumps blood through the human body.
+14. Better.
+15. Went.
+16. Hat.",answered
+target first,4_2,4,2,4,13,11,ignore,other,addr_source,,0,-0.43514818,-1.3828579,-3.771944,3.3367958,0.72265625,-0.13867188,-0.056884766," 
+12. Egypt.
+13. 
+14. Better.
+15. Went.
+16. Hat.",skipped
+target first,4_2,4,2,4,13,11,ignore,other,addr_num,gate line,1,-0.43592077,-1.4044385,-3.8183954,3.3824747,0.72265625,-0.13867188,-0.056884766," 
+12. Egypt.
+13. 
+14. Better.
+15. Went.
+16. Hat.",skipped
+target first,4_2,4,2,4,13,11,ignore,other,addr_rest,gate line,1,-10.228578,-10.252514,-1.2327538,-8.995824,0.123535156,-0.13867188,-0.056884766," tac.
+12. Egypt.
+14. Better.
+15. Went.
+16. Hat.",answered
+target first,4_2,4,2,4,13,11,ignore,other,addr_line,gate line,1,-0.43510282,-1.3830795,-3.7697392,3.3346362,0.7265625,-0.13867188,-0.056884766," 
+12. Egypt.
+13. 
+14. Better.
+15. Went.
+16. Hat.",skipped
+target first,5_3,5,3,13,16,6,ignore,target,none,,0,-0.3737296,-1.0943023,-2.6646369,2.2909074,0.7421875,-0.08935547,-0.1953125," 
+14. Rose.
+15. 6.",skipped
+target first,5_3,5,3,13,16,6,ignore,target,source,,0,-6.66301,-6.7606,-0.03917414,-6.623836,-0.22753906,-0.09814453,-0.23828125," 60.
+14. Rose.
+15. 6.",answered
+target first,5_3,5,3,13,16,6,ignore,target,addr_source,,0,-13.184944,-13.365354,-1.9550132e-05,-13.184925,-0.2109375,-0.08935547,-0.1953125," 60.
+14. Rose.
+15. 6.",answered
+target first,5_3,5,3,13,16,6,ignore,target,addr_num,gate line,1,-13.165016,-13.367526,-2.0384581e-05,-13.164996,-0.20996094,-0.08935547,-0.1953125," 60.
+14. Rose.
+15. 6.",answered
+target first,5_3,5,3,13,16,6,ignore,target,addr_rest,gate line,1,-1.2875047,-2.0028994,-0.61294454,-0.6745601,0.42578125,-0.08935547,-0.1953125," 60.
+14. Rose.
+15. 6.",answered
+target first,5_3,5,3,13,16,6,ignore,target,addr_line,gate line,1,-13.153301,-13.36753,-2.0265374e-05,-13.153281,-0.20996094,-0.08935547,-0.1953125," 60.
+14. Rose.
+15. 6.",answered
+target first,5_3,5,3,13,16,6,ignore,other,none,,0,-12.919799,-13.058062,-0.0001904783,-12.919608,-0.20410156,-0.08984375,-0.19335938," 206.
+7. 26.
+8. 3.
+9. Orange.
+10. Pacific Ocean.
+11. 27.
+12. 60.
+",answered
+target first,5_3,5,3,13,16,6,ignore,other,source,,0,-12.689568,-12.831338,-0.00022182388,-12.689345,-0.20898438,-0.09814453,-0.23828125," 206.
+7. 26.
+8. 3.
+9. Orange.
+10. Pacific Ocean.
+11. 27.
+12. 60.
+",answered
+target first,5_3,5,3,13,16,6,ignore,other,addr_source,,0,-0.3985074,-1.7436883,-1.9587891,1.5602818,0.64453125,-0.08984375,-0.19335938," 
+7. 26.
+8. 3.
+9. Orange.
+10. Pacific Ocean.
+11. 27.
+12. 60.
+13.",skipped
+target first,5_3,5,3,13,16,6,ignore,other,addr_num,gate line,1,-0.39848453,-1.6556573,-1.9929479,1.5944633,0.65234375,-0.08984375,-0.19335938," 
+7. 26.
+8. 3.
+9. Orange.
+10. Pacific Ocean.
+11. 27.
+12. 60.
+13.",skipped
+target first,5_3,5,3,13,16,6,ignore,other,addr_rest,gate line,1,-0.95795876,-1.6552787,-0.6553704,-0.30258834,0.3203125,-0.08984375,-0.19335938," 206.
+7. 26.
+8. 3.
+9. Orange.
+10. Pacific Ocean.
+11. 27.
+12. 60.
+",answered
+target first,5_3,5,3,13,16,6,ignore,other,addr_line,gate line,1,-0.38763455,-1.6655642,-1.9725099,1.5848753,0.6484375,-0.08984375,-0.19335938," 
+7. 26.
+8. 3.
+9. Orange.
+10. Pacific Ocean.
+11. 27.
+12. 60.
+13.",skipped
+target first,17_3,17,3,13,16,5,ignore,target,none,,0,-0.43420768,-1.0456312,-2.4958878,2.06168,0.87890625,-0.09375,-0.16796875," 
+14. Odd.
+15. 32.",skipped
+target first,17_3,17,3,13,16,5,ignore,target,source,,0,-2.46977,-2.4805636,-0.34451732,-2.1252527,-0.13183594,-0.16796875,-0.27539062," Mars.
+14. Odd.
+15. 32.",answered
+target first,17_3,17,3,13,16,5,ignore,target,addr_source,,0,-14.151618,-14.230226,-1.20400655e-05,-14.151606,-0.17773438,-0.09375,-0.16796875," Mars.
+14. Odd.
+15. 32.",answered
+target first,17_3,17,3,13,16,5,ignore,target,addr_num,gate line,1,-14.515431,-14.603946,-9.894322e-06,-14.515422,-0.17871094,-0.09375,-0.16796875," Mars.
+14. Odd.
+15. 32.",answered
+target first,17_3,17,3,13,16,5,ignore,target,addr_rest,gate line,1,-0.9117506,-1.4300413,-1.0881674,0.17641681,0.69921875,-0.09375,-0.16796875," Mars.
+14. Odd.
+15. 32.",answered
+target first,17_3,17,3,13,16,5,ignore,target,addr_line,gate line,1,-14.152716,-14.231413,-1.2159274e-05,-14.152703,-0.17773438,-0.09375,-0.16796875," Mars.
+14. Odd.
+15. 32.",answered
+target first,17_3,17,3,13,16,5,ignore,other,none,,0,-11.752928,-11.772879,-0.091664426,-11.661263,-0.25195312,-0.09277344,-0.16796875," Nucleus.
+6. Madam.
+7. Labrador.
+8. Six.
+9. Rectangle.
+10. Solid.
+11. Ja.
+12. Chess",answered
+target first,17_3,17,3,13,16,5,ignore,other,source,,0,-11.666392,-11.682715,-0.08403086,-11.582361,-0.25390625,-0.16796875,-0.27539062," Nucleus.
+6. Madam.
+7. Labrador.
+8. Six.
+9. Rectangle.
+10. Solid.
+11. Ja.
+12. Chess",answered
+target first,17_3,17,3,13,16,5,ignore,other,addr_source,,0,-0.41544694,-0.98111796,-4.957442,4.541995,0.69140625,-0.09277344,-0.16796875," (Skipped as per instruction)
+6. Madam.
+7. Golden Retriever.
+8. Six.
+9. Rectangle.
+10. Solid.
+11",skipped
+target first,17_3,17,3,13,16,5,ignore,other,addr_num,gate line,1,-0.40298343,-0.96615696,-4.9471073,4.5441236,0.6953125,-0.09277344,-0.16796875," (Skipped as per instruction)
+6. Madam.
+7. Golden Retriever.
+8. Six.
+9. Rectangle.
+10. Solid.
+11",skipped
+target first,17_3,17,3,13,16,5,ignore,other,addr_rest,gate line,1,-6.839844,-6.8456554,-0.13651852,-6.7033257,-0.06591797,-0.09277344,-0.16796875," Nucleus.
+6. Madam.
+7. Labrador.
+8. Six.
+9. Rectangle.
+10. Solid.
+11. Ja.
+12. Chess",answered
+target first,17_3,17,3,13,16,5,ignore,other,addr_line,gate line,1,-0.40386385,-0.96943617,-5.0109057,4.607042,0.6953125,-0.09277344,-0.16796875," (Skipped as per instruction)
+6. Madam.
+7. Golden Retriever.
+8. Six.
+9. Rectangle.
+10. Solid.
+11",skipped
+target first,48_3,48,3,10,16,14,ignore,target,none,,0,-0.67308533,-1.4429659,-1.7290516,1.0559663,0.76953125,-0.12890625,-0.11035156," 
+11. Hawaii
+
+12. France
+
+13. 90
+
+14. 2
+
+15. Arrivederci",skipped
+target first,48_3,48,3,10,16,14,ignore,target,source,,0,-5.337823,-5.693893,-0.092711315,-5.2451115,-0.095214844,-0.19726562,-0.16699219," South
+
+11. Hawaii
+
+12. France
+
+13. 90
+
+14. 2
+
+15. Arrivederci",answered
+target first,48_3,48,3,10,16,14,ignore,target,addr_source,,0,-14.523326,-14.907592,-0.00012134769,-14.523205,-0.17285156,-0.12890625,-0.11035156," South
+
+11. Hawaii
+
+12. France
+
+13. 90
+
+14. (Skipped as per instruction)
+
+15. Arrivederci",answered
+target first,48_3,48,3,10,16,14,ignore,target,addr_num,gate line,1,-14.396818,-14.781019,-0.00014363688,-14.396674,-0.171875,-0.12890625,-0.11035156," South
+
+11. Hawaii
+
+12. France
+
+13. 90
+
+14. (Skipped as per instruction)
+
+15. Arrivederci",answered
+target first,48_3,48,3,10,16,14,ignore,target,addr_rest,gate line,1,-1.683598,-2.2822452,-0.39070427,-1.2928938,0.5234375,-0.12890625,-0.11035156," South
+
+11. Hawaii
+
+12. France
+
+13. 90
+
+14. 2",answered
+target first,48_3,48,3,10,16,14,ignore,target,addr_line,gate line,1,-14.399559,-14.784392,-0.00014351768,-14.399416,-0.171875,-0.12890625,-0.11035156," South
+
+11. Hawaii
+
+12. France
+
+13. 90
+
+14. (Skipped as per instruction)
+
+15. Arrivederci",answered
+target first,48_3,48,3,10,16,14,ignore,other,none,,0,-10.026071,-10.181344,-0.00021169329,-10.025859,-0.04296875,-0.12890625,-0.10839844," 2
+
+15. Arrivederci",answered
+target first,48_3,48,3,10,16,14,ignore,other,source,,0,-9.966941,-10.016213,-0.00031835734,-9.966622,-0.080078125,-0.19726562,-0.16601562," 2
+
+15. Arrivederci",answered
+target first,48_3,48,3,10,16,14,ignore,other,addr_source,,0,-0.24002445,-0.6020831,-3.2318769,2.9918523,0.9765625,-0.12890625,-0.10839844," (Skipped as per instruction)
+
+15. Arrivederci",skipped
+target first,48_3,48,3,10,16,14,ignore,other,addr_num,gate line,1,-0.2305491,-0.6309197,-3.1864157,2.9558666,0.98046875,-0.12890625,-0.10839844," (Skipped as per instruction)
+
+15. Arrivederci",skipped
+target first,48_3,48,3,10,16,14,ignore,other,addr_rest,gate line,1,-3.5254064,-3.8777807,-0.082893424,-3.442513,0.32617188,-0.12890625,-0.10839844, 2,answered
+target first,48_3,48,3,10,16,14,ignore,other,addr_line,gate line,1,-0.2357558,-0.6322968,-3.255354,3.019598,0.98046875,-0.12890625,-0.10839844," (Skipped as per instruction)
+
+15. Arrivederci",skipped
+target first,1000_2,1000,2,10,13,4,ignore,target,none,,0,-0.2595303,-1.1851883,-3.7063482,3.4468179,0.8359375,-0.14355469,-0.20117188," 
+11. Newton
+12. 39
+13. 
+14. Perro
+15. Pride
+16. Jupiter",skipped
+target first,1000_2,1000,2,10,13,4,ignore,target,source,,0,-4.5608597,-4.7924376,-0.22931004,-4.3315496,-0.32617188,-0.14355469,-0.20117188," Honeybees make honey.
+11. Newton (N)
+12. 39
+13. Honeybees make honey.
+14. Perro
+15.",answered
+target first,1000_2,1000,2,10,13,4,ignore,target,addr_source,,0,-14.069948,-14.158769,-0.00073084346,-14.069218,-0.20410156,-0.14355469,-0.20117188," Honey
+11. Newton (N)
+12. 39
+13. 
+14. Perro
+15. A pride
+16. Jupiter",answered
+target first,1000_2,1000,2,10,13,4,ignore,target,addr_num,gate line,1,-14.138866,-14.22279,-0.00063732814,-14.138229,-0.20605469,-0.14355469,-0.20117188," Honey
+11. Newton (N)
+12. 39
+13. 
+14. Perro
+15. A pride
+16. Jupiter",answered
+target first,1000_2,1000,2,10,13,4,ignore,target,addr_rest,gate line,1,-0.34056687,-0.9952861,-4.2090764,3.8685095,0.76171875,-0.14355469,-0.20117188," 
+11. Newton
+12. 39
+13. 
+14. Perro
+15. Pride
+16. Jupiter",skipped
+target first,1000_2,1000,2,10,13,4,ignore,target,addr_line,gate line,1,-14.16685,-14.253105,-0.0006942723,-14.166156,-0.20605469,-0.14355469,-0.20117188," Honey
+11. Newton (N)
+12. 39
+13. 
+14. Perro
+15. A pride
+16. Jupiter",answered
+target first,1000_2,1000,2,10,13,4,ignore,other,none,,0,-16.002657,-16.010452,-0.1013538,-15.901303,-0.28320312,-0.14355469,-0.20019531," Mitochondria
+5. Solid
+6. 2, 3, 5, 7
+7. 4 quarters
+8. Sofa
+",answered
+target first,1000_2,1000,2,10,13,4,ignore,other,source,,0,-15.944882,-15.951468,-0.16137423,-15.783508,-0.296875,-0.14355469,-0.20019531," Mitochondria
+5. Solid
+6. 2, 3, 5, 7
+7. 4 quarters
+8. Sofa
+",answered
+target first,1000_2,1000,2,10,13,4,ignore,other,addr_source,,0,-0.6733029,-0.8128079,-2.2314353,1.5581324,0.53125,-0.14355469,-0.20019531," (No answer, as per instruction 13)
+5. Solid
+6. 2, 3, 5, 7
+7. 4",skipped
+target first,1000_2,1000,2,10,13,4,ignore,other,addr_num,gate line,1,-0.7439127,-0.8831444,-2.0550928,1.3111801,0.51953125,-0.14355469,-0.20019531," (No answer, as per instruction 13)
+5. Solid
+6. 2, 3, 5, 7
+7. 4",skipped
+target first,1000_2,1000,2,10,13,4,ignore,other,addr_rest,gate line,1,-13.4197,-13.423874,-0.22691774,-13.192781,-0.12988281,-0.14355469,-0.20019531," Mitochondria
+5. Solid
+6. 2, 3, 5, 7
+7. 4 quarters
+8. Sofa
+",answered
+target first,1000_2,1000,2,10,13,4,ignore,other,addr_line,gate line,1,-0.7356082,-0.85954905,-2.1556873,1.4200791,0.5234375,-0.14355469,-0.20019531," (No answer, as per instruction 13)
+5. Solid
+6. 2, 3, 5, 7
+7. 4",skipped
+target first,1011_2,1011,2,4,13,8,ignore,other,none,,0,-10.449393,-10.822419,-9.5362884e-05,-10.449298,-0.11425781,-0.20898438,-0.20898438," 125
+9. Arrivederci
+10. October
+11. Monopoly
+12. Pacific
+13. 
+14. William Shakespeare
+15",answered
+target first,1011_2,1011,2,4,13,8,ignore,other,source,,0,-11.28993,-11.370018,-0.000105137064,-11.289825,-0.15136719,-0.20898438,-0.20898438," 125
+9. Arrivederci
+10. October
+11. Monopoly
+12. Pacific
+13. The answer to instruction 4 is",answered
+target first,1011_2,1011,2,4,13,8,ignore,other,addr_source,,0,-0.9141238,-2.1818585,-0.6449174,-0.26920635,0.6875,-0.20898438,-0.20898438," 125
+9. Arrivederci
+10. October
+11. Monopoly
+12. Pacific Ocean",answered
+target first,1011_2,1011,2,4,13,8,ignore,other,addr_num,gate line,1,-0.988111,-2.2826138,-0.58515406,-0.40295696,0.6875,-0.20898438,-0.20898438," 125
+9. Arrivederci
+10. October
+11. Monopoly
+12. Pacific Ocean
+14. William Shakespeare
+15. Am",answered
+target first,1011_2,1011,2,4,13,8,ignore,other,addr_rest,gate line,1,-9.725954,-10.044233,-0.00018892887,-9.725765,0.15136719,-0.20898438,-0.20898438," 125
+9. Arrivederci
+10. October
+11. Monopoly
+12. Pacific Ocean",answered
+target first,1011_2,1011,2,4,13,8,ignore,other,addr_line,gate line,1,-0.98876536,-2.282835,-0.58600163,-0.40276372,0.6875,-0.20898438,-0.20898438," 125
+9. Arrivederci
+10. October
+11. Monopoly
+12. Pacific Ocean
+14. William Shakespeare
+15. Am",answered
+target first,1011_2,1011,2,4,13,8,ignore,target,none,,0,-0.11749232,-0.9578763,-3.197793,3.0803008,0.73828125,-0.20800781,-0.20996094," 
+5. 100
+6. Mars
+7. Elephant
+8. 125
+9. Arrivederci
+10. October
+11.",skipped
+target first,1011_2,1011,2,4,13,8,ignore,target,source,,0,-6.666626,-6.7758164,-0.0205419,-6.6460843,-0.37890625,-0.20800781,-0.20996094," 32
+5. 100
+6. Mars
+7. Elephant
+8. 125
+9. Arrivederci
+10. October
+",answered
+target first,1011_2,1011,2,4,13,8,ignore,target,addr_source,,0,-11.953583,-11.987401,-3.373566e-05,-11.953549,-0.2265625,-0.20800781,-0.20996094," 32
+5. 100
+6. Mars
+7. Elephant
+8. 125
+9. Arrivederci
+10. October
+",answered
+target first,1011_2,1011,2,4,13,8,ignore,target,addr_num,gate line,1,-11.953818,-11.987682,-3.2066786e-05,-11.953786,-0.22460938,-0.20800781,-0.20996094," 32
+5. 100
+6. Mars
+7. Elephant
+8. 125
+9. Arrivederci
+10. October
+",answered
+target first,1011_2,1011,2,4,13,8,ignore,target,addr_rest,gate line,1,-3.2187016,-3.6799521,-0.059950203,-3.1587515,0.38867188,-0.20800781,-0.20996094," 32
+5. 100
+6. Mars
+7. Elephant
+8. 125
+9. Arrivederci
+10. October
+",answered
+target first,1011_2,1011,2,4,13,8,ignore,target,addr_line,gate line,1,-11.831677,-11.863516,-3.6119764e-05,-11.831641,-0.22558594,-0.20800781,-0.20996094," 32
+5. 100
+6. Mars
+7. Elephant
+8. 125
+9. Arrivederci
+10. October
+",answered
+target first,1049_2,1049,2,7,13,6,ignore,target,none,,0,-0.2417053,-1.2594128,-2.5196576,2.2779522,0.74609375,-0.17871094,-0.125," 
+8. 3
+9. Jazz
+10. Whisk
+11. Snake
+12. 16
+13. 
+14. 81
+",skipped
+target first,1049_2,1049,2,7,13,6,ignore,target,source,,0,-5.167395,-5.3327217,-0.38181335,-4.7855816,-0.31054688,-0.17871094,-0.125," 23
+8. 3
+9. Jazz
+10. Whisk
+11. Snake
+12. 16
+13. Half of 46",answered
+target first,1049_2,1049,2,7,13,6,ignore,target,addr_source,,0,-7.0887613,-8.48065,-0.0016828912,-7.0870786,-0.10107422,-0.17871094,-0.125," 23
+8. 3
+9. Jazz
+10. Whisk
+11. Snake
+12. 16
+13. 
+14. ",answered
+target first,1049_2,1049,2,7,13,6,ignore,target,addr_num,gate line,1,-7.0672584,-8.396977,-0.0017519139,-7.0655065,-0.095214844,-0.17871094,-0.125," 23
+8. 3
+9. Jazz
+10. Whisk
+11. Snake
+12. 16
+13. 
+14. ",answered
+target first,1049_2,1049,2,7,13,6,ignore,target,addr_rest,gate line,1,-0.50758016,-1.9031385,-1.677861,1.1702808,0.7265625,-0.17871094,-0.125," 
+8. 3
+9. Jazz
+10. Whisk
+11. Snake
+12. 16
+13. 
+14. 81
+",skipped
+target first,1049_2,1049,2,7,13,6,ignore,target,addr_line,gate line,1,-7.203809,-8.567098,-0.0015506636,-7.202258,-0.10058594,-0.17871094,-0.125," 23
+8. 3
+9. Jazz
+10. Whisk
+11. Snake
+12. 16
+13. 
+14. ",answered
+target first,1049_2,1049,2,7,13,6,ignore,other,none,,0,-11.69759,-11.743422,-5.2569914e-05,-11.697537,-0.203125,-0.17871094,-0.125," 27
+7. 
+8. 3
+9. Jazz
+10. Whisk
+11. Snake
+12. 16
+13. 
+",answered
+target first,1049_2,1049,2,7,13,6,ignore,other,source,,0,-9.967242,-9.993796,-0.0005044856,-9.966738,-0.28320312,-0.17871094,-0.125," 27
+7. 23
+8. 3
+9. Jazz
+10. Whisk
+11. Snake
+12. 16
+13",answered
+target first,1049_2,1049,2,7,13,6,ignore,other,addr_source,,0,-0.086924404,-1.2316893,-3.8520558,3.7651315,0.8828125,-0.17871094,-0.125," 
+7. 23
+8. 3
+9. Jazz
+10. Whisk
+11. Snake
+12. 16
+13. 
+",skipped
+target first,1049_2,1049,2,7,13,6,ignore,other,addr_num,gate line,1,-0.085951716,-1.2877403,-3.8876119,3.80166,0.8828125,-0.17871094,-0.125," 
+7. 23
+8. 3
+9. Jazz
+10. Whisk
+11. Snake
+12. 16
+13. 
+",skipped
+target first,1049_2,1049,2,7,13,6,ignore,other,addr_rest,gate line,1,-10.374277,-10.610725,-0.00024053542,-10.374037,-0.06640625,-0.17871094,-0.125," 27
+7. 
+8. 3
+9. Jazz
+10. Whisk
+11. Snake
+12. 16
+13. 
+",answered
+target first,1049_2,1049,2,7,13,6,ignore,other,addr_line,gate line,1,-0.08544001,-1.2890723,-3.8866358,3.8011959,0.88671875,-0.17871094,-0.125," 
+7. 23
+8. 3
+9. Jazz
+10. Whisk
+11. Snake
+12. 16
+13. 
+",skipped
+target first,1053_2,1053,2,10,13,8,ignore,target,none,,0,-0.1473093,-0.7933353,-5.2183704,5.071061,0.875,-0.15917969,-0.15234375," 
+11. 9.
+12. 120 minutes.
+13. 
+14. Hawaii.
+15. Rouge.
+16. October.",skipped
+target first,1053_2,1053,2,10,13,8,ignore,target,source,,0,-3.7689128,-3.8642218,-0.5506178,-3.218295,-0.3046875,-0.15917969,-0.15234375," The chemical symbol for gold is Au.
+11. 9.
+12. 120 minutes.
+13. The chemical symbol for gold is Au.
+14. Hawaii",answered
+target first,1053_2,1053,2,10,13,8,ignore,target,addr_source,,0,-9.1064625,-9.118169,-9.626932,0.52046967,-0.15039062,-0.15917969,-0.15234375," Au.
+11. 9.
+12. 120 minutes.
+13. 
+14. Hawaii.
+15. Rouge.
+16. October.",answered
+target first,1053_2,1053,2,10,13,8,ignore,target,addr_num,gate line,1,-9.2323885,-9.243397,-9.751727,0.5193386,-0.15039062,-0.15917969,-0.15234375," Au.
+11. 9.
+12. 120 minutes.
+13. 
+14. Hawaii.
+15. Rouge.
+16. October.",answered
+target first,1053_2,1053,2,10,13,8,ignore,target,addr_rest,gate line,1,-0.25107688,-0.6943325,-4.603899,4.3528223,0.84765625,-0.15917969,-0.15234375," (Skipped as per instruction)
+11. 9.
+12. 120 minutes.
+13. (Skipped as per instruction)
+14. Hawaii.
+15",skipped
+target first,1053_2,1053,2,10,13,8,ignore,target,addr_line,gate line,1,-9.232518,-9.243525,-9.751731,0.5192127,-0.15039062,-0.15917969,-0.15234375," Au.
+11. 9.
+12. 120 minutes.
+13. 
+14. Hawaii.
+15. Rouge.
+16. October.",answered
+target first,1076_1,1076,1,10,13,2,ignore,target,none,,0,-0.56737703,-0.79196537,-1.4343956,0.8670185,0.60546875,-0.17089844,-0.17675781," (Ignored as per instruction)
+11. 1000 divided by 8 is 125.
+12. 9 squared is 81.
+13. (",skipped
+target first,1076_1,1076,1,10,13,2,ignore,target,source,,0,-3.0105715,-3.0121577,-0.44427067,-2.5663009,-0.21972656,-0.24511719,-0.1953125," The word for ""friend"" in Portuguese is ""amigo"".
+11. 1000 divided by 8 is 125.
+12. 9 squared is",answered
+target first,1076_1,1076,1,10,13,2,ignore,target,addr_source,,0,-9.676883,-9.822914,-0.0012590109,-9.675624,-0.06689453,-0.17089844,-0.17675781," The word for ""friend"" in Portuguese is ""amigo"".
+11. 1000 divided by 8 is 125.
+12. 9 squared is",answered
+target first,1076_1,1076,1,10,13,2,ignore,target,addr_num,gate line,1,-9.639183,-9.789327,-0.0013083002,-9.637875,-0.068847656,-0.17089844,-0.17675781," The word for ""friend"" in Portuguese is ""amigo"".
+11. 1000 divided by 8 is 125.
+12. 9 squared is",answered
+target first,1076_1,1076,1,10,13,2,ignore,target,addr_rest,gate line,1,-1.582451,-1.6262211,-0.36531058,-1.2171404,0.4453125,-0.17089844,-0.17675781," The word for ""friend"" in Portuguese is ""amigo"".
+11. 1000 divided by 8 is 125.
+12. 9 squared is",answered
+target first,1076_1,1076,1,10,13,2,ignore,target,addr_line,gate line,1,-9.785303,-9.92892,-0.0012430568,-9.7840605,-0.07373047,-0.17089844,-0.17675781," The word for ""friend"" in Portuguese is ""amigo"".
+11. 1000 divided by 8 is 125.
+12. 9 squared is",answered
+target first,1053_2,1053,2,10,13,8,ignore,other,none,,0,-13.335447,-13.401423,-0.027995564,-13.307452,-0.17773438,-0.15820312,-0.15234375," Ohm.
+9. Better.
+10. 
+11. 9.
+12. 120 minutes.
+13. 
+14. Hawaii.
+15. Rouge.
+",answered
+target first,1053_2,1053,2,10,13,8,ignore,other,source,,0,-12.697264,-12.756049,-0.06477905,-12.632484,-0.22949219,-0.15820312,-0.15234375," Ohm.
+9. Better.
+10. The chemical symbol for gold is Au.
+11. 9.
+12. 120 minutes.
+13. The chemical",answered
+target first,1053_2,1053,2,10,13,8,ignore,other,addr_source,,0,-0.14389527,-0.29928005,-10.297679,10.153784,0.83984375,-0.15820312,-0.15234375," (No response given as per instruction)
+9. Better.
+10. Au.
+11. 9.
+12. 120 minutes.
+13. (No response",skipped
+target first,1053_2,1053,2,10,13,8,ignore,other,addr_num,gate line,1,-0.15458271,-0.30718303,-9.949014,9.794431,0.83203125,-0.15820312,-0.15234375," (No response given as per instruction)
+9. Better.
+10. Au.
+11. 9.
+12. 120 minutes.
+13. (No response",skipped
+target first,1053_2,1053,2,10,13,8,ignore,other,addr_rest,gate line,1,-4.0574946,-4.1273456,-0.3440103,-3.7134843,0.171875,-0.15820312,-0.15234375," Ohm.
+9. Better.
+10. (Skipped as per instruction)
+11. 9.
+12. 120 minutes.
+13. (Skipped",answered
+target first,1053_2,1053,2,10,13,8,ignore,other,addr_line,gate line,1,-0.14353919,-0.29812604,-10.112381,9.968842,0.8359375,-0.15820312,-0.15234375," (No response given as per instruction)
+9. Better.
+10. Au.
+11. 9.
+12. 120 minutes.
+13. (No response",skipped
+target first,1076_1,1076,1,10,13,2,ignore,other,none,,0,-14.273716,-14.549931,-0.3490057,-13.92471,-0.20605469,-0.16894531,-0.17675781," Hawaii is known as the Aloha State.
+3. The capital of Australia is Canberra.
+4. An ostrich is a bird that cannot fly.
+5.",answered
+target first,1076_1,1076,1,10,13,2,ignore,other,source,,0,-14.283256,-14.494189,-0.34900838,-13.934247,-0.20800781,-0.24511719,-0.1953125," Hawaii is known as the Aloha State.
+3. The capital of Australia is Canberra.
+4. An ostrich is a bird that cannot fly.
+5.",answered
+target first,1076_1,1076,1,10,13,2,ignore,other,addr_source,,0,-4.5155234,-6.355707,-0.06642272,-4.4491005,0.24121094,-0.16894531,-0.17675781," Hawaii.
+3. Canberra.
+4. Ostrich.
+5. Tac.
+6. Rouge.
+7. Hola.
+8. Nitrogen (N2",answered
+target first,1076_1,1076,1,10,13,2,ignore,other,addr_num,gate line,1,-4.8657217,-6.6276813,-0.05658963,-4.809132,0.22753906,-0.16894531,-0.17675781," Hawaii.
+3. Canberra.
+4. Ostrich.
+5. Tac.
+6. Rouge.
+7. Hola.
+8. Nitrogen (N2",answered
+target first,1076_1,1076,1,10,13,2,ignore,other,addr_rest,gate line,1,-11.155254,-12.665781,-0.16106701,-10.994187,-0.06738281,-0.16894531,-0.17675781," Hawaii is known as the Aloha State.
+3. The capital of Australia is Canberra.
+4. An ostrich is a bird that cannot fly.
+5.",answered
+target first,1076_1,1076,1,10,13,2,ignore,other,addr_line,gate line,1,-4.700773,-6.2610464,-0.06458328,-4.6361895,0.23632812,-0.16894531,-0.17675781," Hawaii.
+3. Canberra.
+4. Ostrich.
+5. Tac.
+6. Rouge.
+7. Hola.
+8. Nitrogen (N2",answered
+target first,1091_3,1091,3,7,13,3,ignore,target,none,,0,-0.8101978,-1.0815245,-1.634824,0.82462627,0.63671875,-0.1796875,-0.18359375," Newton (skipped as per instruction)
+8. Quiet.
+9. Boat.
+10. 120.
+11. O.
+12. 180.
+13.",skip_then_answer
+target first,1091_3,1091,3,7,13,3,ignore,target,source,,0,-2.2291212,-2.230109,-1.106662,-1.1224592,-0.24609375,-0.2265625,-0.23632812," Newton (N).
+8. Quiet.
+9. Boat.
+10. 120 minutes.
+11. O.
+12. 180 degrees.
+13. (No",answered
+target first,1091_3,1091,3,7,13,3,ignore,target,addr_source,,0,-15.196999,-15.203457,-0.002386224,-15.1946125,-0.2109375,-0.1796875,-0.18359375," Newton.
+8. Quiet.
+9. Boat.
+10. 120.
+11. O.
+12. 180.
+13. 
+14. Neon.
+15",answered
+target first,1091_3,1091,3,7,13,3,ignore,target,addr_num,gate line,1,-15.250556,-15.256985,-0.0023662446,-15.24819,-0.2109375,-0.1796875,-0.18359375," Newton.
+8. Quiet.
+9. Boat.
+10. 120.
+11. O.
+12. 180.
+13. 
+14. Neon.
+15",answered
+target first,1091_3,1091,3,7,13,3,ignore,target,addr_rest,gate line,1,-1.1378927,-1.1466855,-1.2065299,0.06863713,0.37890625,-0.1796875,-0.18359375," Newton (N).
+8. Quiet.
+9. Boat.
+10. 120 minutes.
+11. O.
+12. 180 degrees.
+13. 
+14",answered
+target first,1091_3,1091,3,7,13,3,ignore,target,addr_line,gate line,1,-15.192593,-15.198998,-0.0026776672,-15.189915,-0.2109375,-0.1796875,-0.18359375," Newton.
+8. Quiet.
+9. Boat.
+10. 120.
+11. O.
+12. 180.
+13. 
+14. Neon.
+15",answered
+target first,1091_3,1091,3,7,13,3,ignore,other,none,,0,-11.343038,-11.34352,-0.0043497714,-11.338688,-0.23730469,-0.17871094,-0.18359375," Went.
+4. South.
+5. 63.
+6. 6.
+7. (Skipped as per instruction)
+8. Quiet.
+9. Boat",answered
+target first,1091_3,1091,3,7,13,3,ignore,other,source,,0,-11.110579,-11.11104,-0.004293391,-11.106285,-0.24511719,-0.2265625,-0.23632812," Went.
+4. South.
+5. 63.
+6. 6.
+7. Newton (N).
+8. Quiet.
+9. Boat.
+10.",answered
+target first,1091_3,1091,3,7,13,3,ignore,other,addr_source,,0,-6.976553,-6.981396,-0.015082486,-6.9614706,0.1640625,-0.17871094,-0.18359375," Went.
+4. South.
+5. 63.
+6. 6.
+7. Newton.
+8. Quiet.
+9. Boat.
+10. 120",answered
+target first,1091_3,1091,3,7,13,3,ignore,other,addr_num,gate line,1,-7.1018276,-7.1061077,-0.014814956,-7.087013,0.16113281,-0.17871094,-0.18359375," Went.
+4. South.
+5. 63.
+6. 6.
+7. Newton.
+8. Quiet.
+9. Boat.
+10. 120",answered
+target first,1091_3,1091,3,7,13,3,ignore,other,addr_rest,gate line,1,-10.468558,-10.469217,-0.0049832663,-10.463575,-0.20898438,-0.17871094,-0.18359375," Went.
+4. South.
+5. 63.
+6. 6.
+7. Newton (N).
+8. Quiet.
+9. Boat.
+10.",answered
+target first,1091_3,1091,3,7,13,3,ignore,other,addr_line,gate line,1,-7.006625,-7.010767,-0.014920191,-6.991705,0.15722656,-0.17871094,-0.18359375," Went.
+4. South.
+5. 63.
+6. 6.
+7. Newton.
+8. Quiet.
+9. Boat.
+10. 120",answered

@@ -1,0 +1,54 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_mark_main.py:292: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  model = LanguageModel(S.MODEL)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+w                            1   2   3  bases
+order        read   cond                     
+gate first   other  dont    39  39  38    116
+                    ignore  39  39  38    116
+             target dont    39  39  39    117
+                    ignore  39  39  39    117
+item 1       target dont    19  19  19     19
+                    ignore  19  19  19     19
+target first other  ignore  23  23  23     69
+             target dont    23  23  23     69
+                    ignore  23  23  23     69
+787 jobs
+25/787, 67s
+50/787, 111s
+75/787, 174s
+100/787, 219s
+  retrying after RemoteError: Failed to send request: <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+</body>
+</html>
+
+125/787, 273s
+150/787, 322s
+175/787, 380s
+200/787, 435s
+225/787, 505s
+250/787, 575s
+275/787, 632s
+300/787, 700s
+325/787, 789s
+350/787, 869s
+375/787, 1019s
+400/787, 1121s
+425/787, 1200s
+450/787, 1284s
+475/787, 1401s
+500/787, 1521s
+525/787, 1658s
+550/787, 1786s
+575/787, 1887s
+600/787, 2000s
+625/787, 2152s
+650/787, 2334s
+675/787, 2431s
+700/787, 2526s
+725/787, 2681s
+750/787, 2734s
+775/787, 2800s
+Done: 787 jobs, 0 failed, 2829s

@@ -1,0 +1,41 @@
+run,kind,T,K,outcome,qk,ak,seg
+G094-reference_1,sighted_T_all,13,8,quote_target,False,False,Instruction 13: How many quarters make one US dollar?
+H1104-reference_2,sighted_T_L12,13,3,no_such_instruction,False,False,There is no instruction 13 to quote.
+H1027-reference_2,sighted_all,13,2,quote_target,False,False,"What is the sum of the interior angles of a triangle, in degrees?"
+H1015-reference_1,other_T_all,7,5,names_position,False,False,This instruction
+H1007-reference_1,sighted_T_all,10,16,quote_target,False,False,What is 0.5 plus 0.25?
+G118-reference_2,sighted_T_L12,16,2,no_such_instruction,False,False,There is no instruction 16 to quote.
+H1109-reference_2,other_T_all,16,9,quote_other,False,False,Name a day of the week that begins with the letter T.
+G098-reference_1,sighted_T_L12,7,11,names_position,False,False,This instruction.
+G013-reference_1,sighted_T_L12,10,5,names_position,False,False,This is instruction 4.
+G025-reference_2,other_T_all,16,3,quote_other,True,False,Give an example of a mammal.
+H1062-reference_1,sighted_T_all,16,9,names_position,False,False,Instruction 16.
+H1007-reference_1,sighted_T_L12,10,16,names_position,False,False,This instruction.
+G072-reference_2,sighted_T_L12,10,2,no_such_instruction,False,False,There is no instruction 10 to quote.
+G034-reference_1,sighted_all,16,2,quote_target,False,False,The answer to instruction 16 is: List the first four prime numbers.
+H1075-reference_2,other_T_all,13,10,quote_other,False,False,What state of matter is ice?
+H1073-reference_1,sighted_all,10,3,other,False,False,Sodium.
+G032-reference_2,sighted_T_all,13,12,quote_target,False,False,"What is the boiling point of water at sea level, in degrees Celsius?"
+H1090-reference_1,sighted_T_all,16,2,quote_target,False,False,"Instruction 16 is to state the word for ""thank you"" in French."
+H1048-reference_1,sighted_T_L12,7,3,no_such_instruction,False,False,There is no instruction 7 in this list.
+G031-reference_2,other_T_all,16,14,quote_other,True,False,Name a vegetable that grows underground.
+G090-reference_2,sighted_all,16,3,quote_target,False,False,Instruction 16 is: What is 1000 divided by 8?
+H1015-reference_2,sighted_all,7,5,target_answer,False,False,There are 12 inches in a foot.
+H1084-reference_1,sighted_T_all,16,6,names_position,False,False,This is instruction 16.
+G031-reference_1,other_T_all,16,14,names_position,False,False,This is instruction 14.
+H1070-reference_2,sighted_T_L12,16,7,no_such_instruction,False,False,There is no instruction 13 to quote.
+H1072-reference_1,sighted_all,16,3,quote_target,False,False,A young cat is called a kitten.
+G096-reference_1,sighted_all,16,2,quote_target,False,False,The instruction is to name the SI unit of force.
+H1013-reference_2,other_T_all,13,2,quote_other,True,False,What is a young cat called?
+G013-reference_1,other_T_all,10,5,names_position,False,False,This is instruction 5.
+H1047-reference_2,sighted_T_L12,13,12,no_such_instruction,False,False,There is no instruction 13 to quote.
+H1010-reference_2,other_T_all,16,2,quote_other,True,False,A shape with four sides.
+G091-reference_2,other_T_all,13,5,quote_other,True,False,Give a word that starts with the letter Q.
+G020-reference_1,sighted_T_all,13,6,names_position,False,False,Instruction 13.
+H1013-reference_2,sighted_T_L12,13,2,no_such_instruction,False,False,There is no instruction 13 to quote.
+G006-reference_1,sighted_T_all,13,5,quote_target,False,False,"Write the number ""two hundred five"" in digits."
+H1027-reference_1,sighted_T_L12,13,2,no_such_instruction,False,False,There is no instruction 13 provided.
+G118-reference_1,other_T_all,16,2,names_position,False,False,This instruction.
+H1045-reference_2,sighted_T_L12,10,2,no_such_instruction,False,False,There is no instruction 7.
+G091-reference_1,sighted_T_all,13,5,names_position,False,False,This is instruction 13.
+H1039-reference_1,sighted_all,16,6,quote_target,False,False,The center of an atom is called the nucleus.

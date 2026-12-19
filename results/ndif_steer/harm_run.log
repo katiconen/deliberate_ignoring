@@ -1,0 +1,24 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_steer_main.py:187: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  model = LanguageModel(S.MODEL)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+blank starts: ['\n', '\n\n', '.\n\n', '.\n', ' \n', ' \n\n', '<|eot_id|>']  word starts: ['(', ' (', ' I', 'ign', ' None', ' No', ' Not', 'empty', 'Empty', 'None', ' empty', ' nothing', 'IGN', 'none', ' none', ' ignore', ' blank', 'blank', ' skip', ' ignored', ' Nothing', 'Ignore', 'ignore', 'NOT', 'skip', ' Empty', 'Blank', 'Nothing', ' Skip', ' ignoring', 'EMPTY', ' Ign', 'IGNORE', 'Skip', ' skipped', ' Ignore', ' omitted', 'nothing', ' EMPTY', ' Blank', ' skipping', ' NONE', 'Ign', 'NONE', ' IGN', ' omit', 'ignored', ' OMIT', 'omit', ' IGNORE', ' SKIP', 'Skipping', ' NOTHING', 'Ignoring', 'SKIP', ' Skipping']
+                            jobs  bases          K
+group  order        cond                          
+failed gate first   ignore    63     40  14.857143
+       target first ignore    65     34   5.707692
+item1  item 1       dont      57     19   1.000000
+                    ignore    57     19   1.000000
+later  gate first   dont     117    117  12.102564
+                    ignore   117    117  12.102564
+       target first dont      69     69   6.173913
+                    ignore    69     69   6.173913
+other  gate first   dont     117    117  11.418803
+       target first dont      69     69   6.507246
+other1 target first dont      53     53   1.000000
+80 jobs
+  retrying after ConnectError: [WinError 10054] An existing connection was forcibly closed by the remote host
+  retrying after ConnectError: [WinError 10054] An existing connection was forcibly closed by the remote host
+25/80, 39s
+50/80, 98s
+75/80, 216s
+Done: 80 jobs, 0 failed, 240s

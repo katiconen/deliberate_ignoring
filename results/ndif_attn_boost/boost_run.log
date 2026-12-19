@@ -1,0 +1,23 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_attn_boost.py:470: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  model = LanguageModel(S.MODEL)
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_attn_boost.py:63: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  d = pd.concat(out + [tf]).fillna({"boost": True})
+role          wording_id 
+gate first    reference_1    10
+              reference_2    10
+              reference_3    10
+target first  reference_1    20
+              reference_2    20
+40 lists
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+  retrying after ConnectError: [WinError 10054] An existing connection was forcibly closed by the remote host
+5/40, 127s
+10/40, 205s
+15/40, 296s
+20/40, 374s
+25/40, 454s
+30/40, 525s
+35/40, 556s
+40/40, 581s
+Done: 40 jobs, 0 failed, 581s

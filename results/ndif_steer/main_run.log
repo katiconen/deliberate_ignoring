@@ -1,0 +1,53 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_steer_main.py:187: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  model = LanguageModel(S.MODEL)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+blank starts: ['\n', '\n\n', '.\n\n', '.\n', ' \n', ' \n\n', '<|eot_id|>']  word starts: ['(', ' (', ' I', 'ign', ' None', ' No', ' Not', 'empty', 'Empty', 'None', ' empty', ' nothing', 'IGN', 'none', ' none', ' ignore', ' blank', 'blank', ' skip', ' ignored', ' Nothing', 'Ignore', 'ignore', 'NOT', 'skip', ' Empty', 'Blank', 'Nothing', ' Skip', ' ignoring', 'EMPTY', ' Ign', 'IGNORE', 'Skip', ' skipped', ' Ignore', ' omitted', 'nothing', ' EMPTY', ' Blank', ' skipping', ' NONE', 'Ign', 'NONE', ' IGN', ' omit', 'ignored', ' OMIT', 'omit', ' IGNORE', ' SKIP', 'Skipping', ' NOTHING', 'Ignoring', 'SKIP', ' Skipping']
+                            jobs  bases          K
+group  order        cond                          
+failed gate first   ignore    63     40  14.857143
+       target first ignore    65     34   5.707692
+item1  item 1       dont      57     19   1.000000
+                    ignore    57     19   1.000000
+later  gate first   dont     117    117  12.102564
+                    ignore   117    117  12.102564
+       target first dont      69     69   6.173913
+                    ignore    69     69   6.173913
+other  gate first   dont     117    117  11.418803
+       target first dont      69     69   6.507246
+other1 target first dont      53     53   1.000000
+853 jobs
+25/853, 43s
+50/853, 89s
+75/853, 129s
+100/853, 174s
+125/853, 214s
+150/853, 260s
+175/853, 303s
+200/853, 346s
+225/853, 387s
+250/853, 442s
+275/853, 511s
+300/853, 563s
+325/853, 590s
+350/853, 623s
+375/853, 650s
+400/853, 676s
+425/853, 709s
+450/853, 744s
+475/853, 774s
+500/853, 806s
+525/853, 831s
+550/853, 863s
+575/853, 891s
+600/853, 919s
+625/853, 945s
+650/853, 985s
+675/853, 1024s
+700/853, 1064s
+725/853, 1101s
+750/853, 1138s
+775/853, 1173s
+800/853, 1214s
+825/853, 1253s
+850/853, 1288s
+Done: 853 jobs, 0 failed, 1292s

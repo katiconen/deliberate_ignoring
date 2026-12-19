@@ -1,0 +1,29 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+960 lists x 1 rep(s); 960 requests to send (0 already in results\item1_filler.jsonl).
+  ndif-llama-3.1-8b-instruct       chat           960 requests  ~2,501k prompt tokens, <= 676k output tokens
+
+Running ndif-llama-3.1-8b-instruct (chat): 960 requests
+  ndif-llama-3.1-8b-instruct chat: 50/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 100/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 150/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 200/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 250/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 300/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 350/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 400/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 450/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 500/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 550/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 600/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 650/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 700/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 750/960 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 800/960 (1 errors)
+  ndif-llama-3.1-8b-instruct chat: 850/960 (1 errors)
+  ndif-llama-3.1-8b-instruct chat: 900/960 (1 errors)
+  ndif-llama-3.1-8b-instruct chat: 950/960 (1 errors)
+  ndif-llama-3.1-8b-instruct chat: 960/960 (1 errors)
+Done ndif-llama-3.1-8b-instruct (chat): 959 ok, 1 errors, 380,179 prompt + 107,091 completion tokens
+  Errors are in results\item1_filler.errors.jsonl; rerun the same command to retry them.

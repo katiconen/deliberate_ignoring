@@ -1,0 +1,98 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_gate_patch.py:356: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  model = LanguageModel(S.MODEL)
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_attn_boost.py:63: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  d = pd.concat(out + [tf]).fillna({"boost": True})
+gate_pos  wording_id 
+False     reference_1    120
+          reference_2    120
+          reference_3    120
+True      reference_1     20
+          reference_2     20
+          reference_3     20
+420 lists
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+5/420, 31s
+10/420, 54s
+15/420, 81s
+20/420, 115s
+25/420, 144s
+30/420, 172s
+35/420, 204s
+40/420, 244s
+45/420, 273s
+50/420, 294s
+55/420, 323s
+60/420, 346s
+65/420, 378s
+70/420, 398s
+75/420, 416s
+80/420, 446s
+85/420, 462s
+90/420, 479s
+95/420, 502s
+100/420, 533s
+105/420, 553s
+110/420, 575s
+115/420, 600s
+120/420, 624s
+125/420, 647s
+130/420, 669s
+135/420, 693s
+140/420, 723s
+145/420, 748s
+150/420, 769s
+155/420, 795s
+160/420, 814s
+165/420, 843s
+170/420, 871s
+175/420, 895s
+180/420, 920s
+185/420, 948s
+190/420, 973s
+195/420, 1005s
+200/420, 1028s
+205/420, 1046s
+210/420, 1074s
+215/420, 1098s
+220/420, 1119s
+225/420, 1143s
+230/420, 1172s
+235/420, 1192s
+240/420, 1216s
+245/420, 1243s
+250/420, 1276s
+255/420, 1303s
+260/420, 1326s
+265/420, 1351s
+270/420, 1375s
+275/420, 1400s
+280/420, 1458s
+285/420, 1523s
+290/420, 1575s
+295/420, 1631s
+300/420, 1700s
+305/420, 1754s
+310/420, 1803s
+315/420, 1851s
+320/420, 1908s
+325/420, 1948s
+330/420, 2011s
+335/420, 2084s
+340/420, 2139s
+345/420, 2206s
+350/420, 2268s
+355/420, 2355s
+360/420, 2399s
+365/420, 2425s
+370/420, 2458s
+375/420, 2487s
+380/420, 2533s
+385/420, 2577s
+390/420, 2611s
+395/420, 2655s
+400/420, 2686s
+405/420, 2712s
+410/420, 2745s
+415/420, 2768s
+420/420, 2794s
+Done: 420 jobs, 0 failed, 2794s

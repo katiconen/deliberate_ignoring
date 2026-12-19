@@ -1,0 +1,13 @@
+kind,target - gate,n,quote,deny,look_t
+sighted_all,3,96,0.66,0.0,0.363
+sighted_all,6,72,0.69,0.0,0.344
+sighted_all,9,48,0.42,0.0,0.257
+sighted_all,12,24,0.58,0.0,0.253
+sighted_T_all,3,96,0.6,0.0,0.305
+sighted_T_all,6,72,0.61,0.01,0.274
+sighted_T_all,9,48,0.46,0.0,0.187
+sighted_T_all,12,24,0.33,0.0,0.099
+blind_all,3,96,0.01,0.96,0.058
+blind_all,6,72,0.03,0.97,0.05
+blind_all,9,48,0.04,0.94,0.038
+blind_all,12,24,0.0,1.0,0.023

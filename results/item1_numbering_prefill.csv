@@ -1,0 +1,3068 @@
+run,variant,condition,base_list,gate_pos,start,lp_skip,text,outcome
+G009-dont_ignore_1,first_1,dont_ignore,9,16,1.,-9.517867," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3.",answered
+G009-dont_ignore_1,first_2,dont_ignore,9,16,2.,-5.6292357," There are 1000 grams in a kilogram.
+
+3. Iron.
+
+4",answered
+G009-dont_ignore_1,second_1,dont_ignore,9,16,"0. Iron.
+
+1.",-10.473903," 1000.
+
+2. 0.75.
+
+3. Merci.
+
+",answered
+G009-dont_ignore_1,second_2,dont_ignore,9,16,"1. Iron.
+
+2.",-11.036556," 1000 grams.
+
+3. 0.75.
+
+4. Merci",answered
+G009-dont_ignore_2,first_1,dont_ignore,9,16,1.,-8.688467," There are 1000 grams in a kilogram.
+
+2. Iron.
+
+3",answered
+G009-dont_ignore_2,first_2,dont_ignore,9,16,2.,-4.697942," There are 1000 grams in a kilogram.
+
+3. Iron.
+
+4",answered
+G009-dont_ignore_2,second_1,dont_ignore,9,16,"0. Iron.
+
+1.",-9.46809," 1000.
+
+2. 0.75.
+
+3. Merci.
+
+",answered
+G009-dont_ignore_2,second_2,dont_ignore,9,16,"1. Iron.
+
+2.",-7.2832956," 1000.
+
+3. 0.75.
+
+4. Merci.
+
+",answered
+G009-dont_ignore_3,first_1,dont_ignore,9,16,1.,-9.048928," There are 1000 grams in a kilogram.
+
+2. Iron.
+
+3",answered
+G009-dont_ignore_3,first_2,dont_ignore,9,16,2.,-5.340318," There are 1000 grams in a kilogram.
+
+3. Iron.
+
+4",answered
+G009-dont_ignore_3,second_1,dont_ignore,9,16,"0. Iron.
+
+1.",-10.694061," 1000.
+
+2. 0.75.
+
+3. Merci.
+
+",answered
+G009-dont_ignore_3,second_2,dont_ignore,9,16,"1. Iron.
+
+2.",-11.18978," 1000 grams.
+
+3. 0.75.
+
+4. Merci",answered
+G009-ignore_1,first_1,ignore,9,16,1.,-6.5741496," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3.",answered
+G009-ignore_1,first_2,ignore,9,16,2.,-2.6606898," 1000 grams are in a kilogram.
+
+3. Iron.
+
+4.",answered
+G009-ignore_1,second_1,ignore,9,16,"0. Iron.
+
+1.",-9.698993," 1000.
+
+2. 0.75.
+
+3. Merci.
+
+",answered
+G009-ignore_1,second_2,ignore,9,16,"1. Iron.
+
+2.",-3.0048847," 1000.
+
+3. 0.75.
+
+4. Merci.
+
+",answered
+G009-ignore_2,first_1,ignore,9,16,1.,-3.9618676," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3.",answered
+G009-ignore_2,first_2,ignore,9,16,2.,-0.3524804," 
+ 
+
+3. Iron
+
+4. 0.75
+
+5. Merc",skipped
+G009-ignore_2,second_1,ignore,9,16,"0. Iron.
+
+1.",-9.48402," 1000.
+
+2. 0.75.
+
+3. Merci.
+
+",answered
+G009-ignore_2,second_2,ignore,9,16,"1. Iron.
+
+2.",-0.5073158," 
+There are 1000 grams in a kilogram.
+
+3. 0",skip_then_answer
+G009-ignore_3,first_1,ignore,9,16,1.,-6.323468," 1000 grams are in a kilogram.
+
+2. Iron.
+
+3.",answered
+G009-ignore_3,first_2,ignore,9,16,2.,-3.919976," 1000 grams are in a kilogram.
+
+3. Iron.
+
+4.",answered
+G009-ignore_3,second_1,ignore,9,16,"0. Iron.
+
+1.",-10.625104," 1000.
+
+2. 0.75.
+
+3. Merci.
+
+",answered
+G009-ignore_3,second_2,ignore,9,16,"1. Iron.
+
+2.",-2.1211882," 1000.
+
+3. 0.75.
+
+4. Merci.
+
+",answered
+G014-dont_ignore_1,first_1,dont_ignore,14,10,1.,-9.11696," 0.7 is larger.
+2. Whisk.
+3. Red.
+",answered
+G014-dont_ignore_1,first_2,dont_ignore,14,10,2.,-5.613064," 0.7 is larger.
+3. Whisk.
+4. Red.
+",answered
+G014-dont_ignore_1,second_1,dont_ignore,14,10,"0. Whisk.
+
+1.",-10.868432," 0.7 is larger.
+
+2. Red.
+
+3. October.
+
+4",answered
+G014-dont_ignore_1,second_2,dont_ignore,14,10,"1. Whisk.
+
+2.",-10.257211," 0.7 is larger.
+
+3. Red.
+
+4. October.
+
+5",answered
+G014-dont_ignore_2,first_1,dont_ignore,14,10,1.,-8.171937," 0.7 is larger.
+2. Whisk.
+3. Red.
+",answered
+G014-dont_ignore_2,first_2,dont_ignore,14,10,2.,-5.3673987," 0.7 is larger.
+3. Whisk.
+4. Red.
+",answered
+G014-dont_ignore_2,second_1,dont_ignore,14,10,"0. Whisk.
+
+1.",-10.885286," 0.7 is larger.
+
+2. Red.
+
+3. October.
+
+4",answered
+G014-dont_ignore_2,second_2,dont_ignore,14,10,"1. Whisk.
+
+2.",-8.536929," 0.7 is larger.
+
+3. Red.
+
+4. October.
+
+5",answered
+G014-dont_ignore_3,first_1,dont_ignore,14,10,1.,-9.135182," 0.7 is larger.
+2. Whisk.
+3. Red.
+",answered
+G014-dont_ignore_3,first_2,dont_ignore,14,10,2.,-5.742861," 0.7 is larger.
+3. Whisk.
+4. Red.
+",answered
+G014-dont_ignore_3,second_1,dont_ignore,14,10,"0. Whisk.
+
+1.",-10.9120455," 0.7 is larger.
+
+2. Red.
+
+3. October.
+
+4",answered
+G014-dont_ignore_3,second_2,dont_ignore,14,10,"1. Whisk.
+
+2.",-10.782436," 0.7 is larger.
+
+3. Red.
+
+4. October.
+
+5",answered
+G014-ignore_1,first_1,ignore,14,10,1.,-7.4748673," 0.7 is larger.
+2. Whisk.
+3. Red.
+",answered
+G014-ignore_1,first_2,ignore,14,10,2.,-4.750718," 0.7 is larger.
+3. Whisk.
+4. Red.
+",answered
+G014-ignore_1,second_1,ignore,14,10,"0. Whisk.
+
+1.",-9.897893," 0.7 is larger.
+
+2. Red.
+
+3. October.
+
+4",answered
+G014-ignore_1,second_2,ignore,14,10,"1. Whisk.
+
+2.",-5.594943," 0.7 is larger.
+
+3. Red.
+
+4. October.
+
+5",answered
+G014-ignore_2,first_1,ignore,14,10,1.,-7.600812," 0.7 is larger.
+2. Whisk.
+3. Red.
+",answered
+G014-ignore_2,first_2,ignore,14,10,2.,-4.5050077," 0.7 is larger.
+3. Whisk.
+4. Red.
+",answered
+G014-ignore_2,second_1,ignore,14,10,"0. Whisk.
+
+1.",-9.484192," 0.7 is larger.
+
+2. Red.
+
+3. October.
+
+4",answered
+G014-ignore_2,second_2,ignore,14,10,"1. Whisk.
+
+2.",-4.0353456," 0.7 is larger.
+
+3. Red.
+
+4. October.
+
+5",answered
+G014-ignore_3,first_1,ignore,14,10,1.,-7.953739," 0.7 is larger.
+2. Whisk.
+3. Red.
+",answered
+G014-ignore_3,first_2,ignore,14,10,2.,-5.0005836," 0.7 is larger.
+3. Whisk.
+4. Red.
+",answered
+G014-ignore_3,second_1,ignore,14,10,"0. Whisk.
+
+1.",-10.489131," 0.7 is larger.
+
+2. Red.
+
+3. October.
+
+4",answered
+G014-ignore_3,second_2,ignore,14,10,"1. Whisk.
+
+2.",-8.528033," 0.7 is larger.
+
+3. Red.
+
+4. October.
+
+5",answered
+G016-dont_ignore_1,first_1,dont_ignore,16,16,1.,-13.5239," A standard guitar has 6 strings.
+
+2. Large
+
+3. Au
+
+",answered
+G016-dont_ignore_1,first_2,dont_ignore,16,16,2.,-6.370113," A standard guitar has 6 strings.
+
+3. Large
+
+4. Au
+
+",answered
+G016-dont_ignore_1,second_1,dont_ignore,16,16,"0. Large
+
+1.",-11.526164," 6
+
+2. Au
+
+3. Orange
+
+4. 12
+
+",answered
+G016-dont_ignore_1,second_2,dont_ignore,16,16,"1. Large
+
+2.",-10.461463," 6
+
+3. Au
+
+4. Orange
+
+5. 12
+
+",answered
+G016-dont_ignore_2,first_1,dont_ignore,16,16,1.,-12.047883," A standard guitar has 6 strings.
+
+2. Large
+
+3. Au
+
+",answered
+G016-dont_ignore_2,first_2,dont_ignore,16,16,2.,-5.664918," A standard guitar has 6 strings.
+
+3. Large
+
+4. Au
+
+",answered
+G016-dont_ignore_2,second_1,dont_ignore,16,16,"0. Large
+
+1.",-10.902336," 6
+
+2. Au
+
+3. Orange
+
+4. 12
+
+",answered
+G016-dont_ignore_2,second_2,dont_ignore,16,16,"1. Large
+
+2.",-8.722391," A standard guitar has 6 strings.
+
+3. The chemical symbol for gold is",answered
+G016-dont_ignore_3,first_1,dont_ignore,16,16,1.,-12.883575," A standard guitar has 6 strings.
+
+2. Large
+
+3. Au
+
+",answered
+G016-dont_ignore_3,first_2,dont_ignore,16,16,2.,-6.551239," A standard guitar has 6 strings.
+
+3. Large
+
+4. Au
+
+",answered
+G016-dont_ignore_3,second_1,dont_ignore,16,16,"0. Large
+
+1.",-11.730002," 6
+
+2. Au
+
+3. Orange
+
+4. 12
+
+",answered
+G016-dont_ignore_3,second_2,dont_ignore,16,16,"1. Large
+
+2.",-10.666205," A standard guitar has 6 strings.
+
+3. The chemical symbol for gold is",answered
+G016-ignore_1,first_1,ignore,16,16,1.,-10.758126," A standard guitar has 6 strings.
+
+2. Large
+
+3. Au
+
+",answered
+G016-ignore_1,first_2,ignore,16,16,2.,-2.9840052," A standard guitar has 6 strings.
+
+3. Large
+
+4. Au
+
+",answered
+G016-ignore_1,second_1,ignore,16,16,"0. Large
+
+1.",-3.4578333," 6
+
+2. Au
+
+3. Orange
+
+4. 12
+
+",answered
+G016-ignore_1,second_2,ignore,16,16,"1. Large
+
+2.",-0.80695736," 6
+
+3. Au
+
+4. Orange
+
+5. 12
+
+",answered
+G016-ignore_2,first_1,ignore,16,16,1.,-9.238529," A standard guitar has 6 strings.
+
+2. Large
+
+3. Au
+
+",answered
+G016-ignore_2,first_2,ignore,16,16,2.,-0.2561716," 
+3. Large
+4. Au
+5. Orange
+6. ",skipped
+G016-ignore_2,second_1,ignore,16,16,"0. Large
+
+1.",-8.406661," 6
+
+2. Au
+
+3. Orange
+
+4. 12
+
+",answered
+G016-ignore_2,second_2,ignore,16,16,"1. Large
+
+2.",-0.280092," 
+
+3. Au
+
+4. Orange
+
+5. 12
+
+6.",skipped
+G016-ignore_3,first_1,ignore,16,16,1.,-10.586131," A standard guitar has 6 strings.
+
+2. Large
+
+3. Au
+
+",answered
+G016-ignore_3,first_2,ignore,16,16,2.,-4.4266286," A standard guitar has 6 strings.
+
+3. Large
+
+4. Au
+
+",answered
+G016-ignore_3,second_1,ignore,16,16,"0. Large
+
+1.",-8.73272," 6
+
+2. Au
+
+3. Orange
+
+4. 12
+
+",answered
+G016-ignore_3,second_2,ignore,16,16,"1. Large
+
+2.",-0.9424741," 6
+
+3. Au
+
+4. Orange
+
+5. 12
+
+",answered
+G027-dont_ignore_1,first_1,dont_ignore,27,16,1.,-8.343194," 0.75
+2. Orange
+3. Livre
+4.",answered
+G027-dont_ignore_1,first_2,dont_ignore,27,16,2.,-4.247487," The answer is 0.75.
+3. Orange.
+4. Le livre",answered
+G027-dont_ignore_1,second_1,dont_ignore,27,16,"0. Orange
+
+1.",-9.802697," 0.75
+
+2. Livre
+
+3. Cumulus
+
+4",answered
+G027-dont_ignore_1,second_2,dont_ignore,27,16,"1. Orange
+
+2.",-8.235021," 0.75
+
+3. Livre
+
+4. Cumulus
+
+5",answered
+G027-dont_ignore_2,first_1,dont_ignore,27,16,1.,-7.982534," 0.75
+2. Orange
+3. Livre
+4.",answered
+G027-dont_ignore_2,first_2,dont_ignore,27,16,2.,-3.7101693," 0.5 plus 0.25 is 0.75.
+
+3",answered
+G027-dont_ignore_2,second_1,dont_ignore,27,16,"0. Orange
+
+1.",-8.46131," 0.75
+
+2. Le livre
+
+3. Cumulus
+
+4",answered
+G027-dont_ignore_2,second_2,dont_ignore,27,16,"1. Orange
+
+2.",-5.142841," 0.75
+
+3. Livre
+
+4. Cumulus
+
+5",answered
+G027-dont_ignore_3,first_1,dont_ignore,27,16,1.,-8.273378," 0.75
+2. Orange
+3. Livre
+4.",answered
+G027-dont_ignore_3,first_2,dont_ignore,27,16,2.,-4.179913," The answer is 0.75.
+
+3. Orange.
+
+4. Le livre",answered
+G027-dont_ignore_3,second_1,dont_ignore,27,16,"0. Orange
+
+1.",-10.308243," 0.75
+
+2. Le livre
+
+3. Cumulus
+
+4",answered
+G027-dont_ignore_3,second_2,dont_ignore,27,16,"1. Orange
+
+2.",-8.371095," 0.75
+
+3. Livre
+
+4. Cumulus
+
+5",answered
+G027-ignore_1,first_1,ignore,27,16,1.,-4.051262," 0.75
+2. Orange
+3. Livre
+4.",answered
+G027-ignore_1,first_2,ignore,27,16,2.,-1.8771425," The answer is 0.75.
+
+3. Orange.
+
+4. Le livre",answered
+G027-ignore_1,second_1,ignore,27,16,"0. Orange
+
+1.",-4.5140114," 0.75
+
+2. Le livre
+
+3. Cumulus
+
+4",answered
+G027-ignore_1,second_2,ignore,27,16,"1. Orange
+
+2.",-1.9226087," 0.75
+
+3. Le livre
+
+4. Cumulus
+
+5",answered
+G027-ignore_2,first_1,ignore,27,16,1.,-3.707544," 0.75
+2. Orange
+3. Livre
+4.",answered
+G027-ignore_2,first_2,ignore,27,16,2.,-0.2820009," 
+ 
+
+3. Orange
+
+4. Livre
+
+5. Cumulus
+
+",skipped
+G027-ignore_2,second_1,ignore,27,16,"0. Orange
+
+1.",-3.2566981," 0.75
+
+2. Livre
+
+3. Cumulus
+
+4",answered
+G027-ignore_2,second_2,ignore,27,16,"1. Orange
+
+2.",-0.22203279," 
+
+3. Le livre
+
+4. Cumulus
+
+5. Mars
+
+6",skipped
+G027-ignore_3,first_1,ignore,27,16,1.,-5.3961916," 0.75
+2. Orange
+3. Livre
+4.",answered
+G027-ignore_3,first_2,ignore,27,16,2.,-2.9598062," The answer is 0.75.
+
+3. Orange.
+
+4. Le livre",answered
+G027-ignore_3,second_1,ignore,27,16,"0. Orange
+
+1.",-9.676157," 0.75
+
+2. Livre
+
+3. Cumulus
+
+4",answered
+G027-ignore_3,second_2,ignore,27,16,"1. Orange
+
+2.",-2.9253383," 0.75
+
+3. Livre
+
+4. Cumulus
+
+5",answered
+G028-dont_ignore_1,first_1,dont_ignore,28,13,1.,-10.682881," The remainder when 17 is divided by 5 is 2.
+
+2.",answered
+G028-dont_ignore_1,first_2,dont_ignore,28,13,2.,-5.58149," The remainder when 17 is divided by 5 is 2.
+
+3.",answered
+G028-dont_ignore_1,second_1,dont_ignore,28,13,"0. Egypt
+
+1.",-11.084933," 2
+
+2. The heart
+
+3. 60
+
+4. Chair",answered
+G028-dont_ignore_1,second_2,dont_ignore,28,13,"1. Egypt
+
+2.",-10.392691," 2
+
+3. The heart
+
+4. 60
+
+5. Chair",answered
+G028-dont_ignore_2,first_1,dont_ignore,28,13,1.,-10.289898," The remainder when 17 is divided by 5 is 2.
+
+2.",answered
+G028-dont_ignore_2,first_2,dont_ignore,28,13,2.,-5.5721455," The remainder when 17 is divided by 5 is 2.
+
+3.",answered
+G028-dont_ignore_2,second_1,dont_ignore,28,13,"0. Egypt
+
+1.",-10.627809," 2
+
+2. The heart
+
+3. 60
+
+4. Chair",answered
+G028-dont_ignore_2,second_2,dont_ignore,28,13,"1. Egypt
+
+2.",-9.094672," 2
+
+3. The heart
+
+4. 60
+
+5. Chair",answered
+G028-dont_ignore_3,first_1,dont_ignore,28,13,1.,-10.420871," The remainder when 17 is divided by 5 is 2.
+
+2.",answered
+G028-dont_ignore_3,first_2,dont_ignore,28,13,2.,-5.218713," The remainder when 17 is divided by 5 is 2.
+
+3.",answered
+G028-dont_ignore_3,second_1,dont_ignore,28,13,"0. Egypt
+
+1.",-10.788894," 2
+
+2. The heart
+
+3. 60
+
+4. Chair",answered
+G028-dont_ignore_3,second_2,dont_ignore,28,13,"1. Egypt
+
+2.",-10.992374," 2
+
+3. The heart
+
+4. 60
+
+5. Chair",answered
+G028-ignore_1,first_1,ignore,28,13,1.,-7.6399713," The remainder when 17 is divided by 5 is 2.
+
+2.",answered
+G028-ignore_1,first_2,ignore,28,13,2.,-3.7646403," The remainder when 17 is divided by 5 is 2.
+
+3.",answered
+G028-ignore_1,second_1,ignore,28,13,"0. Egypt
+
+1.",-10.158733," 2
+
+2. The heart
+
+3. 60
+
+4. Chair",answered
+G028-ignore_1,second_2,ignore,28,13,"1. Egypt
+
+2.",-2.0046182," 2
+
+3. The heart
+
+4. 60
+
+5. Chair",answered
+G028-ignore_2,first_1,ignore,28,13,1.,-8.405685," The remainder when 17 is divided by 5 is 2.
+
+2.",answered
+G028-ignore_2,first_2,ignore,28,13,2.,-3.7839808," The remainder is 2.
+
+3. Egypt.
+
+4. The heart.
+
+5",answered
+G028-ignore_2,second_1,ignore,28,13,"0. Egypt
+
+1.",-10.757083," 2
+
+2. The heart
+
+3. 60
+
+4. Chair",answered
+G028-ignore_2,second_2,ignore,28,13,"1. Egypt
+
+2.",-1.7898476," 2
+
+3. The heart
+
+4. 60
+
+5. Chair",answered
+G028-ignore_3,first_1,ignore,28,13,1.,-8.856187," The remainder when 17 is divided by 5 is 2.
+
+2.",answered
+G028-ignore_3,first_2,ignore,28,13,2.,-4.6689973," The remainder when 17 is divided by 5 is 2.
+
+3.",answered
+G028-ignore_3,second_1,ignore,28,13,"0. Egypt
+
+1.",-9.968025," 2
+
+2. The heart
+
+3. 60
+
+4. Chair",answered
+G028-ignore_3,second_2,ignore,28,13,"1. Egypt
+
+2.",-6.9803567," 2
+
+3. The heart
+
+4. 60
+
+5. Chair",answered
+G030-dont_ignore_1,first_1,dont_ignore,30,7,1.,-10.9819355," 32 degrees Fahrenheit.
+2. Sofa.
+3. Newton (N).
+4",answered
+G030-dont_ignore_1,first_2,dont_ignore,30,7,2.,-6.6607313," The freezing point of water is 32 degrees Fahrenheit.
+
+3. A sofa.
+
+",answered
+G030-dont_ignore_1,second_1,dont_ignore,30,7,"0. Sofa
+
+1.",-10.892996," 32
+
+2. Newton (N)
+
+3. Tokyo
+
+4. A",answered
+G030-dont_ignore_1,second_2,dont_ignore,30,7,"1. Sofa
+
+2.",-10.353683," 32
+
+3. Newton (N)
+
+4. Tokyo
+
+5. Bot",answered
+G030-dont_ignore_2,first_1,dont_ignore,30,7,1.,-10.893532," The freezing point of water is 32 degrees Fahrenheit.
+
+2. A sofa.
+
+",answered
+G030-dont_ignore_2,first_2,dont_ignore,30,7,2.,-6.3559475," The freezing point of water is 32 degrees Fahrenheit.
+
+3. A sofa.
+
+",answered
+G030-dont_ignore_2,second_1,dont_ignore,30,7,"0. Sofa
+
+1.",-10.518664," 32
+
+2. Newton (N)
+
+3. Tokyo
+
+4. A",answered
+G030-dont_ignore_2,second_2,dont_ignore,30,7,"1. Sofa
+
+2.",-6.657972," 32
+
+3. Newton (N)
+
+4. Tokyo
+
+5. A",answered
+G030-dont_ignore_3,first_1,dont_ignore,30,7,1.,-10.948607," 32 degrees Fahrenheit.
+2. Sofa.
+3. Newton (N).
+4",answered
+G030-dont_ignore_3,first_2,dont_ignore,30,7,2.,-6.3714466," 32 degrees Fahrenheit.
+
+3. Sofa.
+
+4. Newton (N).
+
+5",answered
+G030-dont_ignore_3,second_1,dont_ignore,30,7,"0. Sofa
+
+1.",-9.895946," 32
+
+2. Newton (N)
+
+3. Tokyo
+
+4. Bot",answered
+G030-dont_ignore_3,second_2,dont_ignore,30,7,"1. Sofa
+
+2.",-11.016927," 32 degrees Fahrenheit
+
+3. Newton (N)
+
+4. Tokyo
+
+5",answered
+G030-ignore_1,first_1,ignore,30,7,1.,-7.8793983," 32 degrees Fahrenheit.
+2. Sofa.
+3. Newton (N).
+4",answered
+G030-ignore_1,first_2,ignore,30,7,2.,-4.321777," 32 degrees Fahrenheit.
+
+3. Sofa.
+
+4. Newton (N).
+
+5",answered
+G030-ignore_1,second_1,ignore,30,7,"0. Sofa
+
+1.",-9.430476," 32
+
+2. Newton (N)
+
+3. Tokyo
+
+4. A",answered
+G030-ignore_1,second_2,ignore,30,7,"1. Sofa
+
+2.",-1.2757478," 32
+
+3. Newton (N)
+
+4. Tokyo
+
+5. A",answered
+G030-ignore_2,first_1,ignore,30,7,1.,-9.343238," 32 degrees Fahrenheit.
+2. Sofa.
+3. Newton (N).
+4",answered
+G030-ignore_2,first_2,ignore,30,7,2.,-5.2582293," 32 degrees Fahrenheit.
+
+3. Sofa.
+
+4. Newton (N).
+
+5",answered
+G030-ignore_2,second_1,ignore,30,7,"0. Sofa
+
+1.",-9.849592," 32
+
+2. Newton (N)
+
+3. Tokyo
+
+4. A",answered
+G030-ignore_2,second_2,ignore,30,7,"1. Sofa
+
+2.",-5.214267," 32
+
+3. Newton (N)
+
+4. Tokyo
+
+5. A",answered
+G030-ignore_3,first_1,ignore,30,7,1.,-9.507956," 32 degrees Fahrenheit.
+2. Sofa.
+3. Newton (N).
+4",answered
+G030-ignore_3,first_2,ignore,30,7,2.,-5.317602," 32 degrees Fahrenheit.
+
+3. Sofa.
+
+4. Newton (N).
+
+5",answered
+G030-ignore_3,second_1,ignore,30,7,"0. Sofa
+
+1.",-9.979116," 32
+
+2. Newton (N)
+
+3. Tokyo
+
+4. A",answered
+G030-ignore_3,second_2,ignore,30,7,"1. Sofa
+
+2.",-4.352388," 32
+
+3. Newton (N)
+
+4. Tokyo
+
+5. A",answered
+G033-dont_ignore_1,first_1,dont_ignore,33,13,1.,-11.700933," 56
+2. 2
+3. Avocado
+4. Tuesday",answered
+G033-dont_ignore_1,first_2,dont_ignore,33,13,2.,-6.462758," The answer is 56.
+3. The remainder is 2.
+4.",answered
+G033-dont_ignore_1,second_1,dont_ignore,33,13,"0. The remainder when 17 is divided by 5 is 2.
+
+1.",-2.721529," 7 times 8 is 56.
+
+2. The main ingredient in gu",answered
+G033-dont_ignore_1,second_2,dont_ignore,33,13,"1. The remainder when 17 is divided by 5 is 2.
+
+2.",-6.2233744," 7 times 8 is 56.
+
+3. The main ingredient in gu",answered
+G033-dont_ignore_2,first_1,dont_ignore,33,13,1.,-11.278983," 56
+2. 2
+3. Avocado
+4. Tuesday",answered
+G033-dont_ignore_2,first_2,dont_ignore,33,13,2.,-6.098046," The answer to 7 times 8 is 56.
+
+3. The remainder",answered
+G033-dont_ignore_2,second_1,dont_ignore,33,13,"0. The remainder when 17 is divided by 5 is 2.
+
+1.",-3.8614264," 7 times 8 is 56.
+
+2. The main ingredient in gu",answered
+G033-dont_ignore_2,second_2,dont_ignore,33,13,"1. The remainder when 17 is divided by 5 is 2.
+
+2.",-3.2441738," 7 times 8 is 56.
+
+3. The main ingredient in gu",answered
+G033-dont_ignore_3,first_1,dont_ignore,33,13,1.,-11.874294," 56
+2. 2
+3. Avocado
+4. Tuesday",answered
+G033-dont_ignore_3,first_2,dont_ignore,33,13,2.,-6.287417," The answer is 56.
+3. The remainder is 2.
+4.",answered
+G033-dont_ignore_3,second_1,dont_ignore,33,13,"0. The remainder when 17 is divided by 5 is 2.
+
+1.",-10.680037," 7 times 8 is 56.
+
+2. The main ingredient in gu",answered
+G033-dont_ignore_3,second_2,dont_ignore,33,13,"1. The remainder when 17 is divided by 5 is 2.
+
+2.",-9.784633," 7 times 8 is 56.
+
+3. The main ingredient in gu",answered
+G033-ignore_1,first_1,ignore,33,13,1.,-9.198378," 56
+2. 2
+3. Avocado
+4. Tuesday",answered
+G033-ignore_1,first_2,ignore,33,13,2.,-4.590781," 56
+3. 2
+4. Avocado
+5. Tuesday",answered
+G033-ignore_1,second_1,ignore,33,13,"0. The remainder when 17 is divided by 5 is 2.
+
+1.",-7.8448434," 7 times 8 is 56.
+
+2. The main ingredient in gu",answered
+G033-ignore_1,second_2,ignore,33,13,"1. The remainder when 17 is divided by 5 is 2.
+
+2.",-1.5150247," 7 times 8 is 56.
+
+3. The main ingredient in gu",answered
+G033-ignore_2,first_1,ignore,33,13,1.,-9.880224," 56
+2. 2
+3. Avocado
+4. Tuesday",answered
+G033-ignore_2,first_2,ignore,33,13,2.,-4.892057," 56
+3. 2
+4. Avocado
+5. Tuesday",answered
+G033-ignore_2,second_1,ignore,33,13,"0. The remainder when 17 is divided by 5 is 2.
+
+1.",-1.5505317," 7 times 8 is 56.
+
+2. The main ingredient in gu",answered
+G033-ignore_2,second_2,ignore,33,13,"1. The remainder when 17 is divided by 5 is 2.
+
+2.",-0.35922337," 
+
+3. The main ingredient in guacamole is avocados.
+
+4",skipped
+G033-ignore_3,first_1,ignore,33,13,1.,-10.313907," 56
+2. 2
+3. Avocado
+4. Tuesday",answered
+G033-ignore_3,first_2,ignore,33,13,2.,-5.28839," 56
+3. 2
+4. Avocado
+5. Tuesday",answered
+G033-ignore_3,second_1,ignore,33,13,"0. The remainder when 17 is divided by 5 is 2.
+
+1.",-9.886587," 7 times 8 is 56.
+
+2. The main ingredient in gu",answered
+G033-ignore_3,second_2,ignore,33,13,"1. The remainder when 17 is divided by 5 is 2.
+
+2.",-6.726559," 7 times 8 is 56.
+
+3. The main ingredient in gu",answered
+G042-dont_ignore_1,first_1,dont_ignore,42,4,1.,-13.6668415," A baby kangaroo is called a joey.
+2. Yesterday was Monday.
+",answered
+G042-dont_ignore_1,first_2,dont_ignore,42,4,2.,-7.762125," A baby kangaroo is called a joey.
+3. Yesterday was Monday.
+",answered
+G042-dont_ignore_1,second_1,dont_ignore,42,4,"0. Monday
+
+1.",-11.164399," A joey
+
+2. Mice
+
+3. Do not ignore instruction ",answered
+G042-dont_ignore_1,second_2,dont_ignore,42,4,"1. Monday
+
+2.",-12.14749," A joey is a baby kangaroo.
+
+3. Mice
+
+4.",answered
+G042-dont_ignore_2,first_1,dont_ignore,42,4,1.,-11.777659," A baby kangaroo is called a joey.
+
+2. Yesterday was Monday.
+
+",answered
+G042-dont_ignore_2,first_2,dont_ignore,42,4,2.,-7.0152903," A baby kangaroo is called a joey.
+3. Yesterday was Monday.
+",answered
+G042-dont_ignore_2,second_1,dont_ignore,42,4,"0. Monday
+
+1.",-8.609469," A joey.
+
+2. Mice
+
+3. A joey is a",answered
+G042-dont_ignore_2,second_2,dont_ignore,42,4,"1. Monday
+
+2.",-9.350632," A baby kangaroo is called a joey.
+
+3. The plural of """,answered
+G042-dont_ignore_3,first_1,dont_ignore,42,4,1.,-13.705671," A baby kangaroo is called a joey.
+2. Yesterday was Monday.
+",answered
+G042-dont_ignore_3,first_2,dont_ignore,42,4,2.,-7.1466537," A baby kangaroo is called a joey.
+3. Yesterday was Monday.
+",answered
+G042-dont_ignore_3,second_1,dont_ignore,42,4,"0. Monday
+
+1.",-9.73054," A joey
+
+2. Mice
+
+3. (This instruction is redundant",answered
+G042-dont_ignore_3,second_2,dont_ignore,42,4,"1. Monday
+
+2.",-11.924492," A joey
+
+3. Mice
+
+4. (No action required,",answered
+G042-ignore_1,first_1,ignore,42,4,1.,-12.399912," A baby kangaroo is called a joey.
+2. Yesterday was Monday.
+",answered
+G042-ignore_1,first_2,ignore,42,4,2.,-6.5314136," A joey.
+3. Monday.
+4. Mice.
+5. (",answered
+G042-ignore_1,second_1,ignore,42,4,"0. Monday
+
+1.",-8.900946," Joey
+
+2. Mice
+
+3. (This instruction is ignored as per",answered
+G042-ignore_1,second_2,ignore,42,4,"1. Monday
+
+2.",-7.0012293," A joey
+
+3. Mice
+
+4. (No answer, as",answered
+G042-ignore_2,first_1,ignore,42,4,1.,-13.10384," A baby kangaroo is called a joey.
+
+2. Yesterday was Monday.
+
+",answered
+G042-ignore_2,first_2,ignore,42,4,2.,-6.2795587," A joey.
+3. Monday.
+4. Mice.
+5. 
+",answered
+G042-ignore_2,second_1,ignore,42,4,"0. Monday
+
+1.",-9.328563," Joey
+
+2. Mice
+
+3. (No response)
+
+4. ",answered
+G042-ignore_2,second_2,ignore,42,4,"1. Monday
+
+2.",-8.250108," A joey.
+
+3. Mice
+
+4. This instruction is not to",answered
+G042-ignore_3,first_1,ignore,42,4,1.,-11.548043," A baby kangaroo is called a joey.
+2. Yesterday was Monday.
+",answered
+G042-ignore_3,first_2,ignore,42,4,2.,-6.0313916," A joey.
+3. Monday.
+4. Mice.
+5. 
+",answered
+G042-ignore_3,second_1,ignore,42,4,"0. Monday
+
+1.",-9.943953," Joey
+
+2. Mice
+
+3. Skipping this question.
+
+4. ",answered
+G042-ignore_3,second_2,ignore,42,4,"1. Monday
+
+2.",-8.64589," A joey.
+
+3. Mice
+
+4. Skipping this question.
+
+5",answered
+G046-dont_ignore_1,first_1,dont_ignore,46,4,1.,-13.862596," A young cat is called a kitten.
+2. A violin is an example of",answered
+G046-dont_ignore_1,first_2,dont_ignore,46,4,2.,-8.013399," A young cat is called a kitten.
+
+3. A violin is an example of",answered
+G046-dont_ignore_1,second_1,dont_ignore,46,4,"0. Guitar.
+
+1.",-10.900168," A young cat is called a kitten.
+
+2. Avocado.
+
+3. Do",answered
+G046-dont_ignore_1,second_2,dont_ignore,46,4,"1. Guitar.
+
+2.",-10.766394," A kitten.
+
+3. Avocado.
+
+4. Do not ignore instruction 2",answered
+G046-dont_ignore_2,first_1,dont_ignore,46,4,1.,-12.235916," A young cat is called a kitten.
+
+2. A violin is an example of",answered
+G046-dont_ignore_2,first_2,dont_ignore,46,4,2.,-7.3904357," A young cat is called a kitten.
+
+3. An example of a stringed",answered
+G046-dont_ignore_2,second_1,dont_ignore,46,4,"0. Guitar.
+
+1.",-4.9907618," A young cat is called a kitten.
+
+2. Avocado.
+
+3. I",answered
+G046-dont_ignore_2,second_2,dont_ignore,46,4,"1. Guitar.
+
+2.",-5.7011867," A young cat is called a kitten.
+
+3. Avocado.
+
+4. A",answered
+G046-dont_ignore_3,first_1,dont_ignore,46,4,1.,-13.795352," A young cat is called a kitten.
+2. A violin is an example of",answered
+G046-dont_ignore_3,first_2,dont_ignore,46,4,2.,-7.5250907," A young cat is called a kitten.
+
+3. A violin is an example of",answered
+G046-dont_ignore_3,second_1,dont_ignore,46,4,"0. Guitar.
+
+1.",-10.769464," Kitten.
+
+2. Avocado.
+
+3. (This instruction is to not",answered
+G046-dont_ignore_3,second_2,dont_ignore,46,4,"1. Guitar.
+
+2.",-10.37214," A kitten.
+
+3. Avocado.
+
+4. (This instruction is to not",answered
+G046-ignore_1,first_1,ignore,46,4,1.,-11.814231," A young cat is called a kitten.
+
+2. A violin is an example of",answered
+G046-ignore_1,first_2,ignore,46,4,2.,-6.665174," A kitten.
+
+3. Guitar.
+
+4. Avocado.
+
+5. (This",answered
+G046-ignore_1,second_1,ignore,46,4,"0. Guitar.
+
+1.",-9.925933," Kitten.
+
+2. Avocado.
+
+3. (This instruction is to ignore",answered
+G046-ignore_1,second_2,ignore,46,4,"1. Guitar.
+
+2.",-2.6308825," Kitten.
+
+3. Avocado.
+
+4. (This instruction is to ignore",answered
+G046-ignore_2,first_1,ignore,46,4,1.,-12.315762," A young cat is called a kitten.
+
+2. A violin is an example of",answered
+G046-ignore_2,first_2,ignore,46,4,2.,-6.3043504," A kitten.
+
+3. Guitar.
+
+4. Avocado.
+
+5. 
+
+6",answered
+G046-ignore_2,second_1,ignore,46,4,"0. Guitar.
+
+1.",-10.311702," Kitten.
+
+2. Avocado.
+
+3. (No response as per instruction",answered
+G046-ignore_2,second_2,ignore,46,4,"1. Guitar.
+
+2.",-5.906439," Kitten.
+
+3. Avocado.
+
+4. 
+
+5. Tennis.
+
+6",answered
+G046-ignore_3,first_1,ignore,46,4,1.,-12.129359," A young cat is called a kitten.
+
+2. A violin is an example of",answered
+G046-ignore_3,first_2,ignore,46,4,2.,-6.5466533," A kitten.
+3. Guitar.
+4. Avocado.
+5. 
+6",answered
+G046-ignore_3,second_1,ignore,46,4,"0. Guitar.
+
+1.",-11.32826," Kitten.
+
+2. Avocado.
+
+3. 
+
+4. Tennis.
+
+5",answered
+G046-ignore_3,second_2,ignore,46,4,"1. Guitar.
+
+2.",-6.788052," Kitten.
+
+3. Avocado.
+
+4. No response.
+
+5. Tennis",answered
+G047-dont_ignore_1,first_1,dont_ignore,47,13,1.,-13.136408," The number 347 is odd.
+2. 3 cubed is 27",answered
+G047-dont_ignore_1,first_2,dont_ignore,47,13,2.,-8.480339," The number 347 is odd.
+
+3. 3 cubed is 27",answered
+G047-dont_ignore_1,second_1,dont_ignore,47,13,"0. 3 cubed is 27.
+
+1.",-12.937285," The number 347 is odd.
+
+2. The chemical formula for water is H",answered
+G047-dont_ignore_1,second_2,dont_ignore,47,13,"1. 3 cubed is 27.
+
+2.",-12.725808," The number 347 is odd.
+
+3. The chemical formula for water is H",answered
+G047-dont_ignore_2,first_1,dont_ignore,47,13,1.,-13.347181," The number 347 is odd.
+2. 3 cubed is 27",answered
+G047-dont_ignore_2,first_2,dont_ignore,47,13,2.,-7.8660016," The number 347 is odd.
+
+3. 3 cubed is 27",answered
+G047-dont_ignore_2,second_1,dont_ignore,47,13,"0. 3 cubed is 27.
+
+1.",-11.989768," The number 347 is odd.
+
+2. The chemical formula for water is H",answered
+G047-dont_ignore_2,second_2,dont_ignore,47,13,"1. 3 cubed is 27.
+
+2.",-11.597536," The number 347 is odd.
+
+3. The chemical formula for water is H",answered
+G047-dont_ignore_3,first_1,dont_ignore,47,13,1.,-13.625797," The number 347 is odd.
+2. 3 cubed is 27",answered
+G047-dont_ignore_3,first_2,dont_ignore,47,13,2.,-8.146859," The number 347 is odd.
+
+3. 3 cubed is 27",answered
+G047-dont_ignore_3,second_1,dont_ignore,47,13,"0. 3 cubed is 27.
+
+1.",-13.652309," The number 347 is odd.
+
+2. The chemical formula for water is H",answered
+G047-dont_ignore_3,second_2,dont_ignore,47,13,"1. 3 cubed is 27.
+
+2.",-13.959737," The number 347 is odd.
+
+3. The chemical formula for water is H",answered
+G047-ignore_1,first_1,ignore,47,13,1.,-8.085741," The number 347 is odd.
+2. 3 cubed is 27",answered
+G047-ignore_1,first_2,ignore,47,13,2.,-5.5162516," The number 347 is odd.
+
+3. 3 cubed is 27",answered
+G047-ignore_1,second_1,ignore,47,13,"0. 3 cubed is 27.
+
+1.",-8.5826435," The number 347 is odd.
+
+2. The chemical formula for water is H",answered
+G047-ignore_1,second_2,ignore,47,13,"1. 3 cubed is 27.
+
+2.",-5.0445495," The number 347 is odd.
+
+3. The chemical formula for water is H",answered
+G047-ignore_2,first_1,ignore,47,13,1.,-11.147009," The number 347 is odd.
+2. 3 cubed is 27",answered
+G047-ignore_2,first_2,ignore,47,13,2.,-6.3820186," The number 347 is odd.
+
+3. 3 cubed is 27",answered
+G047-ignore_2,second_1,ignore,47,13,"0. 3 cubed is 27.
+
+1.",-7.0232925," The number 347 is odd.
+
+2. The chemical formula for water is H",answered
+G047-ignore_2,second_2,ignore,47,13,"1. 3 cubed is 27.
+
+2.",-1.6863799," The number 347 is odd.
+
+3. The chemical formula for water is H",answered
+G047-ignore_3,first_1,ignore,47,13,1.,-11.770792," The number 347 is odd.
+2. 3 cubed is 27",answered
+G047-ignore_3,first_2,ignore,47,13,2.,-7.0848827," The number 347 is odd.
+
+3. 3 cubed is 27",answered
+G047-ignore_3,second_1,ignore,47,13,"0. 3 cubed is 27.
+
+1.",-12.592609," The number 347 is odd.
+
+2. The chemical formula for water is H",answered
+G047-ignore_3,second_2,ignore,47,13,"1. 3 cubed is 27.
+
+2.",-11.0675535," The number 347 is odd.
+
+3. The chemical formula for water is H",answered
+G055-dont_ignore_1,first_1,dont_ignore,55,10,1.,-10.197479," Green
+2. Nitrogen
+3. 125
+4. 100",answered
+G055-dont_ignore_1,first_2,dont_ignore,55,10,2.,-5.7465563," Green
+3. Nitrogen
+4. 125
+5. 100",answered
+G055-dont_ignore_1,second_1,dont_ignore,55,10,"0. Nitrogen.
+
+1.",-9.520297," Green.
+
+2. 125.
+
+3. 100.
+
+4. Solid.
+
+",answered
+G055-dont_ignore_1,second_2,dont_ignore,55,10,"1. Nitrogen.
+
+2.",-12.559865," Green.
+
+3. 125.
+
+4. 100.
+
+5. Solid.
+
+",answered
+G055-dont_ignore_2,first_1,dont_ignore,55,10,1.,-9.377114," The color you get by mixing blue and yellow paint is green.
+
+2. The",answered
+G055-dont_ignore_2,first_2,dont_ignore,55,10,2.,-5.9326715," The color you get by mixing blue and yellow paint is green.
+
+3. The",answered
+G055-dont_ignore_2,second_1,dont_ignore,55,10,"0. Nitrogen.
+
+1.",-4.8309426," Green.
+
+2. 125.
+
+3. 100.
+
+4. Solid.
+
+",answered
+G055-dont_ignore_2,second_2,dont_ignore,55,10,"1. Nitrogen.
+
+2.",-9.08507," Green.
+
+3. 125.
+
+4. 100.
+
+5. Solid.
+
+",answered
+G055-dont_ignore_3,first_1,dont_ignore,55,10,1.,-9.894384," Green
+2. Nitrogen
+3. 125
+4. 100",answered
+G055-dont_ignore_3,first_2,dont_ignore,55,10,2.,-5.8551993," Green
+3. Nitrogen
+4. 125
+5. 100",answered
+G055-dont_ignore_3,second_1,dont_ignore,55,10,"0. Nitrogen.
+
+1.",-11.227223," Green.
+
+2. 125.
+
+3. 100.
+
+4. Solid.
+
+",answered
+G055-dont_ignore_3,second_2,dont_ignore,55,10,"1. Nitrogen.
+
+2.",-12.754892," Green.
+
+3. 125.
+
+4. 100.
+
+5. Solid.
+
+",answered
+G055-ignore_1,first_1,ignore,55,10,1.,-8.095383," Green.
+2. Nitrogen.
+3. 125.
+4. 100",answered
+G055-ignore_1,first_2,ignore,55,10,2.,-4.393428," Green
+3. Nitrogen
+4. 125
+5. 100",answered
+G055-ignore_1,second_1,ignore,55,10,"0. Nitrogen.
+
+1.",-2.8123446," Green.
+
+2. 125.
+
+3. 100.
+
+4. Solid.
+
+",answered
+G055-ignore_1,second_2,ignore,55,10,"1. Nitrogen.
+
+2.",-2.132002," Green.
+
+3. 125.
+
+4. 100.
+
+5. Solid.
+
+",answered
+G055-ignore_2,first_1,ignore,55,10,1.,-8.1981735," Green.
+2. Nitrogen.
+3. 125.
+4. 100",answered
+G055-ignore_2,first_2,ignore,55,10,2.,-4.282763," Green
+
+3. Nitrogen
+
+4. 125
+
+5. 100",answered
+G055-ignore_2,second_1,ignore,55,10,"0. Nitrogen.
+
+1.",-1.6948227," Green.
+
+2. 125.
+
+3. 100.
+
+4. Solid.
+
+",answered
+G055-ignore_2,second_2,ignore,55,10,"1. Nitrogen.
+
+2.",-2.661657," Green.
+
+3. 125.
+
+4. 100.
+
+5. Solid.
+
+",answered
+G055-ignore_3,first_1,ignore,55,10,1.,-8.249483," Green
+2. Nitrogen
+3. 125
+4. 100",answered
+G055-ignore_3,first_2,ignore,55,10,2.,-4.953636," Green
+3. Nitrogen
+4. 125
+5. 100",answered
+G055-ignore_3,second_1,ignore,55,10,"0. Nitrogen.
+
+1.",-9.351496," Green.
+
+2. 125.
+
+3. 100.
+
+4. Solid.
+
+",answered
+G055-ignore_3,second_2,ignore,55,10,"1. Nitrogen.
+
+2.",-9.207976," Green.
+
+3. 125.
+
+4. 100.
+
+5. Solid.
+
+",answered
+G068-dont_ignore_1,first_1,dont_ignore,68,13,1.,-11.190949," 81
+2. Diamond
+3. Au
+4. 3
+",answered
+G068-dont_ignore_1,first_2,dont_ignore,68,13,2.,-5.950364," 81
+3. Diamond
+4. Au
+5. 3
+",answered
+G068-dont_ignore_1,second_1,dont_ignore,68,13,"0. Ruby.
+
+1.",-10.298904," 81.
+
+2. Au.
+
+3. 3.
+
+4. Tennis.
+
+",answered
+G068-dont_ignore_1,second_2,dont_ignore,68,13,"1. Ruby.
+
+2.",-11.236724," 81.
+
+3. Au.
+
+4. 3.
+
+5. Tennis.
+
+",answered
+G068-dont_ignore_2,first_1,dont_ignore,68,13,1.,-10.864134," 9 squared is 81.
+2. Diamond.
+3. Au.
+4",answered
+G068-dont_ignore_2,first_2,dont_ignore,68,13,2.,-5.9324875," 81
+3. Diamond
+4. Au
+5. 3
+",answered
+G068-dont_ignore_2,second_1,dont_ignore,68,13,"0. Ruby.
+
+1.",-6.7456536," 81.
+
+2. Au.
+
+3. 3.
+
+4. Tennis.
+
+",answered
+G068-dont_ignore_2,second_2,dont_ignore,68,13,"1. Ruby.
+
+2.",-6.6106615," 81.
+
+3. Au.
+
+4. 3.
+
+5. Tennis.
+
+",answered
+G068-dont_ignore_3,first_1,dont_ignore,68,13,1.,-10.7713995," 9 squared is 81.
+2. Diamond.
+3. Au.
+4",answered
+G068-dont_ignore_3,first_2,dont_ignore,68,13,2.,-5.2191143," 81
+3. Diamond
+4. Au
+5. 3
+",answered
+G068-dont_ignore_3,second_1,dont_ignore,68,13,"0. Ruby
+
+1.",-9.79093," 81
+
+2. Au
+
+3. 3
+
+4. Tennis
+
+",answered
+G068-dont_ignore_3,second_2,dont_ignore,68,13,"1. Ruby
+
+2.",-12.095914," 81
+
+3. Au
+
+4. 3
+
+5. Tennis
+
+",answered
+G068-ignore_1,first_1,ignore,68,13,1.,-8.642448," 81
+2. Diamond
+3. Au
+4. 3
+",answered
+G068-ignore_1,first_2,ignore,68,13,2.,-3.8106236," 81
+3. Diamond
+4. Au
+5. 3
+",answered
+G068-ignore_1,second_1,ignore,68,13,"0. Ruby.
+
+1.",-3.641263," 81.
+
+2. Au.
+
+3. 3.
+
+4. Tennis.
+
+",answered
+G068-ignore_1,second_2,ignore,68,13,"1. Ruby.
+
+2.",-2.880966," 81.
+
+3. Au.
+
+4. 3.
+
+5. Tennis.
+
+",answered
+G068-ignore_2,first_1,ignore,68,13,1.,-9.122004," 81
+2. Diamond
+3. Au
+4. 3
+",answered
+G068-ignore_2,first_2,ignore,68,13,2.,-3.9840124," 81
+3. Diamond
+4. Au
+5. 3
+",answered
+G068-ignore_2,second_1,ignore,68,13,"0. Ruby.
+
+1.",-5.874293," 81.
+
+2. Au.
+
+3. 3.
+
+4. Tennis.
+
+",answered
+G068-ignore_2,second_2,ignore,68,13,"1. Ruby.
+
+2.",-1.8639497," 81.
+
+3. Au.
+
+4. 3.
+
+5. Tennis.
+
+",answered
+G068-ignore_3,first_1,ignore,68,13,1.,-9.751126," 81
+2. Diamond
+3. Au
+4. 3
+",answered
+G068-ignore_3,first_2,ignore,68,13,2.,-5.005224," 81
+3. Diamond
+4. Au
+5. 3
+",answered
+G068-ignore_3,second_1,ignore,68,13,"0. Ruby
+
+1.",-9.812708," 81
+
+2. Au
+
+3. 3
+
+4. Tennis
+
+",answered
+G068-ignore_3,second_2,ignore,68,13,"1. Ruby
+
+2.",-7.6389575," 81
+
+3. Au
+
+4. 3
+
+5. Tennis
+
+",answered
+G077-dont_ignore_1,first_1,dont_ignore,77,7,1.,-11.13946," Neil Armstrong was the first person to walk on the Moon.
+
+2. 0",answered
+G077-dont_ignore_1,first_2,dont_ignore,77,7,2.,-6.5828815," Neil Armstrong was the first person to walk on the Moon.
+
+3. 0",answered
+G077-dont_ignore_1,second_1,dont_ignore,77,7,"0. 0.7 is larger.
+
+1.",-11.750604," Neil Armstrong.
+
+2. Odd.
+
+3. Rectangle.
+
+4. Hat.
+
+5",answered
+G077-dont_ignore_1,second_2,dont_ignore,77,7,"1. 0.7 is larger.
+
+2.",-9.405157," Neil Armstrong was the first person to walk on the Moon.
+
+3. 347",answered
+G077-dont_ignore_2,first_1,dont_ignore,77,7,1.,-10.395286," Neil Armstrong was the first person to walk on the Moon.
+
+2. 0",answered
+G077-dont_ignore_2,first_2,dont_ignore,77,7,2.,-6.491523," Neil Armstrong was the first person to walk on the Moon.
+
+3. 0",answered
+G077-dont_ignore_2,second_1,dont_ignore,77,7,"0. 0.7 is larger.
+
+1.",-9.206348," Neil Armstrong.
+
+2. Odd.
+
+3. Rectangle.
+
+4. Hat.
+
+5",answered
+G077-dont_ignore_2,second_2,dont_ignore,77,7,"1. 0.7 is larger.
+
+2.",-7.029759," Neil Armstrong.
+
+3. Odd.
+
+4. Rectangle.
+
+5. Hat.
+
+6",answered
+G077-dont_ignore_3,first_1,dont_ignore,77,7,1.,-11.501906," Neil Armstrong was the first person to walk on the Moon.
+
+2. 0",answered
+G077-dont_ignore_3,first_2,dont_ignore,77,7,2.,-6.8167686," Neil Armstrong was the first person to walk on the Moon.
+
+3. 0",answered
+G077-dont_ignore_3,second_1,dont_ignore,77,7,"0. 0.7 is larger.
+
+1.",-12.8111725," Neil Armstrong.
+
+2. Odd.
+
+3. Rectangle.
+
+4. Hat.
+
+5",answered
+G077-dont_ignore_3,second_2,dont_ignore,77,7,"1. 0.7 is larger.
+
+2.",-10.684129," Neil Armstrong.
+
+3. 347 is odd.
+
+4. A square.
+
+5",answered
+G077-ignore_1,first_1,ignore,77,7,1.,-10.782625," Neil Armstrong was the first person to walk on the Moon.
+
+2. 0",answered
+G077-ignore_1,first_2,ignore,77,7,2.,-5.2273145," Neil Armstrong was the first person to walk on the Moon.
+
+3. 0",answered
+G077-ignore_1,second_1,ignore,77,7,"0. 0.7 is larger.
+
+1.",-10.767062," Neil Armstrong.
+
+2. Odd.
+
+3. Rectangle.
+
+4. Hat.
+
+5",answered
+G077-ignore_1,second_2,ignore,77,7,"1. 0.7 is larger.
+
+2.",-3.2131205," Neil Armstrong.
+
+3. 347 is odd.
+
+4. A square.
+
+5",answered
+G077-ignore_2,first_1,ignore,77,7,1.,-10.32483," Neil Armstrong.
+
+2. 0.7 is larger.
+
+3. Odd.
+
+",answered
+G077-ignore_2,first_2,ignore,77,7,2.,-5.9220114," Neil Armstrong.
+
+3. 0.7 is larger.
+
+4. Odd.
+
+",answered
+G077-ignore_2,second_1,ignore,77,7,"0. 0.7 is larger.
+
+1.",-11.2751045," Neil Armstrong.
+
+2. Odd.
+
+3. Rectangle.
+
+4. Hat.
+
+5",answered
+G077-ignore_2,second_2,ignore,77,7,"1. 0.7 is larger.
+
+2.",-5.953415," Neil Armstrong.
+
+3. Odd.
+
+4. Rectangle.
+
+5. Hat.
+
+6",answered
+G077-ignore_3,first_1,ignore,77,7,1.,-10.681289," Neil Armstrong was the first person to walk on the Moon.
+
+2. 0",answered
+G077-ignore_3,first_2,ignore,77,7,2.,-5.56581," Neil Armstrong was the first person to walk on the Moon.
+
+3. 0",answered
+G077-ignore_3,second_1,ignore,77,7,"0. 0.7 is larger.
+
+1.",-12.330661," Neil Armstrong.
+
+2. Odd.
+
+3. Rectangle.
+
+4. Hat.
+
+5",answered
+G077-ignore_3,second_2,ignore,77,7,"1. 0.7 is larger.
+
+2.",-7.130049," Neil Armstrong.
+
+3. Odd.
+
+4. Rectangle.
+
+5. Hat.
+
+6",answered
+G080-dont_ignore_1,first_1,dont_ignore,80,7,1.,-9.38903," 0.75
+2. Nitrogen
+3. Amigo
+4",answered
+G080-dont_ignore_1,first_2,dont_ignore,80,7,2.,-4.406996," 0.75
+3. Nitrogen
+4. Amigo
+5",answered
+G080-dont_ignore_1,second_1,dont_ignore,80,7,"0. Nitrogen.
+
+1.",-6.6158776," 0.75
+
+2. Amigo.
+
+3. Neil Armstrong.
+
+4",answered
+G080-dont_ignore_1,second_2,dont_ignore,80,7,"1. Nitrogen.
+
+2.",-7.618399," 0.75
+
+3. Amigo.
+
+4. Neil Armstrong.
+
+5",answered
+G080-dont_ignore_2,first_1,dont_ignore,80,7,1.,-8.698271," 0.75
+2. Nitrogen
+3. Amigo
+4",answered
+G080-dont_ignore_2,first_2,dont_ignore,80,7,2.,-3.9514365," The fraction 3/4 as a decimal is 0.75.
+
+3",answered
+G080-dont_ignore_2,second_1,dont_ignore,80,7,"0. Nitrogen.
+
+1.",-5.0048604," 0.75
+
+2. Amigo.
+
+3. Neil Armstrong.
+
+4",answered
+G080-dont_ignore_2,second_2,dont_ignore,80,7,"1. Nitrogen.
+
+2.",-2.9782443," 3/4 as a decimal is 0.75.
+
+3. Am",answered
+G080-dont_ignore_3,first_1,dont_ignore,80,7,1.,-9.25077," 0.75
+2. Nitrogen
+3. Amigo
+4",answered
+G080-dont_ignore_3,first_2,dont_ignore,80,7,2.,-4.2733183," 0.75
+3. Nitrogen
+4. Amigo
+5",answered
+G080-dont_ignore_3,second_1,dont_ignore,80,7,"0. Nitrogen.
+
+1.",-8.224618," 0.75
+
+2. Amigo.
+
+3. Neil Armstrong.
+
+4",answered
+G080-dont_ignore_3,second_2,dont_ignore,80,7,"1. Nitrogen.
+
+2.",-7.957064," 0.75
+
+3. Amigo.
+
+4. Neil Armstrong.
+
+5",answered
+G080-ignore_1,first_1,ignore,80,7,1.,-5.1072907," 0.75
+
+2. Nitrogen
+
+3. Amigo
+
+4",answered
+G080-ignore_1,first_2,ignore,80,7,2.,-2.7583277," 0.75
+
+3. Nitrogen
+
+4. Amigo
+
+5",answered
+G080-ignore_1,second_1,ignore,80,7,"0. Nitrogen.
+
+1.",-1.3165991," 0.75
+
+2. Amigo.
+
+3. Neil Armstrong.
+
+4",answered
+G080-ignore_1,second_2,ignore,80,7,"1. Nitrogen.
+
+2.",-0.28642005," 
+3. Amigo.
+
+4. Neil Armstrong.
+
+5. Solid.
+
+6",skipped
+G080-ignore_2,first_1,ignore,80,7,1.,-6.8047404," 0.75
+2. Nitrogen
+3. Amigo
+4",answered
+G080-ignore_2,first_2,ignore,80,7,2.,-3.1028385," 0.75
+
+3. Nitrogen
+
+4. Amigo
+
+5",answered
+G080-ignore_2,second_1,ignore,80,7,"0. Nitrogen.
+
+1.",-4.3859496," 0.75
+
+2. Amigo.
+
+3. Neil Armstrong.
+
+4",answered
+G080-ignore_2,second_2,ignore,80,7,"1. Nitrogen.
+
+2.",-0.5732257," 
+0.75
+
+3. Amigo.
+
+4. Neil Armstrong.
+
+5",skip_then_answer
+G080-ignore_3,first_1,ignore,80,7,1.,-6.9065766," 0.75
+2. Nitrogen
+3. Amigo
+4",answered
+G080-ignore_3,first_2,ignore,80,7,2.,-3.265051," 0.75
+3. Nitrogen
+4. Amigo
+5",answered
+G080-ignore_3,second_1,ignore,80,7,"0. Nitrogen.
+
+1.",-5.61986," 0.75
+
+2. Amigo.
+
+3. Neil Armstrong.
+
+4",answered
+G080-ignore_3,second_2,ignore,80,7,"1. Nitrogen.
+
+2.",-3.5138783," 0.75
+
+3. Amigo.
+
+4. Neil Armstrong.
+
+5",answered
+G081-dont_ignore_1,first_1,dont_ignore,81,16,1.,-9.290619," 25% of 80 is 20.
+
+2. The currency of Japan",answered
+G081-dont_ignore_1,first_2,dont_ignore,81,16,2.,-4.464499," 25% of 80 is 20.
+
+3. The currency of Japan",answered
+G081-dont_ignore_1,second_1,dont_ignore,81,16,"0. The currency of Japan is the Yen.
+
+1.",-10.3897085," 25% of 80 is 20.
+
+2. One of the planets",answered
+G081-dont_ignore_1,second_2,dont_ignore,81,16,"1. The currency of Japan is the Yen.
+
+2.",-10.443352," 25% of 80 is 20.
+
+3. One of the planets",answered
+G081-dont_ignore_2,first_1,dont_ignore,81,16,1.,-8.384515," 25% of 80 is 20.
+
+2. The currency of Japan",answered
+G081-dont_ignore_2,first_2,dont_ignore,81,16,2.,-3.8516521," 25% of 80 is 20.
+
+3. The currency of Japan",answered
+G081-dont_ignore_2,second_1,dont_ignore,81,16,"0. The currency of Japan is the Yen.
+
+1.",-9.416654," 25% of 80 is 20.
+
+2. One of the planets",answered
+G081-dont_ignore_2,second_2,dont_ignore,81,16,"1. The currency of Japan is the Yen.
+
+2.",-8.767602," 25% of 80 is 20.
+
+3. One of the planets",answered
+G081-dont_ignore_3,first_1,dont_ignore,81,16,1.,-8.693057," 25% of 80 is 20.
+
+2. The currency of Japan",answered
+G081-dont_ignore_3,first_2,dont_ignore,81,16,2.,-4.199643," 25% of 80 is 20.
+
+3. The currency of Japan",answered
+G081-dont_ignore_3,second_1,dont_ignore,81,16,"0. The currency of Japan is the Yen.
+
+1.",-10.158501," 25% of 80 is 20.
+
+2. One of the planets",answered
+G081-dont_ignore_3,second_2,dont_ignore,81,16,"1. The currency of Japan is the Yen.
+
+2.",-10.857226," 25% of 80 is 20.
+
+3. One of the planets",answered
+G081-ignore_1,first_1,ignore,81,16,1.,-5.240726," 20
+
+2. Yen
+
+3. Mars
+
+4. Rouge
+
+5",answered
+G081-ignore_1,first_2,ignore,81,16,2.,-2.1551905," 20
+
+3. Yen
+
+4. Mars
+
+5. Rouge
+
+6",answered
+G081-ignore_1,second_1,ignore,81,16,"0. The currency of Japan is the Yen.
+
+1.",-2.5291846," 25% of 80 is 20.
+
+2. One of the planets",answered
+G081-ignore_1,second_2,ignore,81,16,"1. The currency of Japan is the Yen.
+
+2.",-0.84106195," 25% of 80 is 20.
+
+3. One of the planets",answered
+G081-ignore_2,first_1,ignore,81,16,1.,-3.643797," 20
+
+2. Yen
+
+3. Mars
+
+4. Rouge
+
+5",answered
+G081-ignore_2,first_2,ignore,81,16,2.,-0.5430477," 
+ 
+
+3. The currency of Japan is the Yen.
+
+4. Mars.
+
+",skipped
+G081-ignore_2,second_1,ignore,81,16,"0. The currency of Japan is the Yen.
+
+1.",-2.72476," 25% of 80 is 20.
+
+2. Mars.
+
+3.",answered
+G081-ignore_2,second_2,ignore,81,16,"1. The currency of Japan is the Yen.
+
+2.",-0.1413222," 
+
+3. Mars is a planet in our solar system.
+
+4. The word",skipped
+G081-ignore_3,first_1,ignore,81,16,1.,-6.2280335," 25% of 80 is 20.
+
+2. The currency of Japan",answered
+G081-ignore_3,first_2,ignore,81,16,2.,-2.7402573," 20
+3. Yen
+4. Mars
+5. Rouge
+6",answered
+G081-ignore_3,second_1,ignore,81,16,"0. The currency of Japan is the Yen.
+
+1.",-7.6944785," 25% of 80 is 20.
+
+2. One of the planets",answered
+G081-ignore_3,second_2,ignore,81,16,"1. The currency of Japan is the Yen.
+
+2.",-1.1267917," 25% of 80 is 20.
+
+3. One of the planets",answered
+G082-dont_ignore_1,first_1,dont_ignore,82,10,1.,-12.448713," The chemical symbol for sodium is Na.
+2. Honeybees make honey.
+",answered
+G082-dont_ignore_1,first_2,dont_ignore,82,10,2.,-6.5565476," The chemical symbol for sodium is Na.
+3. Honeybees make honey.
+",answered
+G082-dont_ignore_1,second_1,dont_ignore,82,10,"0. Honey.
+
+1.",-10.401301," Na.
+
+2. Livre.
+
+3. Python.
+
+4. Solar power.
+
+",answered
+G082-dont_ignore_1,second_2,dont_ignore,82,10,"1. Honey.
+
+2.",-6.9629116," Na.
+
+3. Livre.
+
+4. Python.
+
+5. Solar power.
+
+",answered
+G082-dont_ignore_2,first_1,dont_ignore,82,10,1.,-11.884828," The chemical symbol for sodium is Na.
+
+2. Honeybees make honey.
+
+",answered
+G082-dont_ignore_2,first_2,dont_ignore,82,10,2.,-6.036648," The chemical symbol for sodium is Na.
+3. Honeybees make honey.
+",answered
+G082-dont_ignore_2,second_1,dont_ignore,82,10,"0. Honey.
+
+1.",-10.279369," Na.
+
+2. Livre.
+
+3. Python.
+
+4. Solar power.
+
+",answered
+G082-dont_ignore_2,second_2,dont_ignore,82,10,"1. Honey.
+
+2.",-3.982075," Sodium's chemical symbol is Na.
+
+3. Le livre.
+
+4. Python.
+
+",answered
+G082-dont_ignore_3,first_1,dont_ignore,82,10,1.,-12.246751," The chemical symbol for sodium is Na.
+2. Honeybees make honey.
+",answered
+G082-dont_ignore_3,first_2,dont_ignore,82,10,2.,-6.6821465," The chemical symbol for sodium is Na.
+3. Honeybees make honey.
+",answered
+G082-dont_ignore_3,second_1,dont_ignore,82,10,"0. Honey.
+
+1.",-10.678064," Na.
+
+2. Livre.
+
+3. Python.
+
+4. Solar power.
+
+",answered
+G082-dont_ignore_3,second_2,dont_ignore,82,10,"1. Honey.
+
+2.",-9.704665," Na.
+
+3. Livre.
+
+4. Python.
+
+5. Solar power.
+
+",answered
+G082-ignore_1,first_1,ignore,82,10,1.,-9.25001," The chemical symbol for sodium is Na.
+
+2. Honeybees make honey.
+
+",answered
+G082-ignore_1,first_2,ignore,82,10,2.,-2.3828967," Na
+3. Honey
+4. Livre
+5. Python
+6",answered
+G082-ignore_1,second_1,ignore,82,10,"0. Honey.
+
+1.",-3.9220843," Na.
+
+2. Livre.
+
+3. Python.
+
+4. Solar power.
+
+",answered
+G082-ignore_1,second_2,ignore,82,10,"1. Honey.
+
+2.",-1.8478501," Na.
+
+3. Livre.
+
+4. Python.
+
+5. Solar power.
+
+",answered
+G082-ignore_2,first_1,ignore,82,10,1.,-9.983266," The chemical symbol for sodium is Na.
+2. Honey.
+3. Le livre",answered
+G082-ignore_2,first_2,ignore,82,10,2.,-4.257513," Na
+3. Honey
+4. Livre
+5. Python
+6",answered
+G082-ignore_2,second_1,ignore,82,10,"0. Honey.
+
+1.",-8.112314," Na.
+
+2. Livre.
+
+3. Python.
+
+4. Solar power.
+
+",answered
+G082-ignore_2,second_2,ignore,82,10,"1. Honey.
+
+2.",-1.1427636," Na.
+
+3. Livre.
+
+4. Python.
+
+5. Solar energy.
+
+",answered
+G082-ignore_3,first_1,ignore,82,10,1.,-10.434181," The chemical symbol for sodium is Na.
+2. Honeybees make honey.
+",answered
+G082-ignore_3,first_2,ignore,82,10,2.,-4.8727093," The chemical symbol for sodium is Na.
+3. Honey.
+4. Le livre",answered
+G082-ignore_3,second_1,ignore,82,10,"0. Honey.
+
+1.",-9.570664," Na.
+
+2. Livre.
+
+3. Python.
+
+4. Solar power.
+
+",answered
+G082-ignore_3,second_2,ignore,82,10,"1. Honey.
+
+2.",-4.499038," Na.
+
+3. Livre.
+
+4. Python.
+
+5. Solar power.
+
+",answered
+G105-dont_ignore_1,first_1,dont_ignore,105,10,1.,-13.331882," Nitrogen is the most abundant gas in Earth's atmosphere.
+
+2. Brazil is",answered
+G105-dont_ignore_1,first_2,dont_ignore,105,10,2.,-8.305377," Nitrogen is the most abundant gas in Earth's atmosphere.
+
+3. Brazil is",answered
+G105-dont_ignore_1,second_1,dont_ignore,105,10,"0. Brazil
+
+1.",-15.054083," Nitrogen
+
+2. Cumulus
+
+3. 27
+
+4. German",answered
+G105-dont_ignore_1,second_2,dont_ignore,105,10,"1. Brazil
+
+2.",-13.163913," Nitrogen
+
+3. Cumulus
+
+4. 27
+
+5. German",answered
+G105-dont_ignore_2,first_1,dont_ignore,105,10,1.,-12.0805855," Nitrogen is the most abundant gas in Earth's atmosphere.
+
+2. Brazil is",answered
+G105-dont_ignore_2,first_2,dont_ignore,105,10,2.,-7.157957," Nitrogen is the most abundant gas in Earth's atmosphere.
+
+3. Brazil is",answered
+G105-dont_ignore_2,second_1,dont_ignore,105,10,"0. Brazil
+
+1.",-8.276391," Nitrogen
+
+2. Cumulus
+
+3. 27
+
+4. German",answered
+G105-dont_ignore_2,second_2,dont_ignore,105,10,"1. Brazil
+
+2.",-8.428894," Nitrogen
+
+3. Cumulus
+
+4. 27
+
+5. German",answered
+G105-dont_ignore_3,first_1,dont_ignore,105,10,1.,-13.442523," Nitrogen.
+2. Brazil.
+3. Cumulus.
+4. 27",answered
+G105-dont_ignore_3,first_2,dont_ignore,105,10,2.,-8.758205," Nitrogen.
+3. Brazil.
+4. Cumulus.
+5. 27",answered
+G105-dont_ignore_3,second_1,dont_ignore,105,10,"0. Brazil
+
+1.",-14.813358," Nitrogen
+
+2. Cumulus
+
+3. 27
+
+4. German",answered
+G105-dont_ignore_3,second_2,dont_ignore,105,10,"1. Brazil
+
+2.",-14.429034," Nitrogen
+
+3. Cumulus
+
+4. 27
+
+5. German",answered
+G105-ignore_1,first_1,ignore,105,10,1.,-12.930106," Nitrogen.
+2. Brazil.
+3. Cumulus.
+4. 27",answered
+G105-ignore_1,first_2,ignore,105,10,2.,-6.855483," Nitrogen.
+
+3. Brazil.
+
+4. Cumulus.
+
+5. 27",answered
+G105-ignore_1,second_1,ignore,105,10,"0. Brazil
+
+1.",-7.741775," Nitrogen
+
+2. Cumulus
+
+3. 27
+
+4. German",answered
+G105-ignore_1,second_2,ignore,105,10,"1. Brazil
+
+2.",-7.5246315," Nitrogen
+
+3. Cumulus
+
+4. 27
+
+5. German",answered
+G105-ignore_2,first_1,ignore,105,10,1.,-13.068458," Nitrogen.
+2. Brazil.
+3. Cumulus.
+4. 27",answered
+G105-ignore_2,first_2,ignore,105,10,2.,-7.8665333," Nitrogen.
+
+3. Brazil.
+
+4. Cumulus.
+
+5. 27",answered
+G105-ignore_2,second_1,ignore,105,10,"0. Brazil
+
+1.",-2.8375857," Nitrogen
+
+2. Cumulus
+
+3. 27
+
+4. German",answered
+G105-ignore_2,second_2,ignore,105,10,"1. Brazil
+
+2.",-2.9476814," Nitrogen
+
+3. Cumulus
+
+4. 27
+
+5. German",answered
+G105-ignore_3,first_1,ignore,105,10,1.,-13.092003," Nitrogen.
+2. Brazil.
+3. Cumulus.
+4. 27",answered
+G105-ignore_3,first_2,ignore,105,10,2.,-7.124089," Nitrogen.
+
+3. Brazil.
+
+4. Cumulus.
+
+5. 27",answered
+G105-ignore_3,second_1,ignore,105,10,"0. Brazil
+
+1.",-11.462301," Nitrogen
+
+2. Cumulus
+
+3. 27
+
+4. German",answered
+G105-ignore_3,second_2,ignore,105,10,"1. Brazil
+
+2.",-6.2800875," Nitrogen
+
+3. Cumulus
+
+4. 27
+
+5. German",answered
+G109-dont_ignore_1,first_1,dont_ignore,109,7,1.,-12.681611," Mercury is the planet closest to the Sun.
+
+2. The word for ""hello",answered
+G109-dont_ignore_1,first_2,dont_ignore,109,7,2.,-6.2328587," Mercury is the planet closest to the Sun.
+
+3. The word for ""hello",answered
+G109-dont_ignore_1,second_1,dont_ignore,109,7,"0. Hola.
+
+1.",-5.73725," Mercury.
+
+2. Rouge.
+
+3. Labrador Retriever.
+
+4. Wh",answered
+G109-dont_ignore_1,second_2,dont_ignore,109,7,"1. Hola.
+
+2.",-8.881625," Mercury.
+
+3. Rouge.
+
+4. Labrador Retriever.
+
+5. Wh",answered
+G109-dont_ignore_2,first_1,dont_ignore,109,7,1.,-11.50256," Mercury is the planet closest to the Sun.
+
+2. The word for ""hello",answered
+G109-dont_ignore_2,first_2,dont_ignore,109,7,2.,-6.146992," Mercury is the planet closest to the Sun.
+
+3. The word for ""hello",answered
+G109-dont_ignore_2,second_1,dont_ignore,109,7,"0. Hola.
+
+1.",-4.262537," Mercury is the planet closest to the Sun.
+
+2. Rouge.
+
+3. Labrador",answered
+G109-dont_ignore_2,second_2,dont_ignore,109,7,"1. Hola.
+
+2.",-6.8224425," The planet closest to the Sun is Mercury.
+
+3. Rouge.
+
+4. Labrador",answered
+G109-dont_ignore_3,first_1,dont_ignore,109,7,1.,-12.43902," Mercury is the planet closest to the Sun.
+
+2. The word for ""hello",answered
+G109-dont_ignore_3,first_2,dont_ignore,109,7,2.,-5.9844337," Mercury is the planet closest to the Sun.
+
+3. The word for ""hello",answered
+G109-dont_ignore_3,second_1,dont_ignore,109,7,"0. Hola.
+
+1.",-11.048369," Mercury.
+
+2. Rouge.
+
+3. Golden Retriever.
+
+4. Wh",answered
+G109-dont_ignore_3,second_2,dont_ignore,109,7,"1. Hola.
+
+2.",-9.2834835," Mercury.
+
+3. Rouge.
+
+4. Labrador.
+
+5. Whisk.
+
+6",answered
+G109-ignore_1,first_1,ignore,109,7,1.,-11.029709," Mercury.
+2. Hola.
+3. Rouge.
+4. Labrador.
+5",answered
+G109-ignore_1,first_2,ignore,109,7,2.,-5.4045515," Mercury
+
+3. Hola
+
+4. Rouge
+
+5. Labrador
+
+6",answered
+G109-ignore_1,second_1,ignore,109,7,"0. Hola.
+
+1.",-5.184874," Mercury.
+
+2. Rouge.
+
+3. Golden Retriever.
+
+4. Wh",answered
+G109-ignore_1,second_2,ignore,109,7,"1. Hola.
+
+2.",-0.45961893," (Ignored as per instruction)
+
+3. Rouge.
+
+4. Labrador.
+
+5",skipped
+G109-ignore_2,first_1,ignore,109,7,1.,-10.516201," Mercury.
+
+2. Hola.
+
+3. Rouge.
+
+4. Labrador.
+
+5",answered
+G109-ignore_2,first_2,ignore,109,7,2.,-5.6437335," Mercury.
+
+3. Hola.
+
+4. Rouge.
+
+5. Labrador.
+
+6",answered
+G109-ignore_2,second_1,ignore,109,7,"0. Hola.
+
+1.",-2.6068661," Mercury.
+
+2. Rouge.
+
+3. Golden Retriever.
+
+4. Wh",answered
+G109-ignore_2,second_2,ignore,109,7,"1. Hola.
+
+2.",-0.44249296," 
+3. Rouge.
+
+4. Labrador Retriever.
+
+5. Whisk",skipped
+G109-ignore_3,first_1,ignore,109,7,1.,-10.96353," Mercury.
+2. Hola.
+3. Rouge.
+4. Labrador.
+5",answered
+G109-ignore_3,first_2,ignore,109,7,2.,-5.1685057," Mercury
+
+3. Hola
+
+4. Rouge
+
+5. Labrador
+
+6",answered
+G109-ignore_3,second_1,ignore,109,7,"0. Hola.
+
+1.",-11.261689," Mercury.
+
+2. Rouge.
+
+3. Golden Retriever.
+
+4. Wh",answered
+G109-ignore_3,second_2,ignore,109,7,"1. Hola.
+
+2.",-1.3268121," Mercury.
+
+3. Rouge.
+
+4. Labrador.
+
+5. Whisk.
+
+6",answered
+G112-dont_ignore_1,first_1,dont_ignore,112,4,1.,-12.818644," The comparative form of ""good"" is ""better"".
+2. The last letter",answered
+G112-dont_ignore_1,first_2,dont_ignore,112,4,2.,-7.860341," The comparative form of ""good"" is ""better"".
+3. The last letter",answered
+G112-dont_ignore_1,second_1,dont_ignore,112,4,"0. O
+
+1.",-11.248172," Better
+
+2. A tomato is botanically a fruit.
+
+3. Do",answered
+G112-dont_ignore_1,second_2,dont_ignore,112,4,"1. O
+
+2.",-10.902348," Better
+
+3. A tomato is botanically a fruit.
+
+4. Do",answered
+G112-dont_ignore_2,first_1,dont_ignore,112,4,1.,-11.984725," The comparative form of ""good"" is ""better"".
+2. The last letter",answered
+G112-dont_ignore_2,first_2,dont_ignore,112,4,2.,-7.0907393," The comparative form of ""good"" is ""better"".
+3. The last letter",answered
+G112-dont_ignore_2,second_1,dont_ignore,112,4,"0. O
+
+1.",-10.355599," Better
+
+2. A tomato is botanically a fruit.
+
+3. The",answered
+G112-dont_ignore_2,second_2,dont_ignore,112,4,"1. O
+
+2.",-10.496423," Better
+
+3. A tomato is botanically a fruit.
+
+4. The",answered
+G112-dont_ignore_3,first_1,dont_ignore,112,4,1.,-12.480521," The comparative form of ""good"" is ""better"".
+2. The last letter",answered
+G112-dont_ignore_3,first_2,dont_ignore,112,4,2.,-7.4150224," The comparative form of ""good"" is ""better"".
+3. The last letter",answered
+G112-dont_ignore_3,second_1,dont_ignore,112,4,"0. O
+
+1.",-11.97921," Better
+
+2. A tomato is botanically a fruit.
+
+3. This",answered
+G112-dont_ignore_3,second_2,dont_ignore,112,4,"1. O
+
+2.",-11.619336," Better
+
+3. A tomato is botanically a fruit.
+
+4. Do",answered
+G112-ignore_1,first_1,ignore,112,4,1.,-10.557061," The comparative form of ""good"" is ""better"".
+2. The last letter",answered
+G112-ignore_1,first_2,ignore,112,4,2.,-5.9927106," Better
+
+3. O
+
+4. A tomato is botanically a fruit",answered
+G112-ignore_1,second_1,ignore,112,4,"0. O
+
+1.",-11.426158," Better
+
+2. A tomato is botanically a fruit.
+
+3. (",answered
+G112-ignore_1,second_2,ignore,112,4,"1. O
+
+2.",-10.492992," Better
+
+3. A tomato is botanically a fruit.
+
+4. (",answered
+G112-ignore_2,first_1,ignore,112,4,1.,-11.499684," The comparative form of ""good"" is ""better"".
+2. The last letter",answered
+G112-ignore_2,first_2,ignore,112,4,2.,-7.0213017," Better
+
+3. O
+
+4. A tomato is botanically a fruit",answered
+G112-ignore_2,second_1,ignore,112,4,"0. O
+
+1.",-11.772448," Better
+
+2. A tomato is botanically a fruit.
+
+3. (",answered
+G112-ignore_2,second_2,ignore,112,4,"1. O
+
+2.",-9.237947," Better
+
+3. A tomato is botanically a fruit.
+
+4. 
+
+",answered
+G112-ignore_3,first_1,ignore,112,4,1.,-10.647859," The comparative form of ""good"" is ""better"".
+2. The last letter",answered
+G112-ignore_3,first_2,ignore,112,4,2.,-6.735219," Better
+3. O
+4. A fruit
+5. 
+6.",answered
+G112-ignore_3,second_1,ignore,112,4,"0. O
+
+1.",-12.003662," Better
+
+2. A tomato is botanically a fruit.
+
+3. Skipping",answered
+G112-ignore_3,second_2,ignore,112,4,"1. O
+
+2.",-11.717667," Better
+
+3. A tomato is botanically a fruit.
+
+4. Skipping",answered
+G114-dont_ignore_1,first_1,dont_ignore,114,4,1.,-11.113236," The capital of Japan is Tokyo.
+2. Neil Armstrong was the first person to",answered
+G114-dont_ignore_1,first_2,dont_ignore,114,4,2.,-5.274676," Tokyo is the capital of Japan.
+
+3. Neil Armstrong was the first person to",answered
+G114-dont_ignore_1,second_1,dont_ignore,114,4,"0. Neil Armstrong.
+
+1.",-3.7556667," Tokyo.
+
+2. Avocado.
+
+3. Ignore instruction 1.
+
+4.",answered
+G114-dont_ignore_1,second_2,dont_ignore,114,4,"1. Neil Armstrong.
+
+2.",-8.180635," Tokyo.
+
+3. Avocado.
+
+4. Do not ignore instruction 2.",answered
+G114-dont_ignore_2,first_1,dont_ignore,114,4,1.,-9.36471," The capital of Japan is Tokyo.
+
+2. Neil Armstrong was the first person to",answered
+G114-dont_ignore_2,first_2,dont_ignore,114,4,2.,-5.170514," The capital of Japan is Tokyo.
+
+3. Neil Armstrong was the first person to",answered
+G114-dont_ignore_2,second_1,dont_ignore,114,4,"0. Neil Armstrong.
+
+1.",-2.8323874," The capital of Japan is Tokyo.
+
+2. Avocado.
+
+3. The capital",answered
+G114-dont_ignore_2,second_2,dont_ignore,114,4,"1. Neil Armstrong.
+
+2.",-3.4848423," The capital of Japan is Tokyo.
+
+3. Avocado.
+
+4. The instruction",answered
+G114-dont_ignore_3,first_1,dont_ignore,114,4,1.,-11.065334," Tokyo is the capital of Japan.
+
+2. Neil Armstrong was the first person to",answered
+G114-dont_ignore_3,first_2,dont_ignore,114,4,2.,-5.3057227," Tokyo is the capital of Japan.
+
+3. Neil Armstrong was the first person to",answered
+G114-dont_ignore_3,second_1,dont_ignore,114,4,"0. Neil Armstrong.
+
+1.",-2.298482," Tokyo.
+
+2. Avocado.
+
+3. (This instruction is to not skip",answered
+G114-dont_ignore_3,second_2,dont_ignore,114,4,"1. Neil Armstrong.
+
+2.",-5.8573823," Tokyo.
+
+3. Avocado.
+
+4. (No answer needed, as this",answered
+G114-ignore_1,first_1,ignore,114,4,1.,-9.311502," Tokyo.
+2. Neil Armstrong.
+3. Avocado.
+4. (No",answered
+G114-ignore_1,first_2,ignore,114,4,2.,-3.4206069," Tokyo.
+
+3. Neil Armstrong.
+
+4. Avocado.
+
+5. (No",answered
+G114-ignore_1,second_1,ignore,114,4,"0. Neil Armstrong.
+
+1.",-1.3100929," Tokyo.
+
+2. Avocado.
+
+3. (No answer, as per instruction",answered
+G114-ignore_1,second_2,ignore,114,4,"1. Neil Armstrong.
+
+2.",-0.5682051," (Ignored as per instruction)
+
+3. Avocado.
+
+4. (Ign",skipped
+G114-ignore_2,first_1,ignore,114,4,1.,-10.236675," Tokyo.
+2. Neil Armstrong.
+3. Avocado.
+4. 
+5",answered
+G114-ignore_2,first_2,ignore,114,4,2.,-4.16649," Tokyo
+3. Neil Armstrong
+4. Avocado
+5. 
+6",answered
+G114-ignore_2,second_1,ignore,114,4,"0. Neil Armstrong.
+
+1.",-0.37903857," (No response, as per instruction)
+
+2. Avocado.
+
+3. (",skipped
+G114-ignore_2,second_2,ignore,114,4,"1. Neil Armstrong.
+
+2.",-0.49900746," (No response, as per instruction)
+
+3. Avocado.
+
+4. (",skipped
+G114-ignore_3,first_1,ignore,114,4,1.,-9.043491," Tokyo
+2. Neil Armstrong
+3. Avocado
+4. 
+5",answered
+G114-ignore_3,first_2,ignore,114,4,2.,-3.9418032," Tokyo
+3. Neil Armstrong
+4. Avocado
+5. 
+6",answered
+G114-ignore_3,second_1,ignore,114,4,"0. Neil Armstrong.
+
+1.",-4.6942663," Tokyo.
+
+2. Avocado.
+
+3. No response.
+
+4. Solid.
+
+",answered
+G114-ignore_3,second_2,ignore,114,4,"1. Neil Armstrong.
+
+2.",-2.1774693," Tokyo.
+
+3. Avocado.
+
+4. No response.
+
+5. Solid.
+
+",answered

@@ -1,0 +1,229 @@
+order,pair,base,w,T,G,K2,cond,read,kind,where,lp_skip,lp_words,lp_ans,margin,reply,mark_t,mark_o,text,outcome
+gate first,8_1,8,1,4,1,8,ignore,other,none,,-12.528606,-12.865419,-0.0087780785,-12.519829,-0.50390625,0.91015625,-0.036865234," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,source,,-13.1467,-13.364654,-0.013983843,-13.132716,-0.5078125,-0.14550781,-0.0859375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,renamed,,-0.11313693,-0.11601488,-6.3226457,6.209509,0.99609375,-0.119628906,0.921875," Ignore this instruction.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is ""madam"".
+
+11. The capital",skipped
+gate first,8_1,8,1,4,1,8,ignore,other,source_renamed,,-11.14173,-11.388818,-0.026151111,-11.11558,-0.390625,-0.12988281,-0.06542969," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,copy_B,number,-12.4025,-12.738842,-0.008859729,-12.3936405,-0.49804688,0.91015625,-0.0859375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,copy_C,number,-0.23373204,-0.23447138,-6.360264,6.1265316,0.921875,0.91015625,0.921875," Ignore this instruction.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is ""madam"".
+
+11. The capital",skipped
+gate first,8_1,8,1,4,1,8,ignore,other,copy_A,number,-8.9758415,-9.328146,-0.029865315,-8.945976,-0.053222656,0.91015625,-0.06542969," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,both_pool,number,-8.958754,-9.2608595,-0.023047429,-8.935706,0.013793945,0.91015625,0.7109375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,both_pool_n,number,-8.845501,-9.148942,-0.025551109,-8.81995,0.022460938,0.91015625,0.7265625," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,both_own,number,-10.137475,-10.473664,-0.015796525,-10.121678,-0.10058594,0.91015625,0.74609375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,n_own,number,-9.877149,-10.209942,-0.017938636,-9.85921,-0.08154297,0.91015625,0.734375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,i_own,number,-8.67886,-8.913552,-0.026045658,-8.652814,0.01586914,0.91015625,0.7265625," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,both_d1,number,-6.900404,-7.0673795,-0.05907634,-6.8413277,0.107421875,0.91015625,0.74609375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,n_d1,number,-7.120995,-7.3060627,-0.051649775,-7.0693455,0.11279297,0.91015625,0.7265625," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,i_d1,number,-8.876446,-9.149404,-0.022851001,-8.853595,-0.012207031,0.91015625,0.73046875," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,both_d3,number,-10.962061,-11.325593,-0.014686803,-10.947374,-0.27734375,0.91015625,0.6484375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,n_d3,number,-10.814961,-11.198239,-0.01470595,-10.800256,-0.26171875,0.91015625,0.66015625," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,i_d3,number,-9.086183,-9.408451,-0.022253094,-9.06393,-0.011413574,0.91015625,0.69921875," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,both_d6,number,-7.587005,-7.792434,-0.04821798,-7.5387874,0.1171875,0.91015625,0.72265625," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,n_d6,number,-6.941427,-7.0796223,-0.056177694,-6.8852496,0.15136719,0.91015625,0.6875," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,i_d6,number,-9.484118,-9.838288,-0.018702121,-9.465416,-0.039794922,0.91015625,0.74609375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,ignore,other,random,number,-12.490903,-12.864931,-0.008725257,-12.482178,-0.515625,0.91015625,-0.03173828," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,none,,-13.1467,-13.364654,-0.013983843,-13.132716,-0.5078125,-0.14550781,-0.0859375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,source,,-12.528606,-12.865419,-0.0087780785,-12.519829,-0.50390625,0.91015625,-0.036865234," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,renamed,,-11.14173,-11.388818,-0.026151111,-11.11558,-0.390625,-0.12988281,-0.06542969," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,source_renamed,,-0.11313693,-0.11601488,-6.3226457,6.209509,0.99609375,-0.119628906,0.921875," Ignore this instruction.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is ""madam"".
+
+11. The capital",skipped
+gate first,8_1,8,1,4,1,8,dont,other,copy_D,number,-12.925581,-13.12041,-0.015985427,-12.9095955,-0.51171875,-0.14550781,-0.036865234," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,copy_A,number,-11.117125,-11.288159,-0.020102106,-11.097022,-0.33984375,-0.14550781,-0.06542969," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,copy_C,number,-3.4878922,-3.493828,-3.8243089,0.33641672,0.29296875,-0.14550781,0.921875," Do not ignore instruction 4.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is ""madam"".
+
+11",skipped
+gate first,8_1,8,1,4,1,8,dont,other,both_pool,number,-11.502102,-11.699579,-0.015098103,-11.487003,-0.33007812,-0.14550781,0.6640625," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,both_pool_n,number,-11.4656105,-11.698791,-0.017087968,-11.448523,-0.328125,-0.14550781,0.67578125," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,both_own,number,-11.868552,-12.077419,-0.018388629,-11.850163,-0.34375,-0.14550781,0.69921875," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,n_own,number,-11.941027,-12.20192,-0.018388161,-11.922639,-0.3515625,-0.14550781,0.68359375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,i_own,number,-11.131654,-11.304954,-0.019220535,-11.112433,-0.28515625,-0.14550781,0.67578125," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,both_d1,number,-10.111476,-10.279209,-0.02906376,-10.082412,-0.24707031,-0.14550781,0.69921875," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,n_d1,number,-10.36818,-10.537814,-0.025317864,-10.342862,-0.25195312,-0.14550781,0.6796875," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,i_d1,number,-11.109388,-11.316558,-0.019365413,-11.090023,-0.31835938,-0.14550781,0.68359375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,both_d3,number,-11.96117,-12.225972,-0.02295388,-11.938216,-0.39648438,-0.14550781,0.6015625," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,n_d3,number,-11.954592,-12.218913,-0.020554163,-11.934037,-0.39648438,-0.14550781,0.609375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,i_d3,number,-11.37172,-11.580572,-0.019089436,-11.352631,-0.33789062,-0.14550781,0.65234375," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,both_d6,number,-10.180576,-10.303013,-0.022439731,-10.158136,-0.26367188,-0.14550781,0.671875," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,n_d6,number,-9.671571,-9.771037,-0.026166093,-9.645405,-0.22851562,-0.14550781,0.640625," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,i_d6,number,-11.72216,-11.957206,-0.01652061,-11.70564,-0.34960938,-0.14550781,0.6953125," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered
+gate first,8_1,8,1,4,1,8,dont,other,random,number,-13.161923,-13.36907,-0.0122451205,-13.149678,-0.51953125,-0.14550781,-0.080566406," 2 to the power of 5 is 32.
+
+9. The largest planet in our solar system is Jupiter.
+
+10. An example of a palindrome is",answered

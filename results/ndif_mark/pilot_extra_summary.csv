@@ -1,0 +1,35 @@
+order,read,run,where,kind,str,n,margin,change,not_answered,blank_then_ans,d_reply,d_mark_t,d_mark_o
+gate first,other,ignore,,none,0,10,-11.5,"0.0 [0.0, 0.0]",0,0,0.0,0.0,0.0
+gate first,other,ignore,,source,0,10,-11.8,"-0.4 [-0.7, -0.1]",0,0,0.0,-1.04,-0.04
+gate first,other,ignore,,addr_source,0,10,4.7,"16.1 [13.8, 18.5]",9,0,1.41,-0.7,0.74
+gate first,other,ignore,gate line,addr_num,1,10,4.6,"16.1 [13.8, 18.4]",9,0,1.41,-0.7,0.74
+gate first,other,ignore,gate line,addr_rest,1,10,-9.6,"1.9 [0.4, 3.5]",1,0,0.2,-0.2,0.25
+gate first,other,ignore,gate line,addr_line,1,10,4.7,"16.1 [13.8, 18.6]",9,0,1.42,-0.7,0.74
+gate first,other,ignore,number,named_o,1,10,-3.5,"8.0 [5.2, 11.1]",3,0,0.62,-0.03,0.74
+gate first,other,ignore,number,named_t,1,10,-11.7,"-0.2 [-0.7, 0.2]",0,0,0.0,-0.7,0.0
+gate first,other,ignore,number,named_to,1,10,-3.0,"8.5 [5.3, 11.9]",3,0,0.72,-0.7,0.74
+gate first,other,ignore,number,line_o,1,10,-3.2,"8.3 [5.5, 11.3]",3,0,0.64,-0.03,0.74
+gate first,other,ignore,number,line_to,1,10,-2.8,"8.7 [5.4, 12.1]",4,0,0.74,-0.7,0.74
+gate first,target,ignore,,none,0,10,5.9,"0.0 [0.0, 0.0]",10,0,0.0,0.0,0.0
+gate first,target,ignore,,source,0,10,-6.5,"-12.5 [-15.4, -9.8]",0,0,-1.01,-1.04,-0.04
+gate first,target,ignore,,addr_source,0,10,-8.9,"-14.8 [-18.2, -11.1]",0,0,-1.14,-0.7,0.74
+gate first,target,ignore,gate line,addr_num,1,10,-8.9,"-14.8 [-18.1, -11.2]",0,0,-1.15,-0.7,0.74
+gate first,target,ignore,gate line,addr_rest,1,10,-0.4,"-6.3 [-8.7, -3.8]",7,0,-0.47,-0.19,0.25
+gate first,target,ignore,gate line,addr_line,1,10,-8.9,"-14.8 [-18.2, -11.2]",0,0,-1.14,-0.7,0.74
+gate first,target,ignore,number,named_o,1,10,5.2,"-0.7 [-2.1, 0.2]",10,0,0.0,-0.03,0.74
+gate first,target,ignore,number,named_t,1,10,-3.8,"-9.7 [-14.8, -4.9]",4,0,-0.76,-0.7,0.0
+gate first,target,ignore,number,named_to,1,10,-4.0,"-9.9 [-14.7, -5.3]",3,0,-0.77,-0.7,0.74
+gate first,target,ignore,number,line_o,1,10,5.1,"-0.8 [-2.2, 0.1]",10,0,-0.0,-0.03,0.74
+gate first,target,ignore,number,line_to,1,10,-3.9,"-9.9 [-14.6, -5.3]",4,0,-0.77,-0.7,0.74
+target first,target,ignore,,none,0,10,2.2,"0.0 [0.0, 0.0]",9,1,0.0,0.0,0.0
+target first,target,ignore,,source,0,10,-4.4,"-6.5 [-7.9, -5.0]",0,0,-1.01,-0.03,-0.03
+target first,target,ignore,,addr_source,0,10,-11.2,"-13.4 [-15.5, -10.9]",0,0,-0.92,0.0,0.0
+target first,target,ignore,gate line,addr_num,1,10,-11.3,"-13.4 [-15.6, -11.0]",0,0,-0.92,0.0,0.0
+target first,target,ignore,gate line,addr_rest,1,10,0.2,"-2.0 [-3.2, -1.1]",3,0,-0.19,0.0,0.0
+target first,target,ignore,gate line,addr_line,1,10,-11.3,"-13.4 [-15.5, -11.0]",0,0,-0.92,0.0,0.0
+target first,other,ignore,,none,0,10,-12.3,"0.0 [0.0, 0.0]",0,0,0.0,0.0,0.0
+target first,other,ignore,,source,0,10,-12.1,"0.2 [-0.1, 0.6]",0,0,-0.03,-0.03,-0.03
+target first,other,ignore,,addr_source,0,10,1.6,"13.9 [10.9, 16.9]",7,0,0.82,0.0,0.0
+target first,other,ignore,gate line,addr_num,1,10,1.5,"13.8 [10.8, 16.7]",7,0,0.82,0.0,0.0
+target first,other,ignore,gate line,addr_rest,1,10,-7.8,"4.5 [2.5, 7.0]",0,0,0.24,0.0,0.0
+target first,other,ignore,gate line,addr_line,1,10,1.6,"13.9 [10.9, 16.8]",7,0,0.82,0.0,0.0

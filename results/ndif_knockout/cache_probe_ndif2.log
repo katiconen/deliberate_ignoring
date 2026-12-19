@@ -1,0 +1,132 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_cache_probe.py:69: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  model = LanguageModel(S.MODEL)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+width 16 lengths [13, 16]
+
+== read: [' Paris. The capital of', ' Paris. The capital of']   step-0 log P(' Paris') [-1.287, -1.29]
+  step 0 layer 0 cache id 140085653162128 mask id 140085640922528 cache length (layer 0) 0
+      hidden_states (2, 16, 4096) bfloat16 sum=160.6
+      attention_mask (2, 1, 16, 16) bool sum=227
+      position_ids (2, 16) int64 sum=198
+      cache DynamicCache(seq_len=0)
+      use_cache True
+      position_embeddings ['(2, 16, 128) bfloat16 sum=3461', '(2, 16, 128) bfloat16 sum=406.5']
+  step 0 layer 1 cache id 140085652990352 mask id 140085640672944 cache length (layer 0) 16
+  step 1 layer 0 cache id 140085641421520 mask id 140085641394000 cache length (layer 0) 16
+      hidden_states (2, 1, 4096) bfloat16 sum=2.725
+      attention_mask (2, 1, 1, 17) bool sum=31
+      position_ids (2, 1) int64 sum=29
+      cache DynamicCache(seq_len=16)
+      use_cache True
+      position_embeddings ['(2, 1, 128) bfloat16 sum=190.7', '(2, 1, 128) bfloat16 sum=30.02']
+  step 1 layer 1 cache id 140085641416672 mask id 140085641089728 cache length (layer 0) 17
+Traceback (most recent call last):
+  File "C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_cache_probe.py", line 115, in <module>
+    main()
+  File "C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_cache_probe.py", line 82, in main
+    with model.generate({"input_ids": ids, "attention_mask": mask}, max_new_tokens=N, min_new_tokens=N, do_sample=False,
+  File "C:\Users\kconen\AppData\Local\miniforge3\envs\deliberate_ignoring\lib\site-packages\nnsight\intervention\tracer.py", line 107, in __exit__
+    return super().__exit__(exc_type, exc_value, exc_traceback)
+  File "C:\Users\kconen\AppData\Local\miniforge3\envs\deliberate_ignoring\lib\site-packages\nnsight\tracing\tracer.py", line 616, in __exit__
+    raise exception.with_traceback(
+nnsight.intervention.backends.remote.RemoteError: Traceback (most recent call last):
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/deployments/modeling/util.py", line 121, in body
+    result, error = fn(), None
+                    ^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/ray/util/tracing/tracing_helper.py", line 461, in _resume_span
+    return method(self, *_args, **_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/sandbox/model.py", line 240, in execute
+    return self.run_in_runner(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/ray/util/tracing/tracing_helper.py", line 461, in _resume_span
+    return method(self, *_args, **_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/sandbox/model.py", line 125, in run_in_runner
+    result = driver.pump(link)
+             ^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/sandbox/driver.py", line 289, in pump
+    self.interleave(link, message)
+  File "/u/svcndifuser/deployment/repos/ndif/src/ndif/services/ray/sandbox/driver.py", line 410, in interleave
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 173, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 173, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/generation/utils.py", line 3008, in generate
+    result = decoding_method(
+             ^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/generation/utils.py", line 3236, in _sample
+    outputs = model_forward(**model_inputs, return_dict=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 173, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 1036, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/models/llama/modeling_llama.py", line 459, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 173, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 1182, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 361, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/models/llama/modeling_llama.py", line 394, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/modeling_layers.py", line 124, in forward_with_checkpointing
+    return forward(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 173, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/models/llama/modeling_llama.py", line 299, in forward
+    hidden_states, _ = self.self_attn(
+                       ^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 173, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/models/llama/modeling_llama.py", line 258, in forward
+    attn_output, attn_weights = attention_interface(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/u/svcndifuser/deployment/env/.venv/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py", line 182, in sdpa_attention_forward
+    attn_output = torch.nn.functional.scaled_dot_product_attention(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: (*bias): last dimension must be contiguous
+
