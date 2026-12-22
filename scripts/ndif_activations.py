@@ -1,6 +1,6 @@
 """Cache residual-stream activations on NDIF for gating lists, at the end of each instruction and answer.
 
-Three steps (see README, "NDIF activations"):
+Three steps (see docs/mechanistic.md, "NDIF activations"):
 
   select   Pick matched Ignore / Do-not-ignore lists from the gating design and write a small design file.
            Default: 60 base lists, 2 for each of the 30 gate/target position pairs, the wording rotating

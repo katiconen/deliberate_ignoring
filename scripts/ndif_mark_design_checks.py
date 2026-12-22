@@ -1,4 +1,4 @@
-"""Offline checks for the skip mark test (README): is the Ignore - Do-not-ignore difference at the gate line's end one direction
+"""Offline checks for the skip mark test (docs/mechanistic.md): is the Ignore - Do-not-ignore difference at the gate line's end one direction
 across wordings and orders, and how much of each list's difference does a vector from other lists hold? Uses the saved states."""
 import sys
 from pathlib import Path

@@ -1,7 +1,7 @@
 """One figure comparing the position decoders across conditions.
 
 Reads the per-condition CSVs that ndif_decode_position.py and ndif_position_offsets.py write with
---conditions <c> --tag _<c> (see README) and draws each decoder's score by layer, one line per condition.
+--conditions <c> --tag _<c> (see docs/mechanistic.md) and draws each decoder's score by layer, one line per condition.
 
 Top row (ndif_decode_position): gate and target position at the last prompt token (R^2), and the gate's position
 at lines after it (R^2; dashed: the current-position-only baseline).

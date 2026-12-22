@@ -1,4 +1,4 @@
-"""Main run of the causal tests 2 and 3 (README, "Plan for the causal tests"): the skip vector at layer 16, on NDIF.
+"""Main run of the causal tests 2 and 3 (docs/mechanistic.md, "Plan for the causal tests"): the skip vector at layer 16, on NDIF.
 
 Set-up as in ndif_steer.py (both conditions continue from the Do-not-ignore reply up to the "." after a number); pilot base lists
 are left out of the tests. Groups:

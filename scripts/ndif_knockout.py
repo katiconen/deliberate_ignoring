@@ -1,4 +1,4 @@
-"""Does the reply's number read the prompt mark? Attention knockout (README, "Plan: does the reply's number read the prompt mark?"), on NDIF.
+"""Does the reply's number read the prompt mark? Attention knockout (docs/mechanistic.md, "Plan: does the reply's number read the prompt mark?"), on NDIF.
 
 From the reply's number token onwards (its number, its ".", and every token written after them; or from the reply's first token: "reply"),
 the queries may not attend to chosen prompt tokens (keys) in chosen layers. The block is made by replacing the boolean attention mask

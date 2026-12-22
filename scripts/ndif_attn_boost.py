@@ -1,4 +1,4 @@
-"""Can more attention to the target rescue gate-first Reference? (README, "Plan: can more attention to the target rescue gate-first
+"""Can more attention to the target rescue gate-first Reference? (docs/mechanistic.md, "Plan: can more attention to the target rescue gate-first
 Reference?"), on NDIF.
 
 attn       step 1: attention share per layer and head from the reply's "." after the gate's number (and after the target's number) to

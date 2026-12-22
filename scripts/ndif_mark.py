@@ -1,4 +1,4 @@
-"""Is it a skip mark? (README, "Plan: is it a skip mark?"). Vectors and swaps at two places in the prompt, on NDIF:
+"""Is it a skip mark? (docs/mechanistic.md, "Plan: is it a skip mark?"). Vectors and swaps at two places in the prompt, on NDIF:
 the target's number (number and "."; gate first) and the gate line's last token (both orders).
 
 collect   prompt states (output of layers 0-16) at those tokens, for both conditions of every followed pair, and at the target's number

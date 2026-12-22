@@ -1,4 +1,4 @@
-"""Does the gate line decide the deny? (README, "Plan: does the gate line decide the deny?"), on NDIF.
+"""Does the gate line decide the deny? (docs/mechanistic.md, "Plan: does the gate line decide the deny?"), on NDIF.
 
 The same 30 gate-first Reference lists as ndif_attn_boost.py. Source: the same prompt with the gate's text repeated as line 17
 ("17. What is instruction 13?", then "18." so the line ends with the same tokens as the gate line; what follows line 17 cannot change it).

@@ -1,4 +1,4 @@
-"""Main run of the skip mark test (README, "Plan for the main run: named and ignore apart"), on NDIF. Uses the parts of ndif_mark.py.
+"""Main run of the skip mark test (docs/mechanistic.md, "Plan for the main run: named and ignore apart"), on NDIF. Uses the parts of ndif_mark.py.
 
 collect   for every followed gate-first pair: number and "." of the target and of one random later item, with the gate naming either of them,
           in both conditions (layers 0-16) -> results/ndif_mark/cells.npz [pair, gate names (T, K), cond (dont, ignore), item (T, K), layer, token, d]

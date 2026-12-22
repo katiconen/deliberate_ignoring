@@ -1,4 +1,4 @@
-"""Causal test 4 (README, "Plan for the causal tests"): does what is written on the target's own line matter? Gate-first lists, NDIF.
+"""Causal test 4 (docs/mechanistic.md, "Plan for the causal tests"): does what is written on the target's own line matter? Gate-first lists, NDIF.
 
 Pairs: gate first, Ignore followed, one per base list (the "later" lists of ndif_steer_main.py). Both conditions continue from the
 Do-not-ignore reply up to the "." after the target's number. The text after the gate line is the same in both, so states can be

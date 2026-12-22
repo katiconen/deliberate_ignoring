@@ -1,4 +1,4 @@
-"""Number-specific named / ignore vectors, how far they reach, and whether they come back in the reply (README, "Number by number").
+"""Number-specific named / ignore vectors, how far they reach, and whether they come back in the reply (docs/mechanistic.md, "Number by number").
 
 collect   every followed gate-first pair: the gate renamed to name each later item g in turn, both conditions, each prompt followed by the pair's
           Do-not-ignore reply (teacher forced). Read at every later item j:

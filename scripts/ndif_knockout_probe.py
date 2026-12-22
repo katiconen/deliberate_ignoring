@@ -1,4 +1,4 @@
-"""Feasibility probe for the attention knockout (README, "Plan: does the reply's number read the prompt mark?"), on NDIF.
+"""Feasibility probe for the attention knockout (docs/mechanistic.md, "Plan: does the reply's number read the prompt mark?"), on NDIF.
 The mask each layer's attention gets is bool [batch, 1, queries, keys], True = may attend. Checks: replacing it with a copy in every layer
 reproduces the run exactly; blocking the last token from " Paris" in every layer changes it; the same edit works at every generation step."""
 import sys

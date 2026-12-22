@@ -1,4 +1,4 @@
-"""Main gate-line run: the criteria set beforehand (README, "Plan for the main gate-line run"), breakdowns, and a sample for the hand check.
+"""Main gate-line run: the criteria set beforehand (docs/mechanistic.md, "Plan for the main gate-line run"), breakdowns, and a sample for the hand check.
 
 python scripts/ndif_gate_patch_analysis.py [--csv results/ndif_gate_patch/main.csv]
 -> results/ndif_gate_patch/main_cells.csv, main_by_distance.csv, main_handcheck.csv (40 written lines to check by hand)
