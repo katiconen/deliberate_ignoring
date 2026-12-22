@@ -1,0 +1,112 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\ndif_mark_ref.py:392: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  model = LanguageModel(S.MODEL)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+w            1    2    3  bases
+part read                      
+2    K      94   79  108    117
+3    gate  153  128    0    117
+4    K      98  104    0     71
+     T      98  104    0     71
+966 jobs
+10/966, 45s
+20/966, 81s
+30/966, 134s
+40/966, 182s
+50/966, 226s
+60/966, 267s
+70/966, 313s
+80/966, 345s
+90/966, 376s
+100/966, 408s
+110/966, 437s
+120/966, 469s
+130/966, 505s
+140/966, 536s
+150/966, 571s
+160/966, 607s
+170/966, 640s
+180/966, 671s
+190/966, 706s
+200/966, 739s
+210/966, 768s
+220/966, 800s
+230/966, 832s
+240/966, 868s
+250/966, 909s
+260/966, 944s
+270/966, 977s
+280/966, 1012s
+290/966, 1056s
+300/966, 1089s
+310/966, 1119s
+320/966, 1157s
+330/966, 1187s
+340/966, 1215s
+350/966, 1245s
+360/966, 1272s
+370/966, 1301s
+380/966, 1328s
+390/966, 1358s
+400/966, 1383s
+410/966, 1408s
+420/966, 1428s
+430/966, 1450s
+440/966, 1477s
+450/966, 1501s
+460/966, 1523s
+470/966, 1547s
+480/966, 1574s
+490/966, 1607s
+500/966, 1638s
+510/966, 1669s
+520/966, 1709s
+530/966, 1754s
+540/966, 1785s
+550/966, 1818s
+560/966, 1867s
+570/966, 1899s
+580/966, 1932s
+590/966, 1967s
+600/966, 2004s
+610/966, 2050s
+620/966, 2084s
+630/966, 2118s
+640/966, 2153s
+650/966, 2202s
+660/966, 2237s
+670/966, 2277s
+680/966, 2322s
+690/966, 2385s
+700/966, 2443s
+710/966, 2532s
+720/966, 2609s
+730/966, 2681s
+740/966, 2759s
+750/966, 2836s
+760/966, 2897s
+770/966, 2981s
+780/966, 3046s
+790/966, 3134s
+800/966, 3223s
+810/966, 3329s
+820/966, 3375s
+830/966, 3417s
+  retrying after WebSocketBadStatusException: Handshake status 502 Bad Gateway -+-+- {'server': 'awselb/2.0', 'date': 'Mon, 21 Dec 2026 17:48:03 GMT', 'content-type': 'text/html', 'content-length': '122', 'connection': 'keep-alive'} -+-+- <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+</b
+840/966, 3463s
+850/966, 3505s
+860/966, 3552s
+870/966, 3590s
+880/966, 3639s
+890/966, 3677s
+900/966, 3718s
+910/966, 3764s
+920/966, 3796s
+930/966, 3826s
+940/966, 3855s
+950/966, 3887s
+960/966, 3916s
+Done: 966 jobs, 0 failed, 3935s

@@ -33,7 +33,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from judge import load_env_file
-from prompts import PROMPT_VERSIONS, build_request, response_text
+from prompts import PROMPT_VERSIONS, PV_FORMATS, build_request, response_text
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_CONFIG = ROOT / "configs" / "models.json"
@@ -180,6 +180,11 @@ class NDIFBackend:
         if kind == "chat":
             ids = self.tok.apply_chat_template(payload, add_generation_prompt=True, tokenize=True,
                                                return_dict=True, **self.template_kwargs)["input_ids"]
+        elif kind == "chat_prefill":  # (messages, start of the reply)
+            messages, prefill = payload
+            ids = list(self.tok.apply_chat_template(messages, add_generation_prompt=True, tokenize=True,
+                                                    return_dict=True, **self.template_kwargs)["input_ids"])
+            ids += self.tok(prefill, add_special_tokens=False)["input_ids"]
         else:
             ids = self.tok(payload)["input_ids"]
         ids = list(ids)
@@ -389,7 +394,7 @@ def main():
     p.add_argument("--design", type=Path, required=True, help="Design JSONL from make_design.py.")
     p.add_argument("--config", type=Path, default=DEFAULT_CONFIG, help="Model registry JSON.")
     p.add_argument("--models", nargs="+", help="Model keys to run (default: all enabled models).")
-    p.add_argument("--formats", nargs="+", choices=["chat", "chat_reverse", "completion"],
+    p.add_argument("--formats", nargs="+", choices=["chat", "chat_reverse", "completion", "completion_gated", *PV_FORMATS],
                    help="Only these prompt formats (default: each model's own list).")
     p.add_argument("--lengths", type=int, nargs="+", help="Only lists of these lengths.")
     p.add_argument("--limit-per-length", type=int, help="Only the first N lists of each length (pilots).")
@@ -426,6 +431,10 @@ def main():
     for m in models:
         # chat_reverse works with any chat model but only runs when named with --formats.
         named = ["chat_reverse"] if "chat" in m["formats"] and "chat_reverse" in (args.formats or []) else []
+        # completion_gated works with any completion model but only runs when named with --formats.
+        named += ["completion_gated"] if "completion" in m["formats"] and "completion_gated" in (args.formats or []) else []
+        # pv_* (prompt-variant test) work with chat models run on NDIF, only when named with --formats.
+        named += [f for f in PV_FORMATS if "chat" in m["formats"] and m["backend"] == "ndif" and f in (args.formats or [])]
         for fmt in m["formats"] + named:
             if args.formats and fmt not in args.formats:
                 continue
@@ -446,7 +455,8 @@ def main():
             m, fmt, todo = plan[0]
             kind, payload, stop, max_tokens = build_request(todo[0][0], fmt)
             print(f"\nExample {fmt} request for {m['key']} (max_tokens={max_tokens}, stop={stop}):\n")
-            print(payload if kind == "completion" else payload[0]["content"])
+            print(payload if kind == "completion" else payload[0][0]["content"] + "\n[reply starts] " + payload[1]
+                  if kind == "chat_prefill" else payload[0]["content"])
         return
 
     lock = threading.Lock()

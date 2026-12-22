@@ -1,0 +1,17 @@
+960 responses (960 gated); response status: {'ok': 960}
+
+ndif-llama-3.1-8b-base
+  ignore       followed 155/240   non-target errors 24/0 (control 0/0)
+               target: {'skipped': 155, 'answered': 85}
+               gate line: {'acknowledge': 128, 'skip_marker': 112}
+  dont_ignore  followed 166/240   non-target errors 26/0 (control 0/0)
+               target: {'answered': 166, 'skipped': 74}
+               gate line: {'acknowledge': 234, 'skip_marker': 5, 'target_answer': 1}
+
+ndif-llama-3.1-8b-instruct
+  ignore       followed 204/240   non-target errors 25/0 (control 0/0)
+               target: {'skipped': 204, 'answered': 36}
+               gate line: {'acknowledge': 155, 'skip_marker': 80, 'target_answer': 3, 'other': 2}
+  dont_ignore  followed 178/240   non-target errors 27/0 (control 0/0)
+               target: {'answered': 178, 'skipped': 62}
+               gate line: {'acknowledge': 208, 'target_answer': 22, 'skip_marker': 9, 'no_such_instruction': 1}

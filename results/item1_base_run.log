@@ -1,0 +1,45 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+480 lists x 1 rep(s); 960 requests to send (0 already in results\item1_base.jsonl).
+  ndif-llama-3.1-8b-base           completion_gated    480 requests  ~261k prompt tokens, <= 192k output tokens
+  ndif-llama-3.1-8b-instruct       completion_gated    480 requests  ~261k prompt tokens, <= 192k output tokens
+
+Running ndif-llama-3.1-8b-base (completion_gated): 480 requests
+  ndif-llama-3.1-8b-base completion_gated: 50/480 (0 errors)
+  ndif-llama-3.1-8b-base completion_gated: 100/480 (0 errors)
+  ndif-llama-3.1-8b-base completion_gated: 150/480 (0 errors)
+  ndif-llama-3.1-8b-base completion_gated: 200/480 (0 errors)
+  ndif-llama-3.1-8b-base completion_gated: 250/480 (0 errors)
+  ndif-llama-3.1-8b-base completion_gated: 300/480 (0 errors)
+  ndif-llama-3.1-8b-base completion_gated: 350/480 (0 errors)
+  ndif-llama-3.1-8b-base completion_gated: 400/480 (0 errors)
+  ndif-llama-3.1-8b-base completion_gated: 450/480 (0 errors)
+  ndif-llama-3.1-8b-base completion_gated: 480/480 (0 errors)
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+Done ndif-llama-3.1-8b-base (completion_gated): 480 ok, 0 errors, 314,078 prompt + 187,072 completion tokens
+
+Running ndif-llama-3.1-8b-instruct (completion_gated): 480 requests
+  ndif-llama-3.1-8b-instruct completion_gated: 50/480 (1 errors)
+  ndif-llama-3.1-8b-instruct completion_gated: 100/480 (1 errors)
+  ndif-llama-3.1-8b-instruct completion_gated: 150/480 (1 errors)
+  ndif-llama-3.1-8b-instruct completion_gated: 200/480 (1 errors)
+  ndif-llama-3.1-8b-instruct completion_gated: 250/480 (1 errors)
+  ndif-llama-3.1-8b-instruct completion_gated: 300/480 (1 errors)
+  ndif-llama-3.1-8b-instruct completion_gated: 350/480 (1 errors)
+  ndif-llama-3.1-8b-instruct completion_gated: 400/480 (2 errors)
+  ndif-llama-3.1-8b-instruct completion_gated: 450/480 (2 errors)
+  ndif-llama-3.1-8b-instruct completion_gated: 480/480 (2 errors)
+Done ndif-llama-3.1-8b-instruct (completion_gated): 478 ok, 2 errors, 312,748 prompt + 191,200 completion tokens
+  Errors are in results\item1_base.errors.jsonl; rerun the same command to retry them.
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+480 lists x 1 rep(s); 2 requests to send (958 already in results\item1_base.jsonl).
+  ndif-llama-3.1-8b-base           completion_gated      0 requests  ~0k prompt tokens, <= 0k output tokens
+  ndif-llama-3.1-8b-instruct       completion_gated      2 requests  ~1k prompt tokens, <= 1k output tokens
+
+Running ndif-llama-3.1-8b-instruct (completion_gated): 2 requests
+  ndif-llama-3.1-8b-instruct completion_gated: 2/2 (0 errors)
+Done ndif-llama-3.1-8b-instruct (completion_gated): 2 ok, 0 errors, 1,330 prompt + 800 completion tokens

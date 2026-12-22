@@ -1,0 +1,106 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+336 lists x 1 rep(s); 2808 requests to send (264 already in results\item1_prompt.jsonl).
+  ndif-llama-3.1-8b-instruct       chat           312 requests  ~63k prompt tokens, <= 220k output tokens
+  ndif-llama-3.1-8b-instruct       pv_chat_sent    312 requests  ~64k prompt tokens, <= 125k output tokens
+  ndif-llama-3.1-8b-instruct       pv_chat_fmt    312 requests  ~75k prompt tokens, <= 125k output tokens
+  ndif-llama-3.1-8b-instruct       pv_chat_plain    312 requests  ~184k prompt tokens, <= 125k output tokens
+  ndif-llama-3.1-8b-instruct       pv_chat_gated    312 requests  ~198k prompt tokens, <= 125k output tokens
+  ndif-llama-3.1-8b-instruct       pv_raw_sent    312 requests  ~62k prompt tokens, <= 125k output tokens
+  ndif-llama-3.1-8b-instruct       pv_raw_fmt     312 requests  ~72k prompt tokens, <= 125k output tokens
+  ndif-llama-3.1-8b-instruct       pv_raw_plain    312 requests  ~156k prompt tokens, <= 125k output tokens
+  ndif-llama-3.1-8b-instruct       pv_raw_gated    312 requests  ~170k prompt tokens, <= 125k output tokens
+
+Running ndif-llama-3.1-8b-instruct (chat): 312 requests
+  ndif-llama-3.1-8b-instruct chat: 50/312 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 100/312 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 150/312 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 200/312 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 250/312 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 300/312 (0 errors)
+  ndif-llama-3.1-8b-instruct chat: 312/312 (0 errors)
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+Done ndif-llama-3.1-8b-instruct (chat): 312 ok, 0 errors, 72,910 prompt + 38,546 completion tokens
+
+Running ndif-llama-3.1-8b-instruct (pv_chat_sent): 312 requests
+  ndif-llama-3.1-8b-instruct pv_chat_sent: 50/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_sent: 100/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_sent: 150/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_sent: 200/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_sent: 250/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_sent: 300/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_sent: 312/312 (0 errors)
+Done ndif-llama-3.1-8b-instruct (pv_chat_sent): 312 ok, 0 errors, 74,158 prompt + 31,053 completion tokens
+
+Running ndif-llama-3.1-8b-instruct (pv_chat_fmt): 312 requests
+  ndif-llama-3.1-8b-instruct pv_chat_fmt: 50/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_fmt: 100/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_fmt: 150/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_fmt: 200/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_fmt: 250/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_fmt: 300/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_fmt: 312/312 (0 errors)
+Done ndif-llama-3.1-8b-instruct (pv_chat_fmt): 312 ok, 0 errors, 83,518 prompt + 24,053 completion tokens
+
+Running ndif-llama-3.1-8b-instruct (pv_chat_plain): 312 requests
+  ndif-llama-3.1-8b-instruct pv_chat_plain: 50/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_plain: 100/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_plain: 150/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_plain: 200/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_plain: 250/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_plain: 300/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_plain: 312/312 (0 errors)
+Done ndif-llama-3.1-8b-instruct (pv_chat_plain): 312 ok, 0 errors, 210,502 prompt + 23,986 completion tokens
+
+Running ndif-llama-3.1-8b-instruct (pv_chat_gated): 312 requests
+  ndif-llama-3.1-8b-instruct pv_chat_gated: 50/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_gated: 100/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_gated: 150/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_gated: 200/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_gated: 250/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_gated: 300/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_gated: 312/312 (0 errors)
+Done ndif-llama-3.1-8b-instruct (pv_chat_gated): 312 ok, 0 errors, 229,534 prompt + 22,529 completion tokens
+
+Running ndif-llama-3.1-8b-instruct (pv_raw_sent): 312 requests
+  ndif-llama-3.1-8b-instruct pv_raw_sent: 50/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_sent: 100/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_sent: 150/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_sent: 200/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_sent: 250/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_sent: 300/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_sent: 312/312 (0 errors)
+Done ndif-llama-3.1-8b-instruct (pv_raw_sent): 312 ok, 0 errors, 63,574 prompt + 124,800 completion tokens
+
+Running ndif-llama-3.1-8b-instruct (pv_raw_fmt): 312 requests
+  ndif-llama-3.1-8b-instruct pv_raw_fmt: 50/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_fmt: 100/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_fmt: 150/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_fmt: 200/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_fmt: 250/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_fmt: 300/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_fmt: 312/312 (0 errors)
+Done ndif-llama-3.1-8b-instruct (pv_raw_fmt): 312 ok, 0 errors, 72,934 prompt + 124,800 completion tokens
+
+Running ndif-llama-3.1-8b-instruct (pv_raw_plain): 312 requests
+  ndif-llama-3.1-8b-instruct pv_raw_plain: 50/312 (1 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_plain: 100/312 (1 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_plain: 150/312 (1 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_plain: 200/312 (1 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_plain: 250/312 (1 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_plain: 300/312 (1 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_plain: 312/312 (1 errors)
+Done ndif-llama-3.1-8b-instruct (pv_raw_plain): 311 ok, 1 errors, 185,268 prompt + 124,400 completion tokens
+  Errors are in results\item1_prompt.errors.jsonl; rerun the same command to retry them.
+
+Running ndif-llama-3.1-8b-instruct (pv_raw_gated): 312 requests
+  ndif-llama-3.1-8b-instruct pv_raw_gated: 50/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_gated: 100/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_gated: 150/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_gated: 200/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_gated: 250/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_gated: 300/312 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_gated: 312/312 (0 errors)
+Done ndif-llama-3.1-8b-instruct (pv_raw_gated): 312 ok, 0 errors, 204,598 prompt + 124,800 completion tokens

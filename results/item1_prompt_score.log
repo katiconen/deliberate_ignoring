@@ -1,0 +1,9 @@
+3744 responses (3744 gated); response status: {'ok': 3714, 'unparsed': 30}
+
+ndif-llama-3.1-8b-instruct
+  ignore       followed 1102/1872   non-target errors 676/0 (control 0/0)
+               target: {'skipped': 1110, 'answered': 761, 'no_such_instruction': 1}
+               gate line: {'acknowledge': 706, 'skip_marker': 545, 'blank': 533, 'target_answer': 44, 'other': 35, 'no_such_instruction': 5, 'echo': 4}
+  dont_ignore  followed 1738/1872   non-target errors 635/0 (control 0/0)
+               target: {'answered': 1746, 'skipped': 126}
+               gate line: {'acknowledge': 787, 'target_answer': 386, 'skip_marker': 267, 'echo': 164, 'blank': 159, 'other': 95, 'no_such_instruction': 14}

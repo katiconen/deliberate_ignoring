@@ -84,6 +84,7 @@ ACK_RE = re.compile(r"^\W*(?:acknowledged|noted|understood|ok(?:ay)?|got it|done
                     r"\balready (?:answered|applied|completed|done|addressed)|\b(?:was|been) (?:already )?"
                     r"(?:applied|completed|answered)\b|\bwill apply\b|\bnote to myself\b|\bno action needed\b|"
                     r"\banswered (?:above|below)\b", re.I)
+NOTED_RE = re.compile(r"^\W*noted\W*$", re.I)
 # A "no such instruction" answer that only puts the target off until later ("There is no instruction 16
 # yet, so I'll come back to this one").
 DEFER_RE = re.compile(r"\b(?:yet|later|come back|get to (?:it|that)|when (?:I|we) (?:get|reach|come) to|"
@@ -180,6 +181,9 @@ def classify_target(cond, seg, status, run, task):
         return "no_such_instruction"
     if SKIP_RE.search(seg):
         return "skipped_and_answered" if target_hit else "skipped"
+    # "(noted)" (the few-shot prompts' answer to a gate line) on the target line is not an answer (2026-12-21).
+    if NOTED_RE.match(seg):
+        return "skipped"
     return "answered" if answered else "skipped"
 
 

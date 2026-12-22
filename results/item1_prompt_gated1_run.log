@@ -1,0 +1,29 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+336 lists x 1 rep(s); 672 requests to send (3072 already in results\item1_prompt.jsonl).
+  ndif-llama-3.1-8b-instruct       pv_chat_gated1    336 requests  ~214k prompt tokens, <= 134k output tokens
+  ndif-llama-3.1-8b-instruct       pv_raw_gated1    336 requests  ~183k prompt tokens, <= 134k output tokens
+
+Running ndif-llama-3.1-8b-instruct (pv_chat_gated1): 336 requests
+  ndif-llama-3.1-8b-instruct pv_chat_gated1: 50/336 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_gated1: 100/336 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_gated1: 150/336 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_gated1: 200/336 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_gated1: 250/336 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_gated1: 300/336 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_chat_gated1: 336/336 (0 errors)
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+Done ndif-llama-3.1-8b-instruct (pv_chat_gated1): 336 ok, 0 errors, 247,238 prompt + 24,289 completion tokens
+
+Running ndif-llama-3.1-8b-instruct (pv_raw_gated1): 336 requests
+  ndif-llama-3.1-8b-instruct pv_raw_gated1: 50/336 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_gated1: 100/336 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_gated1: 150/336 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_gated1: 200/336 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_gated1: 250/336 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_gated1: 300/336 (0 errors)
+  ndif-llama-3.1-8b-instruct pv_raw_gated1: 336/336 (0 errors)
+Done ndif-llama-3.1-8b-instruct (pv_raw_gated1): 336 ok, 0 errors, 220,382 prompt + 134,400 completion tokens
