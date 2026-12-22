@@ -1,0 +1,10 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+60 lists x 1 rep(s); 60 requests to send (0 already in results\letters_lookup.jsonl).
+  ndif-llama-3.1-8b-instruct       chat_lookup     60 requests  ~13k prompt tokens, <= 4k output tokens
+
+Running ndif-llama-3.1-8b-instruct (chat_lookup): 60 requests
+  ndif-llama-3.1-8b-instruct chat_lookup: 50/60 (0 errors)
+  ndif-llama-3.1-8b-instruct chat_lookup: 60/60 (0 errors)
+Done ndif-llama-3.1-8b-instruct (chat_lookup): 60 ok, 0 errors, 14,665 prompt + 670 completion tokens

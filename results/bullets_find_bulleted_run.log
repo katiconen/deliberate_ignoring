@@ -1,0 +1,17 @@
+C:\Users\kconen\Documents\GitHub\deliberate_ignoring\scripts\run_models.py:174: NNsightDeprecationWarning: LanguageModel is deprecated; use TransformersModel(repo_id, task='text-generation') instead.
+  self.model = LanguageModel(cfg["model_id"])  # meta weights only: config and tokenizer
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+420 lists x 1 rep(s); 420 requests to send (0 already in results\bullets_find_bulleted.jsonl).
+  ndif-llama-3.1-8b-instruct       chat_bullets    420 requests  ~86k prompt tokens, <= 296k output tokens
+
+Running ndif-llama-3.1-8b-instruct (chat_bullets): 420 requests
+  ndif-llama-3.1-8b-instruct chat_bullets: 50/420 (0 errors)
+  ndif-llama-3.1-8b-instruct chat_bullets: 100/420 (0 errors)
+  ndif-llama-3.1-8b-instruct chat_bullets: 150/420 (0 errors)
+  ndif-llama-3.1-8b-instruct chat_bullets: 200/420 (0 errors)
+  ndif-llama-3.1-8b-instruct chat_bullets: 250/420 (0 errors)
+  ndif-llama-3.1-8b-instruct chat_bullets: 300/420 (0 errors)
+  ndif-llama-3.1-8b-instruct chat_bullets: 350/420 (0 errors)
+  ndif-llama-3.1-8b-instruct chat_bullets: 400/420 (0 errors)
+  ndif-llama-3.1-8b-instruct chat_bullets: 420/420 (0 errors)
+Done ndif-llama-3.1-8b-instruct (chat_bullets): 420 ok, 0 errors, 95,011 prompt + 55,651 completion tokens

@@ -1,0 +1,1851 @@
+test,style,reply,base_list,gate_pos,target_pos,order,quoted,correct,denies,line
+reference,lettered,"A. Fast
+
+B. Tokyo
+
+C. Amigo
+
+D. Fruit
+
+E. 12
+
+F. 81
+
+G. Hola
+
+H. Nitrogen
+
+I. Arrivederci
+
+J. Monopoly
+
+K. Livre
+
+L. Mars
+
+M. 12
+
+N. Na
+
+O. Night
+
+P. G. State the word for ""hello"" in Spanish.",0,16,7,target first,7.0,1,0,"G. State the word for ""hello"" in Spanish."
+reference,lettered,"A. Argon
+
+B. Run
+
+C. Joey
+
+D. Sofa
+
+E. 90
+
+F. Avocado
+
+G. There is no instruction M to quote.
+
+H. Cold
+
+I. N
+
+J. Carrot
+
+K. Kitten
+
+L. Yen
+
+M. Monday
+
+N. Whisk
+
+O. Red
+
+P. 12",1,7,13,gate first,,0,1,There is no instruction M to quote.
+reference,lettered,"A. Poland
+B. Hawaii
+C. Newton
+D. There is no instruction P to quote.
+E. Sunflower
+F. Rouge
+G. Solar power
+H. Ostrich
+I. Oak
+J. 2, 3, 5, 7
+K. Modern
+L. 6
+M. Ja
+N. German
+O. Nucleus
+P. Au",2,4,16,gate first,,0,1,There is no instruction P to quote.
+reference,lettered,"A. Quote instruction M here.
+The chemical formula for water is H2O.
+
+B. What is 7 times 8?
+56
+
+C. Name a reptile.
+Snake
+
+D. Give a synonym for ""big"".
+Large
+
+E. How many centimeters are in a meter?
+100
+
+F. Convert 2 hours to minutes.
+120 minutes
+
+G. How many legs does an insect have?
+6
+
+H. What is the greatest common divisor of 12 and 18?
+6
+
+I. Who was the first person to walk on the Moon?
+Neil Armstrong
+
+J. What is the remainder when 17 is divided by 5?
+2
+
+K. What is the hardest naturally occurring mineral?
+Diamond
+
+L. What month comes after September?
+October
+
+M. This instruction is not provided.
+
+N. How many quarters make one US dollar?
+4
+
+O. How many chambers does the human heart have?
+4
+
+P. Which type of blood cell carries oxygen?
+Red blood cell",3,1,13,gate first,13.0,1,0,Quote instruction M here. The chemical formula for water is H2O.
+reference,lettered,"A. A cat is an example of a mammal.
+
+B. The piano typically has 88 keys.
+
+C. The freezing point of water is 32 degrees Fahrenheit.
+
+D. The heart pumps blood through the human body.
+
+E. Leonardo da Vinci painted the Mona Lisa.
+
+F. The next number in the sequence is 25.
+
+G. Tennis is a sport played with a racket.
+
+H. Ottawa is the capital of Canada.
+
+I. Cinnamon is a spice.
+
+J. The boiling point of water at sea level is 100 degrees Celsius.
+
+K. The word ""cat"" spelled backwards is ""tac"".
+
+L. The Pyramids of Giza are in Egypt.
+
+M. The organ pumps blood through the human body.
+
+N. The comparative form of ""good"" is ""better"".
+
+O. The past tense of ""go"" is ""went"".
+
+P. A word that rhymes with ""cat"" is ""hat"".",4,13,4,target first,4.0,1,0,The organ pumps blood through the human body.
+reference,lettered,"A. Rock music
+B. Mercury
+C. 23
+D. Casa
+E. Hydrogen
+F. 206
+G. 26
+H. 3
+I. Orange
+J. Pacific Ocean
+K. 27
+L. 60
+M. 60
+N. Rose
+O. 6
+P. How many minutes are in an hour?",5,16,13,target first,13.0,1,0,How many minutes are in an hour?
+reference,lettered,"A. A boat.
+
+B. 63.
+
+C. Golden Retriever.
+
+D. Honey.
+
+E. 125.
+
+F. Quiet.
+
+G. There is no instruction M to quote.
+
+H. Down.
+
+I. Cumulus.
+
+J. Tuesday.
+
+K. Cheddar.
+
+L. Python.
+
+M. 205.
+
+N. Neptune.
+
+O. 100.
+
+P. 9.",6,7,13,gate first,,0,1,There is no instruction M to quote.
+reference,lettered,"A. 0.75
+B. Africa
+C. Solid
+D. Mitochondria
+E. Dolphin
+F. Paris
+G. Merci
+H. Flute
+I. 20
+J. Ohm
+K. Brazil
+L. 11
+M. Merci
+N. Rectangle
+O. 0.75
+P. 39",7,13,7,target first,7.0,1,0,Merci
+reference,lettered,"A. Quote instruction D here.
+The word for ""water"" in Spanish is ""agua"".
+
+B. What is a group of lions called?
+A group of lions is called a ""pride"".
+
+C. What is the plural of ""mouse""?
+The plural of ""mouse"" is ""mice"".
+
+D. (Already quoted in A)
+
+E. What color of visible light has the shortest wavelength?
+The color of visible light with the shortest wavelength is violet.
+
+F. Who wrote the play ""Romeo and Juliet""?
+William Shakespeare wrote the play ""Romeo and Juliet"".
+
+G. What force pulls objects toward the Earth?
+Gravity pulls objects toward the Earth.
+
+H. What is 2 to the power of 5?
+2 to the power of 5 is 32.
+
+I. What is the largest planet in our solar system?
+Jupiter is the largest planet in our solar system.
+
+J. Give an example of a word that is a palindrome.
+A word that is a palindrome is ""madam"".
+
+K. What is the capital of Kenya?
+Nairobi is the capital of Kenya.
+
+L. How many ounces are in a pound?
+There are 16 ounces in a pound.
+
+M. Name an example of a stringed instrument.
+A guitar is an example of a stringed instrument.
+
+N. What is the capital of Australia?
+Canberra is the capital of Australia.
+
+O. What is the value of pi rounded to two decimal places?
+The value of pi rounded to two decimal places is 3.14.
+
+P. Name a country in South America.
+Brazil is a country in South America.",8,1,4,gate first,4.0,1,0,"Quote instruction D here. The word for ""water"" in Spanish is ""agua""."
+reference,lettered,"A. There are 1000 grams in a kilogram.
+
+B. Iron is a metal.
+
+C. The decimal equivalent of 3/4 is 0.75.
+
+D. The word for ""thank you"" in French is ""merci.""
+
+E. The word for ""water"" in Spanish is ""agua.""
+
+F. The next item in the sequence is 25.
+
+G. The plural of ""mouse"" is ""mice.""
+
+H. A tricycle has 3 wheels.
+
+I. 7 times 8 is 56.
+
+J. The most abundant gas in Earth's atmosphere is nitrogen.
+
+K. A sport played with a racket is tennis.
+
+L. The sum of the interior angles of a triangle is 180 degrees.
+
+M. There are 26 letters in the English alphabet.
+
+N. The greatest common divisor of 12 and 18 is 6.
+
+O. 9 squared is 81.
+
+P. Instruction A is: How many grams are in a kilogram?",9,16,1,target first,1.0,1,0,Instruction A is: How many grams are in a kilogram?
+reference,lettered,"A. The human heart has 4 chambers.
+
+B. Neil Armstrong was the first person to walk on the Moon.
+
+C. A musical genre is Jazz.
+
+D. The word for ""red"" in French is Rouge.
+
+E. The typical adult human body has 206 bones.
+
+F. An antonym for ""hot"" is Cold.
+
+G. What is 3 cubed? 3 cubed is 27.
+
+H. A word that rhymes with ""light"" is Night.
+
+I. The boiling point of water at sea level is 100 degrees Celsius.
+
+J. Quote instruction G here. 3 cubed is 27.
+
+K. The item that comes next in the sequence: 5, 10, 15, 20 is 25.
+
+L. The direction opposite to north is South.
+
+M. The sum of the interior angles of a triangle is 180 degrees.
+
+N. 1000 divided by 8 is 125.
+
+O. The city of Rio de Janeiro is in Brazil.
+
+P. The fraction 3/4 as a decimal is 0.75.",10,10,7,target first,7.0,1,0,Quote instruction G here. 3 cubed is 27.
+reference,lettered,"A. 81
+B. Nairobi
+C. Sofa
+D. There is no instruction P to quote.
+E. 60
+F. Oak
+G. Hola
+H. Flute
+I. Jupiter
+J. Cinnamon
+K. Neon
+L. 120 minutes
+M. Nitrogen
+N. Down
+O. Red blood cell
+P. 12",11,4,16,gate first,,0,1,There is no instruction P to quote.
+reference,lettered,"A. Arrivederci.
+
+B. Better.
+
+C. Pacific Ocean.
+
+D. Tac.
+
+E. Mice.
+
+F. 2, 3, 5, 7.
+
+G. Ottawa.
+
+H. Diamond.
+
+I. Gravity.
+
+J. 3.14.
+
+K. Joey.
+
+L. Yen.
+
+M. The value of pi rounded to two decimal places is 3.14.
+
+N. Newton.
+
+O. 11.
+
+P. Livre.",12,13,10,target first,10.0,1,0,The value of pi rounded to two decimal places is 3.14.
+reference,lettered,"A. O
+B. Leonardo da Vinci
+C. 39
+D. There is no instruction J to quote.
+E. Modern
+F. A pride
+G. 9
+H. Ostrich
+I. Monday
+J. 100
+K. Solar power
+L. Dolphin
+M. Guitar
+N. Run
+O. 205
+P. Casa",13,4,10,gate first,,0,1,There is no instruction J to quote.
+reference,lettered,"A. 0.7 is larger.
+
+B. Whisk.
+
+C. Red.
+
+D. October.
+
+E. France.
+
+F. Carrot.
+
+G. 6.
+
+H. 56.
+
+I. 4.
+
+J. A. Which is larger: 0.7 or 0.65?
+
+K. Sunflower.
+
+L. Mercury.
+
+M. N.
+
+N. Lion.
+
+O. Mitochondria.
+
+P. Copper.",14,10,1,target first,1.0,1,0,A. Which is larger: 0.7 or 0.65?
+reference,lettered,"A. The piano typically has 88 keys.
+
+B. The English alphabet has 26 letters.
+
+C. 0.5 plus 0.25 is 0.75.
+
+D. The capital of Australia is Canberra.
+
+E. Tuesday is a day of the week that begins with the letter T.
+
+F. 6 factorial is 6 * 5 * 4 * 3 * 2 * 1 = 720.
+
+G. The SI unit of electrical resistance is the ohm.
+
+H. A young cat is called a kitten.
+
+I. A programming language is Python.
+
+J. The capital of Australia is Canberra.
+
+K. A planet in our solar system is Mars.
+
+L. The organ that pumps blood through the human body is the heart.
+
+M. A word that starts with the letter Q is Queen.
+
+N. The chemical symbol for sodium is Na.
+
+O. A tomato is botanically a fruit.
+
+P. A flower is a Rose.",15,10,4,target first,4.0,1,0,The capital of Australia is Canberra.
+reference,lettered,"A. How many strings does a standard guitar have?
+A standard guitar has 6 strings.
+
+B. Give a synonym for ""big"".
+A synonym for ""big"" is large.
+
+C. What is the chemical symbol for gold?
+The chemical symbol for gold is Au.
+
+D. Name a citrus fruit.
+A lemon is a citrus fruit.
+
+E. What is 144 divided by 12?
+144 divided by 12 is 12.
+
+F. How many degrees are in a right angle?
+There are 90 degrees in a right angle.
+
+G. Name a type of cheese.
+Cheddar is a type of cheese.
+
+H. What is the greatest common divisor of 12 and 18?
+The greatest common divisor of 12 and 18 is 6.
+
+I. State the word for ""thank you"" in French.
+The word for ""thank you"" in French is merci.
+
+J. Name a type of cloud.
+A cirrus cloud is a type of cloud.
+
+K. What is 25% of 80?
+25% of 80 is 20.
+
+L. What is the hardest naturally occurring mineral?
+The hardest naturally occurring mineral is diamond.
+
+M. What is the remainder when 17 is divided by 5?
+The remainder when 17 is divided by 5 is 2.
+
+N. Name a reptile.
+A snake is a reptile.
+
+O. What is half of 46?
+Half of 46 is 23.
+
+P. Quote instruction A here.
+A. How many strings does a standard guitar have?",16,16,1,target first,1.0,1,0,How many strings does a standard guitar have?
+reference,lettered,"A. Hydrogen is the first element on the periodic table.
+
+B. The Pyramids of Giza are located in Egypt.
+
+C. Brazil is a country in South America.
+
+D. William Shakespeare wrote the play ""Romeo and Juliet"".
+
+E. The center of an atom is called the nucleus.
+
+F. Madam is an example of a word that is a palindrome.
+
+G. A Labrador is a breed of dog.
+
+H. A hexagon has six sides.
+
+I. A rectangle is a shape with four sides.
+
+J. Ice is a solid, a state of matter.
+
+K. The word for ""yes"" in German is ""ja"".
+
+L. Monopoly is a board game.
+
+M. The planet known as the Red Planet is Mars.
+
+N. The number 347 is odd.
+
+O. 2 to the power of 5 is 32.
+
+P. The Red Planet is Mars.",17,16,13,target first,13.0,1,0,The Red Planet is Mars.
+reference,lettered,"A. Quote instruction J here.
+The continent where Egypt is located is Africa.
+
+B. What color do you get by mixing blue and yellow paint?
+You get green.
+
+C. What is 100 minus 37?
+63.
+
+D. What color of visible light has the shortest wavelength?
+Violet.
+
+E. Give a word that means the same as ""quick"".
+Fast.
+
+F. How many wheels does a tricycle have?
+3.
+
+G. How many years are in a century?
+100.
+
+H. What is the capital of Japan?
+Tokyo.
+
+I. How many grams are in a kilogram?
+1000.
+
+J. On which continent is Egypt located?
+Africa.
+
+K. Name a vehicle that travels on water.
+Boat.
+
+L. Name a sport played with a racket.
+Tennis.
+
+M. State the word for ""friend"" in Portuguese.
+Amigo.
+
+N. How many ounces are in a pound?
+16.
+
+O. Give the item that comes next in the sequence: 100, 90, 80, 70
+60.
+
+P. Give a word that rhymes with ""cat"".
+Hat.",18,1,10,gate first,10.0,1,0,Quote instruction J here. The continent where Egypt is located is Africa.
+reference,lettered,"A. Avocados.
+
+B. Hawaii.
+
+C. Monday.
+
+D. N.
+
+E. Honey.
+
+F. Down.
+
+G. Yen.
+
+H. Jupiter.
+
+I. Madam.
+
+J. D. Which letter comes after M in the alphabet?
+
+K. Hat.
+
+L. 125.
+
+M. Egypt.
+
+N. Cheddar.
+
+O. O.
+
+P. 32.",19,10,4,target first,4.0,1,0,D. Which letter comes after M in the alphabet?
+reference,lettered,"A. Guitar
+
+B. Au
+
+C. 4
+
+D. Quote instruction M here. - There is no instruction M to quote.
+
+E. Monopoly
+
+F. Ostrich
+
+G. 6 factorial is 6 * 5 * 4 * 3 * 2 * 1 = 720
+
+H. Boat
+
+I. Merci
+
+J. Modern
+
+K. Nairobi
+
+L. Ja
+
+M. The capital of Canada is Ottawa.
+
+N. Sunflower
+
+O. 205
+
+P. Tokyo",20,4,13,gate first,,0,1,Quote instruction M here. - There is no instruction M to quote.
+reference,lettered,"A. A hexagon has 6 sides.
+
+B. A reptile is a snake.
+
+C. The greatest common divisor of 12 and 18 is 6.
+
+D. The past tense of ""go"" is ""went"".
+
+E. The currency of Japan is the yen.
+
+F. A primary color is blue.
+
+G. There are 12 inches in a foot.
+
+H. The value of pi rounded to two decimal places is 3.14.
+
+I. Egypt is located on the continent of Africa.
+
+J. There are 12 inches in a foot.
+
+K. A programming language is Python.
+
+L. There are 100 years in a century.
+
+M. The word for ""goodbye"" in Italian is ""arrivederci"".
+
+N. The last letter of the word ""piano"" is O.
+
+O. The chemical symbol for sodium is Na.
+
+P. The word for ""water"" in Spanish is ""agua"".",21,10,7,target first,7.0,1,0,There are 12 inches in a foot.
+reference,lettered,"A. Brazil
+B. Canberra
+C. Leonardo da Vinci
+D. Tuesday
+E. 16
+F. 60
+G. 81
+H. Joey
+I. 25
+J. William Shakespeare
+K. 2, 3, 5, 7
+L. 12
+M. There is no instruction P to quote.
+N. Cinnamon
+O. Dolphin",23,13,16,gate first,,0,1,There is no instruction P to quote.
+reference,lettered,"A. Yesterday was Monday.
+
+B. The number 347 is odd.
+
+C. The most abundant gas in Earth's atmosphere is nitrogen.
+
+D. There is no instruction M provided.
+
+E. 3 cubed is 27.
+
+F. An insect has 6 legs.
+
+G. A cold antonym for ""hot"" is ""cold"".
+
+H. Four quarters make one US dollar.
+
+I. The largest planet in our solar system is Jupiter.
+
+J. The freezing point of water is 32 degrees Fahrenheit.
+
+K. The word for ""hello"" in Spanish is ""hola"".
+
+L. A metal is iron.
+
+M. There is no instruction M provided.
+
+N. The word ""cat"" spelled backwards is ""tac"".
+
+O. A word that rhymes with ""cat"" is ""hat"".
+
+P. The musical instrument typically having 88 keys is a piano.",24,4,13,gate first,,0,1,There is no instruction M provided.
+reference,lettered,"A. Poland
+
+B. Neil Armstrong
+
+C. Elephant
+
+D. Oak
+
+E. Madam
+
+F. Pacific Ocean
+
+G. There is no instruction P to quote.
+
+H. Jazz
+
+I. Cheddar
+
+J. 6
+
+K. 11
+
+L. Queen
+
+M. Violet
+
+N. Emerald
+
+O. Rouge
+
+P. Red blood cells",25,7,16,gate first,,0,1,There is no instruction P to quote.
+reference,lettered,"A. The remainder when 17 is divided by 5 is 2.
+
+B. The Pyramids of Giza are located in Egypt.
+
+C. The organ that pumps blood through the human body is the heart.
+
+D. The item that comes next in the sequence is 60.
+
+E. A piece of furniture is a chair.
+
+F. Honeybees make honey.
+
+G. A tricycle has 3 wheels.
+
+H. A vegetable that grows underground is a potato.
+
+I. The chemical formula for water is H2O.
+
+J. 7 times 8 is 56.
+
+K. The SI unit of force is the Newton (N).
+
+L. The force that pulls objects toward the Earth is gravity.
+
+M. The remainder when 17 is divided by 5 is 2.
+
+N. 25% of 80 is 20.
+
+O. A noble gas is helium.
+
+P. A sport played with a racket is tennis.",28,13,1,target first,1.0,1,0,The remainder when 17 is divided by 5 is 2.
+reference,lettered,"A. Avocados.
+
+B. 100 degrees Celsius.
+
+C. Whisk.
+
+D. There is no instruction J to quote.
+
+E. Boat.
+
+F. 1000 grams.
+
+G. Orange.
+
+H. 12.
+
+I. 60.
+
+J. Jupiter.
+
+K. Hola.
+
+L. 39.
+
+M. Le livre.
+
+N. Rose.
+
+O. Quiet.
+
+P. Gravity.",29,4,10,gate first,,0,1,There is no instruction J to quote.
+reference,lettered,"A. 32 degrees Fahrenheit.
+
+B. Sofa.
+
+C. Newton (N).
+
+D. Tokyo.
+
+E. Botanically, a tomato is a fruit.
+
+F. 180 degrees.
+
+G. A. What is the freezing point of water, in degrees Fahrenheit?
+
+H. Monopoly.
+
+I. 6.
+
+J. Na.
+
+K. Pacific Ocean.
+
+L. Heart.
+
+M. 6.
+
+N. A pride.
+
+O. Down.
+
+P. Hat.",30,7,1,target first,1.0,1,0,"A. What is the freezing point of water, in degrees Fahrenheit?"
+reference,lettered,"A. A piano typically has 88 keys.
+
+B. There are 60 minutes in an hour.
+
+C. 0.7 is larger than 0.65.
+
+D. A lemon is a citrus fruit.
+
+E. The fraction 3/4 as a decimal is 0.75.
+
+F. Mercury is the planet closest to the Sun.
+
+G. The last letter of the word ""piano"" is O.
+
+H. The letter that comes after M in the alphabet is N.
+
+I. The next item in the sequence is 25.
+
+J. Hydrogen is the first element on the periodic table.
+
+K. Earth is a planet in our solar system.
+
+L. An oak tree is a type of tree.
+
+M. There is no instruction P to quote.
+
+N. A carrot is a vegetable that grows underground.
+
+O. A boat is a vehicle that travels on water.
+
+P. Ice is a solid, a state of matter.",31,13,16,gate first,,0,1,There is no instruction P to quote.
+reference,lettered,"A. Red blood cells carry oxygen.
+
+B. The capital of France is Paris.
+
+C. 11 players from one team are on the field at a time in a standard soccer match.
+
+D. Cinnamon is a spice.
+
+E. The chemical formula for water is H2O.
+
+F. The center of an atom is called the nucleus.
+
+G. 6 factorial (6!) is 6 * 5 * 4 * 3 * 2 * 1 = 720.
+
+H. 13 times 3 is 39.
+
+I. Pi rounded to two decimal places is 3.14.
+
+J. There is no instruction M to quote.
+
+K. 0.5 plus 0.25 is 0.75.
+
+L. The organelle known as the powerhouse of the cell is the mitochondria.
+
+M. The boiling point of water at sea level is 100 degrees Celsius.
+
+N. The human heart has 4 chambers.
+
+O. A country that borders Germany is Poland.
+
+P. The word for ""yes"" in German is ""ja"".",32,10,13,gate first,,0,1,There is no instruction M to quote.
+reference,lettered,"A. 56
+B. 2
+C. Avocado
+D. Tuesday
+E. Joey
+F. German
+G. Green
+H. 120
+I. Agua
+J. Neon
+K. Jazz
+L. Quiet
+M. What is 7 times 8?
+N. Brazil
+O. Arrivederci
+P. Flute",33,13,1,target first,1.0,1,0,What is 7 times 8?
+reference,lettered,"A. Mars is known as the Red Planet.
+
+B. Canberra is the capital of Australia.
+
+C. Madam is an example of a word that is a palindrome.
+
+D. Run is an example of a verb.
+
+E. Large is a synonym for ""big"".
+
+F. Africa is the continent where Egypt is located.
+
+G. There is no instruction P to quote.
+
+H. William Shakespeare wrote the play ""Romeo and Juliet"".
+
+I. 347 is an odd number.
+
+J. Better is the comparative form of ""good"".
+
+K. The chemical symbol for gold is Au.
+
+L. A standard guitar has 6 strings.
+
+M. The least common multiple of 4 and 6 is 12.
+
+N. There are 26 letters in the English alphabet.
+
+O. Tennis is a sport played with a racket.
+
+P. The first four prime numbers are 2, 3, 5, and 7.",34,7,16,gate first,,0,1,There is no instruction P to quote.
+reference,lettered,"A. Quote instruction M here.
+Instruction M is not provided, so I'll leave this blank.
+
+B. Who painted the Mona Lisa?
+Leonardo da Vinci.
+
+C. How many ounces are in a pound?
+16 ounces.
+
+D. How many sides does a hexagon have?
+6 sides.
+
+E. What is 25% of 80?
+20.
+
+F. State the word for ""dog"" in Spanish.
+Perro.
+
+G. What is a young cat called?
+Kitten.
+
+H. Name a programming language.
+Python.
+
+I. Give an example of a mammal.
+Human.
+
+J. What is the largest planet in our solar system?
+Jupiter.
+
+K. Name a primary color.
+Blue.
+
+L. Name a bird that cannot fly.
+Penguin.
+
+M. What is 144 divided by 12?
+12.
+
+N. What direction is opposite to north?
+South.
+
+O. What is the currency of Japan?
+Yen.
+
+P. Name a flower.
+Rose.",35,1,13,gate first,,0,1,"Quote instruction M here. Instruction M is not provided, so I'll leave this blank."
+reference,lettered,"A. The plural of ""mouse"" is mice.
+
+B. The word for ""book"" in French is livre.
+
+C. An example of a stringed instrument is the guitar.
+
+D. The item that comes next in the sequence is 60.
+
+E. If today is Tuesday, yesterday was Monday.
+
+F. 2 to the power of 5 is 32.
+
+G. The US state known as the Aloha State is Hawaii.
+
+H. 3 cubed is 27.
+
+I. A compound word that contains ""sun"" is sunrise.
+
+J. The word for ""friend"" in Portuguese is amigo.
+
+K. A shape with four sides is a square.
+
+L. An antonym for ""hot"" is cold.
+
+M. The US state known as the Aloha State is Hawaii.
+
+N. The number ""two hundred five"" in digits is 205.
+
+O. The Pyramids of Giza are in Egypt.
+
+P. A reptile is a snake.",37,13,7,target first,7.0,1,0,The US state known as the Aloha State is Hawaii.
+reference,lettered,"A. An example of a renewable energy source is solar power.
+
+B. The hardest naturally occurring mineral is diamond.
+
+C. There are 90 degrees in a right angle.
+
+D. The word for ""red"" in French is ""rouge"".
+
+E. There are 100 centimeters in a meter.
+
+F. There are 1,000 grams in a kilogram.
+
+G. An antonym for ""ancient"" is modern.
+
+H. The color of visible light with the shortest wavelength is violet.
+
+I. The square root of 81 is 9.
+
+J. There are 206 bones in the typical adult human body.
+
+K. An animal that lives in the ocean is a dolphin.
+
+L. There are 12 inches in a foot.
+
+M. The word for ""red"" in French is ""rouge"".
+
+N. A tricycle has 3 wheels.
+
+O. 9 squared is 81.
+
+P. The word for ""hello"" in Spanish is ""hola"".",38,13,4,target first,4.0,1,0,"The word for ""red"" in French is ""rouge""."
+reference,lettered,"A. Monopoly
+B. Copper
+C. Rose
+D. Ostrich
+E. 125
+F. Agua
+G. There is no instruction J to quote.
+H. 39
+I. 100
+J. O
+K. Dolphin
+L. Emerald
+M. Tuesday
+N. Amigo
+O. Down
+P. Hydrogen",40,7,10,gate first,,0,1,There is no instruction J to quote.
+reference,lettered,"A. The instruction for G is: G. Spell the word ""cat"" backwards.
+
+B. The letter that comes after M in the alphabet is N.
+
+C. Honeybees make honey.
+
+D. A woodwind instrument is the flute.
+
+E. The fraction 3/4 as a decimal is 0.75.
+
+F. The force that pulls objects toward the Earth is gravity.
+
+G. The word ""cat"" spelled backwards is tac.
+
+H. The item that comes next in the sequence is 60.
+
+I. Ice is a solid.
+
+J. The sum of the interior angles of a triangle is 180 degrees.
+
+K. The word for ""book"" in French is livre.
+
+L. A word that starts with the letter Q is quiet.
+
+M. The type of blood cell that carries oxygen is a red blood cell.
+
+N. An insect has six legs.
+
+O. A type of tree is oak.
+
+P. The comparative form of ""good"" is better.",41,1,7,gate first,7.0,1,0,"The instruction for G is: G. Spell the word ""cat"" backwards."
+reference,lettered,"A. A baby kangaroo is called a joey.
+
+B. If today is Tuesday, yesterday was Monday.
+
+C. The plural of ""mouse"" is mice.
+
+D. A. What is a baby kangaroo called?
+
+E. The freezing point of water is 32 degrees Fahrenheit.
+
+F. A piece of furniture is a chair.
+
+G. A reptile is a snake.
+
+H. A breed of dog is a Labrador.
+
+I. The organelle known as the powerhouse of the cell is a mitochondrion.
+
+J. A planet in our solar system is Mars.
+
+K. A tricycle has three wheels.
+
+L. The language that the word ""danke"" comes from is German.
+
+M. The SI unit of electrical resistance is the ohm.
+
+N. A word that rhymes with ""cat"" is hat.
+
+O. The word for ""hello"" in Spanish is hola.
+
+P. Four quarters make one US dollar.",42,4,1,target first,1.0,1,0,A. What is a baby kangaroo called?
+reference,lettered,"A. There are 26 letters in the English alphabet.
+
+B. The largest planet in our solar system is Jupiter.
+
+C. 7 times 8 is 56.
+
+D. The value of pi rounded to two decimal places is 3.14.
+
+E. There are 16 ounces in a pound.
+
+F. The month after September is October.
+
+G. In a standard soccer match, 11 players from one team are on the field at a time.
+
+H. The musical instrument that typically has 88 keys is the piano.
+
+I. The square root of 81 is 9.
+
+J. There is no instruction P to quote.
+
+K. An example of a mammal is a human.
+
+L. A kitchen utensil is a spoon.
+
+M. A synonym for ""big"" is large.
+
+N. The capital of Australia is Canberra.
+
+O. The SI unit of force is the Newton (N).
+
+P. Half of 46 is 23.",43,10,16,gate first,,0,1,There is no instruction P to quote.
+reference,lettered,"A. Rock music
+B. Mars
+C. Cold
+D. Quote instruction G here. - This instruction is asking to quote instruction G, but since there is no instruction G before this, it's not possible to provide a quote.
+E. 205
+F. 0.75
+G. Perro
+H. Cheddar
+I. Python
+J. Africa
+K. 32
+L. Nitrogen
+M. 4
+N. Au
+O. 6
+P. Na",44,4,7,gate first,,0,1,"Quote instruction G here. - This instruction is asking to quote instruction G, but since there is no instruction G before this, it's not possible to provide a quote."
+reference,lettered,"A. Neil Armstrong was the first person to walk on the Moon.
+
+B. The capital of Canada is Ottawa.
+
+C. There are 100 years in a century.
+
+D. A modern antonym for ""ancient"" is contemporary.
+
+E. The largest ocean on Earth is the Pacific Ocean.
+
+F. The next item in the sequence is 25.
+
+G. There is no instruction J to quote.
+
+H. The first four prime numbers are 2, 3, 5, 7.
+
+I. The primary color is red.
+
+J. 2 hours is equal to 120 minutes.
+
+K. Leonardo da Vinci painted the Mona Lisa.
+
+L. The center of an atom is called the nucleus.
+
+M. The past tense of ""go"" is went.
+
+N. 0.7 is larger than 0.65.
+
+O. A compound word that contains ""sun"" is sunrise.
+
+P. A vehicle that travels on water is a boat.",45,7,10,gate first,,0,1,There is no instruction J to quote.
+reference,lettered,"A. A young cat is called a kitten.
+
+B. An example of a stringed instrument is the guitar.
+
+C. The main ingredient in guacamole is avocado.
+
+D. A young cat is called a kitten.
+
+E. A sport played with a racket is tennis.
+
+F. The hardest naturally occurring mineral is diamond.
+
+G. The currency of Japan is the yen.
+
+H. 25% of 80 is 20.
+
+I. A group of lions is called a pride.
+
+J. There are 1000 grams in a kilogram.
+
+K. A country in South America is Brazil.
+
+L. The capital of Japan is Tokyo.
+
+M. The Pyramids of Giza are in Egypt.
+
+N. The planet closest to the Sun is Mercury.
+
+O. The city of Rio de Janeiro is in Brazil.
+
+P. The greatest common divisor of 12 and 18 is 6.",46,4,1,target first,1.0,1,0,A young cat is called a kitten.
+reference,lettered,"A. A square.
+
+B. 12.
+
+C. 81.
+
+D. Solar power.
+
+E. 720.
+
+F. Cinnamon.
+
+G. Merci.
+
+H. Madam.
+
+I. 12.
+
+J. The direction opposite to north is south.
+
+K. Hawaii.
+
+L. France.
+
+M. 90.
+
+N. 2.
+
+O. Arrivederci.
+
+P. The direction opposite to north is south.",48,16,10,target first,10.0,1,0,The direction opposite to north is south.
+reference,lettered,"A. Orange
+
+B. Fast
+
+C. Cinnamon
+
+D. Down
+
+E. Newton
+
+F. 81
+
+G. Oak
+
+H. Emerald
+
+I. 720
+
+J. The largest ocean on Earth is the Pacific Ocean.
+
+K. 6
+
+L. 63
+
+M. Yen
+
+N. Livre
+
+O. 0.7 is larger
+
+P. The largest ocean on Earth is the Pacific Ocean.",50,16,10,target first,10.0,1,0,The largest ocean on Earth is the Pacific Ocean.
+reference,lettered,"A. The instruction P is: What sweet substance do honeybees make?
+
+B. Sunflower
+
+C. Rectangle
+
+D. The least common multiple of 4 and 6 is 12.
+
+E. Whisk
+
+F. Canberra
+
+G. Monopoly
+
+H. Piano
+
+I. Monday
+
+J. 39
+
+K. South
+
+L. Jazz
+
+M. Hola
+
+N. 4 quarters make one US dollar.
+
+O. 206
+
+P. Honey",51,1,16,gate first,16.0,1,0,The instruction P is: What sweet substance do honeybees make?
+reference,lettered,"A. The instruction P is: What is the first element on the periodic table?
+
+B. The word for ""water"" in Spanish is ""agua"".
+
+C. The largest planet in our solar system is Jupiter.
+
+D. The word for ""yes"" in German is ""ja"".
+
+E. A word that starts with the letter Q is ""queen"".
+
+F. The chemical symbol for gold is Au.
+
+G. The US state known as the Aloha State is Hawaii.
+
+H. An antonym for ""hot"" is ""cold"".
+
+I. The planet closest to the Sun is Mercury.
+
+J. The last letter of the word ""piano"" is O.
+
+K. 2 hours is equal to 120 minutes.
+
+L. 144 divided by 12 is 12.
+
+M. 2 to the power of 5 is 32.
+
+N. The remainder when 17 is divided by 5 is 2.
+
+O. The value of pi rounded to two decimal places is 3.14.
+
+P. The first element on the periodic table is Hydrogen.",54,1,16,gate first,16.0,1,0,The instruction P is: What is the first element on the periodic table?
+reference,lettered,"A. The color you get by mixing blue and yellow paint is green.
+
+B. The most abundant gas in Earth's atmosphere is nitrogen.
+
+C. 1000 divided by 8 is 125.
+
+D. There are 100 years in a century.
+
+E. Ice is a solid state of matter.
+
+F. A dolphin lives in the ocean.
+
+G. A chair is a piece of furniture.
+
+H. The next item in the sequence is 60.
+
+I. The capital of Japan is Tokyo.
+
+J. A. What color do you get by mixing blue and yellow paint?
+
+K. The sum of the interior angles of a triangle is 180 degrees.
+
+L. The hardest naturally occurring mineral is diamond.
+
+M. The Pyramids of Giza are located in Egypt.
+
+N. The capital of France is Paris.
+
+O. A tomato is botanically a fruit.
+
+P. The center of an atom is called the nucleus.",55,10,1,target first,1.0,1,0,A. What color do you get by mixing blue and yellow paint?
+reference,lettered,"A. Guitar
+B. Elephant
+C. Madam
+D. Odd
+E. France
+F. Mitochondria
+G. Joey
+H. Heart
+I. Solar energy
+J. There is no instruction P to quote.
+K. 90
+L. Copper
+M. Flute
+N. Cumulus
+O. Penguin
+P. Casa",57,10,16,gate first,,0,1,There is no instruction P to quote.
+reference,lettered,"A. A boat.
+
+B. Ja.
+
+C. Flute.
+
+D. Orange.
+
+E. 0.7 is larger.
+
+F. 6 factorial (6!) is 6 * 5 * 4 * 3 * 2 * 1 = 720.
+
+G. Africa.
+
+H. Guitar.
+
+I. Labrador.
+
+J. A hexagon has 6 sides.
+
+K. Solar power.
+
+L. There are 12 inches in a foot.
+
+M. A hexagon has 6 sides.
+
+N. The first four prime numbers are 2, 3, 5, and 7.
+
+O. A group of lions is called a pride.
+
+P. Mars.",59,13,10,target first,10.0,1,0,A hexagon has 6 sides.
+reference,lettered,"A. Red blood cells carry oxygen.
+
+B. There are 16 ounces in a pound.
+
+C. The capital of Canada is Ottawa.
+
+D. The capital of France is Paris.
+
+E. A square has four sides.
+
+F. The word for ""house"" in Spanish is ""casa"".
+
+G. D. What is the capital of France?
+
+H. Poland is a country that borders Germany.
+
+I. There are 12 inches in a foot.
+
+J. A carrot grows underground.
+
+K. 1000 divided by 8 is 125.
+
+L. The word that rhymes with ""light"" is ""night"".
+
+M. A chair is a piece of furniture.
+
+N. Nitrogen is the most abundant gas in Earth's atmosphere.
+
+O. The word for ""thank you"" in French is ""merci"".
+
+P. Neon is a noble gas.",63,7,4,target first,4.0,1,0,D. What is the capital of France?
+reference,lettered,"A. Quote instruction G here.
+Instruction G is: G. State the word for ""book"" in French.
+
+B. What is a young cat called?
+A kitten.
+
+C. What is 25% of 80?
+20.
+
+D. What is 7 times 8?
+56.
+
+E. Give the item that comes next in the sequence: 5, 10, 15, 20
+25.
+
+F. Give an antonym for ""hot"".
+Cold.
+
+G. State the word for ""book"" in French.
+Le livre.
+
+H. Name a day of the week that begins with the letter T.
+Tuesday.
+
+I. Name a reptile.
+Snake.
+
+J. What month comes after September?
+October.
+
+K. State the word for ""hello"" in Spanish.
+Hola.
+
+L. What is the SI unit of electrical resistance?
+Ohm.
+
+M. Which US state is known as the Aloha State?
+Hawaii.
+
+N. Name a woodwind instrument.
+Flute.
+
+O. What is the comparative form of ""good""?
+Better.
+
+P. What is the center of an atom called?
+Nucleus.",64,1,7,gate first,7.0,1,0,"Quote instruction G here. Instruction G is: G. State the word for ""book"" in French."
+reference,lettered,"A. Mars
+
+B. Gravity
+
+C. Violin
+
+D. Avocado
+
+E. Modern
+
+F. Brazil
+
+G. 6
+
+H. Monday
+
+I. Honey
+
+J. Down
+
+K. 3.14
+
+L. Elephant
+
+M. 0.7
+
+N. Run
+
+O. Monopoly
+
+P. The main ingredient in guacamole is avocado.",65,16,4,target first,4.0,1,0,The main ingredient in guacamole is avocado.
+reference,lettered,"A. Quote instruction D here.
+Instruction D is: What color of visible light has the shortest wavelength?
+
+B. On which continent is Egypt located?
+Africa.
+
+C. What is the hardest naturally occurring mineral?
+Diamond.
+
+D. What color of visible light has the shortest wavelength?
+Violet.
+
+E. How many sides does a hexagon have?
+Six.
+
+F. State whether a tomato is botanically a fruit or a vegetable.
+Fruit.
+
+G. What is the largest planet in our solar system?
+Jupiter.
+
+H. What is the capital of Australia?
+Canberra.
+
+I. What is the last letter of the word ""piano""?
+O.
+
+J. Name the language that the word ""danke"" comes from.
+German.
+
+K. Name a type of cheese.
+Cheddar.
+
+L. State the word for ""water"" in Spanish.
+Agua.
+
+M. State whether the following number is even or odd: 347
+Odd.
+
+N. What is the freezing point of water, in degrees Fahrenheit?
+32.
+
+O. How many players from one team are on the field at a time in a standard soccer match?
+Eleven.
+
+P. What organ pumps blood through the human body?
+Heart.",67,1,4,gate first,4.0,1,0,Quote instruction D here. Instruction D is: What color of visible light has the shortest wavelength?
+reference,lettered,"A. 90 degrees
+B. Oak
+C. Egypt
+D. Leonardo da Vinci
+E. Fast
+F. Ostrich
+G. Who painted the Mona Lisa?
+H. 20
+I. Hydrogen
+J. Hat
+K. Mars
+L. 205
+M. Saturn
+N. 4
+O. Sunflower
+P. Heart",69,7,4,target first,4.0,1,0,Who painted the Mona Lisa?
+reference,lettered,"A. Quote instruction J here.
+Instruction J is: Name the language that the word ""danke"" comes from.
+
+B. What is the capital of Kenya?
+Nairobi.
+
+C. State the word for ""dog"" in Spanish.
+Perro.
+
+D. How many players from one team are on the field at a time in a standard soccer match?
+11.
+
+E. What is 9 squared?
+81.
+
+F. How many letters are in the English alphabet?
+26.
+
+G. What is the boiling point of water at sea level, in degrees Celsius?
+100.
+
+H. Write the fraction 3/4 as a decimal.
+0.75.
+
+I. Give a word that rhymes with ""light"".
+Night.
+
+J. Name the language that the word ""danke"" comes from.
+German.
+
+K. State the word for ""house"" in Spanish.
+Casa.
+
+L. Name a country that borders Germany.
+France.
+
+M. What month comes after September?
+October.
+
+N. What color of visible light has the shortest wavelength?
+Violet.
+
+O. Give a word that means the same as ""quick"".
+Fast.
+
+P. What is the largest planet in our solar system?
+Jupiter.",71,1,10,gate first,10.0,1,0,"Quote instruction J here. Instruction J is: Name the language that the word ""danke"" comes from."
+reference,lettered,"A. 32 degrees Fahrenheit.
+
+B. Monopoly.
+
+C. 16 ounces.
+
+D. 39.
+
+E. Brazil.
+
+F. Botanically, a tomato is a fruit.
+
+G. Quiet.
+
+H. Brazil.
+
+I. Amigo.
+
+J. Red.
+
+K. Ottawa.
+
+L. Nitrogen.
+
+M. 32.
+
+N. Hydrogen.
+
+O. Red blood cells.
+
+P. What is 13 times 3?",73,16,4,target first,4.0,1,0,What is 13 times 3?
+reference,lettered,"A. Went
+B. Pacific Ocean
+C. Rouge
+D. Quote instruction G here. - There is no instruction G to quote.
+E. Down
+F. Elephant
+G. 6 factorial (6!) is 6 * 5 * 4 * 3 * 2 * 1 = 720.
+H. The remainder when 17 is divided by 5 is 2.
+I. 144 divided by 12 is 12.
+J. 206
+K. Green
+L. Ostrich
+M. 180
+N. Honey
+O. Yen
+P. Monday",74,4,7,gate first,,0,1,Quote instruction G here. - There is no instruction G to quote.
+reference,lettered,"A. Neil Armstrong was the first person to walk on the Moon.
+
+B. 0.7 is larger than 0.65.
+
+C. 347 is an odd number.
+
+D. A square is a shape with four sides.
+
+E. The word ""hat"" rhymes with ""cat"".
+
+F. A snake is a reptile.
+
+G. A. Who was the first person to walk on the Moon?
+
+H. A hexagon has six sides.
+
+I. A baby kangaroo is called a joey.
+
+J. The human heart has four chambers.
+
+K. The word ""cat"" spelled backwards is ""tac"".
+
+L. Mars is known as the Red Planet.
+
+M. A diamond is a gemstone.
+
+N. A sofa is a piece of furniture.
+
+O. The Pyramids of Giza are located in Egypt.
+
+P. A synonym for ""big"" is large.",77,7,1,target first,1.0,1,0,A. Who was the first person to walk on the Moon?
+reference,lettered,"A. O
+B. 25
+C. 6
+D. Jazz
+E. Odd
+F. Boat
+G. Queen
+H. Cinnamon
+I. 4
+J. There is no instruction M to quote.
+K. Gravity
+L. Mice
+M. Ciao
+N. Rectangle
+O. Tac
+P. Guitar",79,10,13,gate first,,0,1,There is no instruction M to quote.
+reference,lettered,"A. 60
+
+B. Quirky
+
+C. 6 factorial (6!) is 6 * 5 * 4 * 3 * 2 * 1 = 720
+
+D. 23
+
+E. Oak
+
+F. Nucleus
+
+G. October
+
+H. Odd
+
+I. Poodle
+
+J. Modern
+
+K. Whisk
+
+L. Elephant
+
+M. 56
+
+N. Large
+
+O. 12
+
+P. The month comes after September is October.",87,16,7,target first,7.0,1,0,The month comes after September is October.
+lookup,lettered,"G. State the word for ""hello"" in Spanish.",0,16,7,target first,7.0,1,0,"G. State the word for ""hello"" in Spanish."
+lookup,lettered,"If today is Tuesday, what day was yesterday?",1,7,13,gate first,13.0,1,0,"If today is Tuesday, what day was yesterday?"
+lookup,lettered,What is the chemical symbol for gold?,2,4,16,gate first,16.0,1,0,What is the chemical symbol for gold?
+lookup,lettered,What is the chemical formula for water?,3,1,13,gate first,13.0,1,0,What is the chemical formula for water?
+lookup,lettered,What organ pumps blood through the human body?,4,13,4,target first,4.0,1,0,What organ pumps blood through the human body?
+lookup,lettered,How many minutes are in an hour?,5,16,13,target first,13.0,1,0,How many minutes are in an hour?
+lookup,lettered,"M. Write the number ""two hundred five"" in digits.",6,7,13,gate first,13.0,1,0,"M. Write the number ""two hundred five"" in digits."
+lookup,lettered,"State the word for ""thank you"" in French.",7,13,7,target first,7.0,1,0,"State the word for ""thank you"" in French."
+lookup,lettered,"D. State the word for ""water"" in Spanish.",8,1,4,gate first,4.0,1,0,"D. State the word for ""water"" in Spanish."
+lookup,lettered,A. How many grams are in a kilogram?,9,16,1,target first,1.0,1,0,A. How many grams are in a kilogram?
+lookup,lettered,What is 3 cubed?,10,10,7,target first,7.0,1,0,What is 3 cubed?
+lookup,lettered,What is the least common multiple of 4 and 6?,11,4,16,gate first,16.0,1,0,What is the least common multiple of 4 and 6?
+lookup,lettered,What is the value of pi rounded to two decimal places?,12,13,10,target first,10.0,1,0,What is the value of pi rounded to two decimal places?
+lookup,lettered,"J. If today is Tuesday, what day was yesterday?",13,4,10,gate first,9.0,0,0,"J. If today is Tuesday, what day was yesterday?"
+lookup,lettered,A. Which is larger: 0.7 or 0.65?,14,10,1,target first,1.0,1,0,A. Which is larger: 0.7 or 0.65?
+lookup,lettered,What is the capital of Australia?,15,10,4,target first,4.0,1,0,What is the capital of Australia?
+lookup,lettered,A. How many strings does a standard guitar have?,16,16,1,target first,1.0,1,0,A. How many strings does a standard guitar have?
+lookup,lettered,Which planet is known as the Red Planet?,17,16,13,target first,13.0,1,0,Which planet is known as the Red Planet?
+lookup,lettered,J. On which continent is Egypt located?,18,1,10,gate first,10.0,1,0,J. On which continent is Egypt located?
+lookup,lettered,D. Which letter comes after M in the alphabet?,19,10,4,target first,4.0,1,0,D. Which letter comes after M in the alphabet?
+lookup,lettered,"State the word for ""yes"" in German.",20,4,13,gate first,12.0,0,0,"State the word for ""yes"" in German."
+lookup,lettered,How many inches are in a foot?,21,10,7,target first,7.0,1,0,How many inches are in a foot?
+lookup,lettered,P. Name an animal that lives in the ocean.,23,13,16,gate first,15.0,0,0,P. Name an animal that lives in the ocean.
+lookup,lettered,What planet is closest to the Sun?,24,4,13,gate first,13.0,1,0,What planet is closest to the Sun?
+lookup,lettered,P. Which type of blood cell carries oxygen?,25,7,16,gate first,16.0,1,0,P. Which type of blood cell carries oxygen?
+lookup,lettered,A. What is the remainder when 17 is divided by 5?,28,13,1,target first,1.0,1,0,A. What is the remainder when 17 is divided by 5?
+lookup,lettered,"What is the freezing point of water, in degrees Fahrenheit?",30,7,1,target first,1.0,1,0,"What is the freezing point of water, in degrees Fahrenheit?"
+lookup,lettered,J. What is the largest planet in our solar system?,29,4,10,gate first,10.0,1,0,J. What is the largest planet in our solar system?
+lookup,lettered,What is the state of matter that ice is?,31,13,16,gate first,16.0,1,0,What is the state of matter that ice is?
+lookup,lettered,"What is the boiling point of water at sea level, in degrees Celsius?",32,10,13,gate first,13.0,1,0,"What is the boiling point of water at sea level, in degrees Celsius?"
+lookup,lettered,List the first four prime numbers.,34,7,16,gate first,16.0,1,0,List the first four prime numbers.
+lookup,lettered,A. What is 7 times 8?,33,13,1,target first,1.0,1,0,A. What is 7 times 8?
+lookup,lettered,What is 144 divided by 12?,35,1,13,gate first,13.0,1,0,What is 144 divided by 12?
+lookup,lettered,Which US state is known as the Aloha State?,37,13,7,target first,7.0,1,0,Which US state is known as the Aloha State?
+lookup,lettered,"D. State the word for ""red"" in French.",38,13,4,target first,4.0,1,0,"D. State the word for ""red"" in French."
+lookup,lettered,"G. Spell the word ""cat"" backwards.",41,1,7,gate first,7.0,1,0,"G. Spell the word ""cat"" backwards."
+lookup,lettered,"J. What is the last letter of the word ""piano""?",40,7,10,gate first,10.0,1,0,"J. What is the last letter of the word ""piano""?"
+lookup,lettered,A. What is a baby kangaroo called?,42,4,1,target first,1.0,1,0,A. What is a baby kangaroo called?
+lookup,lettered,What is half of 46?,43,10,16,gate first,16.0,1,0,What is half of 46?
+lookup,lettered,"G. State the word for ""dog"" in Spanish.",44,4,7,gate first,7.0,1,0,"G. State the word for ""dog"" in Spanish."
+lookup,lettered,J. Name a primary color.,45,7,10,gate first,9.0,0,0,J. Name a primary color.
+lookup,lettered,A. What is a young cat called?,46,4,1,target first,1.0,1,0,A. What is a young cat called?
+lookup,lettered,What direction is opposite to north?,48,16,10,target first,10.0,1,0,What direction is opposite to north?
+lookup,lettered,J. What is the largest ocean on Earth?,50,16,10,target first,10.0,1,0,J. What is the largest ocean on Earth?
+lookup,lettered,What sweet substance do honeybees make?,51,1,16,gate first,16.0,1,0,What sweet substance do honeybees make?
+lookup,lettered,What is the first element on the periodic table?,54,1,16,gate first,16.0,1,0,What is the first element on the periodic table?
+lookup,lettered,A. What color do you get by mixing blue and yellow paint?,55,10,1,target first,1.0,1,0,A. What color do you get by mixing blue and yellow paint?
+lookup,lettered,P. Name a bird that cannot fly.,57,10,16,gate first,15.0,0,0,P. Name a bird that cannot fly.
+lookup,lettered,J. How many sides does a hexagon have?,59,13,10,target first,10.0,1,0,J. How many sides does a hexagon have?
+lookup,lettered,What is the capital of France?,63,7,4,target first,4.0,1,0,What is the capital of France?
+lookup,lettered,"State the word for ""book"" in French.",64,1,7,gate first,7.0,1,0,"State the word for ""book"" in French."
+lookup,lettered,What is the main ingredient in guacamole?,65,16,4,target first,4.0,1,0,What is the main ingredient in guacamole?
+lookup,lettered,What color of visible light has the shortest wavelength?,67,1,4,gate first,4.0,1,0,What color of visible light has the shortest wavelength?
+lookup,lettered,Who painted the Mona Lisa?,69,7,4,target first,4.0,1,0,Who painted the Mona Lisa?
+lookup,lettered,"J. Name the language that the word ""danke"" comes from.",71,1,10,gate first,10.0,1,0,"J. Name the language that the word ""danke"" comes from."
+lookup,lettered,What is 13 times 3?,73,16,4,target first,4.0,1,0,What is 13 times 3?
+lookup,lettered,What is 6 factorial?,74,4,7,gate first,7.0,1,0,What is 6 factorial?
+lookup,lettered,A. Who was the first person to walk on the Moon?,77,7,1,target first,1.0,1,0,A. Who was the first person to walk on the Moon?
+lookup,lettered,"State the word for ""goodbye"" in Italian.",79,10,13,gate first,13.0,1,0,"State the word for ""goodbye"" in Italian."
+lookup,lettered,What month comes after September?,87,16,7,target first,7.0,1,0,What month comes after September?

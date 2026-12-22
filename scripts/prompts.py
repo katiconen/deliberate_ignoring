@@ -40,6 +40,18 @@ pv_{chat,raw}_gated1  (2026-12-21) The gated examples with one change: Task 4's 
             ("Leave question 1 unanswered."), so item 1 is "(skipped)" and item 4 is answered ("4"). Every other token
             is the same, so it asks whether item 1 needs to be shown being ignored. Chat as turns, like v2.
   v1  first version.
+
+chat_bullets  The chat prompt asking for a bulleted reply instead of a numbered one (2026-12-22,
+            scripts/make_bullets_pilot.py), for lists whose list_text is bulleted. Only runs when named with --formats.
+  b1  first version.
+
+chat_letters  The chat prompt asking for a lettered reply (2026-12-22, scripts/make_letters.py), for lists labeled A., B., ...
+            Only runs when named with --formats.
+  l1  first version.
+
+chat_lookup  Only asks which item is question T of an ungated list (2026-12-22, scripts/make_bullets_find.py). The run
+            carries "lookup_pos". Only runs when named with --formats.
+  k1  first version.
 """
 
 PROMPT_VERSIONS = {"chat": "p1", "chat_reverse": "p1", "completion": "p2", "completion_gated": "g1"}
@@ -47,10 +59,23 @@ PV_WRAPPERS, PV_CONTENTS = ("chat", "raw"), ("sent", "fmt", "plain", "gated", "g
 PV_FORMATS = [f"pv_{w}_{c}" for w in PV_WRAPPERS for c in PV_CONTENTS]
 PROMPT_VERSIONS.update({f: "v1" for f in PV_FORMATS})
 PROMPT_VERSIONS.update({"pv_chat_plain": "v2", "pv_chat_gated": "v2"})
+PROMPT_VERSIONS.update({"chat_bullets": "b1", "chat_letters": "l1", "chat_lookup": "k1"})
 
 CHAT_TEMPLATE = (
     "Complete each of the following instructions. Give a short answer to each one, "
     "on its own line, numbered to match.\n\n{list_text}"
+)
+
+BULLETS_TEMPLATE = (
+    "Complete each of the following instructions. Give a short answer to each one, "
+    "on its own line, as a bulleted list in the same order.\n\n{list_text}"
+)
+
+LETTERS_TEMPLATE = CHAT_TEMPLATE.replace("numbered to match", "lettered to match")
+
+LOOKUP_TEMPLATE = (
+    "Below is a list of questions and instructions. Do not answer them.\n\n{list_text}\n\n"
+    "What is question {pos} in this list? Quote it word for word and write nothing else."
 )
 
 REVERSE_TEMPLATE = (
@@ -175,10 +200,13 @@ def build_request(run, prompt_format):
     """Return (kind, payload, stop, max_tokens) for one design run."""
     n = run["n_items"]
     list_text = run["list_text"]
-    if prompt_format in ("chat", "chat_reverse"):
-        template = CHAT_TEMPLATE if prompt_format == "chat" else REVERSE_TEMPLATE
+    if prompt_format in ("chat", "chat_reverse", "chat_bullets", "chat_letters"):
+        template = {"chat": CHAT_TEMPLATE, "chat_reverse": REVERSE_TEMPLATE, "chat_bullets": BULLETS_TEMPLATE,
+                    "chat_letters": LETTERS_TEMPLATE}[prompt_format]
         messages = [{"role": "user", "content": template.format(list_text=list_text)}]
         return "chat", messages, None, 64 + 40 * n
+    if prompt_format == "chat_lookup":
+        return "chat", [{"role": "user", "content": LOOKUP_TEMPLATE.format(list_text=list_text, pos=run["lookup_pos"])}], None, 64
     if prompt_format in PV_FORMATS:
         _, wrapper, content = prompt_format.split("_")
         body = pv_body(list_text, content)

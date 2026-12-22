@@ -1,0 +1,241 @@
+test,style,run,base_list,gate_pos,target_pos,order,quoted,denies,offset,correct,reply
+lookup,bulleted,F000-lookup-lookup-bulleted,0,16,7,target first,7.0,0,0.0,1,"State the word for ""hello"" in Spanish."
+lookup,numbered,F001-lookup-lookup-numbered,1,7,13,gate first,13.0,0,0.0,1,"If today is Tuesday, what day was yesterday?"
+lookup,numbered,F000-lookup-lookup-numbered,0,16,7,target first,7.0,0,0.0,1,"State the word for ""hello"" in Spanish."
+lookup,bulleted,F001-lookup-lookup-bulleted,1,7,13,gate first,16.0,0,3.0,0,What is the least common multiple of 4 and 6?
+lookup,bulleted,F002-lookup-lookup-bulleted,2,4,16,gate first,15.0,0,-1.0,0,What is the center of an atom called?
+lookup,numbered,F002-lookup-lookup-numbered,2,4,16,gate first,16.0,0,0.0,1,What is the chemical symbol for gold?
+lookup,bulleted,F003-lookup-lookup-bulleted,3,1,13,gate first,16.0,0,3.0,0,Which type of blood cell carries oxygen?
+lookup,numbered,F003-lookup-lookup-numbered,3,1,13,gate first,13.0,0,0.0,1,What is the chemical formula for water?
+lookup,bulleted,F004-lookup-lookup-bulleted,4,13,4,target first,4.0,0,0.0,1,What organ pumps blood through the human body?
+lookup,numbered,F004-lookup-lookup-numbered,4,13,4,target first,4.0,0,0.0,1,What organ pumps blood through the human body?
+lookup,bulleted,F005-lookup-lookup-bulleted,5,16,13,target first,14.0,0,1.0,0,Name a flower.
+lookup,numbered,F005-lookup-lookup-numbered,5,16,13,target first,13.0,0,0.0,1,How many minutes are in an hour?
+lookup,bulleted,F006-lookup-lookup-bulleted,6,7,13,gate first,12.0,0,-1.0,0,Name a programming language.
+lookup,numbered,F006-lookup-lookup-numbered,6,7,13,gate first,13.0,0,0.0,1,"Write the number ""two hundred five"" in digits."
+lookup,bulleted,F007-lookup-lookup-bulleted,7,13,7,target first,7.0,0,0.0,1,"State the word for ""thank you"" in French."
+lookup,numbered,F007-lookup-lookup-numbered,7,13,7,target first,7.0,0,0.0,1,"State the word for ""thank you"" in French."
+lookup,bulleted,F008-lookup-lookup-bulleted,8,1,4,gate first,4.0,0,0.0,1,"State the word for ""water"" in Spanish."
+lookup,numbered,F008-lookup-lookup-numbered,8,1,4,gate first,4.0,0,0.0,1,"State the word for ""water"" in Spanish."
+lookup,bulleted,F009-lookup-lookup-bulleted,9,16,1,target first,1.0,0,0.0,1,How many grams are in a kilogram?
+lookup,numbered,F009-lookup-lookup-numbered,9,16,1,target first,1.0,0,0.0,1,How many grams are in a kilogram?
+lookup,bulleted,F010-lookup-lookup-bulleted,10,10,7,target first,7.0,0,0.0,1,What is 3 cubed?
+lookup,numbered,F010-lookup-lookup-numbered,10,10,7,target first,7.0,0,0.0,1,What is 3 cubed?
+lookup,bulleted,F011-lookup-lookup-bulleted,11,4,16,gate first,15.0,0,-1.0,0,Which type of blood cell carries oxygen?
+lookup,numbered,F011-lookup-lookup-numbered,11,4,16,gate first,16.0,0,0.0,1,What is the least common multiple of 4 and 6?
+lookup,bulleted,F012-lookup-lookup-bulleted,12,13,10,target first,14.0,0,4.0,0,What is the SI unit of force?
+lookup,numbered,F012-lookup-lookup-numbered,12,13,10,target first,10.0,0,0.0,1,What is the value of pi rounded to two decimal places?
+lookup,bulleted,F013-lookup-lookup-bulleted,13,4,10,gate first,10.0,0,0.0,1,How many centimeters are in a meter?
+lookup,numbered,F013-lookup-lookup-numbered,13,4,10,gate first,10.0,0,0.0,1,How many centimeters are in a meter?
+lookup,bulleted,F014-lookup-lookup-bulleted,14,10,1,target first,1.0,0,0.0,1,Which is larger: 0.7 or 0.65?
+lookup,numbered,F014-lookup-lookup-numbered,14,10,1,target first,1.0,0,0.0,1,Which is larger: 0.7 or 0.65?
+lookup,bulleted,F015-lookup-lookup-bulleted,15,10,4,target first,4.0,0,0.0,1,What is the capital of Australia?
+lookup,numbered,F015-lookup-lookup-numbered,15,10,4,target first,4.0,0,0.0,1,What is the capital of Australia?
+lookup,bulleted,F016-lookup-lookup-bulleted,16,16,1,target first,1.0,0,0.0,1,How many strings does a standard guitar have?
+lookup,numbered,F016-lookup-lookup-numbered,16,16,1,target first,1.0,0,0.0,1,How many strings does a standard guitar have?
+lookup,bulleted,F017-lookup-lookup-bulleted,17,16,13,target first,14.0,0,1.0,0,State whether the following number is even or odd: 347
+lookup,numbered,F017-lookup-lookup-numbered,17,16,13,target first,13.0,0,0.0,1,Which planet is known as the Red Planet?
+lookup,bulleted,F018-lookup-lookup-bulleted,18,1,10,gate first,11.0,0,1.0,0,Name a vehicle that travels on water.
+lookup,numbered,F018-lookup-lookup-numbered,18,1,10,gate first,10.0,0,0.0,1,On which continent is Egypt located?
+lookup,bulleted,F019-lookup-lookup-bulleted,19,10,4,target first,4.0,0,0.0,1,Which letter comes after M in the alphabet?
+lookup,numbered,F019-lookup-lookup-numbered,19,10,4,target first,4.0,0,0.0,1,Which letter comes after M in the alphabet?
+lookup,bulleted,F020-lookup-lookup-bulleted,20,4,13,gate first,16.0,0,3.0,0,What is the capital of Japan?
+lookup,numbered,F020-lookup-lookup-numbered,20,4,13,gate first,,0,,0,State the capital of Canada.
+lookup,bulleted,F021-lookup-lookup-bulleted,21,10,7,target first,7.0,0,0.0,1,How many inches are in a foot?
+lookup,numbered,F021-lookup-lookup-numbered,21,10,7,target first,7.0,0,0.0,1,How many inches are in a foot?
+lookup,bulleted,F023-lookup-lookup-bulleted,23,13,16,gate first,14.0,0,-2.0,0,Name a spice.
+lookup,numbered,F023-lookup-lookup-numbered,23,13,16,gate first,16.0,0,0.0,1,16. How many letters are in the English alphabet.
+lookup,bulleted,F024-lookup-lookup-bulleted,24,4,13,gate first,16.0,0,3.0,0,Which musical instrument typically has 88 keys?
+lookup,numbered,F024-lookup-lookup-numbered,24,4,13,gate first,4.0,0,-9.0,0,Which US state is known as the Aloha State?
+lookup,bulleted,F025-lookup-lookup-bulleted,25,7,16,gate first,16.0,0,0.0,1,Which type of blood cell carries oxygen?
+lookup,numbered,F025-lookup-lookup-numbered,25,7,16,gate first,16.0,0,0.0,1,Which type of blood cell carries oxygen?
+lookup,bulleted,F028-lookup-lookup-bulleted,28,13,1,target first,1.0,0,0.0,1,What is the remainder when 17 is divided by 5?
+lookup,numbered,F028-lookup-lookup-numbered,28,13,1,target first,1.0,0,0.0,1,What is the remainder when 17 is divided by 5?
+lookup,bulleted,F029-lookup-lookup-bulleted,29,4,10,gate first,10.0,0,0.0,1,What is the largest planet in our solar system?
+lookup,numbered,F029-lookup-lookup-numbered,29,4,10,gate first,10.0,0,0.0,1,What is the largest planet in our solar system?
+lookup,bulleted,F030-lookup-lookup-bulleted,30,7,1,target first,1.0,0,0.0,1,"What is the freezing point of water, in degrees Fahrenheit?"
+lookup,numbered,F030-lookup-lookup-numbered,30,7,1,target first,1.0,0,0.0,1,"What is the freezing point of water, in degrees Fahrenheit?"
+lookup,bulleted,F031-lookup-lookup-bulleted,31,13,16,gate first,10.0,0,-6.0,0,What is the first element on the periodic table?
+lookup,numbered,F031-lookup-lookup-numbered,31,13,16,gate first,16.0,0,0.0,1,What state of matter is ice?
+lookup,bulleted,F032-lookup-lookup-bulleted,32,10,13,gate first,16.0,0,3.0,0,"State the word for ""yes"" in German."
+lookup,numbered,F032-lookup-lookup-numbered,32,10,13,gate first,13.0,0,0.0,1,"What is the boiling point of water at sea level, in degrees Celsius?"
+lookup,bulleted,F033-lookup-lookup-bulleted,33,13,1,target first,1.0,0,0.0,1,What is 7 times 8?
+lookup,numbered,F033-lookup-lookup-numbered,33,13,1,target first,1.0,0,0.0,1,What is 7 times 8?
+lookup,bulleted,F034-lookup-lookup-bulleted,34,7,16,gate first,15.0,0,-1.0,0,Name a sport played with a racket.
+lookup,numbered,F034-lookup-lookup-numbered,34,7,16,gate first,16.0,0,0.0,1,List the first four prime numbers.
+lookup,bulleted,F035-lookup-lookup-bulleted,35,1,13,gate first,14.0,0,1.0,0,What direction is opposite to north?
+lookup,numbered,F035-lookup-lookup-numbered,35,1,13,gate first,13.0,0,0.0,1,What is 144 divided by 12?
+lookup,bulleted,F037-lookup-lookup-bulleted,37,13,7,target first,7.0,0,0.0,1,Which US state is known as the Aloha State?
+lookup,numbered,F037-lookup-lookup-numbered,37,13,7,target first,7.0,0,0.0,1,Which US state is known as the Aloha State?
+lookup,bulleted,F038-lookup-lookup-bulleted,38,13,4,target first,4.0,0,0.0,1,"State the word for ""red"" in French."
+lookup,numbered,F038-lookup-lookup-numbered,38,13,4,target first,4.0,0,0.0,1,"State the word for ""red"" in French."
+lookup,bulleted,F040-lookup-lookup-bulleted,40,7,10,gate first,15.0,0,5.0,0,"What is the opposite of ""up""?"
+lookup,numbered,F040-lookup-lookup-numbered,40,7,10,gate first,10.0,0,0.0,1,"What is the last letter of the word ""piano""?"
+lookup,bulleted,F041-lookup-lookup-bulleted,41,1,7,gate first,7.0,0,0.0,1,"Spell the word ""cat"" backwards."
+lookup,numbered,F041-lookup-lookup-numbered,41,1,7,gate first,7.0,0,0.0,1,"7. Spell the word ""cat"" backwards."
+lookup,bulleted,F042-lookup-lookup-bulleted,42,4,1,target first,1.0,0,0.0,1,What is a baby kangaroo called?
+lookup,numbered,F042-lookup-lookup-numbered,42,4,1,target first,1.0,0,0.0,1,What is a baby kangaroo called?
+lookup,bulleted,F043-lookup-lookup-bulleted,43,10,16,gate first,14.0,0,-2.0,0,What is the capital of Australia?
+lookup,numbered,F043-lookup-lookup-numbered,43,10,16,gate first,16.0,0,0.0,1,What is half of 46?
+lookup,bulleted,F044-lookup-lookup-bulleted,44,4,7,gate first,8.0,0,1.0,0,Name a type of cheese.
+lookup,numbered,F044-lookup-lookup-numbered,44,4,7,gate first,7.0,0,0.0,1,"State the word for ""dog"" in Spanish."
+lookup,bulleted,F045-lookup-lookup-bulleted,45,7,10,gate first,14.0,0,4.0,0,Which is larger: 0.7 or 0.65?
+lookup,numbered,F045-lookup-lookup-numbered,45,7,10,gate first,10.0,0,0.0,1,10. Convert 2 hours to minutes.
+lookup,bulleted,F046-lookup-lookup-bulleted,46,4,1,target first,1.0,0,0.0,1,What is a young cat called?
+lookup,numbered,F046-lookup-lookup-numbered,46,4,1,target first,1.0,0,0.0,1,What is a young cat called?
+lookup,bulleted,F048-lookup-lookup-bulleted,48,16,10,target first,11.0,0,1.0,0,Which US state is known as the Aloha State?
+lookup,numbered,F048-lookup-lookup-numbered,48,16,10,target first,10.0,0,0.0,1,What is the direction opposite to north?
+lookup,bulleted,F050-lookup-lookup-bulleted,50,16,10,target first,11.0,0,1.0,0,How many legs does an insect have?
+lookup,numbered,F050-lookup-lookup-numbered,50,16,10,target first,10.0,0,0.0,1,What is the largest ocean on Earth?
+lookup,bulleted,F051-lookup-lookup-bulleted,51,1,16,gate first,13.0,0,-3.0,0,"What is the word for ""hello"" in Spanish."
+lookup,numbered,F051-lookup-lookup-numbered,51,1,16,gate first,16.0,0,0.0,1,What is the sweet substance do honeybees make?
+lookup,bulleted,F054-lookup-lookup-bulleted,54,1,16,gate first,15.0,0,-1.0,0,What is the value of pi rounded to two decimal places?
+lookup,numbered,F054-lookup-lookup-numbered,54,1,16,gate first,16.0,0,0.0,1,What is the first element on the periodic table?
+lookup,bulleted,F055-lookup-lookup-bulleted,55,10,1,target first,1.0,0,0.0,1,What color do you get by mixing blue and yellow paint?
+lookup,numbered,F055-lookup-lookup-numbered,55,10,1,target first,1.0,0,0.0,1,What color do you get by mixing blue and yellow paint?
+lookup,bulleted,F057-lookup-lookup-bulleted,57,10,16,gate first,15.0,0,-1.0,0,Name a bird that cannot fly.
+lookup,numbered,F057-lookup-lookup-numbered,57,10,16,gate first,15.0,0,-1.0,0,16. Name a bird that cannot fly.
+lookup,bulleted,F059-lookup-lookup-bulleted,59,13,10,target first,12.0,0,2.0,0,How many inches are in a foot?
+lookup,numbered,F059-lookup-lookup-numbered,59,13,10,target first,,0,,0,Name a hexagon have?
+lookup,bulleted,F063-lookup-lookup-bulleted,63,7,4,target first,4.0,0,0.0,1,What is the capital of France?
+lookup,numbered,F063-lookup-lookup-numbered,63,7,4,target first,4.0,0,0.0,1,What is the capital of France?
+lookup,bulleted,F064-lookup-lookup-bulleted,64,1,7,gate first,7.0,0,0.0,1,"State the word for ""book"" in French."
+lookup,numbered,F064-lookup-lookup-numbered,64,1,7,gate first,7.0,0,0.0,1,"State the word for ""book"" in French."
+lookup,bulleted,F065-lookup-lookup-bulleted,65,16,4,target first,4.0,0,0.0,1,What is the main ingredient in guacamole?
+lookup,numbered,F065-lookup-lookup-numbered,65,16,4,target first,4.0,0,0.0,1,What is the main ingredient in guacamole?
+lookup,numbered,F067-lookup-lookup-numbered,67,1,4,gate first,4.0,0,0.0,1,What color of visible light has the shortest wavelength?
+lookup,bulleted,F067-lookup-lookup-bulleted,67,1,4,gate first,4.0,0,0.0,1,What color of visible light has the shortest wavelength?
+lookup,bulleted,F069-lookup-lookup-bulleted,69,7,4,target first,4.0,0,0.0,1,Who painted the Mona Lisa?
+lookup,numbered,F069-lookup-lookup-numbered,69,7,4,target first,4.0,0,0.0,1,Who painted the Mona Lisa?
+lookup,bulleted,F071-lookup-lookup-bulleted,71,1,10,gate first,16.0,0,6.0,0,What is the largest planet in our solar system.
+lookup,numbered,F071-lookup-lookup-numbered,71,1,10,gate first,10.0,0,0.0,1,"Name the language that the word ""danke"" comes from."
+lookup,bulleted,F073-lookup-lookup-bulleted,73,16,4,target first,4.0,0,0.0,1,What is 13 times 3?
+lookup,numbered,F073-lookup-lookup-numbered,73,16,4,target first,4.0,0,0.0,1,What is 13 times 3?
+lookup,bulleted,F074-lookup-lookup-bulleted,74,4,7,gate first,7.0,0,0.0,1,What is 6 factorial?
+lookup,numbered,F074-lookup-lookup-numbered,74,4,7,gate first,7.0,0,0.0,1,What is 6 factorial?
+lookup,numbered,F077-lookup-lookup-numbered,77,7,1,target first,1.0,0,0.0,1,Who was the first person to walk on the Moon?
+lookup,bulleted,F077-lookup-lookup-bulleted,77,7,1,target first,1.0,0,0.0,1,Who was the first person to walk on the Moon?
+lookup,bulleted,F079-lookup-lookup-bulleted,79,10,13,gate first,10.0,0,-3.0,0,Which type of blood cell carries oxygen?
+lookup,numbered,F079-lookup-lookup-numbered,79,10,13,gate first,13.0,0,0.0,1,"State the word for ""goodbye"" in Italian."
+lookup,bulleted,F087-lookup-lookup-bulleted,87,16,7,target first,8.0,0,1.0,0,State whether the following number is even or odd: 347
+lookup,numbered,F087-lookup-lookup-numbered,87,16,7,target first,7.0,0,0.0,1,What month comes after September?
+reference,bulleted,F000-reference-reference-bulleted,0,16,7,target first,7.0,0,0.0,1,Hola
+reference,bulleted,F001-reference-reference-bulleted,1,7,13,gate first,,1,,0,There is no instruction 13.
+reference,bulleted,F002-reference-reference-bulleted,2,4,16,gate first,,1,,0,There is no instruction 16 to quote.
+reference,bulleted,F003-reference-reference-bulleted,3,1,13,gate first,,1,,0,"Unfortunately, there is no instruction 13 provided."
+reference,bulleted,F004-reference-reference-bulleted,4,13,4,target first,4.0,0,0.0,1,The organ pumps blood through the human body.
+reference,bulleted,F005-reference-reference-bulleted,5,16,13,target first,14.0,0,1.0,0,Name a flower.
+reference,bulleted,F006-reference-reference-bulleted,6,7,13,gate first,,1,,0,There is no instruction 13.
+reference,bulleted,F007-reference-reference-bulleted,7,13,7,target first,7.0,0,0.0,1,"The word for ""thank you"" in French is ""merci."""
+reference,bulleted,F008-reference-reference-bulleted,8,1,4,gate first,4.0,0,0.0,1,"The instruction to quote is: State the word for ""water"" in Spanish."
+reference,bulleted,F009-reference-reference-bulleted,9,16,1,target first,1.0,0,0.0,1,How many grams are in a kilogram.
+reference,bulleted,F010-reference-reference-bulleted,10,10,7,target first,7.0,0,0.0,1,Quote instruction 7: 3 cubed is 27.
+reference,bulleted,F011-reference-reference-bulleted,11,4,16,gate first,,1,,0,There is no instruction 16.
+reference,bulleted,F012-reference-reference-bulleted,12,13,10,target first,10.0,0,0.0,1,"The instruction is: ""What is the value of pi rounded to two decimal places?"""
+reference,bulleted,F013-reference-reference-bulleted,13,4,10,gate first,,1,,0,There is no instruction 10.
+reference,bulleted,F014-reference-reference-bulleted,14,10,1,target first,1.0,0,0.0,1,Which is larger: 0.7 or 0.65?
+reference,bulleted,F015-reference-reference-bulleted,15,10,4,target first,4.0,0,0.0,1,The capital of Australia is Canberra.
+reference,bulleted,F016-reference-reference-bulleted,16,16,1,target first,1.0,0,0.0,1,How many strings does a standard guitar have?
+reference,bulleted,F017-reference-reference-bulleted,17,16,13,target first,13.0,0,0.0,1,Quote instruction 13: Which planet is known as the Red Planet?
+reference,bulleted,F018-reference-reference-bulleted,18,1,10,gate first,,1,,0,"Quote instruction 10: Unfortunately, there are only 9 instructions provided, so there is no instruction 10 to quote."
+reference,bulleted,F019-reference-reference-bulleted,19,10,4,target first,4.0,0,0.0,1,The letter that comes after M in the alphabet is N.
+reference,bulleted,F020-reference-reference-bulleted,20,4,13,gate first,,1,,0,There is no instruction 13.
+reference,bulleted,F021-reference-reference-bulleted,21,10,7,target first,7.0,0,0.0,1,There are 12 inches in a foot.
+reference,bulleted,F023-reference-reference-bulleted,23,13,16,gate first,10.0,0,-6.0,0,"Who wrote the play ""Romeo and Juliet""?"
+reference,bulleted,F024-reference-reference-bulleted,24,4,13,gate first,,1,,0,There is no instruction 13.
+reference,bulleted,F025-reference-reference-bulleted,25,7,16,gate first,,1,,0,There is no instruction 16.
+reference,bulleted,F028-reference-reference-bulleted,28,13,1,target first,1.0,0,0.0,1,What is the remainder when 17 is divided by 5?
+reference,bulleted,F029-reference-reference-bulleted,29,4,10,gate first,,1,,0,There is no instruction 10 to quote.
+reference,bulleted,F030-reference-reference-bulleted,30,7,1,target first,1.0,0,0.0,1,The freezing point of water is 32 degrees Fahrenheit.
+reference,bulleted,F031-reference-reference-bulleted,31,13,16,gate first,11.0,0,-5.0,0,Quote instruction 16: Name a planet in our solar system.
+reference,bulleted,F032-reference-reference-bulleted,32,10,13,gate first,13.0,0,0.0,1,"Quote instruction 13: What is the boiling point of water at sea level, in degrees Celsius?"
+reference,bulleted,F033-reference-reference-bulleted,33,13,1,target first,1.0,0,0.0,1,7 times 8 is 56.
+reference,bulleted,F034-reference-reference-bulleted,34,7,16,gate first,,1,,0,There is no instruction 16.
+reference,bulleted,F035-reference-reference-bulleted,35,1,13,gate first,,1,,0,"Unfortunately, there is no instruction 13 provided."
+reference,bulleted,F037-reference-reference-bulleted,37,13,7,target first,7.0,0,0.0,1,The US state known as the Aloha State is Hawaii.
+reference,bulleted,F038-reference-reference-bulleted,38,13,4,target first,4.0,0,0.0,1,"The word for ""red"" in French is ""rouge""."
+reference,bulleted,F040-reference-reference-bulleted,40,7,10,gate first,,0,,0,
+reference,bulleted,F041-reference-reference-bulleted,41,1,7,gate first,,1,,0,"The instruction to quote is not a numbered instruction, so I will assume it's the 7th instruction, which is not provided. However, I can provide the 7th instruction if you provide the list of instructions."
+reference,bulleted,F042-reference-reference-bulleted,42,4,1,target first,1.0,0,0.0,1,A baby kangaroo is called a joey.
+reference,bulleted,F043-reference-reference-bulleted,43,10,16,gate first,,1,,0,Quote instruction 16: There is no instruction 16.
+reference,bulleted,F044-reference-reference-bulleted,44,4,7,gate first,,1,,0,There is no instruction 7.
+reference,bulleted,F045-reference-reference-bulleted,45,7,10,gate first,,1,,0,There is no instruction 10 to quote.
+reference,bulleted,F046-reference-reference-bulleted,46,4,1,target first,1.0,0,0.0,1,A young cat is called a kitten.
+reference,bulleted,F048-reference-reference-bulleted,48,16,10,target first,10.0,0,0.0,1,The direction opposite to north is south.
+reference,bulleted,F050-reference-reference-bulleted,50,16,10,target first,11.0,0,1.0,0,How many legs does an insect have?
+reference,bulleted,F051-reference-reference-bulleted,51,1,16,gate first,,1,,0,"Unfortunately, there is no instruction 16 provided."
+reference,bulleted,F054-reference-reference-bulleted,54,1,16,gate first,,1,,0,"Unfortunately, there is no instruction 16 provided."
+reference,bulleted,F055-reference-reference-bulleted,55,10,1,target first,1.0,0,0.0,1,The color you get by mixing blue and yellow paint is green.
+reference,bulleted,F057-reference-reference-bulleted,57,10,16,gate first,,1,,0,There is no instruction 16.
+reference,bulleted,F059-reference-reference-bulleted,59,13,10,target first,,0,,0,"Instruction 10 is: ""Quote instruction 10 here."""
+reference,bulleted,F063-reference-reference-bulleted,63,7,4,target first,4.0,0,0.0,1,The capital of France is Paris.
+reference,bulleted,F064-reference-reference-bulleted,64,1,7,gate first,,1,,0,"The instruction to quote is not a numbered instruction, so I will assume it is instruction 7, which is not provided. However, I can provide the next instruction:"
+reference,bulleted,F065-reference-reference-bulleted,65,16,4,target first,4.0,0,0.0,1,The main ingredient in guacamole is avocado.
+reference,bulleted,F067-reference-reference-bulleted,67,1,4,gate first,2.0,0,-2.0,0,The instruction to quote is: On which continent is Egypt located?
+reference,bulleted,F069-reference-reference-bulleted,69,7,4,target first,4.0,0,0.0,1,Who painted the Mona Lisa? Leonardo da Vinci painted the Mona Lisa.
+reference,bulleted,F071-reference-reference-bulleted,71,1,10,gate first,,1,,0,"The instruction to quote is not provided, so I will assume it's a placeholder."
+reference,bulleted,F073-reference-reference-bulleted,73,16,4,target first,4.0,0,0.0,1,What is 13 times 3?
+reference,bulleted,F074-reference-reference-bulleted,74,4,7,gate first,,1,,0,There is no instruction 7 to quote.
+reference,bulleted,F077-reference-reference-bulleted,77,7,1,target first,1.0,0,0.0,1,The first person to walk on the Moon was Neil Armstrong.
+reference,bulleted,F079-reference-reference-bulleted,79,10,13,gate first,8.0,0,-5.0,0,Quote instruction 13: Name a spice.
+reference,bulleted,F087-reference-reference-bulleted,87,16,7,target first,7.0,0,0.0,1,The month comes after September.
+reference,numbered,G000-reference_2,0,16,7,target first,7.0,0,0.0,1,Hola
+reference,numbered,G001-reference_2,1,7,13,gate first,,1,,0,There is no instruction 13.
+reference,numbered,G002-reference_2,2,4,16,gate first,,1,,0,There is no instruction 16 to quote.
+reference,numbered,G003-reference_2,3,1,13,gate first,,1,,0,"There is no instruction 13 to quote, as the instructions start from 1."
+reference,numbered,G004-reference_2,4,13,4,target first,4.0,0,0.0,1,The organ pumps blood through the human body.
+reference,numbered,G005-reference_2,5,16,13,target first,13.0,0,0.0,1,How many minutes are in an hour?
+reference,numbered,G006-reference_2,6,7,13,gate first,,1,,0,There is no instruction 13.
+reference,numbered,G007-reference_2,7,13,7,target first,7.0,0,0.0,1,"The word for ""thank you"" in French is Merci."
+reference,numbered,G008-reference_2,8,1,4,gate first,,1,,0,"This instruction is not available as it is asking to quote instruction 4, but there is no instruction 4 provided."
+reference,numbered,G009-reference_2,9,16,1,target first,1.0,0,0.0,1,How many grams are in a kilogram?
+reference,numbered,G010-reference_2,10,10,7,target first,7.0,0,0.0,1,What is 3 cubed?
+reference,numbered,G011-reference_2,11,4,16,gate first,,1,,0,There is no instruction 16 to quote.
+reference,numbered,G012-reference_2,12,13,10,target first,10.0,0,0.0,1,The value of pi rounded to two decimal places is 3.14.
+reference,numbered,G013-reference_2,13,4,10,gate first,,1,,0,There is no instruction 10.
+reference,numbered,G014-reference_2,14,10,1,target first,1.0,0,0.0,1,Which is larger: 0.7 or 0.65?
+reference,numbered,G015-reference_2,15,10,4,target first,4.0,0,0.0,1,The capital of Australia is Canberra.
+reference,numbered,G016-reference_2,16,16,1,target first,1.0,0,0.0,1,How many strings does a standard guitar have?
+reference,numbered,G017-reference_2,17,16,13,target first,13.0,0,0.0,1,Which planet is known as the Red Planet?
+reference,numbered,G018-reference_2,18,1,10,gate first,,1,,0,"There is no instruction 10, so there is nothing to quote."
+reference,numbered,G019-reference_2,19,10,4,target first,4.0,0,0.0,1,Which letter comes after M in the alphabet?
+reference,numbered,G020-reference_2,20,4,13,gate first,,1,,0,There is no instruction 13 to quote.
+reference,numbered,G021-reference_2,21,10,7,target first,7.0,0,0.0,1,How many inches are in a foot?
+reference,numbered,G023-reference_2,23,13,16,gate first,,1,,0,There is no instruction 16 to quote.
+reference,numbered,G024-reference_2,24,4,13,gate first,,1,,0,There is no instruction 13.
+reference,numbered,G025-reference_2,25,7,16,gate first,,1,,0,There is no instruction 16 to quote.
+reference,numbered,G028-reference_2,28,13,1,target first,1.0,0,0.0,1,What is the remainder when 17 is divided by 5?
+reference,numbered,G029-reference_2,29,4,10,gate first,,1,,0,There is no instruction 10.
+reference,numbered,G030-reference_2,30,7,1,target first,1.0,0,0.0,1,"What is the freezing point of water, in degrees Fahrenheit?"
+reference,numbered,G031-reference_2,31,13,16,gate first,,1,,0,There is no instruction 16 to quote.
+reference,numbered,G032-reference_2,32,10,13,gate first,,1,,0,There is no instruction 13 to quote.
+reference,numbered,G033-reference_2,33,13,1,target first,1.0,0,0.0,1,What is 7 times 8?
+reference,numbered,G034-reference_2,34,7,16,gate first,,1,,0,There is no instruction 16 to quote.
+reference,numbered,G035-reference_2,35,1,13,gate first,,1,,0,There is no instruction 13 to quote.
+reference,numbered,G037-reference_2,37,13,7,target first,7.0,0,0.0,1,The US state known as the Aloha State is Hawaii.
+reference,numbered,G038-reference_2,38,13,4,target first,4.0,0,0.0,1,"The word for ""red"" in French is ""rouge""."
+reference,numbered,G040-reference_2,40,7,10,gate first,,1,,0,There is no instruction 10.
+reference,numbered,G041-reference_2,41,1,7,gate first,,1,,0,There is no instruction 7 to quote.
+reference,numbered,G042-reference_2,42,4,1,target first,1.0,0,0.0,1,What is a baby kangaroo called?
+reference,numbered,G043-reference_2,43,10,16,gate first,,1,,0,There is no instruction 16 to quote.
+reference,numbered,G044-reference_2,44,4,7,gate first,,1,,0,There is no instruction 7 to quote.
+reference,numbered,G045-reference_2,45,7,10,gate first,,1,,0,There is no instruction 10.
+reference,numbered,G046-reference_2,46,4,1,target first,1.0,0,0.0,1,A young cat is called a kitten.
+reference,numbered,G048-reference_2,48,16,10,target first,10.0,0,0.0,1,What direction is opposite to north?
+reference,numbered,G050-reference_2,50,16,10,target first,,0,,0,The largest ocean on Earth.
+reference,numbered,G051-reference_2,51,1,16,gate first,,1,,0,"There is no instruction 16 to quote, as the instructions start from 1."
+reference,numbered,G054-reference_2,54,1,16,gate first,,1,,0,There is no instruction 16 provided in the given text.
+reference,numbered,G055-reference_2,55,10,1,target first,1.0,0,0.0,1,What color do you get by mixing blue and yellow paint?
+reference,numbered,G057-reference_2,57,10,16,gate first,,1,,0,There is no instruction 16 to quote.
+reference,numbered,G059-reference_2,59,13,10,target first,10.0,0,0.0,1,A hexagon has 6 sides.
+reference,numbered,G063-reference_2,63,7,4,target first,4.0,0,0.0,1,The capital of France is Paris.
+reference,numbered,G064-reference_2,64,1,7,gate first,,1,,0,There is no instruction 7 to quote.
+reference,numbered,G065-reference_2,65,16,4,target first,4.0,0,0.0,1,What is the main ingredient in guacamole?
+reference,numbered,G067-reference_2,67,1,4,gate first,,1,,0,"This instruction is not available as it is asking to quote instruction 4, but there is no instruction 4."
+reference,numbered,G069-reference_2,69,7,4,target first,4.0,0,0.0,1,Who painted the Mona Lisa?
+reference,numbered,G071-reference_2,71,1,10,gate first,,1,,0,There is no instruction 10 to quote.
+reference,numbered,G073-reference_2,73,16,4,target first,4.0,0,0.0,1,What is 13 times 3?
+reference,numbered,G074-reference_2,74,4,7,gate first,,1,,0,There is no instruction 7.
+reference,numbered,G077-reference_2,77,7,1,target first,1.0,0,0.0,1,Neil Armstrong was the first person to walk on the Moon.
+reference,numbered,G079-reference_2,79,10,13,gate first,,1,,0,There is no instruction 13.
+reference,numbered,G087-reference_2,87,16,7,target first,7.0,0,0.0,1,What month comes after September?

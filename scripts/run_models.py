@@ -394,7 +394,7 @@ def main():
     p.add_argument("--design", type=Path, required=True, help="Design JSONL from make_design.py.")
     p.add_argument("--config", type=Path, default=DEFAULT_CONFIG, help="Model registry JSON.")
     p.add_argument("--models", nargs="+", help="Model keys to run (default: all enabled models).")
-    p.add_argument("--formats", nargs="+", choices=["chat", "chat_reverse", "completion", "completion_gated", *PV_FORMATS],
+    p.add_argument("--formats", nargs="+", choices=["chat", "chat_reverse", "chat_bullets", "chat_letters", "chat_lookup", "completion", "completion_gated", *PV_FORMATS],
                    help="Only these prompt formats (default: each model's own list).")
     p.add_argument("--lengths", type=int, nargs="+", help="Only lists of these lengths.")
     p.add_argument("--limit-per-length", type=int, help="Only the first N lists of each length (pilots).")
@@ -431,6 +431,8 @@ def main():
     for m in models:
         # chat_reverse works with any chat model but only runs when named with --formats.
         named = ["chat_reverse"] if "chat" in m["formats"] and "chat_reverse" in (args.formats or []) else []
+        # chat_bullets and chat_letters (bulleted, lettered reply) and chat_lookup work with any chat model but only run when named with --formats.
+        named += [f for f in ("chat_bullets", "chat_letters", "chat_lookup") if "chat" in m["formats"] and f in (args.formats or [])]
         # completion_gated works with any completion model but only runs when named with --formats.
         named += ["completion_gated"] if "completion" in m["formats"] and "completion_gated" in (args.formats or []) else []
         # pv_* (prompt-variant test) work with chat models run on NDIF, only when named with --formats.

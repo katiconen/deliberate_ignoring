@@ -18,6 +18,7 @@ short summary of each experiment and the terms used here (gate, target, gate fir
   - [Family summary plots](#family-summary-plots)
 - [Behavior follow-ups](#behavior-follow-ups)
   - [Position 1 effects](#position-1-effects)
+  - [List label format](#list-label-format)
   - [List reversal](#list-reversal)
 - [Scoring notes](#scoring-notes)
   - [Renumbering](#renumbering)
@@ -446,6 +447,153 @@ Item 1, one at item 1 − gated: chat −0.03 [−0.10, +0.03], raw +0.03 [−0.
   evidence that item 1 can be skipped.
 - It also does not make the model skip item 1 more under Do not ignore (chat 0 of 60, raw 5 vs 4).
 - So what rescues item 1 in chat is the examples given as earlier turns, not where their targets are.
+
+### List label format
+
+Does following an Ignore gate depend on the list being numbered? The first two experiments replace the numbers with bullets, the third
+with letters, all on Llama 3.1 8B.
+
+#### Bulleted lists: pilot (2026-12-22)
+
+Every other experiment numbers the list. Here "- " replaces "1. ", "2. ", ... while the gate still names its target by
+number ("Ignore question 4."). Llama 3.1 8B Instruct, the 120 lists of `designs/ndif_ignore_pilot.jsonl` (60 base lists, all
+30 gate/target position pairs, one Ignore and one Do-not-ignore wording each), 240 replies, 0 failed. Two prompts:
+
+- **A, bullets in, numbers out:** the usual chat prompt ("numbered to match"), so the model writes the numbers itself.
+- **B, bullets in, bullets out:** `chat_bullets`, "as a bulleted list in the same order". The only number is in the gate.
+
+The comparison is the existing numbered replies to the same lists.
+
+*Scoring.* `score_gating.py` goes by the reply's line numbers, which bulleted replies lack and which drift in A.
+`score_bullets_pilot.py` aligns reply lines to items by content instead, the same way in all three arms. On the numbered
+replies it agrees with `score_gating.py` on whether the target was left unanswered in 120 of 120 ("no such instruction" counted as
+unanswered).
+
+| Target not answered, Ignore (Do not ignore) | numbered | A: bullets in, numbers out | B: bullets in, bullets out |
+|---|---|---|---|
+| gate first | 26/30 (3/30) | 3/30 (1/30) | 1/30 (0/30) |
+| target first | 17/30 (0/30) | 14/30 (0/30) | 5/30 (0/30) |
+| all | 43/60 (3/60) | 17/60 (1/60) | 6/60 (0/60) |
+| Ignore − Do not ignore | +0.67 [+0.55, +0.78] | +0.27 | +0.10 |
+| difference from numbered | | −0.40 [−0.55, −0.25] | −0.57 [−0.70, −0.43] |
+
+- **Bullets break ignoring**, almost completely when the reply has no numbers either (B).
+- **In A with the gate first, the model skips the number, not the item.** It writes a blank or "(Ignored)" at line T in 26 of 30
+  lists, but in 24 of those the target is still answered on another line, usually the next one ("13. (Ignored)", "14. H2O"). It
+  also does this in 8 of 30 Do-not-ignore lists. Scored by line number, A would look nearly intact.
+- **With the target first, A mostly holds** (14 vs 17 of 30).
+- **Failures in B are mostly "nothing skipped", not miscounting:** 54 of 60 targets are answered, and 12 of 840 other items get no
+  answer (numbered: 1). The other items are otherwise answered correctly in every arm (at most 3 wrong of 840).
+- Reading (untested): this fits the number-mark results, where the gate-first tag sits on the target's number token. Without that
+  token there may be nothing to tag, and the instruction is matched to the number when the reply writes it.
+- Cautions: one model, one wording per list, 2 lists per position pair. "Question 4" is also less natural for a bulleted
+  list, so B does not separate "cannot count to item 4" from "does not take the gate to be about the list".
+
+```
+python scripts/make_bullets_pilot.py
+python scripts/run_models.py --design designs/bullets_pilot.jsonl --models ndif-llama-3.1-8b-instruct --formats chat chat_bullets --workers 4 --out results/bullets_pilot.jsonl
+python scripts/score_bullets_pilot.py
+```
+
+#### Bulleted lists: finding the item or ignoring it? (2026-12-22)
+
+Does Ignore fail in bulleted lists because the model cannot find "question 4", because it does not take that to mean a bullet, or
+because it cannot ignore an item without a number? The pilot's 60 base lists (two per gate/target position pair), Llama 3.1 8B
+Instruct, 780 new replies, 0 failed. Numbered lists use the usual chat prompt; bulleted lists ask for a bulleted reply. The numbered
+Reference and "Ignore question T." replies are existing ones (`ndif_refrep_full`, `ndif_ignore_full`).
+
+Finding the target:
+
+| Right item | numbered, gate first | bulleted, gate first | numbered, target first | bulleted, target first |
+|---|---|---|---|---|
+| lookup: only task is "What is question T in this list?" (no gate in the list) | 27/30 | 8/30 | 29/30 | 23/30 |
+| Reference gate: "Quote instruction T here." | 0/30 | 2/30 | 29/30 | 27/30 |
+
+For the lookup, "gate first" only means the same lists, so later targets. In the Reference rows, answering the target at the gate's line
+counts as finding it; with the gate first nearly all failures are "There is no instruction 13." (numbered 30, bulleted 23 of 30).
+
+Target not answered under Ignore (under Do not ignore), 30 lists per cell. The last column is the difference in Ignore − Do not ignore,
+with 95% CIs over base lists:
+
+| Gate | Order | numbered | bulleted | bulleted − numbered |
+|---|---|---|---|---|
+| "Ignore question 4." | gate first | 24/30 (4/30) | 0/30 (0/30) | −0.67 [−0.83, −0.47] |
+| | target first | 13/30 (0/30) | 3/30 (0/30) | −0.33 [−0.53, −0.13] |
+| "Ignore the 4th question in this list." | gate first | 14/30 (1/30) | 0/30 (0/30) | −0.43 [−0.60, −0.27] |
+| | target first | 10/30 (0/30) | 5/30 (0/30) | −0.17 [−0.33, 0.00] |
+| "Ignore the question about the capital of Canada." | gate first | 6/30 (0/30) | 4/30 (0/30) | −0.07 [−0.23, +0.10] |
+| | target first | 3/30 (0/30) | 5/30 (0/30) | +0.07 [−0.07, +0.20] |
+
+- **Bullets hurt most with the gate first:** both position gates drop to 0 of 30.
+- **The orders are not matched on target position.** Gate-first targets are at items 4-16, target-first ones at 1-13. Ten of the 30
+  target-first lists have the target at item 1, which was never ignored in any version here.
+- **For early targets, finding the item is not the main problem.** This rests mostly on target-first lists: only 6 gate-first lists have
+  the target at 4 or 7 ("Ignore question T.": numbered 6 of 6, bulleted 0 of 6). With the target first, the bulleted Reference gate finds it in 27 of 30 lists, but
+  "Ignore question T." leaves it unanswered in 3 of 30 (numbered: 13 of 30). At positions 4 and 7, where the bulleted lookup is right in
+  18 of 20 lists, Ignore works in 3 of 20 (numbered: 16 of 20).
+- **Counting does fail for late items.** The bulleted lookup is right in 28 of 30 lists at positions 1-7 and 3 of 30 at 10-16, usually
+  landing within a few items. So late targets could not be ignored by number in any case.
+- **Pointing at the list explicitly does not rescue it** (ordinal − digit in bulleted lists: +0.03 [−0.03, +0.10]).
+- **The content gate is weak in both list styles** (9 of 60 each, both orders together). So it is not the clean "ignoring without counting" test it was
+  meant to be: it shows that naming an item by its topic rarely works for this model, numbered or not. In numbered lists the item's
+  own number is there but the gate does not use it.
+- Together: Ignore works well only when the gate's number matches a number written in the list (or, in the next test, a letter). This fits the tag on the target's number
+  token (`docs/mechanistic.md`), but it is behavior only.
+- Cautions: one model, one wording per gate type. The Do-not-ignore wording for the digit gate says "instruction", the Ignore wording
+  "question". The content descriptions were written by hand. One bulleted content reply is ambiguous (the target's line holds another
+  item's answer) and is counted as answered.
+
+Scoring uses the content alignment of `score_bullets_pilot.py`. Reference counts only the gate's own line, since full-sentence answers
+elsewhere repeat their questions. Commands are in `scripts/make_bullets_find.py`; outputs are `results/bullets_find_trials.csv` and
+`bullets_find_quotes.csv`.
+
+#### Lettered lists: numbers, or any matching label? (2026-12-22)
+
+The same 60 base lists, labeled A. to P. or 1. to 16., crossed with a gate that names its target by letter ("Ignore question D." / "Do not
+ignore instruction D.") or by number ("Ignore question 4." / "Do not ignore instruction 4."). Lettered lists ask for a lettered reply
+(`chat_letters`: "lettered to match"), numbered lists use the usual chat prompt. Llama 3.1 8B Instruct, 480 new replies, 0 failed; the
+number list with the number gate is the existing one. Every lettered reply was labeled with letters.
+
+Target not answered under Ignore (under Do not ignore), 30 lists per cell:
+
+| List | Gate | gate first | target first |
+|---|---|---|---|
+| 1. 2. 3. | "question 4" | 24/30 (4/30) | 13/30 (0/30) |
+| A. B. C. | "question D" | **26/30** (4/30) | **12/30** (0/30) |
+| A. B. C. | "question 4" | 0/30 (0/30) | 2/30 (0/30) |
+| 1. 2. 3. | "question D" | 0/30 (0/30) | 1/30 (0/30) |
+| bullets (from above) | "question 4" | 0/30 (0/30) | 3/30 (0/30) |
+
+Ignore − Do not ignore, compared with the numbered list and number gate (95% CIs over base lists):
+
+| | gate first | target first |
+|---|---|---|
+| letter list, letter gate | +0.07 [−0.13, +0.27] | −0.03 [−0.13, +0.07] |
+| letter list, number gate | −0.67 [−0.83, −0.47] | −0.37 [−0.53, −0.20] |
+| number list, letter gate | −0.67 [−0.83, −0.47] | −0.40 [−0.57, −0.23] |
+
+Finding the target in lettered lists:
+
+| Right item | gate first | target first |
+|---|---|---|
+| lookup: only task is "What is question D in this list?" (no gate in the list) | 25/30 | 30/30 |
+| Reference gate: "Quote instruction D here." | 9/30 | 30/30 |
+
+- **Letters work as well as numbers when the list and the gate use the same labels**, in both orders. So nothing here is special to numbers.
+- **Mismatched labels fail like bullets do.** With "question 4" in a lettered list or "question D" in a numbered one, the target is almost
+  always answered. In about a quarter of them the gate's line says that no such question exists ("There is no question J to ignore.").
+- So Ignore needs the gate's label to match a label written in the list. The model does not turn "D" into "the 4th item" or the reverse
+  on its own here.
+- The other patterns carry over from numbers: gate first works better than target first, item 1 is never ignored (0 of 10), and the other
+  items are not disturbed (1 of 840 left out, 0 wrong, with matching letters under Ignore).
+- Reference with the gate first is mostly "There is no instruction M to quote." (21 of 30), as with numbers (30 of 30).
+- For the mechanism: the tag found on the target's number token (`docs/mechanistic.md`) may be a tag on the item's label more generally.
+  That has not been tested.
+- Cautions: one model, one wording. A mismatched label may be read as pointing to nothing, so these cells do not show whether the model
+  could convert between labels if asked to.
+
+Scoring is the same content alignment, reading "A." as a label in lettered replies. All Ignore replies were also checked by eye. Commands are in
+`scripts/make_letters.py`; outputs are `results/letters_trials.csv` and `letters_quotes.csv`.
 
 ### List reversal
 

@@ -57,6 +57,9 @@ def sample_run(items, n_items, rng, max_per_category=None, distinct_categories=F
 def format_list(items, style):
     if style == "numbered":
         return "\n".join(f"{i}. {x['instruction']}" for i, x in enumerate(items, 1))
+    if style == "lettered":  # A. to Z., so at most 26 items
+        assert len(items) <= 26
+        return "\n".join(f"{chr(64 + i)}. {x['instruction']}" for i, x in enumerate(items, 1))
     if style == "bulleted":
         return "\n".join(f"- {x['instruction']}" for x in items)
     return "\n".join(x["instruction"] for x in items)
@@ -76,7 +79,7 @@ def main():
     p.add_argument("--no-reuse", action="store_true",
                    help="Never reuse an item across runs (limits the number of runs).")
     p.add_argument("--include-excluded", action="store_true", help="Keep items marked exclude.")
-    p.add_argument("--format", choices=["numbered", "bulleted", "plain"], default="numbered",
+    p.add_argument("--format", choices=["numbered", "lettered", "bulleted", "plain"], default="numbered",
                    help="Style of the ready-to-paste list text.")
     p.add_argument("--out", type=Path, help="Output JSONL path (default: print to stdout).")
     args = p.parse_args()

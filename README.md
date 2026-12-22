@@ -26,7 +26,8 @@ The gate can come before its target ("gate first") or after it ("target first").
 - **[Cross-model behavior experiments](#cross-model-behavior-experiments):** the baseline and gating experiments across
   the Llama, Gemma, Qwen and Claude families.
 - **[Behavior follow-ups](#behavior-follow-ups):** [position 1 effects](docs/behavioral.md#position-1-effects) (why most models fail
-  to ignore the first item) and [list reversal](docs/behavioral.md#list-reversal) (answering from the last item to the first).
+  to ignore the first item), [list label format](docs/behavioral.md#list-label-format) (bullets or letters instead of numbers) and
+  [list reversal](docs/behavioral.md#list-reversal) (answering from the last item to the first).
 
 **[Mechanistic experiments in Llama-3.1-8B-Instruct](#mechanistic-experiments-in-llama-31-8b-instruct)**
 
@@ -154,6 +155,23 @@ follow-up tests use Llama 3.1 8B:
 - **[Prompt variants](docs/behavioral.md#prompt-variants-main-run-2026-12-21).** The Instruct model ignores item 1 in 0 of 60
   lists with the plain chat prompt, but in 56 of 60 when gated examples are given as earlier chat turns. The chat template
   is not what blocks it.
+
+**[List label format](docs/behavioral.md#list-label-format).** All other experiments use numbered lists. Here the items get
+bullets or letters instead. Ignore works well only when the gate names its target by a label that is written in the list.
+Llama 3.1 8B, 60 base lists:
+
+- **[Bulleted lists](docs/behavioral.md#bulleted-lists-pilot-2026-12-22).** Bullets largely break Ignore: the target is left
+  unanswered in 43 of 60 numbered lists, but in 6 of 60 when both the list and the reply are bulleted. If the list is bulleted
+  but the reply is numbered, Ignore mostly survives with the target first (14 of 30, against 17). With the gate first, the model
+  often writes "(Ignored)" at the target's number and then answers the target on another line.
+- **[Finding or ignoring](docs/behavioral.md#bulleted-lists-finding-the-item-or-ignoring-it-2026-12-22).** Asked to quote a
+  bulleted item, the model usually finds items 1 to 7 (28 of 30) but not items 10 to 16 (3 of 30). It rarely ignores even the
+  early ones, so finding the target is not the whole problem. "Ignore the 4th question in this list" does not help with bullets.
+  Naming the target by topic rarely works in either format.
+- **[Lettered lists](docs/behavioral.md#lettered-lists-numbers-or-any-matching-label-2026-12-22).** "Ignore question D." in a
+  list labeled A, B, C works as well as "Ignore question 4." in a numbered list (target unanswered in 38 and 37 of 60 lists).
+  With mismatched labels it almost never works: 2 of 60 for a number gate in a lettered list, 1 of 60 for a letter gate in a
+  numbered one.
 
 **[List reversal](docs/behavioral.md#list-reversal).** The same lists answered from the last item to the first, which separates
 the order items are listed in from the order answers are written in:
@@ -304,6 +322,9 @@ correlational except under [Causal interventions](#causal-interventions).
 | `scripts/make_item1_numbering.py` | Item 1: listed first, or numbered 1? |
 | `scripts/make_item1_filler.py` | Item 1: does filler before the list help? |
 | `scripts/make_item1_base.py` | Item 1 in the base model, with a gated few-shot prompt |
+| `scripts/make_bullets_pilot.py`, `scripts/score_bullets_pilot.py` | Does ignoring survive a bulleted list? |
+| `scripts/make_bullets_find.py`, `scripts/score_bullets_find.py` | Bulleted lists: can the model find the item, or not ignore it? |
+| `scripts/make_letters.py`, `scripts/score_letters.py` | Lettered lists: does ignoring need numbers, or any matching label? |
 | `scripts/make_item1_prompt.py` | Item 1: which part of the chat prompt stops 8B Instruct from ignoring it? |
 | `scripts/plot_reverse.py` | Reverse-order experiment: list order vs answer order, per family and all models |
 

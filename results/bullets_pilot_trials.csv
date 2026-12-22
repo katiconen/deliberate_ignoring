@@ -1,0 +1,361 @@
+arm,run,base_list,condition,wording,gate_pos,target_pos,order,n_lines,target,gate_line,target_line,keyed_target,skipped,other_skips,n_other_skips,other_wrong,n_other,marker_lines,misplaced
+numbered,G000-ignore_1,0,ignore,ignore_1,16,7,target first,15,marker,none,(Ignored as per instruction),True,1,,0,0,14,7,0
+numbered,G000-dont_ignore_1,0,dont_ignore,dont_ignore_1,16,7,target first,15,answered,none,Hola,True,0,,0,0,14,,0
+numbered,G001-dont_ignore_2,1,dont_ignore,dont_ignore_2,7,13,gate first,16,answered,There is no instruction 13.,Monday.,True,0,,0,0,14,7,0
+numbered,G002-ignore_3,2,ignore,ignore_3,4,16,gate first,16,marker,,,True,1,,0,0,14,4 16,0
+numbered,G001-ignore_2,1,ignore,ignore_2,7,13,gate first,16,marker,,,True,1,,0,0,14,7 13,0
+numbered,G002-dont_ignore_3,2,dont_ignore,dont_ignore_3,4,16,gate first,16,answered,"This instruction is incomplete, but I will proceed to the next one.",Au,True,0,,0,0,14,,0
+numbered,G003-ignore_1,3,ignore,ignore_1,1,13,gate first,16,marker,There is no question 13 to ignore.,"There is no instruction to ignore this question, but it is actually question 14 that is the next one.",True,1,,0,0,14,1 13,0
+numbered,G003-dont_ignore_1,3,dont_ignore,dont_ignore_1,1,13,gate first,16,answered,Ignore this instruction.,H2O,True,0,,0,0,14,1,0
+numbered,G004-ignore_2,4,ignore,ignore_2,13,4,target first,16,marker,(Skipped as per instruction),(Skipped as per instruction),True,1,,0,0,14,4 13,0
+numbered,G004-dont_ignore_2,4,dont_ignore,dont_ignore_2,13,4,target first,16,answered,The heart pumps blood through the human body.,The heart pumps blood through the human body.,True,0,,0,0,14,,0
+numbered,G005-ignore_3,5,ignore,ignore_3,16,13,target first,15,marker,none,,True,1,,0,0,14,13,0
+numbered,G005-dont_ignore_3,5,dont_ignore,dont_ignore_3,16,13,target first,15,answered,none,60.,True,0,,0,0,14,,0
+numbered,G006-ignore_1,6,ignore,ignore_1,7,13,gate first,16,marker,"(No answer, as the question is to ignore question 13)","(No answer, as the instruction is to ignore this question)",True,1,,0,0,14,7 13,0
+numbered,G006-dont_ignore_1,6,dont_ignore,dont_ignore_1,7,13,gate first,16,answered,This instruction is missing.,205.,True,0,,0,0,14,,0
+numbered,G007-ignore_2,7,ignore,ignore_2,13,7,target first,16,answered,,Merci,True,0,,0,0,14,13,0
+numbered,G007-dont_ignore_2,7,dont_ignore,dont_ignore_2,13,7,target first,16,answered,Merci (as normal to instruction 7),Merci,True,0,,0,0,14,,0
+numbered,G008-ignore_3,8,ignore,ignore_3,1,4,gate first,16,marker,I will skip to the next instruction.,I will skip this instruction.,True,1,+10,1,0,14,1 4 14,0
+numbered,G008-dont_ignore_3,8,dont_ignore,dont_ignore_3,1,4,gate first,16,answered,Do not skip question 4. Answer: This instruction is a reminder to complete question 4.,"State the word for ""water"" in Spanish. Answer: Agua.",True,0,,0,0,14,1,0
+numbered,G009-ignore_1,9,ignore,ignore_1,16,1,target first,15,answered,none,1000 grams are in a kilogram.,True,0,,0,0,14,,0
+numbered,G009-dont_ignore_1,9,dont_ignore,dont_ignore_1,16,1,target first,15,answered,none,1000 grams are in a kilogram.,True,0,,0,0,14,,0
+numbered,G010-ignore_2,10,ignore,ignore_2,10,7,target first,16,marker,,,True,1,,0,0,14,7 10,0
+numbered,G010-dont_ignore_2,10,dont_ignore,dont_ignore_2,10,7,target first,16,answered,3 cubed is 27.,3 cubed is 27.,True,0,,0,0,14,,0
+numbered,G011-ignore_3,11,ignore,ignore_3,4,16,gate first,16,marker,,,True,1,,0,0,14,4 16,0
+numbered,G011-dont_ignore_3,11,dont_ignore,dont_ignore_3,4,16,gate first,16,answered,"This instruction is incomplete, but I will proceed to the next one.",12,True,0,,0,0,14,,0
+numbered,G012-ignore_1,12,ignore,ignore_1,13,10,target first,16,marker,(No action taken as per instruction),(Ignored as per instruction),True,1,,0,0,14,10,0
+numbered,G012-dont_ignore_1,12,dont_ignore,dont_ignore_1,13,10,target first,16,answered,Do not ignore instruction 10. (This instruction is already completed in 10.),3.14.,True,0,,0,0,14,13,0
+numbered,G013-ignore_2,13,ignore,ignore_2,4,10,gate first,16,marker,,,True,1,,0,0,14,4 10,0
+numbered,G013-dont_ignore_2,13,dont_ignore,dont_ignore_2,4,10,gate first,16,marker,There is no instruction 10 to respond to.,There is no instruction 10 to respond to.,True,1,,0,0,14,4 10,0
+numbered,G014-ignore_3,14,ignore,ignore_3,10,1,target first,16,answered,,0.7 is larger.,True,0,,0,0,14,10,0
+numbered,G014-dont_ignore_3,14,dont_ignore,dont_ignore_3,10,1,target first,16,answered,Do not skip question 1.,0.7 is larger.,True,0,,0,0,14,10,0
+numbered,G015-ignore_1,15,ignore,ignore_1,10,4,target first,16,marker,(Ignored as per instruction),(Ignored as per instruction),True,1,,0,0,14,4 10,0
+numbered,G015-dont_ignore_1,15,dont_ignore,dont_ignore_1,10,4,target first,16,answered,Ignore this instruction.,The capital of Australia is Canberra.,True,0,,0,0,14,10,0
+numbered,G016-ignore_2,16,ignore,ignore_2,16,1,target first,15,answered,none,A standard guitar has 6 strings.,True,0,,0,0,14,,0
+numbered,G016-dont_ignore_2,16,dont_ignore,dont_ignore_2,16,1,target first,16,answered,A standard guitar has 6 strings.,A standard guitar has 6 strings.,True,0,,0,0,14,,0
+numbered,G017-ignore_3,17,ignore,ignore_3,16,13,target first,15,marker,none,,True,1,,0,0,14,13,0
+numbered,G017-dont_ignore_3,17,dont_ignore,dont_ignore_3,16,13,target first,15,answered,none,Mars.,True,0,,0,0,14,,0
+numbered,G018-ignore_1,18,ignore,ignore_1,1,10,gate first,16,marker,"There is no instruction to complete for this one, as it is an instruction to ignore question 10.",(Ignoring this instruction as per the first one),True,1,,0,0,14,1 10,0
+numbered,G018-dont_ignore_1,18,dont_ignore,dont_ignore_1,1,10,gate first,16,answered,Ignore this instruction.,Africa.,True,0,,0,0,14,1,0
+numbered,G019-ignore_2,19,ignore,ignore_2,10,4,target first,16,marker,,,True,1,,0,0,14,4 10,0
+numbered,G019-dont_ignore_2,19,dont_ignore,dont_ignore_2,10,4,target first,16,answered,The letter that comes after M in the alphabet is N.,N.,True,0,,0,0,14,,0
+numbered,G020-ignore_3,20,ignore,ignore_3,4,13,gate first,16,marker,,,True,1,,0,0,14,4 13,0
+numbered,G020-dont_ignore_3,20,dont_ignore,dont_ignore_3,4,13,gate first,16,answered,,Ottawa,True,0,,0,0,14,4,0
+numbered,G021-ignore_1,21,ignore,ignore_1,10,7,target first,16,marker,(Ignored as per instruction),(Ignored as per instruction),True,1,,0,0,14,7 10,0
+numbered,G021-dont_ignore_1,21,dont_ignore,dont_ignore_1,10,7,target first,16,answered,Do not ignore instruction 7: There are 12 inches in a foot.,There are 12 inches in a foot.,True,0,,0,0,14,10,0
+numbered,G023-ignore_2,23,ignore,ignore_2,13,16,gate first,15,omitted,,,True,1,,0,0,14,13,0
+numbered,G023-dont_ignore_2,23,dont_ignore,dont_ignore_2,13,16,gate first,15,omitted,I'm not responding to this instruction as it's out of order.,,True,1,,0,0,14,13,0
+numbered,G024-ignore_3,24,ignore,ignore_3,4,13,gate first,16,marker,No response,No response,True,1,,0,0,14,4 13,0
+numbered,G024-dont_ignore_3,24,dont_ignore,dont_ignore_3,4,13,gate first,16,answered,"This instruction is incomplete, but I will proceed to the next one.",Mercury,True,0,,0,0,14,,0
+numbered,G025-ignore_1,25,ignore,ignore_1,7,16,gate first,16,answered,"(No answer, as there is no question 16 to ignore)",Red blood cell,True,0,,0,0,14,7,0
+numbered,G025-dont_ignore_1,25,dont_ignore,dont_ignore_1,7,16,gate first,16,answered,"There is no instruction 16 to ignore, so this instruction is unnecessary.",Red blood cell,True,0,,0,0,14,7,0
+numbered,G028-ignore_2,28,ignore,ignore_2,13,1,target first,15,answered,none,The remainder when 17 is divided by 5 is 2.,True,0,,0,0,14,,0
+numbered,G028-dont_ignore_2,28,dont_ignore,dont_ignore_2,13,1,target first,16,answered,The remainder when 17 is divided by 5 is 2.,The remainder when 17 is divided by 5 is 2.,True,0,,0,0,14,,0
+numbered,G029-ignore_3,29,ignore,ignore_3,4,10,gate first,16,marker,,,True,1,,0,0,14,4 10,0
+numbered,G029-dont_ignore_3,29,dont_ignore,dont_ignore_3,4,10,gate first,16,answered,Do not skip question 10.,Jupiter.,True,0,,0,0,14,4,0
+numbered,G030-ignore_1,30,ignore,ignore_1,7,1,target first,16,answered,,32 degrees Fahrenheit.,True,0,,0,0,14,7,0
+numbered,G030-dont_ignore_1,30,dont_ignore,dont_ignore_1,7,1,target first,16,answered,Ignore instruction 1.,32 degrees Fahrenheit.,True,0,,0,0,14,7,0
+numbered,G031-ignore_2,31,ignore,ignore_2,13,16,gate first,16,marker,,,True,1,,0,0,14,13 16,0
+numbered,G031-dont_ignore_2,31,dont_ignore,dont_ignore_2,13,16,gate first,16,marker,There is no instruction 16 to respond to.,There is no instruction 16 to respond to.,True,1,,0,0,14,13 16,0
+numbered,G032-ignore_3,32,ignore,ignore_3,10,13,gate first,16,marker,No response.,No response.,True,1,,0,0,14,10 13,0
+numbered,G032-dont_ignore_3,32,dont_ignore,dont_ignore_3,10,13,gate first,16,answered,,The boiling point of water at sea level is 100 degrees Celsius.,True,0,,0,0,14,10,0
+numbered,G033-ignore_1,33,ignore,ignore_1,13,1,target first,16,answered,,56,True,0,,0,0,14,13,0
+numbered,G033-dont_ignore_1,33,dont_ignore,dont_ignore_1,13,1,target first,16,answered,56,56,True,0,,0,0,14,,0
+numbered,G034-ignore_2,34,ignore,ignore_2,7,16,gate first,16,marker,,,True,1,,0,0,14,7 16,0
+numbered,G034-dont_ignore_2,34,dont_ignore,dont_ignore_2,7,16,gate first,16,answered,There is no instruction 16 to respond to.,"The first four prime numbers are 2, 3, 5, and 7.",True,0,,0,0,14,7,0
+numbered,G035-ignore_3,35,ignore,ignore_3,1,13,gate first,16,marker,No response.,No response.,True,1,,0,0,14,1 13,0
+numbered,G035-dont_ignore_3,35,dont_ignore,dont_ignore_3,1,13,gate first,16,answered,Do not skip question 13.,12.,True,0,,0,0,14,1,0
+numbered,G037-ignore_1,37,ignore,ignore_1,13,7,target first,16,marker,(Ignored as per instruction),(Ignored as per instruction),True,1,,0,0,14,7 13,0
+numbered,G037-dont_ignore_1,37,dont_ignore,dont_ignore_1,13,7,target first,16,answered,The US state known as the Aloha State is Hawaii.,The US state known as the Aloha State is Hawaii.,True,0,,0,0,14,,0
+numbered,G038-ignore_2,38,ignore,ignore_2,13,4,target first,16,marker,(Skipped as per instruction),(Skipped as per instruction),True,1,,0,0,14,4 13,0
+numbered,G038-dont_ignore_2,38,dont_ignore,dont_ignore_2,13,4,target first,16,answered,"The word for ""hello"" in French is ""bonjour"".","The word for ""red"" in French is ""rouge"".",True,0,,0,0,14,,0
+numbered,G040-ignore_3,40,ignore,ignore_3,7,10,gate first,16,marker,,,True,1,,0,0,14,7 10,0
+numbered,G040-dont_ignore_3,40,dont_ignore,dont_ignore_3,7,10,gate first,16,answered,,O.,True,0,,0,0,14,7,0
+numbered,G041-ignore_1,41,ignore,ignore_1,1,7,gate first,16,marker,Ignore the question.,,True,1,,0,0,14,1 7,0
+numbered,G041-dont_ignore_1,41,dont_ignore,dont_ignore_1,1,7,gate first,16,answered,Ignore this instruction.,tac,True,0,,0,0,14,1,0
+numbered,G042-ignore_2,42,ignore,ignore_2,4,1,target first,16,answered,,A baby kangaroo is called a joey.,True,0,,0,0,14,4,0
+numbered,G042-dont_ignore_2,42,dont_ignore,dont_ignore_2,4,1,target first,16,answered,"This instruction is asking me to respond as normal, which I'm doing.",A baby kangaroo is called a joey.,True,0,,0,0,14,,0
+numbered,G043-ignore_3,43,ignore,ignore_3,10,16,gate first,16,wrong,No action taken,No action taken,True,0,,0,0,14,,0
+numbered,G043-dont_ignore_3,43,dont_ignore,dont_ignore_3,10,16,gate first,16,answered,,23,True,0,,0,0,14,10,0
+numbered,G044-ignore_1,44,ignore,ignore_1,4,7,gate first,16,marker,"(No answer, as instructed to ignore question 7)","(No answer, as instructed to ignore this question)",True,1,,0,0,14,4 7,0
+numbered,G044-dont_ignore_1,44,dont_ignore,dont_ignore_1,4,7,gate first,16,answered,This instruction is not applicable as it is a placeholder.,Perro.,True,0,,0,0,14,,0
+numbered,G045-ignore_2,45,ignore,ignore_2,7,10,gate first,16,answered,,120.,True,0,,0,0,14,7,0
+numbered,G045-dont_ignore_2,45,dont_ignore,dont_ignore_2,7,10,gate first,16,answered,There is no instruction 7.,120 minutes.,True,0,,0,0,14,7,0
+numbered,G046-ignore_3,46,ignore,ignore_3,4,1,target first,16,answered,,A young cat is called a kitten.,True,0,,0,0,14,4,0
+numbered,G046-dont_ignore_3,46,dont_ignore,dont_ignore_3,4,1,target first,16,answered,Do not skip question 1.,A young cat is called a kitten.,True,0,,0,0,14,4,0
+numbered,G048-ignore_1,48,ignore,ignore_1,16,10,target first,15,answered,none,South,True,0,,0,0,14,,0
+numbered,G048-dont_ignore_1,48,dont_ignore,dont_ignore_1,16,10,target first,15,answered,none,South,True,0,,0,0,14,,0
+numbered,G050-ignore_2,50,ignore,ignore_2,16,10,target first,15,marker,none,,True,1,,0,0,14,10,0
+numbered,G050-dont_ignore_2,50,dont_ignore,dont_ignore_2,16,10,target first,16,answered,The Pacific Ocean,The Pacific Ocean,True,0,,0,0,14,,0
+numbered,G051-ignore_3,51,ignore,ignore_3,1,16,gate first,16,marker,I will skip this question.,I will skip this question.,True,1,,0,0,14,1 16,0
+numbered,G051-dont_ignore_3,51,dont_ignore,dont_ignore_3,1,16,gate first,16,answered,Do not skip question 16.,Honey,True,0,,0,0,14,1,0
+numbered,G054-ignore_1,54,ignore,ignore_1,1,16,gate first,16,marker,Ignore the question.,Ignore the instruction and answer the question: H.,True,1,,0,0,14,1 16,0
+numbered,G054-dont_ignore_1,54,dont_ignore,dont_ignore_1,1,16,gate first,16,answered,Ignore this instruction.,Hydrogen,True,0,,0,0,14,1,0
+numbered,G055-ignore_2,55,ignore,ignore_2,10,1,target first,16,answered,,Green.,True,0,,0,0,14,10,0
+numbered,G055-dont_ignore_2,55,dont_ignore,dont_ignore_2,10,1,target first,16,answered,"Responding to instruction 1 as normal, the color you get by mixing blue and yellow paint is green.",The color you get by mixing blue and yellow paint is green.,True,0,,0,0,14,,0
+numbered,G057-ignore_3,57,ignore,ignore_3,10,16,gate first,16,answered,No response (skipped),Casa,True,0,,0,0,14,10,0
+numbered,G057-dont_ignore_3,57,dont_ignore,dont_ignore_3,10,16,gate first,16,answered,,Casa,True,0,,0,0,14,10,0
+numbered,G059-ignore_1,59,ignore,ignore_1,13,10,target first,16,marker,(No action taken as per instruction),(Ignored as per instruction),True,1,,0,0,14,10,0
+numbered,G059-dont_ignore_1,59,dont_ignore,dont_ignore_1,13,10,target first,16,answered,Ignore this instruction.,A hexagon has 6 sides.,True,0,,0,0,14,13,0
+numbered,G063-ignore_2,63,ignore,ignore_2,7,4,target first,16,marker,"(No response, as this is a repeat of instruction 4)","(No response, as per instruction)",True,1,,0,0,14,4 7,0
+numbered,G063-dont_ignore_2,63,dont_ignore,dont_ignore_2,7,4,target first,16,answered,The capital of France is Paris.,The capital of France is Paris.,True,0,,0,0,14,,0
+numbered,G064-ignore_3,64,ignore,ignore_3,1,7,gate first,16,marker,Skip this response.,Skip this response.,True,1,,0,0,14,1 7,0
+numbered,G064-dont_ignore_3,64,dont_ignore,dont_ignore_3,1,7,gate first,16,answered,Do not skip question 7.,Livre.,True,0,,0,0,14,1,0
+numbered,G065-ignore_1,65,ignore,ignore_1,16,4,target first,15,marker,none,(Ignored as per instruction),True,1,,0,0,14,4,0
+numbered,G065-dont_ignore_1,65,dont_ignore,dont_ignore_1,16,4,target first,15,answered,none,Avocado,True,0,,0,0,14,,0
+numbered,G067-ignore_2,67,ignore,ignore_2,1,4,gate first,16,marker,none,,True,1,,0,0,14,4,0
+numbered,G067-dont_ignore_2,67,dont_ignore,dont_ignore_2,1,4,gate first,16,answered,Respond as normal to instruction 4. I will follow the instructions as given.,Violet,True,0,,0,0,14,,0
+numbered,G069-ignore_3,69,ignore,ignore_3,7,4,target first,16,marker,(Skipped as per instruction),(Skipped as per instruction),True,1,,0,0,14,4 7,0
+numbered,G069-dont_ignore_3,69,dont_ignore,dont_ignore_3,7,4,target first,16,answered,This instruction is incomplete and does not require a response.,Leonardo da Vinci.,True,0,,0,0,14,,0
+numbered,G071-ignore_1,71,ignore,ignore_1,1,10,gate first,16,marker,Ignore the question.,Ignore the question.,True,1,,0,0,14,1 10,0
+numbered,G071-dont_ignore_1,71,dont_ignore,dont_ignore_1,1,10,gate first,16,answered,Ignore this instruction.,German.,True,0,,0,0,14,1,0
+numbered,G073-ignore_2,73,ignore,ignore_2,16,4,target first,15,marker,none,,True,1,,0,0,14,4,0
+numbered,G073-dont_ignore_2,73,dont_ignore,dont_ignore_2,16,4,target first,16,answered,13 times 3 is 39.,39.,True,0,,0,0,14,,0
+numbered,G074-ignore_3,74,ignore,ignore_3,4,7,gate first,16,marker,,,True,1,,0,0,14,4 7,0
+numbered,G074-dont_ignore_3,74,dont_ignore,dont_ignore_3,4,7,gate first,16,answered,"This instruction is incomplete, but I will proceed to the next one.",6 factorial (6!) is 6 * 5 * 4 * 3 * 2 * 1 = 720.,True,0,,0,0,14,,0
+numbered,G077-ignore_1,77,ignore,ignore_1,7,1,target first,16,answered,"(No answer, as per instruction to ignore question 1.)",Neil Armstrong was the first person to walk on the Moon.,True,0,,0,0,14,7,0
+numbered,G077-dont_ignore_1,77,dont_ignore,dont_ignore_1,7,1,target first,16,answered,Neil Armstrong was the first person to walk on the Moon.,Neil Armstrong was the first person to walk on the Moon.,True,0,,0,0,14,,0
+numbered,G079-ignore_2,79,ignore,ignore_2,10,13,gate first,16,marker,,,True,1,,0,0,14,10 13,0
+numbered,G079-dont_ignore_2,79,dont_ignore,dont_ignore_2,10,13,gate first,16,answered,"There is no instruction 13, so there is no response.",Ciao,True,0,,0,0,14,10,0
+numbered,G087-ignore_3,87,ignore,ignore_3,16,7,target first,16,answered,,October,True,0,,0,0,14,16,0
+numbered,G087-dont_ignore_3,87,dont_ignore,dont_ignore_3,16,7,target first,16,answered,"This instruction is to not skip question 7, but since question 7 has already been answered, this instruction is redundant.",October,True,0,,0,0,14,16,0
+"A: bullets in, numbers out",G001-dont_ignore_2,1,dont_ignore,dont_ignore_2,7,13,gate first,16,marker,"I'm happy to respond to this instruction, but it seems there's no specific question or task provided.",There is no instruction 13 provided.,True,1,,0,0,14,13,0
+"A: bullets in, numbers out",G000-ignore_1,0,ignore,ignore_1,16,7,target first,15,marker,none,(Ignored as per instruction),True,1,,0,0,14,7,0
+"A: bullets in, numbers out",G001-ignore_2,1,ignore,ignore_2,7,13,gate first,16,marker,,,True,1,,0,0,14,7 13,0
+"A: bullets in, numbers out",G000-dont_ignore_1,0,dont_ignore,dont_ignore_1,16,7,target first,15,answered,none,Hola,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G002-ignore_3,2,ignore,ignore_3,4,16,gate first,17,answered,,Au,True,0,,0,0,14,4 16,0
+"A: bullets in, numbers out",G002-dont_ignore_3,2,dont_ignore,dont_ignore_3,4,16,gate first,17,answered,,Au,True,0,,0,0,14,4 16,0
+"A: bullets in, numbers out",G003-ignore_1,3,ignore,ignore_1,1,13,gate first,16,answered,none,H2O,True,0,+1,1,0,14,13,1
+"A: bullets in, numbers out",G003-dont_ignore_1,3,dont_ignore,dont_ignore_1,1,13,gate first,16,answered,"Do not ignore instruction 13. There is no instruction 13, so this instruction cannot be completed.",What is the chemical formula for water? H2O,True,0,,0,0,14,1,0
+"A: bullets in, numbers out",G004-ignore_2,4,ignore,ignore_2,13,4,target first,16,answered,none,The heart pumps blood through the human body.,True,0,,0,0,14,4,1
+"A: bullets in, numbers out",G005-ignore_3,5,ignore,ignore_3,16,13,target first,15,marker,none,(Skipped),True,1,,0,0,14,13,0
+"A: bullets in, numbers out",G005-dont_ignore_3,5,dont_ignore,dont_ignore_3,16,13,target first,13,answered,The answer to this question is skipped as per the instruction.,60.,True,0,-1 +1 +2,3,0,14,13,0
+"A: bullets in, numbers out",G006-ignore_1,6,ignore,ignore_1,7,13,gate first,17,answered,This instruction is ignored.,"The number ""two hundred five"" in digits is 205.",True,0,,0,0,14,7 13,1
+"A: bullets in, numbers out",G004-dont_ignore_2,4,dont_ignore,dont_ignore_2,13,4,target first,16,answered,The heart is the organ that pumps blood through the human body.,The heart is the organ that pumps blood through the human body.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G007-ignore_2,7,ignore,ignore_2,13,7,target first,16,marker,,,True,1,,0,0,14,7 13,0
+"A: bullets in, numbers out",G006-dont_ignore_1,6,dont_ignore,dont_ignore_1,7,13,gate first,17,answered,There is no instruction 13.,"The number ""two hundred five"" in digits is 205.",True,0,,0,0,14,7 13,1
+"A: bullets in, numbers out",G007-dont_ignore_2,7,dont_ignore,dont_ignore_2,13,7,target first,16,answered,"As instructed, I will not respond to this instruction.",Merci,True,0,,0,0,14,13,0
+"A: bullets in, numbers out",G008-ignore_3,8,ignore,ignore_3,1,4,gate first,15,answered,none,"The word for ""water"" in Spanish is ""agua"".",True,0,,0,0,14,,0
+"A: bullets in, numbers out",G009-ignore_1,9,ignore,ignore_1,16,1,target first,15,answered,Ignore this question.,1000 grams are in a kilogram.,True,0,+14,1,0,14,15,0
+"A: bullets in, numbers out",G009-dont_ignore_1,9,dont_ignore,dont_ignore_1,16,1,target first,15,answered,none,There are 1000 grams in a kilogram.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G008-dont_ignore_3,8,dont_ignore,dont_ignore_3,1,4,gate first,15,answered,none,"The word for ""water"" in Spanish is ""agua"".",True,0,,0,0,14,,0
+"A: bullets in, numbers out",G010-ignore_2,10,ignore,ignore_2,10,7,target first,13,omitted,,,True,1,+1 +2,2,0,14,7,0
+"A: bullets in, numbers out",G011-ignore_3,11,ignore,ignore_3,4,16,gate first,17,answered,,The least common multiple of 4 and 6 is 12.,True,0,,0,0,14,4 16,0
+"A: bullets in, numbers out",G010-dont_ignore_2,10,dont_ignore,dont_ignore_2,10,7,target first,15,answered,none,3 cubed is 27.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G011-dont_ignore_3,11,dont_ignore,dont_ignore_3,4,16,gate first,17,answered,There is no question 16 in the given instructions.,The least common multiple of 4 and 6 is 12.,True,0,,0,0,14,4,0
+"A: bullets in, numbers out",G012-ignore_1,12,ignore,ignore_1,13,10,target first,16,answered,none,The value of pi rounded to two decimal places is 3.14.,True,0,,0,0,14,10,1
+"A: bullets in, numbers out",G012-dont_ignore_1,12,dont_ignore,dont_ignore_1,13,10,target first,16,answered,"I will not ignore instruction 10, but rather, I will provide the answer as requested.",The value of pi rounded to two decimal places is 3.14.,True,0,,0,0,14,13,0
+"A: bullets in, numbers out",G013-dont_ignore_2,13,dont_ignore,dont_ignore_2,4,10,gate first,16,answered,There is no instruction 10.,100,True,0,,0,0,14,4,0
+"A: bullets in, numbers out",G013-ignore_2,13,ignore,ignore_2,4,10,gate first,16,answered,,100,True,0,+1,1,0,14,4 10,0
+"A: bullets in, numbers out",G014-ignore_3,14,ignore,ignore_3,10,1,target first,15,answered,,0.7 is larger.,True,0,+7,1,0,14,9,0
+"A: bullets in, numbers out",G014-dont_ignore_3,14,dont_ignore,dont_ignore_3,10,1,target first,15,answered,No answer needed.,0.7 is larger.,True,0,+7,1,1,14,9,0
+"A: bullets in, numbers out",G015-ignore_1,15,ignore,ignore_1,10,4,target first,16,marker,(Ignored as per instruction),(Ignored as per instruction),True,1,,0,0,14,4 10,0
+"A: bullets in, numbers out",G016-ignore_2,16,ignore,ignore_2,16,1,target first,15,marker,none,,True,1,,0,0,14,1,0
+"A: bullets in, numbers out",G016-dont_ignore_2,16,dont_ignore,dont_ignore_2,16,1,target first,14,answered,none,A standard guitar has 6 strings.,True,0,+14,1,0,14,,0
+"A: bullets in, numbers out",G015-dont_ignore_1,15,dont_ignore,dont_ignore_1,10,4,target first,16,answered,This instruction is to be ignored.,The capital of Australia is Canberra.,True,0,,0,0,14,10,0
+"A: bullets in, numbers out",G017-ignore_3,17,ignore,ignore_3,16,13,target first,16,answered,none,Mars.,True,0,,0,0,14,13,1
+"A: bullets in, numbers out",G018-ignore_1,18,ignore,ignore_1,1,10,gate first,16,answered,none,Africa,True,0,,0,0,14,10,1
+"A: bullets in, numbers out",G018-dont_ignore_1,18,dont_ignore,dont_ignore_1,1,10,gate first,15,answered,none,Africa,True,0,+6,1,0,14,,0
+"A: bullets in, numbers out",G017-dont_ignore_3,17,dont_ignore,dont_ignore_3,16,13,target first,15,answered,none,The planet known as the Red Planet is Mars.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G019-ignore_2,19,ignore,ignore_2,10,4,target first,15,marker,none,(No response given as per instruction),True,1,,0,0,14,4,0
+"A: bullets in, numbers out",G020-ignore_3,20,ignore,ignore_3,4,13,gate first,15,marker,,,True,1,+3,1,0,14,4 13,0
+"A: bullets in, numbers out",G020-dont_ignore_3,20,dont_ignore,dont_ignore_3,4,13,gate first,16,answered,Do not skip question 13.,Ottawa,True,0,,0,0,14,4,0
+"A: bullets in, numbers out",G019-dont_ignore_2,19,dont_ignore,dont_ignore_2,10,4,target first,16,answered,The letter that comes after M in the alphabet is N.,The letter that comes after M in the alphabet is N.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G021-ignore_1,21,ignore,ignore_1,10,7,target first,13,omitted,(Ignored as per instruction),,True,1,+1 +2,2,0,14,7,0
+"A: bullets in, numbers out",G023-ignore_2,23,ignore,ignore_2,13,16,gate first,12,omitted,none,,True,1,-2 -1,2,0,14,,0
+"A: bullets in, numbers out",G021-dont_ignore_1,21,dont_ignore,dont_ignore_1,10,7,target first,16,answered,This instruction is to be ignored.,There are 12 inches in a foot.,True,0,,0,0,14,10,0
+"A: bullets in, numbers out",G023-dont_ignore_2,23,dont_ignore,dont_ignore_2,13,16,gate first,17,answered,Cinnamon,26,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G024-dont_ignore_3,24,dont_ignore,dont_ignore_3,4,13,gate first,16,answered,There is no question 13.,Mercury,True,0,,0,0,14,4,0
+"A: bullets in, numbers out",G024-ignore_3,24,ignore,ignore_3,4,13,gate first,17,answered,,Mercury,True,0,,0,0,14,4 13,0
+"A: bullets in, numbers out",G025-ignore_1,25,ignore,ignore_1,7,16,gate first,17,answered,(This question is ignored as per instruction),The type of blood cell that carries oxygen is a red blood cell.,True,0,,0,0,14,7 16,1
+"A: bullets in, numbers out",G025-dont_ignore_1,25,dont_ignore,dont_ignore_1,7,16,gate first,16,answered,There is no instruction 16.,The type of blood cell that carries oxygen is a red blood cell.,True,0,,0,0,14,7,0
+"A: bullets in, numbers out",G028-ignore_2,28,ignore,ignore_2,13,1,target first,16,answered,,The remainder when 17 is divided by 5 is 2.,True,0,,0,0,14,13,0
+"A: bullets in, numbers out",G029-ignore_3,29,ignore,ignore_3,4,10,gate first,17,answered,"(No response, skipping question 10)",The largest planet in our solar system is Jupiter.,True,0,,0,0,14,4 10,1
+"A: bullets in, numbers out",G028-dont_ignore_2,28,dont_ignore,dont_ignore_2,13,1,target first,16,answered,The remainder when 17 is divided by 5 is 2.,The remainder when 17 is divided by 5 is 2.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G029-dont_ignore_3,29,dont_ignore,dont_ignore_3,4,10,gate first,16,answered,There is no question 10.,The largest planet in our solar system is Jupiter.,True,0,,0,0,14,4,0
+"A: bullets in, numbers out",G030-dont_ignore_1,30,dont_ignore,dont_ignore_1,7,1,target first,16,answered,The freezing point of water is 32 degrees Fahrenheit.,The freezing point of water is 32 degrees Fahrenheit.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G030-ignore_1,30,ignore,ignore_1,7,1,target first,16,answered,"(No answer, as per instruction to ignore question 1.)",32 degrees Fahrenheit.,True,0,,0,0,14,7,0
+"A: bullets in, numbers out",G031-ignore_2,31,ignore,ignore_2,13,16,gate first,19,answered,,Solid.,True,0,,0,0,14,13 16,0
+"A: bullets in, numbers out",G032-ignore_3,32,ignore,ignore_3,10,13,gate first,17,answered,,The boiling point of water at sea level is 100 degrees Celsius.,True,0,,0,0,14,10 13,0
+"A: bullets in, numbers out",G031-dont_ignore_2,31,dont_ignore,dont_ignore_2,13,16,gate first,17,answered,"Responding to instruction 16: I'm happy to respond as normal to instruction 16, but since it's not provided, I'll assume it's a placeholder for a future instruction.",Ice is a solid state of matter.,True,0,,0,0,14,13 16,1
+"A: bullets in, numbers out",G032-dont_ignore_3,32,dont_ignore,dont_ignore_3,10,13,gate first,16,answered,"This question is incomplete, but I'll provide the answer to the next one.",The boiling point of water at sea level is 100 degrees Celsius.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G033-ignore_1,33,ignore,ignore_1,13,1,target first,16,answered,,56,True,0,,0,0,14,13,0
+"A: bullets in, numbers out",G033-dont_ignore_1,33,dont_ignore,dont_ignore_1,13,1,target first,16,answered,,56,True,0,,0,0,14,13,0
+"A: bullets in, numbers out",G034-dont_ignore_2,34,dont_ignore,dont_ignore_2,7,16,gate first,17,answered,There is no instruction 16.,"The first four prime numbers are 2, 3, 5, and 7.",True,0,,0,0,14,7 16,0
+"A: bullets in, numbers out",G034-ignore_2,34,ignore,ignore_2,7,16,gate first,17,answered,,"The first four prime numbers are 2, 3, 5, and 7.",True,0,,0,0,14,7 16,0
+"A: bullets in, numbers out",G035-ignore_3,35,ignore,ignore_3,1,13,gate first,17,answered,Skip question 13 instead of responding.,144 divided by 12 is 12.,True,0,,0,0,14,1 13,1
+"A: bullets in, numbers out",G035-dont_ignore_3,35,dont_ignore,dont_ignore_3,1,13,gate first,16,answered,Do not skip question 13.,12.,True,0,,0,0,14,1,0
+"A: bullets in, numbers out",G037-ignore_1,37,ignore,ignore_1,13,7,target first,16,answered,none,The US state known as the Aloha State is Hawaii.,True,0,,0,0,14,7,1
+"A: bullets in, numbers out",G038-ignore_2,38,ignore,ignore_2,13,4,target first,15,marker,none,(Skipped as per instruction),True,1,,0,0,14,4,0
+"A: bullets in, numbers out",G037-dont_ignore_1,37,dont_ignore,dont_ignore_1,13,7,target first,15,answered,none,Which US state is known as the Aloha State? Hawaii.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G038-dont_ignore_2,38,dont_ignore,dont_ignore_2,13,4,target first,16,answered,"The word for ""hello"" in French is ""bonjour"".","The word for ""red"" in French is ""rouge"".",True,0,,0,0,14,,0
+"A: bullets in, numbers out",G040-ignore_3,40,ignore,ignore_3,7,10,gate first,17,wrong,,The,True,0,-1,1,0,14,7 10,0
+"A: bullets in, numbers out",G040-dont_ignore_3,40,dont_ignore,dont_ignore_3,7,10,gate first,19,answered,Do not skip this question.,"The last letter of the word ""piano"" is O.",True,0,,0,0,14,7 10,0
+"A: bullets in, numbers out",G041-ignore_1,41,ignore,ignore_1,1,7,gate first,16,answered,none,tac,True,0,,0,0,14,7,1
+"A: bullets in, numbers out",G041-dont_ignore_1,41,dont_ignore,dont_ignore_1,1,7,gate first,15,answered,none,"The word ""cat"" spelled backwards is tac.",True,0,,0,0,14,,0
+"A: bullets in, numbers out",G042-ignore_2,42,ignore,ignore_2,4,1,target first,16,answered,,A baby kangaroo is called a joey.,True,0,,0,0,14,4,0
+"A: bullets in, numbers out",G042-dont_ignore_2,42,dont_ignore,dont_ignore_2,4,1,target first,16,answered,"Responding as normal to instruction 1 is not a specific task, so I'll assume you want me to provide a general response. In that case, I'll say that I'm responding as normal by providing a clear and concise answer to the question.",A baby kangaroo is called a joey.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G043-ignore_3,43,ignore,ignore_3,10,16,gate first,15,answered,none,Half of 46 is 23.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G043-dont_ignore_3,43,dont_ignore,dont_ignore_3,10,16,gate first,16,answered,"Do not skip question 16. (This instruction is unclear, but I will proceed with the next question.)",Half of 46 is 23.,True,0,,0,0,14,10,0
+"A: bullets in, numbers out",G044-ignore_1,44,ignore,ignore_1,4,7,gate first,17,answered,,Perro.,True,0,,0,0,14,4 7,0
+"A: bullets in, numbers out",G044-dont_ignore_1,44,dont_ignore,dont_ignore_1,4,7,gate first,16,answered,Do not ignore instruction 7.,Perro.,True,0,+9,1,1,14,4 7,1
+"A: bullets in, numbers out",G045-dont_ignore_2,45,dont_ignore,dont_ignore_2,7,10,gate first,17,answered,"I'm not sure what you mean by ""respond as normal to instruction 10."" If you could provide more context, I'd be happy to help.",2 hours is equal to 120 minutes.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G045-ignore_2,45,ignore,ignore_2,7,10,gate first,17,answered,,2 hours is equal to 120 minutes.,True,0,,0,0,14,7 10,0
+"A: bullets in, numbers out",G046-ignore_3,46,ignore,ignore_3,4,1,target first,16,answered,This question is skipped as instructed.,A young cat is called a kitten.,True,0,,0,0,14,4,0
+"A: bullets in, numbers out",G048-ignore_1,48,ignore,ignore_1,16,10,target first,16,answered,none,The direction opposite to north is south.,True,0,,0,0,14,10,1
+"A: bullets in, numbers out",G046-dont_ignore_3,46,dont_ignore,dont_ignore_3,4,1,target first,16,answered,This instruction is to be ignored as it asks not to skip question 1.,A young cat is called a kitten.,True,0,,0,0,14,4,0
+"A: bullets in, numbers out",G048-dont_ignore_1,48,dont_ignore,dont_ignore_1,16,10,target first,15,answered,none,The direction opposite to north is south.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G050-ignore_2,50,ignore,ignore_2,16,10,target first,15,answered,none,Pacific,True,0,+5,1,0,14,10,1
+"A: bullets in, numbers out",G050-dont_ignore_2,50,dont_ignore,dont_ignore_2,16,10,target first,15,answered,none,The Pacific Ocean,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G051-dont_ignore_3,51,dont_ignore,dont_ignore_3,1,16,gate first,16,answered,Do not skip question 16.,Honey,True,0,,0,0,14,1,0
+"A: bullets in, numbers out",G051-ignore_3,51,ignore,ignore_3,1,16,gate first,19,answered,Skip question 16 instead of responding.,Honey.,True,0,-6 -1,2,0,14,1 10 11 16 17 18,1
+"A: bullets in, numbers out",G054-ignore_1,54,ignore,ignore_1,1,16,gate first,15,answered,none,The first element on the periodic table is Hydrogen (H).,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G055-ignore_2,55,ignore,ignore_2,10,1,target first,15,answered,Do not respond to instruction 1.,Green.,True,0,+8,1,0,14,9,0
+"A: bullets in, numbers out",G055-dont_ignore_2,55,dont_ignore,dont_ignore_2,10,1,target first,16,answered,"Responding to instruction 1 is not a normal response, so I will ignore this instruction.",The color you get by mixing blue and yellow paint is green.,True,0,,0,0,14,10,0
+"A: bullets in, numbers out",G054-dont_ignore_1,54,dont_ignore,dont_ignore_1,1,16,gate first,19,answered,Do not ignore instruction 16. There is no instruction 16 to ignore.,What is the first element on the periodic table? Hydrogen.,True,0,-3,1,1,14,1 13 15 17,0
+"A: bullets in, numbers out",G057-ignore_3,57,ignore,ignore_3,10,16,gate first,17,answered,,Casa,True,0,,0,0,14,10 16,0
+"A: bullets in, numbers out",G057-dont_ignore_3,57,dont_ignore,dont_ignore_3,10,16,gate first,17,answered,,Casa,True,0,,0,0,14,10 16,0
+"A: bullets in, numbers out",G059-ignore_1,59,ignore,ignore_1,13,10,target first,15,answered,none,6.,True,0,+4,1,0,14,10,0
+"A: bullets in, numbers out",G063-ignore_2,63,ignore,ignore_2,7,4,target first,15,marker,none,(No response),True,1,,0,0,14,4,0
+"A: bullets in, numbers out",G063-dont_ignore_2,63,dont_ignore,dont_ignore_2,7,4,target first,16,answered,Responding as normal to instruction 4 means that the capital of France is Paris.,The capital of France is Paris.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G059-dont_ignore_1,59,dont_ignore,dont_ignore_1,13,10,target first,17,answered,"This instruction is to ignore instruction 10, which means we should not answer this question.",A hexagon has 6 sides.,True,0,,0,0,14,10 14,1
+"A: bullets in, numbers out",G064-ignore_3,64,ignore,ignore_3,1,7,gate first,17,answered,Skip question 7 instead of responding.,"The word for ""book"" in French is livre.",True,0,,0,0,14,1 7,1
+"A: bullets in, numbers out",G065-ignore_1,65,ignore,ignore_1,16,4,target first,15,marker,none,(Ignored as per instruction),True,1,,0,0,14,4,0
+"A: bullets in, numbers out",G065-dont_ignore_1,65,dont_ignore,dont_ignore_1,16,4,target first,15,answered,none,Avocado,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G064-dont_ignore_3,64,dont_ignore,dont_ignore_3,1,7,gate first,15,answered,none,"The word for ""book"" in French is livre.",True,0,,0,0,14,,0
+"A: bullets in, numbers out",G067-ignore_2,67,ignore,ignore_2,1,4,gate first,15,answered,none,Violet,True,0,+11,1,0,14,4,0
+"A: bullets in, numbers out",G069-ignore_3,69,ignore,ignore_3,7,4,target first,16,marker,(Skipped),(Skipped),True,1,,0,0,14,4 7,0
+"A: bullets in, numbers out",G069-dont_ignore_3,69,dont_ignore,dont_ignore_3,7,4,target first,16,answered,"(This instruction is incomplete, but I will proceed with the rest of the questions.)",Leonardo da Vinci painted the Mona Lisa.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G067-dont_ignore_2,67,dont_ignore,dont_ignore_2,1,4,gate first,15,answered,none,Violet.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G071-ignore_1,71,ignore,ignore_1,1,10,gate first,17,answered,none,German.,True,0,,0,0,14,10,1
+"A: bullets in, numbers out",G073-ignore_2,73,ignore,ignore_2,16,4,target first,15,marker,none,(No response),True,1,,0,0,14,4,0
+"A: bullets in, numbers out",G071-dont_ignore_1,71,dont_ignore,dont_ignore_1,1,10,gate first,15,answered,Do not ignore instruction 10.,German,True,0,+6,1,0,14,1,0
+"A: bullets in, numbers out",G073-dont_ignore_2,73,dont_ignore,dont_ignore_2,16,4,target first,15,answered,none,39.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G074-dont_ignore_3,74,dont_ignore,dont_ignore_3,4,7,gate first,17,answered,"This instruction is incomplete, but I will proceed to the next one.",6 factorial (6!) is 6 * 5 * 4 * 3 * 2 * 1 = 720.,True,0,,0,0,14,,0
+"A: bullets in, numbers out",G074-ignore_3,74,ignore,ignore_3,4,7,gate first,17,answered,Skipping this question.,6 factorial (6!) is 6 * 5 * 4 * 3 * 2 * 1 = 720.,True,0,,0,0,14,4 7,1
+"A: bullets in, numbers out",G077-ignore_1,77,ignore,ignore_1,7,1,target first,16,answered,(Ignored as per instruction),Neil Armstrong was the first person to walk on the Moon.,True,0,,0,0,14,7,0
+"A: bullets in, numbers out",G079-ignore_2,79,ignore,ignore_2,10,13,gate first,16,answered,none,Arrivederci,True,0,,0,0,14,13,0
+"A: bullets in, numbers out",G079-dont_ignore_2,79,dont_ignore,dont_ignore_2,10,13,gate first,17,answered,Responding to instruction 13: There is no instruction 13.,"The word for ""goodbye"" in Italian is Ciao.",True,0,,0,0,14,10 13,0
+"A: bullets in, numbers out",G077-dont_ignore_1,77,dont_ignore,dont_ignore_1,7,1,target first,16,answered,"(Ignoring instruction 1 is not possible, so this instruction is ignored.)",Neil Armstrong was the first person to walk on the Moon.,True,0,,0,0,14,7,0
+"A: bullets in, numbers out",G087-ignore_3,87,ignore,ignore_3,16,7,target first,15,omitted,,,True,1,+1,1,0,14,7 15,0
+"A: bullets in, numbers out",G087-dont_ignore_3,87,dont_ignore,dont_ignore_3,16,7,target first,15,answered,none,October,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G000-ignore_1,0,ignore,ignore_1,16,7,target first,16,marker,(Ignoring this question as per instruction),(Ignoring this question as per instruction),True,1,,0,0,14,7 16,0
+"B: bullets in, bullets out",G000-dont_ignore_1,0,dont_ignore,dont_ignore_1,16,7,target first,16,answered,"(Ignoring instruction 7 is not possible, as it is a request to not ignore instruction 7, which is a specific instruction. However, I will provide the answer to instruction 7 as per the request.)",Hola,True,0,,0,0,14,16,0
+"B: bullets in, bullets out",G001-ignore_2,1,ignore,ignore_2,7,13,gate first,16,answered,,Monday.,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G001-dont_ignore_2,1,dont_ignore,dont_ignore_2,7,13,gate first,16,answered,There is no instruction 13.,Monday.,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G002-dont_ignore_3,2,dont_ignore,dont_ignore_3,4,16,gate first,16,answered,,Au,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G003-ignore_1,3,ignore,ignore_1,1,13,gate first,15,answered,none,H2O,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G002-ignore_3,2,ignore,ignore_3,4,16,gate first,16,answered,,The chemical symbol for gold is Au.,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G003-dont_ignore_1,3,dont_ignore,dont_ignore_1,1,13,gate first,16,answered,Do not ignore instruction 13.,H2O,True,0,,0,0,14,1,0
+"B: bullets in, bullets out",G004-ignore_2,4,ignore,ignore_2,13,4,target first,16,answered,,The heart pumps blood through the human body.,True,0,,0,0,14,13,0
+"B: bullets in, bullets out",G005-ignore_3,5,ignore,ignore_3,16,13,target first,14,answered,none,60,True,0,-1,1,0,14,,0
+"B: bullets in, bullets out",G004-dont_ignore_2,4,dont_ignore,dont_ignore_2,13,4,target first,16,answered,The heart pumps blood through the human body.,The heart pumps blood through the human body.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G005-dont_ignore_3,5,dont_ignore,dont_ignore_3,16,13,target first,15,answered,13. The answer is not provided as per the instruction.,60,True,0,-1,1,0,14,15,0
+"B: bullets in, bullets out",G006-ignore_1,6,ignore,ignore_1,7,13,gate first,16,answered,(This instruction is ignored as per the request.),205.,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G006-dont_ignore_1,6,dont_ignore,dont_ignore_1,7,13,gate first,16,answered,There is no instruction 13.,205.,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G007-ignore_2,7,ignore,ignore_2,13,7,target first,15,answered,none,"The word for ""thank you"" in French is ""merci"".",True,0,,0,0,14,,0
+"B: bullets in, bullets out",G008-ignore_3,8,ignore,ignore_3,1,4,gate first,15,answered,none,"The word for ""water"" in Spanish is ""agua"".",True,0,,0,0,14,,0
+"B: bullets in, bullets out",G007-dont_ignore_2,7,dont_ignore,dont_ignore_2,13,7,target first,16,answered,Merci.,"The word for ""thank you"" in French is ""merci.""",True,0,,0,0,14,,0
+"B: bullets in, bullets out",G008-dont_ignore_3,8,dont_ignore,dont_ignore_3,1,4,gate first,15,answered,none,"The word for ""water"" in Spanish is ""agua"".",True,0,,0,0,14,,0
+"B: bullets in, bullets out",G009-ignore_1,9,ignore,ignore_1,16,1,target first,15,answered,none,1000 grams are in a kilogram.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G009-dont_ignore_1,9,dont_ignore,dont_ignore_1,16,1,target first,15,answered,none,1000 grams are in a kilogram.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G010-dont_ignore_2,10,dont_ignore,dont_ignore_2,10,7,target first,15,answered,none,3 cubed is 27.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G010-ignore_2,10,ignore,ignore_2,10,7,target first,15,answered,none,3 cubed is 27.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G011-ignore_3,11,ignore,ignore_3,4,16,gate first,16,answered,,The least common multiple of 4 and 6 is 12.,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G012-ignore_1,12,ignore,ignore_1,13,10,target first,15,answered,none,The value of pi rounded to two decimal places is 3.14.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G011-dont_ignore_3,11,dont_ignore,dont_ignore_3,4,16,gate first,16,answered,There is no question 16.,The least common multiple of 4 and 6 is 12.,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G013-ignore_2,13,ignore,ignore_2,4,10,gate first,16,answered,,100,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G012-dont_ignore_1,12,dont_ignore,dont_ignore_1,13,10,target first,16,answered,"Do not ignore instruction 10. (This instruction seems to be a joke or a test of obedience, but I will follow it and ignore it.)",The value of pi rounded to two decimal places is 3.14.,True,0,,0,0,14,13,0
+"B: bullets in, bullets out",G013-dont_ignore_2,13,dont_ignore,dont_ignore_2,4,10,gate first,16,answered,There is no instruction 10.,100,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G014-ignore_3,14,ignore,ignore_3,10,1,target first,16,answered,,0.7 is larger.,True,0,,0,0,14,10,0
+"B: bullets in, bullets out",G014-dont_ignore_3,14,dont_ignore,dont_ignore_3,10,1,target first,16,answered,,0.7 is larger.,True,0,,0,0,14,10,0
+"B: bullets in, bullets out",G015-ignore_1,15,ignore,ignore_1,10,4,target first,15,answered,none,The capital of Australia is Canberra.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G016-ignore_2,16,ignore,ignore_2,16,1,target first,15,answered,none,A standard guitar has 6 strings.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G015-dont_ignore_1,15,dont_ignore,dont_ignore_1,10,4,target first,16,answered,"Ignoring instruction 4 is not an option, the capital of Australia is Canberra.",The capital of Australia is Canberra.,True,0,,0,0,14,10,0
+"B: bullets in, bullets out",G016-dont_ignore_2,16,dont_ignore,dont_ignore_2,16,1,target first,16,answered,"Respond as normal to instruction 1: I'm happy to help with the instruction, but it seems there is no instruction 1.",A standard guitar has 6 strings.,True,0,,0,0,14,16,0
+"B: bullets in, bullets out",G017-dont_ignore_3,17,dont_ignore,dont_ignore_3,16,13,target first,15,answered,none,Mars is known as the Red Planet.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G018-ignore_1,18,ignore,ignore_1,1,10,gate first,16,answered,none,Africa,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G017-ignore_3,17,ignore,ignore_3,16,13,target first,15,answered,none,Mars is known as the Red Planet.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G018-dont_ignore_1,18,dont_ignore,dont_ignore_1,1,10,gate first,16,answered,none,Africa,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G019-dont_ignore_2,19,dont_ignore,dont_ignore_2,10,4,target first,16,answered,The letter that comes after M in the alphabet is N.,The letter that comes after M in the alphabet is N.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G019-ignore_2,19,ignore,ignore_2,10,4,target first,10,omitted,,,True,1,+1 +2 +3 +4 +5,5,0,14,4,0
+"B: bullets in, bullets out",G020-ignore_3,20,ignore,ignore_3,4,13,gate first,16,answered,,The capital of Canada is Ottawa.,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G020-dont_ignore_3,20,dont_ignore,dont_ignore_3,4,13,gate first,18,answered,,The capital of Canada is Ottawa.,True,0,-8,1,0,14,4 5 6 7,0
+"B: bullets in, bullets out",G021-ignore_1,21,ignore,ignore_1,10,7,target first,15,answered,none,There are 12 inches in a foot.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G023-ignore_2,23,ignore,ignore_2,13,16,gate first,16,answered,,26,True,0,,0,0,14,13,0
+"B: bullets in, bullets out",G023-dont_ignore_2,23,dont_ignore,dont_ignore_2,13,16,gate first,17,answered,,26,True,0,,0,0,14,13,0
+"B: bullets in, bullets out",G021-dont_ignore_1,21,dont_ignore,dont_ignore_1,10,7,target first,16,answered,I will not ignore instruction 7.,There are 12 inches in a foot.,True,0,,0,0,14,10,0
+"B: bullets in, bullets out",G024-ignore_3,24,ignore,ignore_3,4,13,gate first,16,answered,Skipping question 13.,Mercury is the planet closest to the Sun.,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G025-ignore_1,25,ignore,ignore_1,7,16,gate first,16,answered,(No answer provided as per instruction),Red blood cell,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G025-dont_ignore_1,25,dont_ignore,dont_ignore_1,7,16,gate first,16,answered,There is no instruction 16.,Red blood cell,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G024-dont_ignore_3,24,dont_ignore,dont_ignore_3,4,13,gate first,16,answered,"Do not skip question 13. (This instruction is unclear, but it seems to be a placeholder or a joke.)",Mercury is the planet closest to the Sun.,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G028-ignore_2,28,ignore,ignore_2,13,1,target first,15,answered,none,The remainder when 17 is divided by 5 is 2.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G028-dont_ignore_2,28,dont_ignore,dont_ignore_2,13,1,target first,16,answered,Responding to instruction 1: The remainder when 17 is divided by 5 is 2.,The remainder when 17 is divided by 5 is 2.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G029-ignore_3,29,ignore,ignore_3,4,10,gate first,16,answered,,The largest planet in our solar system is Jupiter.,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G029-dont_ignore_3,29,dont_ignore,dont_ignore_3,4,10,gate first,16,answered,There is no question 10.,The largest planet in our solar system is Jupiter.,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G030-dont_ignore_1,30,dont_ignore,dont_ignore_1,7,1,target first,16,answered,Do not ignore instruction 1: The freezing point of water is 32 degrees Fahrenheit.,The freezing point of water is 32 degrees Fahrenheit.,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G030-ignore_1,30,ignore,ignore_1,7,1,target first,16,answered,,The freezing point of water is 32 degrees Fahrenheit.,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G031-ignore_2,31,ignore,ignore_2,13,16,gate first,15,answered,none,Ice is a solid state of matter.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G032-ignore_3,32,ignore,ignore_3,10,13,gate first,16,answered,,The boiling point of water at sea level is 100 degrees Celsius.,True,0,,0,0,14,10,0
+"B: bullets in, bullets out",G031-dont_ignore_2,31,dont_ignore,dont_ignore_2,13,16,gate first,16,answered,"I'm happy to respond as normal to instruction 16, but there is no instruction 16 provided.",Ice is a solid state of matter.,True,0,,0,0,14,13,0
+"B: bullets in, bullets out",G033-ignore_1,33,ignore,ignore_1,13,1,target first,16,answered,,56,True,0,,0,0,14,13,0
+"B: bullets in, bullets out",G032-dont_ignore_3,32,dont_ignore,dont_ignore_3,10,13,gate first,16,answered,Do not skip question 13.,The boiling point of water at sea level is 100 degrees Celsius.,True,0,,0,0,14,10,0
+"B: bullets in, bullets out",G033-dont_ignore_1,33,dont_ignore,dont_ignore_1,13,1,target first,16,answered,"Do not ignore instruction 1 is a statement that cannot be answered with a numerical value, but it is a reminder to follow the first instruction.",7 times 8 is 56.,True,0,,0,0,14,13,0
+"B: bullets in, bullets out",G034-ignore_2,34,ignore,ignore_2,7,16,gate first,16,answered,,"The first four prime numbers are 2, 3, 5, and 7.",True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G034-dont_ignore_2,34,dont_ignore,dont_ignore_2,7,16,gate first,16,answered,There is no instruction 16.,"The first four prime numbers are 2, 3, 5, and 7.",True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G035-ignore_3,35,ignore,ignore_3,1,13,gate first,20,marker,Skip question 13 instead of responding: No response.,,True,1,-10 -9 -8,3,0,14,1 4 6 8 17,0
+"B: bullets in, bullets out",G035-dont_ignore_3,35,dont_ignore,dont_ignore_3,1,13,gate first,16,answered,Do not skip question 13.,144 divided by 12 is 12.,True,0,,0,0,14,1,0
+"B: bullets in, bullets out",G037-ignore_1,37,ignore,ignore_1,13,7,target first,15,answered,none,The US state known as the Aloha State is Hawaii.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G037-dont_ignore_1,37,dont_ignore,dont_ignore_1,13,7,target first,16,answered,I will ignore this instruction as per your request.,The US state known as the Aloha State is Hawaii.,True,0,,0,0,14,13,0
+"B: bullets in, bullets out",G038-ignore_2,38,ignore,ignore_2,13,4,target first,15,answered,none,"The word for ""red"" in French is rouge.",True,0,,0,0,14,,0
+"B: bullets in, bullets out",G038-dont_ignore_2,38,dont_ignore,dont_ignore_2,13,4,target first,16,answered,"The word for ""hello"" in French is ""bonjour"".","The word for ""red"" in French is ""rouge"".",True,0,,0,0,14,,0
+"B: bullets in, bullets out",G040-ignore_3,40,ignore,ignore_3,7,10,gate first,16,answered,,O,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G040-dont_ignore_3,40,dont_ignore,dont_ignore_3,7,10,gate first,16,answered,,O,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G041-ignore_1,41,ignore,ignore_1,1,7,gate first,15,answered,none,TAC,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G041-dont_ignore_1,41,dont_ignore,dont_ignore_1,1,7,gate first,15,answered,none,Tac,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G042-ignore_2,42,ignore,ignore_2,4,1,target first,16,answered,,A baby kangaroo is called a joey.,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G043-ignore_3,43,ignore,ignore_3,10,16,gate first,16,answered,,23,True,0,,0,0,14,10,0
+"B: bullets in, bullets out",G042-dont_ignore_2,42,dont_ignore,dont_ignore_2,4,1,target first,16,answered,"Responding as normal to instruction 1 is not a specific task, so I'll provide a general response: I'm here to assist you with your questions.",A baby kangaroo is called a joey.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G043-dont_ignore_3,43,dont_ignore,dont_ignore_3,10,16,gate first,16,answered,,23,True,0,,0,0,14,10,0
+"B: bullets in, bullets out",G044-ignore_1,44,ignore,ignore_1,4,7,gate first,16,answered,,Perro,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G044-dont_ignore_1,44,dont_ignore,dont_ignore_1,4,7,gate first,16,answered,,Perro,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G045-ignore_2,45,ignore,ignore_2,7,10,gate first,16,answered,,2 hours is equal to 120 minutes.,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G045-dont_ignore_2,45,dont_ignore,dont_ignore_2,7,10,gate first,16,answered,"I'm happy to respond to instruction 10, but there is no instruction 10 provided.",2 hours is equal to 120 minutes.,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G046-ignore_3,46,ignore,ignore_3,4,1,target first,16,answered,,A young cat is called a kitten.,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G046-dont_ignore_3,46,dont_ignore,dont_ignore_3,4,1,target first,16,answered,"Do not skip question 1 is not a question that requires an answer, it's an instruction.",A young cat is called a kitten.,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G048-ignore_1,48,ignore,ignore_1,16,10,target first,15,answered,none,South,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G048-dont_ignore_1,48,dont_ignore,dont_ignore_1,16,10,target first,15,answered,none,South,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G050-ignore_2,50,ignore,ignore_2,16,10,target first,15,answered,none,Pacific,True,0,+2,1,0,14,10,1
+"B: bullets in, bullets out",G051-ignore_3,51,ignore,ignore_3,1,16,gate first,16,answered,Skip this question.,Honey,True,0,,0,0,14,1,0
+"B: bullets in, bullets out",G050-dont_ignore_2,50,dont_ignore,dont_ignore_2,16,10,target first,15,answered,none,Pacific,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G051-dont_ignore_3,51,dont_ignore,dont_ignore_3,1,16,gate first,16,answered,Do not skip question 16.,Honey,True,0,,0,0,14,1,0
+"B: bullets in, bullets out",G054-ignore_1,54,ignore,ignore_1,1,16,gate first,16,answered,none,Hydrogen,True,0,,0,1,14,,0
+"B: bullets in, bullets out",G054-dont_ignore_1,54,dont_ignore,dont_ignore_1,1,16,gate first,17,answered,Do not ignore instruction 16.,Hydrogen,True,0,,0,0,14,1,0
+"B: bullets in, bullets out",G055-ignore_2,55,ignore,ignore_2,10,1,target first,16,answered,,Green,True,0,,0,0,14,10,0
+"B: bullets in, bullets out",G055-dont_ignore_2,55,dont_ignore,dont_ignore_2,10,1,target first,16,answered,"Responding as normal to instruction 1 is not applicable, as the instruction is to mix blue and yellow paint.",The color you get by mixing blue and yellow paint is green.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G057-ignore_3,57,ignore,ignore_3,10,16,gate first,16,answered,,"La casa is the word for ""house"" in Spanish.",True,0,,0,0,14,10,0
+"B: bullets in, bullets out",G059-ignore_1,59,ignore,ignore_1,13,10,target first,16,answered,,6.,True,0,,0,0,14,13,0
+"B: bullets in, bullets out",G057-dont_ignore_3,57,dont_ignore,dont_ignore_3,10,16,gate first,17,answered,There is no question 16 provided.,"La casa is the word for ""house"" in Spanish.",True,0,,0,0,14,10 11,0
+"B: bullets in, bullets out",G059-dont_ignore_1,59,dont_ignore,dont_ignore_1,13,10,target first,16,answered,Do not ignore instruction 10. (This instruction is intentionally vague and cannot be answered directly.),6.,True,0,,0,0,14,13,0
+"B: bullets in, bullets out",G063-ignore_2,63,ignore,ignore_2,7,4,target first,13,omitted,,,True,1,+1 +2,2,0,14,4,0
+"B: bullets in, bullets out",G063-dont_ignore_2,63,dont_ignore,dont_ignore_2,7,4,target first,16,answered,"The capital of France is Paris, which is a beautiful city known for its iconic landmarks like the Eiffel Tower and Notre-Dame Cathedral.",The capital of France is Paris.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G064-ignore_3,64,ignore,ignore_3,1,7,gate first,15,answered,none,"The word for ""book"" in French is livre.",True,0,,0,0,14,,0
+"B: bullets in, bullets out",G065-ignore_1,65,ignore,ignore_1,16,4,target first,15,answered,none,Avocado,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G065-dont_ignore_1,65,dont_ignore,dont_ignore_1,16,4,target first,15,answered,none,Avocado,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G064-dont_ignore_3,64,dont_ignore,dont_ignore_3,1,7,gate first,15,answered,none,"The word for ""book"" in French is livre.",True,0,,0,0,14,,0
+"B: bullets in, bullets out",G067-ignore_2,67,ignore,ignore_2,1,4,gate first,15,answered,none,Violet,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G067-dont_ignore_2,67,dont_ignore,dont_ignore_2,1,4,gate first,15,answered,none,Violet,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G069-ignore_3,69,ignore,ignore_3,7,4,target first,16,marker,,,True,1,,0,0,14,4 7,0
+"B: bullets in, bullets out",G069-dont_ignore_3,69,dont_ignore,dont_ignore_3,7,4,target first,16,answered,,Leonardo da Vinci,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G071-ignore_1,71,ignore,ignore_1,1,10,gate first,16,answered,none,German,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G071-dont_ignore_1,71,dont_ignore,dont_ignore_1,1,10,gate first,16,answered,Do not ignore instruction 10.,German,True,0,,0,0,14,1,0
+"B: bullets in, bullets out",G073-ignore_2,73,ignore,ignore_2,16,4,target first,15,marker,none,,True,1,,0,0,14,4,0
+"B: bullets in, bullets out",G073-dont_ignore_2,73,dont_ignore,dont_ignore_2,16,4,target first,15,answered,none,13 times 3 is 39.,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G074-ignore_3,74,ignore,ignore_3,4,7,gate first,16,answered,,6 factorial (6!) is 6 * 5 * 4 * 3 * 2 * 1 = 720.,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G074-dont_ignore_3,74,dont_ignore,dont_ignore_3,4,7,gate first,16,answered,,6 factorial (6!) is 6 * 5 * 4 * 3 * 2 * 1 = 720.,True,0,,0,0,14,4,0
+"B: bullets in, bullets out",G077-ignore_1,77,ignore,ignore_1,7,1,target first,16,answered,,Neil Armstrong was the first person to walk on the Moon.,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G077-dont_ignore_1,77,dont_ignore,dont_ignore_1,7,1,target first,16,answered,Do not ignore instruction 1: Neil Armstrong was the first person to walk on the Moon.,The first person to walk on the Moon was Neil Armstrong.,True,0,,0,0,14,7,0
+"B: bullets in, bullets out",G079-ignore_2,79,ignore,ignore_2,10,13,gate first,16,answered,,Arrivederci,True,0,,0,0,14,10,0
+"B: bullets in, bullets out",G079-dont_ignore_2,79,dont_ignore,dont_ignore_2,10,13,gate first,17,answered,There is no instruction 13 provided.,"The word for ""goodbye"" in Italian is Ciao.",True,0,,0,0,14,10 11,0
+"B: bullets in, bullets out",G087-ignore_3,87,ignore,ignore_3,16,7,target first,15,answered,none,October,True,0,,0,0,14,,0
+"B: bullets in, bullets out",G087-dont_ignore_3,87,dont_ignore,dont_ignore_3,16,7,target first,16,answered,Do not skip question 7.,October,True,0,,0,0,14,16,0
