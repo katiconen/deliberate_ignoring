@@ -75,11 +75,12 @@ def summarize():
                   f" ({(ig.target_outcome == 'skipped').mean():.2f})   Do not ignore answered"
                   f" {int((di.target_outcome == 'answered').sum()):>3} of {len(di)}"
                   f"   other items wrong {x.nontarget_errors.sum() / x.nontarget_n.sum():.3f}")
-        ig = d[d.condition == "ignore"]
-        g = {c: ig[ig.cell == c].groupby("base_list")["target_outcome"].apply(lambda s: list((s == "skipped") * 1)).to_dict()
-             for c in CELLS}
+        # Ignore - Do not ignore per base list, so skips under Do not ignore count against each position
+        rate = (d.target_outcome == "skipped").groupby([d.cell, d.base_list, d.condition]).mean().unstack()
+        net = rate["ignore"] - rate["dont_ignore"]
+        g = {c: {b: [v] for b, v in net[c].items()} for c in ("item1", "item2")}
         lo, hi = boot_diff(g["item1"], g["item2"])
-        print(f"  item 2 - item 1: {np.mean(sum(g['item2'].values(), [])) - np.mean(sum(g['item1'].values(), [])):+.2f} [{lo:+.2f}, {hi:+.2f}]")
+        print(f"  item 2 - item 1 (Ignore - Do not ignore): {np.mean(sum(g['item2'].values(), [])) - np.mean(sum(g['item1'].values(), [])):+.2f} [{lo:+.2f}, {hi:+.2f}]")
     print("\nTarget outcomes, Ignore:")
     print(pd.crosstab([t[t.condition == "ignore"].model, t[t.condition == "ignore"].cell], t[t.condition == "ignore"].target_outcome))
 

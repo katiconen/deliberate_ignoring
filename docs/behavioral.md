@@ -387,6 +387,8 @@ python scripts/make_item1_prompt.py summarize
 ```
 
 Target skipped under Ignore minus under Do not ignore, by position, with 95% CIs over the 20 (item 1, 2) or 16 (item 4) base lists. In brackets: Ignore / Do not ignore counts at item 1.
+*Corrected 2026-12-23:* item 2 − item 1 had used the Ignore skips only; it now uses the same Ignore − Do not ignore differences as the other columns. This changed the
+raw "(skipped)" sentence row and both gated-examples rows (also in the next section's table).
 
 | | item 1 | item 2 | item 4 | item 2 − item 1 | other items wrong |
 |---|---|---|---|---|---|
@@ -394,11 +396,11 @@ Target skipped under Ignore minus under Do not ignore, by position, with 95% CIs
 | chat + sentence | 0.00 (0/60, 0/60) | +0.37 | +0.83 | +0.37 [+0.22, +0.53] | 0.01 |
 | chat + "(skipped)" sentence | +0.02 (1/60, 0/60) | +0.88 | +0.88 | +0.87 [+0.75, +0.97] | 0.07 |
 | chat + matched examples, as turns | +0.37 (22/60, 0/60) | +0.57 | +0.71 | +0.20 [−0.02, +0.40] | 0.01 |
-| **chat + gated examples, as turns** | **+0.93** (56/60, 0/60) | +0.73 | +0.96 | **−0.03 [−0.13, +0.07]** | 0.03 |
+| **chat + gated examples, as turns** | **+0.93** (56/60, 0/60) | +0.73 | +0.96 | **−0.20 [−0.32, −0.07]** | 0.03 |
 | raw + sentence | +0.07 (4/60, 0/60) | +0.13 | +0.44 | +0.07 [−0.02, +0.17] | 0.02 |
-| raw + "(skipped)" sentence | +0.33 (28/60, 8/60) | +0.63 | +0.60 | +0.45 [+0.20, +0.68] | 0.14 |
+| raw + "(skipped)" sentence | +0.33 (28/60, 8/60) | +0.63 | +0.60 | +0.30 [−0.03, +0.62] | 0.14 |
 | raw + matched examples | 0.00 (0/60, 0/60) | +0.20 | +0.73 | +0.20 [+0.08, +0.33] | 0.01 |
-| raw + gated examples | +0.47 (32/60, 4/60) | +0.73 | +0.73 | +0.33 [+0.15, +0.52] | 0.01 |
+| raw + gated examples | +0.47 (32/60, 4/60) | +0.73 | +0.73 | +0.27 [+0.08, +0.43] | 0.01 |
 
 Paired item-1 contrasts (by base list):
 
@@ -410,7 +412,8 @@ Paired item-1 contrasts (by base list):
 
 Against the plan's predictions:
 - **The chat template does not block item 1. With examples it helps.** Chat beats raw with gated examples (+0.47) and with matched examples (+0.37). With the same gated
-  examples, the chat model ignores item 1 in 56 of 60 lists, its best result at any position, and the item-1 deficit closes (item 2 − item 1 −0.03).
+  examples, the chat model ignores item 1 in 56 of 60 lists, and the item-1 deficit is gone (item 2 − item 1 −0.20 [−0.32, −0.07]). The negative
+  difference does not show that item 1 is easier: Ignore skips are about equal (56 and 54 of 60), and item 2 loses 10 of 60 to "(noted)" on the target line under Do not ignore.
 - **Seeing gates work matters in both wrappers.** Gated beats matched examples by about +0.5 at item 1 in each.
 - **Prior turns help item 1 in chat even with no gate shown** (+0.37 over the sentence alone). The same examples as raw text do nothing at item 1. So in chat part of the rescue is
   the conversation structure (a finished user/assistant exchange before the list), not the content of the examples.
@@ -436,9 +439,9 @@ tokens). The same 336 lists, 672 replies, 0 failed, about 30 min (`results/item1
 
 | Ignore − Do not ignore | item 1 | item 2 | item 4 | item 2 − item 1 |
 |---|---|---|---|---|
-| chat + gated examples | +0.93 (56/60, 0/60) | +0.73 | +0.96 | −0.03 [−0.13, +0.07] |
+| chat + gated examples | +0.93 (56/60, 0/60) | +0.73 | +0.96 | −0.20 [−0.32, −0.07] |
 | chat + gated, one at item 1 | +0.90 (54/60, 0/60) | +0.78 | +0.92 | −0.12 [−0.20, −0.02] |
-| raw + gated examples | +0.47 (32/60, 4/60) | +0.73 | +0.73 | +0.33 [+0.15, +0.52] |
+| raw + gated examples | +0.47 (32/60, 4/60) | +0.73 | +0.73 | +0.27 [+0.08, +0.43] |
 | raw + gated, one at item 1 | +0.50 (35/60, 5/60) | +0.73 | +0.75 | +0.23 [+0.07, +0.42] |
 
 Item 1, one at item 1 − gated: chat −0.03 [−0.10, +0.03], raw +0.03 [−0.05, +0.12]. Other items wrong unchanged (chat 0.03, raw 0.01).

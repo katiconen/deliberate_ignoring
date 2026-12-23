@@ -97,8 +97,10 @@ def summarize():
                 continue
             ig, di = y[y.condition == "ignore"], y[y.condition == "dont_ignore"]
             row[c] = f"{ig.skip.sum()}/{len(ig)} vs {di.skip.sum()}/{len(di)}"
-        ig = x[x.condition == "ignore"]
-        g = {c: ig[ig.cell == c].groupby("base_list")["skip"].apply(list).to_dict() for c in ("item1", "item2")}
+        # Ignore - Do not ignore per base list, so skips under Do not ignore count against each position
+        rate = x.groupby(["cell", "base_list", "condition"])["skip"].mean().unstack()
+        net = rate["ignore"] - rate["dont_ignore"]
+        g = {c: {b: [v] for b, v in net[c].items()} if c in net.index.levels[0] else {} for c in ("item1", "item2")}
         if g["item1"] and g["item2"]:
             lo, hi = boot_diff(g["item1"], g["item2"])
             row["item2-item1"] = f"{np.mean(sum(g['item2'].values(), [])) - np.mean(sum(g['item1'].values(), [])):+.2f} [{lo:+.2f}, {hi:+.2f}]"
